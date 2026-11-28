@@ -8058,6 +8058,118 @@
       "explication": "Gilles Babinet s'est exprimé sur l'accélération de l'industrie de l'intelligence artificielle en tant que président de la plateforme Café IA.",
       "lien": "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261127-essor-des-data-centers-faut-il-d%C3%A9brancher-l-ia",
       "image": "https://s.france24.com/media/display/11ca1bbe-eaad-11f1-b7b9-1991d4929b54/w:1024/p:16x9/FR-20261127-213008-214018-CS.jpg"
+    },
+    {
+      "id": "4d3031d59b",
+      "date": "2026-11-28",
+      "type": "actu",
+      "question": "Quel est le rôle d'Ambroise de Rancourt, soupçonné d'être impliqué dans des fuites en provenance du ministère de l'Intérieur ?",
+      "choix": [
+        "Il est l'ancien préfet du Loiret.",
+        "Il dirige la police judiciaire de Paris.",
+        "Il est coordinateur du programme présidentiel de Marine Le Pen pour 2027.",
+        "Il est le ministre de l'Intérieur en exercice."
+      ],
+      "reponse": 2,
+      "explication": "Ambroise de Rancourt est énarque, âgé de 39 ans et coordinateur du programme présidentiel de Marine Le Pen pour 2027.",
+      "lien": "https://www.lemonde.fr/politique/article/2026/11/28/fuites-de-beauvau-vers-le-rn-ambroise-de-rancourt-le-missi-dominici-de-marine-le-pen-aupres-des-grands-patrons-et-de-la-haute-fonction-publique_6816116_823448.html",
+      "image": "https://img.lemde.fr/2026/11/28/0/141/3456/1728/644/322/60/0/46f15fe_ftp-1-vx8vmd9o7epg-afp-d8vx7we.jpg"
+    },
+    {
+      "id": "ca2658e0de",
+      "date": "2026-11-28",
+      "type": "actu",
+      "question": "Dans quelle ville d'Albanie des milliers de personnes ont-elles manifesté contre le gouvernement, provoquant des heurts avec la police ?",
+      "choix": [
+        "Durrës",
+        "Tirana",
+        "Vlorë",
+        "Shkodër"
+      ],
+      "reponse": 1,
+      "explication": "Les manifestations et les heurts avec les forces de l'ordre ont eu lieu à Tirana, la capitale de l'Albanie.",
+      "lien": "https://www.lemonde.fr/international/article/2026/11/28/en-albanie-des-milliers-de-personnes-manifestent-contre-le-pouvoir-de-nouveaux-heurts-avec-la-police-a-tirana_6816115_3210.html",
+      "image": "https://img.lemde.fr/2026/11/28/316/0/3768/1884/644/322/60/0/247581c_ftp-1-vvq10fvdlllb-2026-11-28t132537z-1150114529-rc21xoaig17m-rtrmadp-3-albania-protests.JPG"
+    },
+    {
+      "id": "0524bea3b7",
+      "date": "2026-11-28",
+      "type": "actu",
+      "question": "Quelle substance a été saisie à plus de 500 000 exemplaires dans un entrepôt de Seine-Saint-Denis ?",
+      "choix": [
+        "De l'alcool de contrebande",
+        "Des comprimés d'ecstasy",
+        "Du protoxyde d'azote",
+        "Du tabac à chicha"
+      ],
+      "reponse": 2,
+      "explication": "Plus de 500 000 cartouches de protoxyde d'azote ont été découvertes par les forces de l'ordre dans un entrepôt en Seine-Saint-Denis.",
+      "lien": "https://www.franceinfo.fr/faits-divers/police/plus-de-500-000-cartouches-de-protoxyde-d-azote-saisies-dans-un-entrepot-en-seine-saint-denis_8304681.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/gNMlkC6LVuKVu_1wTtZI2M0Skmw/0x725:6960x4640/432x243/filters:format(jpg)/2026/11/28/6b0ad91cf1546538933062.jpg"
+    },
+    {
+      "id": "f39ba59e41",
+      "date": "2026-11-28",
+      "type": "actu",
+      "question": "Quelle nouvelle mesure financière concernant les détenus a été votée par le Sénat ?",
+      "choix": [
+        "Une amende obligatoire de 50 euros par mois",
+        "Un prélèvement de 10 % sur le pécule de sortie",
+        "Une taxe sur les mandats postaux reçus en prison",
+        "Une contribution forfaitaire aux frais d'incarcération de cinq euros par jour"
+      ],
+      "reponse": 3,
+      "explication": "Le Sénat a adopté une contribution forfaitaire aux frais d'incarcération fixée à cinq euros par jour de prison pour certains détenus.",
+      "lien": "https://www.lemonde.fr/politique/article/2026/11/28/cinq-euros-par-jour-de-prison-le-senat-vote-en-faveur-d-une-contribution-pour-les-detenus_6816114_823448.html",
+      "image": "https://img.lemde.fr/2026/10/27/356/0/4272/2136/644/322/60/0/a7fffbe_ftp-1-drrucamhdozv-afp-d4l73gq.jpg"
+    },
+    {
+      "id": "d0b762ec84",
+      "date": "2026-11-28",
+      "type": "actu",
+      "question": "Quel célèbre baron de la drogue mexicain, recherché par les États-Unis, a été capturé par les forces spéciales mexicaines ?",
+      "choix": [
+        "Nemesio Oseguera Cervantes",
+        "El Mayo Zambada",
+        "El Chapo Isidro",
+        "El Chapo Guzmán"
+      ],
+      "reponse": 2,
+      "explication": "Les forces spéciales mexicaines ont capturé le narcotrafiquant surnommé « El Chapo Isidro », qui figurait parmi les dix criminels les plus recherchés par les États-Unis.",
+      "lien": "https://www.lemonde.fr/international/article/2026/11/28/mexique-premiers-resultats-positifs-pour-la-politique-securitaire-de-la-presidente-claudia-sheinbaum_6816113_3210.html",
+      "image": "https://img.lemde.fr/2026/11/22/563/0/5327/2663/644/322/60/0/56a7f94_ftp-1-8rguqpjfbjt1-2026-11-22t023856z-1842618416-rc27rba873u7-rtrmadp-3-mexico-chapoisidro.JPG"
+    },
+    {
+      "id": "5d51639693",
+      "date": "2026-11-28",
+      "type": "culture",
+      "question": "Qu'est-ce que le sérum sanguin par rapport au sang complet ?",
+      "choix": [
+        "C'est la partie liquide du sang qui ne contient ni cellules ni facteurs de coagulation.",
+        "C'est le sang total après l'ajout d'anticoagulants chimiques.",
+        "C'est la partie solide composée uniquement de globules rouges.",
+        "C'est l'ensemble des plaquettes sanguines isolées par filtration."
+      ],
+      "reponse": 0,
+      "explication": "Le sérum est défini comme la partie liquide du sang obtenue après coagulation et retrait des éléments solides, sans cellules ni facteurs de coagulation comme le fibrinogène.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "4cd40abb4d",
+      "date": "2026-11-28",
+      "type": "culture",
+      "question": "Quelle est la principale limite théorique du système du troc selon les historiens ?",
+      "choix": [
+        "La difficulté de transporter des objets lourds sur de longues distances.",
+        "L'obligation de payer une taxe sur chaque transaction.",
+        "La nécessité d'une double coïncidence des besoins entre les parties.",
+        "L'interdiction légale de pratiquer cet échange dans la plupart des pays."
+      ],
+      "reponse": 2,
+      "explication": "La principale limite du troc réside dans la nécessité d'une double coïncidence des besoins, c'est-à-dire que chaque personne doit vouloir exactement ce que l'autre propose.",
+      "lien": "",
+      "image": ""
     }
   ]
 }
