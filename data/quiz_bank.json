@@ -8170,6 +8170,118 @@
       "explication": "La principale limite du troc réside dans la nécessité d'une double coïncidence des besoins, c'est-à-dire que chaque personne doit vouloir exactement ce que l'autre propose.",
       "lien": "",
       "image": ""
+    },
+    {
+      "id": "13e9a33dab",
+      "date": "2026-11-28",
+      "type": "actu",
+      "question": "Combien de personnes ont manifesté en France contre les violences faites aux femmes et la vie chère selon le ministère de l'Intérieur ?",
+      "choix": [
+        "120 000 personnes",
+        "44 500 personnes",
+        "60 000 personnes",
+        "12 500 personnes"
+      ],
+      "reponse": 1,
+      "explication": "Le ministère de l'Intérieur a recensé 44 500 manifestants au total à travers la France.",
+      "lien": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-nouvelle-journee-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes_8304345.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/6ic0O0bNiNcdhQEBZwoUMvI1muU/0x72:6000x3447/432x243/filters:format(jpg)/2026/11/28/6b0b06c82bcaf699242705.jpg"
+    },
+    {
+      "id": "2933bb149d",
+      "date": "2026-11-28",
+      "type": "actu",
+      "question": "Quel pilote s'est élancé en pole position du Grand Prix de Formule 1 du Qatar ?",
+      "choix": [
+        "Kimi Antonelli",
+        "Cyprien Sarrazin",
+        "George Russell",
+        "Max Verstappen"
+      ],
+      "reponse": 2,
+      "explication": "George Russell a signé la pole position pour l'écurie Mercedes sur le circuit de Losail.",
+      "lien": "https://www.franceinfo.fr/sports/auto-moto/formule-1/george-russell-s-elancera-en-pole-position-du-grand-prix-du-qatar-devant-kimi-antonelli_8305050.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/G28HcKMrJSb1tzl_rRUJlj1oj7I/0x430:8268x5081/432x243/filters:format(jpg)/2026/11/28/6b0b2c0e59e29890928778.jpg"
+    },
+    {
+      "id": "157879a3d4",
+      "date": "2026-11-28",
+      "type": "actu",
+      "question": "Jusqu'à quelle date l'interdiction de vente et d'utilisation des mortiers d'artifice a-t-elle été prolongée en France ?",
+      "choix": [
+        "Le 12 décembre",
+        "Le 27 novembre",
+        "Le 31 décembre",
+        "Le 1er décembre"
+      ],
+      "reponse": 0,
+      "explication": "Le gouvernement a prolongé l'interdiction des mortiers d'artifice jusqu'au 12 décembre.",
+      "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/l-interdiction-de-vente-et-d-utilisation-de-mortiers-d-artifice-prolongee-jusqu-au-12-decembre_8305023.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/BLvX5Sn9DlqUNA3A4DtQBtvsqSY/0x75:4053x2355/432x243/filters:format(jpg)/2026/11/28/6b0b226baf400551751805.jpg"
+    },
+    {
+      "id": "4425fd91be",
+      "date": "2026-11-28",
+      "type": "actu",
+      "question": "Quel conseil Marine Le Pen a-t-elle donné aux jeunes militants du Rassemblement national en 2027 ?",
+      "choix": [
+        "De quitter le mouvement",
+        "De boycotter les élections",
+        "De s'allier avec la majorité",
+        "De ne jamais se poser en victimes"
+      ],
+      "reponse": 3,
+      "explication": "Marine Le Pen a demandé à ses soutiens de ne jamais adopter une posture de victimes.",
+      "lien": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/gHwyAavxRYwyjdW8mAm65i-60t8/0x26:4991x2834/432x243/filters:format(jpg)/2026/11/28/6b0af3ea31df2337576245.jpg"
+    },
+    {
+      "id": "d0828d30c1",
+      "date": "2026-11-28",
+      "type": "actu",
+      "question": "Pourquoi le retour de Cyprien Sarrazin en Coupe du monde a-t-il été repoussé ?",
+      "choix": [
+        "À cause d'une nouvelle blessure à l'entraînement",
+        "À cause de l'annulation du super-G de Copper Mountain",
+        "Suite à une décision de sa fédération",
+        "En raison d'un manque de neige à Bormio"
+      ],
+      "reponse": 1,
+      "explication": "Son retour a été reporté suite à l'annulation de l'épreuve de super-G prévue à Copper Mountain aux États-Unis.",
+      "lien": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/coupe-du-monde/retour-repousse-pour-cyprien-sarrazin-en-coupe-du-monde-apres-l-annulation-du-super-g-de-copper-mountain_8304801.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/U2plsk0ThBOiBlpdDZz3OW88nAQ/0x689:2667x2190/432x243/filters:format(jpg)/2026/11/28/6b0b20867a9d0601257730.jpg"
+    },
+    {
+      "id": "589d0e192b",
+      "date": "2026-11-28",
+      "type": "culture",
+      "question": "Qu'est-ce que le sérum sanguin ne contient pas ?",
+      "choix": [
+        "Des facteurs de coagulation",
+        "Des protéines",
+        "Des électrolytes",
+        "Des anticorps"
+      ],
+      "reponse": 0,
+      "explication": "Le sérum est la partie liquide du sang qui ne contient ni cellules sanguines ni facteurs de coagulation, comme le fibrinogène.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "547a2d90c6",
+      "date": "2026-11-28",
+      "type": "culture",
+      "question": "Quelle est la principale limite du troc mentionnée dans le texte ?",
+      "choix": [
+        "L'absence totale d'intérêt pour les services",
+        "L'interdiction légale dans la plupart des pays",
+        "Le coût de fabrication de la monnaie",
+        "La nécessité d'une double coïncidence des besoins"
+      ],
+      "reponse": 3,
+      "explication": "La limite principale du troc est la nécessité d'une double coïncidence des besoins entre les parties.",
+      "lien": "",
+      "image": ""
     }
   ]
 }
