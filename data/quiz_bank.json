@@ -8394,6 +8394,102 @@
       "explication": "Le mouvement Dada est né en plein cœur de la Première Guerre mondiale à Zurich, au sein du Cabaret Voltaire.",
       "lien": "",
       "image": ""
+    },
+    {
+      "id": "d257a8fdd0",
+      "date": "2026-11-29",
+      "type": "actu",
+      "question": "Quel parti est arrivé en tête des élections législatives anticipées en Espagne selon les résultats provisoires ?",
+      "choix": [
+        "Le Parti socialiste",
+        "La formation Vox",
+        "Le Parti du Centre",
+        "Le Parti populaire"
+      ],
+      "reponse": 3,
+      "explication": "Le Parti populaire d'Alberto Núñez Feijóo est arrivé en tête des élections législatives anticipées en Espagne.",
+      "lien": "https://www.franceinfo.fr/monde/espagne/legislatives-en-espagne-la-droite-donnee-en-tete-en-route-vers-une-majorite-absolue-avec-l-extreme-droite-selon-des-resultats-provisoires_8306175.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/39fxSro1h_WS3-gxKB3ReS3ZpbE/0x62:1200x737/432x243/filters:format(jpg)/2026/11/29/6b0c908d10d06453280435.jpg"
+    },
+    {
+      "id": "634764dc41",
+      "date": "2026-11-29",
+      "type": "actu",
+      "question": "Quelle condition Israël pose-t-il pour amorcer le retrait de ses troupes de la bande de Gaza ?",
+      "choix": [
+        "L'organisation d'élections générales",
+        "La reconstruction complète des infrastructures",
+        "Le départ total des forces américaines",
+        "Le désarmement entier du Hamas"
+      ],
+      "reponse": 3,
+      "explication": "Les autorités israéliennes refusent d'amorcer le retrait de leurs troupes tant que le Hamas ne sera pas entièrement désarmé.",
+      "lien": "https://www.france24.com/fr/moyen-orient/20261129-isra%C3%ABl-autorise-le-d%C3%A9ploiement-%C3%A0-gaza-de-la-force-de-stabilisation-pr%C3%A9vue-par-le-cessez-le-feu",
+      "image": "https://s.france24.com/media/display/10afd498-ec39-11f1-8f27-77d069279b82/w:1024/p:16x9/AP26312588697056.jpg"
+    },
+    {
+      "id": "db9400a20f",
+      "date": "2026-11-29",
+      "type": "actu",
+      "question": "Quel athlète a récemment annoncé sa candidature à l'élection présidentielle française ?",
+      "choix": [
+        "Martin Fourcade",
+        "Tony Estanguet",
+        "Kylian Mbappé",
+        "Teddy Riner"
+      ],
+      "reponse": 3,
+      "explication": "Le judoka Teddy Riner a affirmé son intention de mener sa candidature à l'élection présidentielle jusqu'à son terme.",
+      "lien": "https://www.lemonde.fr/politique/article/2026/11/29/teddy-riner-entend-aller-au-bout-de-sa-candidature-a-la-presidentielle-je-n-ai-jamais-commence-un-combat-pour-ne-pas-le-finir_6816388_823448.html",
+      "image": "https://img.lemde.fr/2026/11/27/467/0/3733/1866/644/322/60/0/40ea049_upload-1-dqqiscd4onxb-lewisjoly-lemonde-riner-27-11-009.JPG"
+    },
+    {
+      "id": "198d1a685e",
+      "date": "2026-11-29",
+      "type": "actu",
+      "question": "Quelle équipe l'équipe de France de rugby a-t-elle battue en finale pour remporter son premier titre mondial ?",
+      "choix": [
+        "La Nouvelle-Zélande",
+        "L'Australie",
+        "L'Angleterre",
+        "L'Afrique du Sud"
+      ],
+      "reponse": 3,
+      "explication": "Le XV de France s'est imposé face à l'Afrique du Sud en finale pour décrocher le premier sacre planétaire de son histoire.",
+      "lien": "https://www.france24.com/fr/sports/20261129-rugby-les-bleus-ont-cru-en-eux-jusqu-au-bout-pour-d%C3%A9crocher-un-premier-sacre-plan%C3%A9taire",
+      "image": "https://s.france24.com/media/display/b574f828-ec2f-11f1-ab8c-f9cf020caef6/w:1024/p:16x9/2026-11-29T191215Z-1760447900-UP1EMBT1HCDWY-RTRMADP-3-RUGBY-UNION-NATIONSCHAMP-FRA-ZAF.jpg"
+    },
+    {
+      "id": "3255d53db0",
+      "date": "2026-11-29",
+      "type": "culture",
+      "question": "Quel dirigeant soviétique a rattaché administrativement la péninsule de Crimée à l'Ukraine ?",
+      "choix": [
+        "Nikita Khrouchtchev",
+        "Joseph Staline",
+        "Leonid Brejnev",
+        "Vladimir Lénine"
+      ],
+      "reponse": 0,
+      "explication": "La Crimée a été rattachée à l'Ukraine par Nikita Khrouchtchev pour des raisons purement logistiques.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "ea55c3a51b",
+      "date": "2026-11-29",
+      "type": "culture",
+      "question": "Dans quelle ville européenne le mouvement artistique Dada est-il né pendant la Première Guerre mondiale ?",
+      "choix": [
+        "Berlin",
+        "Zurich",
+        "Paris",
+        "Vienne"
+      ],
+      "reponse": 1,
+      "explication": "Le mouvement Dada est né en plein cœur de la Première Guerre mondiale à Zurich, en Suisse.",
+      "lien": "",
+      "image": ""
     }
   ]
 }
