@@ -8490,6 +8490,54 @@
       "explication": "Le mouvement Dada est né en plein cœur de la Première Guerre mondiale à Zurich, en Suisse.",
       "lien": "",
       "image": ""
+    },
+    {
+      "id": "4c0e101322",
+      "date": "2026-11-30",
+      "type": "actu",
+      "question": "Quel seuil de décès l'épidémie d'Ebola a-t-elle récemment franchi en République démocratique du Congo ?",
+      "choix": [
+        "1 000 décès",
+        "10 000 décès",
+        "3 000 décès",
+        "6 000 décès"
+      ],
+      "reponse": 3,
+      "explication": "Selon les autorités locales, l'épidémie d'Ebola a franchi le cap des 6 000 décès pour plus de 12 000 cas recensés en RD Congo.",
+      "lien": "https://www.france24.com/fr/afrique/20261129-ebola-epidemie-virus-rd-congo-barre-6000-morts-franchie",
+      "image": "https://s.france24.com/media/display/99084ab2-ec4a-11f1-bc2c-81bc2b1dcd65/w:1024/p:16x9/2026-11-25T155306Z-406201475-RC28UOAQ45NY-RTRMADP-3-HEALTH-EBOLA-CONGO-MORGUE.jpg"
+    },
+    {
+      "id": "d442e73992",
+      "date": "2026-11-30",
+      "type": "actu",
+      "question": "Quelle mesure a été annoncée par l'OMS pour tenter d'endiguer la propagation d'Ebola en RD Congo ?",
+      "choix": [
+        "La fermeture immédiate des frontières",
+        "Des essais portant sur deux vaccins expérimentaux",
+        "La distribution massive d'antibiotiques",
+        "Le confinement total de la capitale"
+      ],
+      "reponse": 1,
+      "explication": "L'Organisation mondiale de la santé a annoncé le début d'essais portant sur deux vaccins expérimentaux pour freiner la contamination.",
+      "lien": "https://www.france24.com/fr/afrique/20261129-ebola-epidemie-virus-rd-congo-barre-6000-morts-franchie",
+      "image": "https://s.france24.com/media/display/99084ab2-ec4a-11f1-bc2c-81bc2b1dcd65/w:1024/p:16x9/2026-11-25T155306Z-406201475-RC28UOAQ45NY-RTRMADP-3-HEALTH-EBOLA-CONGO-MORGUE.jpg"
+    },
+    {
+      "id": "ee6ff69a7c",
+      "date": "2026-11-30",
+      "type": "actu",
+      "question": "Dans quelle région de la République démocratique du Congo les essais vaccinaux contre Ebola doivent-ils débuter ?",
+      "choix": [
+        "Dans le nord du pays",
+        "Dans l'est du pays",
+        "Dans le sud du pays",
+        "Dans l'ouest du pays"
+      ],
+      "reponse": 1,
+      "explication": "Les essais sur les deux vaccins expérimentaux doivent débuter dans l'est de la République démocratique du Congo.",
+      "lien": "https://www.france24.com/fr/afrique/20261129-ebola-epidemie-virus-rd-congo-barre-6000-morts-franchie",
+      "image": "https://s.france24.com/media/display/99084ab2-ec4a-11f1-bc2c-81bc2b1dcd65/w:1024/p:16x9/2026-11-25T155306Z-406201475-RC28UOAQ45NY-RTRMADP-3-HEALTH-EBOLA-CONGO-MORGUE.jpg"
     }
   ]
 }

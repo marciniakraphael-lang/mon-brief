@@ -1,384 +1,69 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "mode": "evening",
-  "updated": "2026-11-29T23:05:25.890742+01:00",
-  "deja_presente": [
-    {
-      "titre": "Manifestations : nouvelle journée de mobilisation samedi, notamment contre les violences faites aux femmes",
-      "lien": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-nouvelle-journee-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes_8304345.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-11-28T12:03:47+01:00",
-      "resume": "Une nouvelle journée de mobilisation est organisée ce samedi dans plus d'une trentaine de villes françaises, notamment à Paris, Lille, Lyon et Marseille. Ces rassemblements s'inscrivent dans le sillage de la journée internationale de lutte contre les violences faites aux femmes.",
-      "contexte": "Ces marches visent à maintenir la pression sur les pouvoirs publics pour exiger des moyens accrus en faveur de la protection des victimes et de la prévention des violences sexistes et sexuelles. C'est un mouvement social récurrent qui mobilise régulièrement des collectifs féministes et des organisations syndicales.",
-      "image": "https://www.franceinfo.fr/pictures/Nmlkcs2Q0yRGCMHnX3i0iuRkIrc/0x395:5000x3207/432x243/filters:format(jpg)/2026/11/28/6b0a897fa8389835483792.jpg"
-    },
-    {
-      "titre": "A Berlin, Jean-Luc Mélenchon défend sa vision de la relation franco-allemande et répond aux accusations de germanophobie",
-      "lien": "https://www.franceinfo.fr/politique/melenchon/a-berlin-jean-luc-melenchon-defend-sa-vision-de-la-relation-franco-allemande-et-repond-aux-accusations-de-germanophobie_8304450.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-11-28T11:59:01+01:00",
-      "resume": "Le chef de file de La France insoumise, Jean-Luc Mélenchon, s'est rendu à Berlin devant une salle comble composée majoritairement de jeunes Français. Il y a présenté la traduction allemande de son livre \"Faites mieux ! Vers une révolution citoyenne\", tout en défendant sa vision de la relation franco-allemande et en répondant aux accusations de germanophobie, à quelques mois de la présidentielle.",
-      "contexte": "Ce déplacement s'inscrit dans une démarche de communication politique visant à porter un discours au-delà des frontières nationales et à s'adresser à la jeunesse expatriée. Les relations entre la France et l'Allemagne constituent un pilier central de la politique européenne, souvent sujet à des divergences de fond entre les différents courants politiques français.",
-      "image": "https://www.franceinfo.fr/pictures/mPyAvx_5hhhccNWM6Irdy3q51GM/0x62:1200x737/432x243/filters:format(jpg)/2026/11/28/6b0aa5c82624d564396178.jpg"
-    },
-    {
-      "titre": "L'état de catastrophe naturelle reconnu pour 227 communes du Pas-de-Calais après les intempéries du mois de novembre",
-      "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/l-etat-de-catastrophe-naturelle-reconnu-pour-227-communes-du-pas-de-calais-apres-les-intemperies-du-mois-de-novembre_8304426.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-11-28T11:50:41+01:00",
-      "resume": "L'état de catastrophe naturelle a été officiellement reconnu pour 227 communes du Pas-de-Calais à la suite des intempéries survenues en novembre. Les habitants sinistrés disposent désormais d'un délai de trente jours, soit jusqu'au 28 décembre, pour déclarer l'ensemble des dommages subis auprès de leurs compagnies d'assurance.",
-      "contexte": "La reconnaissance de l'état de catastrophe naturelle est une procédure administrative indispensable pour permettre aux administrés d'être indemnisés rapidement par les assurances pour des dégâts causés par des phénomènes climatiques exceptionnels. Le département du Pas-de-Calais fait face à des épisodes d'inondations à répétition qui fragilisent durablement les populations locales.",
-      "image": "https://www.franceinfo.fr/pictures/wqHERrltK82f19JLyBGPZcxpvSY/0x0:8064x4536/432x243/filters:format(jpg)/2026/11/28/6b0aa0a7457c6501536425.jpg"
-    },
-    {
-      "titre": "Deux syndicats d'Aéroports de Paris appellent à la grève le premier week-end des vacances de Noël",
-      "lien": "https://www.franceinfo.fr/economie/greve/deux-syndicats-d-aeroports-de-paris-appellent-a-la-greve-le-premier-week-end-des-vacances-de-noel_8304435.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-11-28T11:48:42+01:00",
-      "resume": "La CGT et FO ont déposé un préavis de grève pour le premier week-end des vacances de Noël dans deux syndicats d'Aéroports de Paris. Les grévistes réclament notamment une revalorisation de 20% de l'indemnité de déplacement et de transport, l'octroi d'une prime carburant de 1 000 euros ainsi que le pourvoi des postes vacants.",
-      "contexte": "Le choix de lancer un mouvement de grève en période de vacances scolaires est une stratégie classique pour accroître la visibilité des revendications salariales en raison du flux important de voyageurs. Les perturbations dans les aéroports ont un impact direct sur le trafic aérien et la logistique des départs en congés.",
-      "image": "https://www.franceinfo.fr/pictures/VRx76ZTNzdzQSWllkBikWrICVHs/0x382:3672x2448/432x243/filters:format(jpg)/2026/11/28/6b0aa31fb0b3f756878632.jpg"
-    },
-    {
-      "titre": "Des inondations font au moins 34 morts en Equateur, des milliers de familles touchées aussi au Pérou",
-      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/des-milliers-de-personnes-affectees-par-des-inondations-au-perou-et-en-equateur-au-moins-34-morts_8304369.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-11-28T11:40:03+01:00",
-      "resume": "De fortes pluies ont provoqué des inondations majeures en Équateur et au Pérou ces derniers jours, faisant au moins 34 morts en Équateur et touchant des milliers de familles. Les villes de Manta en Équateur et de Piura au Pérou se trouvent particulièrement sous les eaux.",
-      "contexte": "Ces intempéries destructrices sont souvent exacerbées par des phénomènes climatiques régionaux ou mondiaux qui modifient les régimes de precipitation en Amérique du Sud. Les populations urbaines pauvres y sont particulièrement vulnérables en raison d'infrastructures d'évacuation des eaux parfois insuffisantes.",
-      "image": "https://www.franceinfo.fr/pictures/134GLtTAcgr5hBYHoVm1ETzNi2Y/0x451:5736x3678/432x243/filters:format(jpg)/2026/11/28/6b0a8f2c58e2e187381976.jpg"
-    },
-    {
-      "titre": "\"Le travail n'est jamais fini\" : à 86 ans, Lucinda Childs, légende de la danse contemporaine, revient à l'Opéra de Paris pour une création",
-      "lien": "https://www.franceinfo.fr/culture/spectacles/danse/le-travail-n-est-jamais-fini-a-86-ans-lucinda-childs-legende-de-la-danse-contemporaine-revient-a-l-opera-de-paris-pour-une-creation_8300022.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-11-28T11:29:58+01:00",
-      "resume": "La chorégraphe américaine Lucinda Childs, figure de la danse contemporaine âgée de 86 ans, revient à l'Opéra de Paris pour une nouvelle création présentée au Palais Garnier en décembre. Cette pièce a été imaginée sur une musique de Max Richter, quarante-deux ans après sa toute première création pour cette institution.",
-      "contexte": "Ce retour met en lumière la longévité artistique exceptionnelle de cette grande dame de la danse post-moderne, dont l'œuvre a marqué durablement le paysage chorégraphique international. Collaborer de nouveau avec l'Opéra de Paris témoigne de la permanence de son influence artistique.",
-      "image": "https://www.franceinfo.fr/pictures/ASbtdEnVQRgOo6rt3EHCdBJtT64/0x187:3505x2159/432x243/filters:format(jpg)/2026/11/25/6b0718710a221182019264.jpg"
-    },
-    {
-      "titre": "Le Hamas affirme qu'Israël a essayé de tuer le fils de son chef",
-      "lien": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/le-hamas-affirme-qu-israel-a-essaye-de-tuer-le-fils-de-son-chef_8304414.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-11-28T11:24:00+01:00",
-      "resume": "Le mouvement palestinien Hamas a affirmé qu'Israël avait tenté de tuer le fils de son chef. Interrogée par l'AFP à ce sujet, l'armée israélienne a indiqué qu'elle enquêtait sur ces allégations.",
-      "contexte": "Ce type d'accusation intervient dans le climat de guerre ouverte et d'assassinats ciblés qui caractérise le conflit israélo-palestinien. Les commandants et proches de responsables de mouvements armés font régulièrement l'objet d'opérations militaires dont la vérification des détails précis reste difficile à l'échelon immédiat.",
-      "image": "https://www.franceinfo.fr/pictures/ps5kA49wsvku3mxvUZnYHXYOQsA/0x700:6720x4480/432x243/filters:format(jpg)/2026/11/28/6b0a9c2bd38d7912969052.jpg"
-    },
-    {
-      "titre": "L'agence de notation Standard & Poor's menace de dégrader prochainement la note de la France",
-      "lien": "https://www.franceinfo.fr/economie/budget/l-agende-de-notation-standard-poor-s-menace-de-degrader-prochainement-la-note-de-la-france_8302788.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-11-28T11:23:44+01:00",
-      "resume": "L'agence de notation Standard & Poor's menace de dégrader prochainement la note souveraine de la France, une décision qui s'explique notamment par des perspectives de croissance en berne face au niveau de la dette. Cette perspective a suscité des réactions politiques, le président LFI de la commission des finances de l'Assemblée nationale, Eric Coquerel, imputant cette situation à la politique économique des gouvernements successifs d'Emmanuel Macron.",
-      "contexte": "Une menace de dégradation par une agence de notation peut alourdir le coût d'emprunt d'un État sur les marchés financiers en augmentant les taux d'intérêt de la dette publique. C'est un sujet de vifs débats politiques en France, où l'opposition critique régulièrement la gestion des finances publiques et les choix budgétaires de l'exécutif.",
-      "image": "https://www.franceinfo.fr/pictures/Rn5auGxg8MGwCR-59Rq4zWj7kDw/0x165:4847x2892/432x243/filters:format(jpg)/2026/11/27/6b0952d52c041720753127.jpg"
-    },
-    {
-      "titre": "Dieudonné interdit de scène dans toute l'agglomération parisienne en décembre",
-      "lien": "https://www.franceinfo.fr/societe/justice/dieudonne/dieudonne-interdit-de-scene-dans-toute-l-agglomeration-parisienne-en-decembre_8304396.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-11-28T11:20:51+01:00",
-      "resume": "La préfecture de police de Paris a prononcé une interdiction de scène à l'encontre de Dieudonné pour l'ensemble de l'agglomération parisienne au cours du mois de décembre. Cette décision emboîte le pas à des mesures similaires prises dans plusieurs départements du Sud-Ouest, où ses représentations avaient déjà été bannies, y compris lorsqu'elles prenaient la forme de 'meetings' du chanteur Francis Lalanne, candidat à l'élection présidentielle.",
-      "contexte": "Ces interdictions administratives sont généralement motivées par les risques de trouble à l'ordre public et les condamnations judiciaires répétées de l'intéressé pour des propos antisémites ou haineux. Les autorités usent ainsi de leur pouvoir de police pour empêcher la tenue de spectacles jugés contraires aux lois et aux valeurs de la République.",
-      "image": "https://www.franceinfo.fr/pictures/m_JRMDvOEGjaPLhccYLfDoWvf5E/0x0:6000x3375/432x243/filters:format(jpg)/2026/11/28/6b0aa63c54556812194753.jpg"
-    },
-    {
-      "titre": "Inauguré par de Gaulle il y a 60 ans, le barrage de la Rance reste une exception dans le paysage énergétique français",
-      "lien": "https://www.franceinfo.fr/environnement/energie/reportage-inaugure-par-de-gaulle-il-y-a-60-ans-le-barrage-de-la-rance-reste-une-exception-dans-le-paysage-energetique-francais_8303355.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-11-28T11:14:46+01:00",
-      "resume": "Inauguré par le général de Gaulle en novembre 1966, le barrage de la Rance près de Saint-Malo, en Ille-et-Vilaine, continue de produire de l'électricité grâce à l'énergie des marées. Soixante ans plus tard, cet ouvrage reste une exception notable dans le paysage énergétique français où l'énergie houlomotrice ou maremotrice demeure très peu développée.",
-      "contexte": "Bien que la France dispose de vastes façades maritimes propices au développement des énergies marines renouvelables, les coûts d'installation élevés, les contraintes techniques complexes et l'impact environnemental local expliquent en grande partie la rareté de projets d'envergure similaires depuis la construction de la Rance.",
-      "image": "https://www.franceinfo.fr/pictures/sOiUQdUcwWyQgmmTI2hhNDnUBvA/0x226:4300x2644/432x243/filters:format(jpg)/2026/11/27/6b09ae2560587203305052.jpg"
-    }
-  ],
-  "depuis_hier": [
-    {
-      "titre": "Tamara Klink : 8 mois bloquée dans la glace du Groenland sur son voilier, l'aventure de Tamara Klink",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261128-tamara-klink-8-mois-bloqu%C3%A9e-dans-la-glace-du-groeland-sur-son-voilier-l-aventure-de-tamara-klink",
-      "source": "France 24",
-      "date": "2026-11-28T23:52:12+01:00",
-      "resume": "La navigatrice brésilienne Tamara Klink est restée bloquée pendant huit mois seule à bord de son voilier dans la banquise de l'Arctique groenlandais. Durant la période la plus froide de l'année, à l'âge de 26 ans, elle a observé la transformation de la mer et du temps au cœur de l'hiver arctique.",
-      "contexte": "Ce type d'expédition extrême vise souvent à tester les limites de la navigation en solitaire et à documenter l'évolution des régions polaires. Ces aventures rappellent la vulnérabilité de l'homme face aux environnements isolés et contribuent à sensibiliser le grand public aux enjeux climatiques et géographiques des pôles.",
-      "image": "https://s.france24.com/media/display/b3e4a308-eb7d-11f1-8b68-174dac1c1bf0/w:1024/p:16x9/Tamara-clean.jpg"
-    },
-    {
-      "titre": "Présidentielle 2027 : \"Jordan Bardella reste un atout précieux pour Marine Le Pen\"",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261128-pr%C3%A9sidentielle-2027-jordan-bardella-reste-un-atout-pr%C3%A9cieux-pour-marine-le-pen",
-      "source": "France 24",
-      "date": "2026-11-28T23:51:30+01:00",
-      "resume": "Marine Le Pen lance son mouvement des jeunes dans la perspective de l'élection présidentielle de 2027, une campagne où Jordan Bardella est présenté comme un atout précieux. Parallèlement, le paysage politique s'organise avec des interrogations sur les stratégies des différents partis et des personnalités comme François Hollande.",
-      "contexte": "À l'approche d'une échéance présidentielle majeure, les partis politiques cherchent à structurer leurs réseaux militants et à capter l'électorat jeune. La stratégie de dédiabolisation et de renouvellement générationnel constitue un enjeu central pour asseoir la crédibilité des formations politiques prétendant au pouvoir.",
-      "image": "https://s.france24.com/media/display/446aac94-eb7c-11f1-910e-f9cf020caef6/w:1024/p:16x9/FR-20261128-211038-212746-CS.jpg"
-    },
-    {
-      "titre": "Municipales en Afrique du Sud : le Democratic Alliance grand perdant des alliances",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261128-municipales-en-afrique-du-sud-le-democratic-alliance-grand-perdant-des-alliances",
-      "source": "France 24",
-      "date": "2026-11-28T23:16:23+01:00",
-      "resume": "Trois semaines après les élections municipales en Afrique du Sud, le nom de tous les maires est désormais connu dans un paysage politique très fracturé. L'ANC a réussi à conserver le contrôle de grandes villes grâce à des coalitions, malgré son revers historique, reléguant le parti Democratic Alliance au rang de grand perdant des alliances.",
-      "contexte": "La multiplication des gouvernements locaux par coalition en Afrique du Sud témoigne de l'érosion progressive de la domination historique de l'ANC depuis la fin de l'apartheid. Cette fragmentation politique rend la gouvernance des grandes métropoles plus complexe et instable, nécessitant des compromis permanents entre formations rivales.",
-      "image": "https://s.france24.com/media/display/1e2715a8-eb78-11f1-94c0-1991d4929b54/w:1024/p:16x9/DN00015969-VOD-00043856.jpg"
-    },
-    {
-      "titre": "Crise du diamant : pourquoi le Botswana et l’Angola convoitent-ils De Beers ?",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261128-crise-du-diamant-pourquoi-le-botswana-et-l-angola-convoitent-ils-de-beers",
-      "source": "France 24",
-      "date": "2026-11-28T23:12:05+01:00",
-      "resume": "Le Botswana et l'Angola affichent l'ambition de racheter le géant minier De Beers afin de renforcer leur poids dans l'industrie diamantaire. Cette démarche intervient alors que le secteur traverse une crise profonde, pénalisé par la concurrence des diamants de synthèse et le ralentissement de la demande mondiale.",
-      "contexte": "Pour les pays producteurs africains, la volonté de contrôler les grandes entreprises minières s'inscrit dans une quête plus large de souveraineté économique et de maîtrise de toute la chaîne de valeur. Face à la concurrence des pierres synthétiques, le marché du diamant naturel cherche à se réinventer pour préserver sa valeur.",
-      "image": "https://s.france24.com/media/display/ff531a16-eb70-11f1-b69c-1991d4929b54/w:1024/p:16x9/FR-20261128-215118-215736-CS.jpg"
-    },
-    {
-      "titre": "Emmanuelle Piet : \"la prescription n'a aucun sens pour les crimes sexuels\"",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261128-emmanuelle-piet-la-prescription-n-a-aucun-sens-pour-les-crimes-sexuels",
-      "source": "France 24",
-      "date": "2026-11-28T21:34:33+01:00",
-      "resume": "Des mobilisations ont eu lieu ce samedi dans plusieurs villes de France dans le sillage de la journée internationale de lutte contre les violences faites aux femmes. L'objectif est d'alerter et de réclamer davantage de moyens pour ce combat, à l'approche de l'examen au Sénat en janvier d'une loi intégrale adoptée par l'Assemblée.",
-      "contexte": "Les associations féministes et les professionnels de santé exigent régulièrement un renforcement de l'arsenal juridique et un budget accru pour lutter contre les violences conjugales et sexuelles. Le débat parlementaire met souvent en lumière la question de l'imprescriptibilité ou de l'alourdissement des peines pour mieux protéger les victimes.",
-      "image": "https://s.france24.com/media/display/33120f86-eb64-11f1-abdb-174dac1c1bf0/w:1024/p:16x9/FR-20261128-201230-202505-CS.jpg"
-    },
-    {
-      "titre": "Huit pays, dont la France, appellent à des élections en Palestine \"au premier trimestre 2027\"",
-      "lien": "https://www.franceinfo.fr/monde/palestine/huit-pays-dont-la-france-appellent-a-des-elections-en-palestine-au-premier-trimestre-2027_8305002.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-11-28T19:35:11+01:00",
-      "resume": "Huit pays, dont la France, ont appelé à la tenue d'élections en Palestine au premier trimestre 2027. Cette annonce fait suite à la décision prise en octobre par le président palestinien Mahmoud Abbas de reporter le scrutin en raison d'obstacles attribués à Israël et de conditions politiques jugées insuffisantes.",
-      "contexte": "L'organisation d'élections dans les territoires palestiniens est régulièrement repoussée en raison des tensions internes entre factions et du contrôle exercé par Israël. La communauté internationale pousse fréquemment à la tenue de scrutins pour renouveler la légitimité des institutions palestiniennes.",
-      "image": "https://www.franceinfo.fr/pictures/xzrb5Aj60ZqZvSMxuV5gv02RsjY/0x0:8256x4644/432x243/filters:format(jpg)/2026/11/28/6b0b1c20af334871647024.jpg"
-    },
-    {
-      "titre": "Israël : Netanyahu propose que son rival Eisenkot occupe le poste de Premier ministre en alternance",
-      "lien": "https://www.france24.com/fr/moyen-orient/20261128-isra%C3%ABl-benjamin-netanyahu-propose-rival-gadi-eisenkot-occupe-poste-premier-ministre-alternance",
-      "source": "France 24",
-      "date": "2026-11-28T19:23:24+01:00",
-      "resume": "Le Premier ministre israélien sortant Benjamin Netanyahu a proposé à son rival politique Gadi Eisenkot d'exercer le poste de chef du gouvernement en alternance, souhaitant occuper la fonction en premier. Il a invité le dirigeant centriste, chargé de former un gouvernement, à entamer des négociations immédiates.",
-      "contexte": "En période de crise politique et de fragmentation parlementaire en Israël, la formule du gouvernement d'alternance est parfois utilisée pour tenter de débloquer la formation d'une coalition. Ces tractations reflètent la nécessité pour les dirigeants de composer avec leurs rivaux pour atteindre une majorité stable à la Knesset.",
-      "image": "https://s.france24.com/media/display/c77663d6-eb49-11f1-89bd-77d069279b82/w:1024/p:16x9/2026-11-25T165209Z-706498775-RC24VOAQAWSW-RTRMADP-3-ISRAEL-POLITICS-NETANYAHU-CORRUPTION.jpg"
-    },
-    {
-      "titre": "Côte d'Ivoire : le manga inspire les jeunes créateurs",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261128-c%C3%B4te-d-ivoire-le-manga-inspire-les-jeunes-cr%C3%A9ateurs",
-      "source": "France 24",
-      "date": "2026-11-28T18:50:50+01:00",
-      "resume": "Le Salon international du contenu audiovisuel d'Abidjan (SICA) a ouvert ses portes en mettant à l'honneur le Japon et la culture manga. L'événement rassemble des créateurs de quatre continents, incitant de jeunes auteurs africains à développer leurs propres récits inspirés de cet univers graphique.",
-      "contexte": "L'industrie culturelle africaine connaît un dynamisme marqué par la réappropriation de formats graphiques et audiovisuels mondiaux. L'influence du manga illustre la mondialisation des codes culturels et la volonté des jeunes créateurs du continent de diversifier l'offre artistique locale.",
-      "image": "https://s.france24.com/media/display/e84471a4-eb1a-11f1-84a5-1991d4929b54/w:1024/p:16x9/FR-20261127-215122-215701-CS.jpg"
-    },
-    {
-      "titre": "En Allemagne, un parti de gauche radicale approuve une collaboration ponctuelle avec l'extrême droite",
-      "lien": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-un-parti-de-gauche-radicale-approuve-une-collaboration-ponctuelle-avec-l-extreme-droite_8304822.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-11-28T18:50:12+01:00",
-      "resume": "Le parti de gauche radicale BSW a approuvé une collaboration ponctuelle avec le parti d'extrême droite AfD en Saxe-Anhalt. Cette décision intervient après les élections régionales de début septembre, remportées par l'AfD à qui il manquait trois sièges pour obtenir la majorité absolue, tandis que le BSW dispose de cinq élus.",
-      "contexte": "L'émergence de majorités alternatives dans les parlements régionaux allemands bouscule le cordon sanitaire traditionnellement observé par les partis d'arc républicain face à l'extrême droite. De telles alliances ponctuelles soulignent la complexité croissante de la recomposition politique en Allemagne, notamment dans les Länder de l'est.",
-      "image": "https://www.franceinfo.fr/pictures/k3bw2I8D2j0ciJMbT9obxsUVNiA/0x180:5620x3341/432x243/filters:format(jpg)/2026/11/28/6b0b0959ea4df150613049.jpg"
-    },
-    {
-      "titre": "Mali : les djihadistes imposent un blocus à Tonka",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261128-mali-les-djihadistes-imposent-un-blocus-%C3%A0-tonka",
-      "source": "France 24",
-      "date": "2026-11-28T18:49:48+01:00",
-      "resume": "Les djihadistes du Groupe de soutien à l'islam et aux musulmans (JNIM), affilié à Al-Qaïda, imposent un blocus à la localité de Tonka, dans le nord du Mali. Cette action fait suite à l'installation récente d'un détachement des forces russes d'Africa Corps et de l'armée malienne dans cette zone de la région de Tombouctou.",
-      "contexte": "L'imposition de blocus par des groupes armés terroristes au Sahel constitue une tactique récurrente pour asphyxier les populations locales et cibler la présence des forces de sécurité régionales et de leurs supplétifs étrangers. La situation sécuritaire dans le nord du Mali reste extrêmement volatile malgré l'intervention de nouveaux partenaires militaires.",
-      "image": "https://s.france24.com/media/display/f47b2456-eb18-11f1-b740-174dac1c1bf0/w:1024/p:16x9/FR-20261127-214328-214642-CS.jpg"
-    }
-  ],
+  "updated": "2026-11-30T00:46:05.658820+01:00",
+  "deja_presente": [],
+  "depuis_hier": [],
   "aujourdhui": [
     {
-      "titre": "Législatives en Espagne : la droite donnée en tête, en route vers une majorité absolue en s'alliant avec l'extrême droite, selon des résultats provisoires",
-      "lien": "https://www.franceinfo.fr/monde/espagne/legislatives-en-espagne-la-droite-donnee-en-tete-en-route-vers-une-majorite-absolue-avec-l-extreme-droite-selon-des-resultats-provisoires_8306175.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo · Le Monde · France 24",
-      "date": "2026-11-29T23:01:14+01:00",
-      "resume": "Le Parti populaire d'Alberto Núñez Feijóo arrive en tête des élections législatives anticipées en Espagne selon les résultats provisoires, devançant les socialistes du Premier ministre sortant Pedro Sánchez. Avec environ 132 sièges pour la droite et 52 pour la formation d'extrême droite Vox, une alliance entre ces deux mouvements leur permettrait de dépasser le seuil des 176 sièges requis pour obtenir la majorité absolue. Le Parti socialiste obtiendrait quant à lui 116 députés. Ce scrutin a été marqué par un taux de participation particulièrement élevé, atteignant 78 % des électeurs.",
-      "contexte": "Ces élections anticipées ouvrent la voie à une alternance politique majeure en Espagne, où l'extrême droite pourrait intégrer le gouvernement pour la première fois depuis la fin de la dictature franquiste. L'usure du gouvernement de coalition sortant et les débats vifs sur les compromis avec les partis indépendantistes régionaux ont profité à l'opposition conservatrice. La formation effective du prochain gouvernement dépendra toutefois de négociations délicates entre le Parti populaire et Vox sur leur programme commun et la répartition des portefeuilles ministériels.",
-      "image": "https://www.franceinfo.fr/pictures/39fxSro1h_WS3-gxKB3ReS3ZpbE/0x62:1200x737/432x243/filters:format(jpg)/2026/11/29/6b0c908d10d06453280435.jpg"
-    },
-    {
-      "titre": "Israël autorise le déploiement à Gaza de la force de stabilisation prévue par le cessez-le-feu",
-      "lien": "https://www.france24.com/fr/moyen-orient/20261129-isra%C3%ABl-autorise-le-d%C3%A9ploiement-%C3%A0-gaza-de-la-force-de-stabilisation-pr%C3%A9vue-par-le-cessez-le-feu",
-      "source": "France 24 · Le Monde",
-      "date": "2026-11-29T22:42:24+01:00",
-      "resume": "Israël a donné son accord pour un « déploiement pilote » de la Force internationale de stabilisation (ISF) dans la bande de Gaza, conformément au plan de paix défendu par le président américain. Cette force multinationale a pour mission d'appuyer la sécurisation et la démilitarisation progressive de l'enclave palestinienne, durement frappée par la guerre menée depuis le 7 octobre 2023. Les autorités israéliennes refusent néanmoins d'amorcer le retrait de leurs troupes tant que le Hamas ne sera pas entièrement désarmé. La date exacte de ce premier déploiement test n'a pas encore été arrêtée.",
-      "contexte": "Ce déploiement expérimental vise à tester la viabilité d'un dispositif de sécurité international pour éviter le retour du Hamas au pouvoir sans contraindre l'armée israélienne à une occupation permanente indéfinie. L'exigence israélienne d'un désarmement préalable et complet demeure cependant un point d'achoppement majeur, le mouvement islamiste rejetant toute reddition unilatérale. Pour les médiateurs et la communauté internationale, l'objectif est d'amorcer une gouvernance transitoire capable de faciliter la reconstruction et l'acheminement de l'aide humanitaire.",
-      "image": "https://s.france24.com/media/display/10afd498-ec39-11f1-8f27-77d069279b82/w:1024/p:16x9/AP26312588697056.jpg"
-    },
-    {
-      "titre": "Afrique-Europe : vers une nouvelle alliance dans un monde en trois verticales ?",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261129-afrique-europe-vers-une-nouvelle-alliance-dans-un-monde-en-trois-verticales",
+      "titre": "Épidémie d'Ebola : la barre des 6 000 morts franchie en RD Congo",
+      "lien": "https://www.france24.com/fr/afrique/20261129-ebola-epidemie-virus-rd-congo-barre-6000-morts-franchie",
       "source": "France 24",
-      "date": "2026-11-29T22:26:03+01:00",
-      "resume": "Dans son ouvrage intitulé « Le Monde en 3 verticales », l'économiste Jean-Louis Guigou propose une réorganisation de l'économie mondiale en trois grands blocs territoriaux reliant le Nord et le Sud. Il préconise notamment la création d'un ensemble unissant l'Europe, le bassin méditerranéen et le continent africain, reposant sur la coproduction industrielle et une répartition plus équitable de la valeur ajoutée. Cette théorie soulève la question de la mise en place d'un partenariat équilibré rompant avec les schémas historiques de domination économique.",
-      "contexte": "Face aux crises d'approvisionnement et aux rivalités entre les superpuissances américaine et chinoise, l'idée d'un rapprochement économique de proximité gagne en visibilité auprès des spécialistes. L'objectif est généralement d'accélérer l'industrialisation des pays du Sud tout en offrant aux économies européennes des partenaires stables pour leurs chaînes logistiques. La concrétisation d'un tel projet nécessite toutefois de surmonter d'importantes disparités économiques et de garantir des transferts de technologies réels.",
-      "image": "https://s.france24.com/media/display/0ff0cf74-ec3b-11f1-a872-f9cf020caef6/w:1024/p:16x9/FR-20261129-215140-215838-CS.jpg"
-    },
-    {
-      "titre": "Suède : le Premier ministre conservateur reconduit grâce au ralliement du parti du Centre",
-      "lien": "https://www.france24.com/fr/europe/20261129-su%C3%A8de-le-premier-ministre-conservateur-reconduit-gr%C3%A2ce-au-ralliement-du-parti-du-centre",
-      "source": "France 24",
-      "date": "2026-11-29T22:07:11+01:00",
-      "resume": "Le Premier ministre conservateur sortant de Suède, Ulf Kristersson, est assuré d'être reconduit à la tête du gouvernement à la suite du ralliement du Parti du Centre. Cette formation centriste s'était pourtant opposée jusqu'ici à toute coalition dépendante de l'extrême droite. Malgré cet appui, le futur gouvernement demeurera minoritaire au Parlement et aura besoin du soutien régulier des Démocrates de Suède pour faire adopter ses textes législatifs.",
-      "contexte": "La vie politique suédoise connaît une recomposition profonde marquée par la fin progressive du cordon sanitaire qui isolait historiquement le parti d'extrême droite. Dans un Parlement fragmenté, les conservateurs peinent à former des majorités stables sans négocier avec cette force politique devenue incontournable. Ce compromis permettra à l'extrême droite d'exercer une influence continue sur les réformes clés, notamment dans les domaines de l'immigration, de la sécurité intérieure et de la justice.",
-      "image": "https://s.france24.com/media/display/96c15ede-ec35-11f1-a80d-77d069279b82/w:1024/p:16x9/2026-11-27T154124Z-306133443-RC2K3OAFGLWC-RTRMADP-3-SWEDEN-ELECTION.jpg"
-    },
-    {
-      "titre": "Teddy Riner entend « aller au bout » de sa candidature à la présidentielle : « Je n’ai jamais commencé un combat pour ne pas le finir »",
-      "lien": "https://www.lemonde.fr/politique/article/2026/11/29/teddy-riner-entend-aller-au-bout-de-sa-candidature-a-la-presidentielle-je-n-ai-jamais-commence-un-combat-pour-ne-pas-le-finir_6816388_823448.html",
-      "source": "Le Monde · franceinfo",
-      "date": "2026-11-29T21:47:17+01:00",
-      "resume": "Le judoka Teddy Riner a affirmé son intention de mener sa candidature à l'élection présidentielle jusqu'à son terme, expliquant qu'il ne renonce jamais à un combat une fois engagé. L'athlète s'est exprimé sur ses premiers pas en politique lors d'une interview télévisée sur France 2 pour défendre son engagement. Cette prise de parole intervient après sa première polémique politique notable, survenue après qu'il a suggéré d'interrompre le soutien financier français accordé à l'Ukraine.",
-      "contexte": "L'entrée de figures très populaires du monde sportif dans le champ politique traduit souvent la volonté de contourner les partis traditionnels en capitalisant sur un capital de sympathie auprès du grand public. Cependant, l'exposition immédiate aux questions de relations internationales et aux exigences programmatiques met rapidement à l'épreuve la crédibilité de ces candidatures citoyennes. Les déclarations controversées sur des sujets géopolitiques sensibles illustrent les difficultés d'apprentissage auxquelles sont confrontés les prétendants novices lors d'une campagne présidentielle.",
-      "image": "https://img.lemde.fr/2026/11/27/467/0/3733/1866/644/322/60/0/40ea049_upload-1-dqqiscd4onxb-lewisjoly-lemonde-riner-27-11-009.JPG"
-    },
-    {
-      "titre": "Le Hamas condamne les propos du chef d’un parti arabe israélien l’ayant implicitement qualifié de « terroriste »",
-      "lien": "https://www.lemonde.fr/international/article/2026/11/29/le-hamas-condamne-les-propos-du-chef-d-un-parti-arabe-israelien-l-ayant-implicitement-qualifie-de-terroriste_6816387_3210.html",
-      "source": "Le Monde",
-      "date": "2026-11-29T21:33:46+01:00",
-      "resume": "Le Hamas a officiellement condamné les récents propos de Mansour Abbas, dirigeant du parti islamiste modéré RAAM en Israël, après que ce dernier a implicitement qualifié le mouvement palestinien d'organisation terroriste. Selon plusieurs observateurs, cette prise de distance nette pourrait lever un obstacle majeur à la participation de son parti à une future coalition gouvernementale israélienne. Une telle alliance est actuellement envisagée par le responsable centriste Gadi Eisenkot, principal opposant au Premier ministre Benyamin Nétanyahou.",
-      "contexte": "La participation de formations politiques arabes israéliennes aux coalitions gouvernementales reste une question hautement controversée au sein de la classe politique et de l'opinion publique israéliennes. En marquant une rupture explicite avec le Hamas, le parti RAAM cherche à normaliser sa place comme partenaire politique indispensable pour bâtir une majorité parlementaire alternative à la droite nationaliste. Ces frictions mettent en lumière les divisions profondes parmi les représentants politiques arabes quant aux stratégies d'intégration institutionnelle en Israël.",
-      "image": "https://img.lemde.fr/2026/11/16/474/0/5694/2847/644/322/60/0/8a0616a_ftp-1-xuhammmrnori-2026-11-16t143408z-831067712-rc21poano0i3-rtrmadp-3-israel-politics.JPG"
-    },
-    {
-      "titre": "Au Yémen, la coalition antihouthiste dirigée par Riyad confirme avoir frappé le port de Ras Isa",
-      "lien": "https://www.lemonde.fr/international/article/2026/11/29/au-yemen-la-coalition-antihouthiste-dirigee-par-riyad-confirme-avoir-frappe-le-port-de-ras-isa_6816386_3210.html",
-      "source": "Le Monde",
-      "date": "2026-11-29T21:24:35+01:00",
-      "resume": "La coalition militaire dirigée par l'Arabie saoudite a confirmé avoir mené des frappes aériennes sur les installations portuaires de Ras Isa, au Yémen. Cette offensive fait suite à l'interception de trois missiles de croisière et d'un drone lancés par les rebelles houthis en direction de l'ouest du territoire saoudien. La zone frontalière subit des attaques récurrentes depuis une reprise marquée des hostilités durant l'été.",
-      "contexte": "Le conflit au Yémen oppose le gouvernement reconnu par la communauté internationale et sa coalition arabe aux rebelles houthis soutenus par l'Iran. Les tirs de missiles et de drones contre le royaume saoudien visent généralement des cibles économiques ou militaires pour répondre aux blocus et aux bombardements aériens. Ce regain de violence éloigne la perspective d'un apaisement durable dans une région stratégique pour le commerce maritime et la sécurité énergétique mondiale.",
-      "image": "https://img.lemde.fr/2026/11/29/60/0/1920/960/644/322/60/0/a0217af_ftp-1-sujqhjgqsxoy-2026-11-29t004737z-306157597-rc2bxoarj2ui-rtrmadp-3-iran-crisis-saudi-yemen-houthis.JPG"
-    },
-    {
-      "titre": "Rugby : les Bleus ont cru en eux jusqu'au bout pour décrocher un premier sacre planétaire",
-      "lien": "https://www.france24.com/fr/sports/20261129-rugby-les-bleus-ont-cru-en-eux-jusqu-au-bout-pour-d%C3%A9crocher-un-premier-sacre-plan%C3%A9taire",
-      "source": "France 24",
-      "date": "2026-11-29T21:05:30+01:00",
-      "resume": "L'équipe de France de rugby s'est imposée face à l'Afrique du Sud en finale du Championnat des nations, décrochant le premier titre mondial de son histoire. Après avoir dominé la première mi-temps, le XV de France a subi une forte remontée des Sud-Africains en seconde période. Les joueurs français sont parvenus à préserver leur courte avance jusqu'au coup de sifflet final pour assurer la victoire.",
-      "contexte": "Cette confrontation revêtait une charge émotionnelle particulière pour la sélection française, éliminée d'un seul point par ces mêmes Sud-Africains lors des quarts de finale du Mondial 2023 à domicile. En dominant les champions du monde en titre, les Bleus mettent fin à une période de doutes et affirment leur suprématie sur la scène internationale. Ce trophée valide la stratégie sportive mise en place par l'encadrement technique et renforce la position de la France parmi les puissances majeures du rugby mondial.",
-      "image": "https://s.france24.com/media/display/b574f828-ec2f-11f1-ab8c-f9cf020caef6/w:1024/p:16x9/2026-11-29T191215Z-1760447900-UP1EMBT1HCDWY-RTRMADP-3-RUGBY-UNION-NATIONSCHAMP-FRA-ZAF.jpg"
+      "date": "2026-11-30T00:37:40+01:00",
+      "resume": "En République démocratique du Congo, l'épidémie d'Ebola a franchi le cap des 6 000 décès pour plus de 12 000 cas recensés depuis la mi-mai, selon un bilan communiqué dimanche par les autorités locales. Pour tenter d'endiguer la progression du virus, des essais portant sur deux vaccins expérimentaux doivent débuter ce lundi dans l'est du pays. Cette initiative a été annoncée par l'Organisation mondiale de la santé afin de freiner la contamination dans cette région.",
+      "contexte": "Le virus Ebola entraîne des fièvres hémorragiques particulièrement virulentes et mortelles, ce qui en fait une menace sanitaire récurrente et redoutée en Afrique centrale. Dans l'est de la RD Congo, les ripostes épidémiques se heurtent souvent à des défis logistiques et à un contexte sécuritaire instable qui compliquent le travail des équipes soignantes. Le recours à des vaccins expérimentaux est généralement crucial pour tester des solutions thérapeutiques innovantes et espérer stopper la transmission au sein des communautés les plus vulnérables.",
+      "image": "https://s.france24.com/media/display/99084ab2-ec4a-11f1-bc2c-81bc2b1dcd65/w:1024/p:16x9/2026-11-25T155306Z-406201475-RC28UOAQ45NY-RTRMADP-3-HEALTH-EBOLA-CONGO-MORGUE.jpg"
     }
   ],
-  "culture": [
-    {
-      "theme": "origine des grands événements ou conflits actuels",
-      "titre": "La crise de Crimée et la question ukrainienne",
-      "texte": "Les tensions actuelles entre la Russie et l'Ukraine trouvent une partie de leurs racines dans l'histoire complexe de l'Empire russe et de l'Union soviétique. En effet, la péninsule de Crimée a été rattachée administrativement à la République soviétique d'Ukraine par Nikita Khrouchtchev, alors dirigeant de l'URSS, pour des raisons purement logistiques. Lors de la dislocation de l'Union soviétique, la Crimée est restée intégrée au sein de l'Ukraine nouvellement indépendante, devenant une république autonome. Cependant, une part importante de sa population locale se sent historiquement et culturellement proche de Moscou. Cette situation a culminé en deux mille quatorze avec l'annexion de la Crimée par la Fédération de Russie, provoquant une onde de choc géopolitique majeure. Cet événement a durablement fracturé les relations internationales et préfiguré les confrontations armées ultérieures dans la région.",
-      "a_retenir": "Le rattachement de la Crimée à l'Ukraine en dix-neuf cent cinquante-quatre par l'URSS constitue le terreau historique de la crise géopolitique contemporaine entre Kiev et Moscou.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/VOA-Crimea-Simferopol-airport.jpg/960px-VOA-Crimea-Simferopol-airport.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "theme": "arts et littérature",
-      "titre": "Le mouvement Dada et l'art de la contestation",
-      "texte": "Né en plein cœur de la Première Guerre mondiale à Zurich, le mouvement Dada représente une réaction artistique et intellectuelle violente contre l'absurdité du monde moderne. Des artistes et poètes exilés en Suisse ont décidé de rejeter les valeurs bourgeoises et nationalistes qu'ils tenaient pour responsables du carnage en cours. Par la provocation, l'humour noir et le non-sens, ils ont cherché à détruire les conventions traditionnelles de l'art et de la littérature. Leurs soirées au Cabaret Voltaire étaient des performances chaotiques mêlant bruits, poésies phonétiques et expositions d'objets usuels transformés en œuvres d'art. Bien que très éphémère, Dada a profondément influencé les avant-gardes du vingtième siècle, ouvrant directement la voie au surréalisme et à l'art conceptuel.",
-      "a_retenir": "Fondé en Suisse pendant la Grande Guerre, le mouvement Dada utilise l'absurde et la provocation pour rejeter les codes artistiques et politiques traditionnels.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/DadaGroup-1921.png/960px-DadaGroup-1921.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "theme": "mythologie grecque",
-      "titre": "Le mythe d'Icare et la démesure",
-      "texte": "Dans la mythologie grecque, Icare est le fils du célèbre architecte et inventeur Dédale. Tous deux étaient retenus prisonniers par le roi Minos dans le labyrinthe de Crète qu'avait conçu Dédale lui-même. Pour s'échapper de cette île, Dédale fabriqua des ailes faites de plumes assemblées avec du fil et fixées par de la cire pour son fils et pour lui. Avant de s'envoler vers la liberté, il mit en garde Icare contre l'excès de confiance : il ne devait ni voler trop bas sous peine d'alourdir ses ailes avec l'humidité de la mer, ni trop haut pour éviter que le soleil ne fasse fondre la cire. grisé par le pouvoir du vol, le jeune homme oublia les conseils de son père et s'approcha trop près de l'astre solaire. La cire fondit instantanément, provoquant sa chute fatale dans la mer qui porte désormais son nom, la mer Icarienne.",
-      "a_retenir": "Le vol tragique d'Icare illustre le concept grec de l'hybris, la démesure et l'orgueil qui conduisent inévitablement à la perte de celui qui ignore les limites humaines.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Anthony_van_Dyck_-_Daedalus_and_Icarus_-_Google_Art_Project.jpg/960px-Anthony_van_Dyck_-_Daedalus_and_Icarus_-_Google_Art_Project.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    }
-  ],
+  "culture": [],
   "quiz_jour": [
     {
-      "id": "d257a8fdd0",
-      "date": "2026-11-29",
+      "id": "4c0e101322",
+      "date": "2026-11-30",
       "type": "actu",
-      "question": "Quel parti est arrivé en tête des élections législatives anticipées en Espagne selon les résultats provisoires ?",
+      "question": "Quel seuil de décès l'épidémie d'Ebola a-t-elle récemment franchi en République démocratique du Congo ?",
       "choix": [
-        "Le Parti socialiste",
-        "La formation Vox",
-        "Le Parti du Centre",
-        "Le Parti populaire"
+        "1 000 décès",
+        "10 000 décès",
+        "3 000 décès",
+        "6 000 décès"
       ],
       "reponse": 3,
-      "explication": "Le Parti populaire d'Alberto Núñez Feijóo est arrivé en tête des élections législatives anticipées en Espagne.",
-      "lien": "https://www.franceinfo.fr/monde/espagne/legislatives-en-espagne-la-droite-donnee-en-tete-en-route-vers-une-majorite-absolue-avec-l-extreme-droite-selon-des-resultats-provisoires_8306175.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/39fxSro1h_WS3-gxKB3ReS3ZpbE/0x62:1200x737/432x243/filters:format(jpg)/2026/11/29/6b0c908d10d06453280435.jpg"
+      "explication": "Selon les autorités locales, l'épidémie d'Ebola a franchi le cap des 6 000 décès pour plus de 12 000 cas recensés en RD Congo.",
+      "lien": "https://www.france24.com/fr/afrique/20261129-ebola-epidemie-virus-rd-congo-barre-6000-morts-franchie",
+      "image": "https://s.france24.com/media/display/99084ab2-ec4a-11f1-bc2c-81bc2b1dcd65/w:1024/p:16x9/2026-11-25T155306Z-406201475-RC28UOAQ45NY-RTRMADP-3-HEALTH-EBOLA-CONGO-MORGUE.jpg"
     },
     {
-      "id": "634764dc41",
-      "date": "2026-11-29",
+      "id": "d442e73992",
+      "date": "2026-11-30",
       "type": "actu",
-      "question": "Quelle condition Israël pose-t-il pour amorcer le retrait de ses troupes de la bande de Gaza ?",
+      "question": "Quelle mesure a été annoncée par l'OMS pour tenter d'endiguer la propagation d'Ebola en RD Congo ?",
       "choix": [
-        "L'organisation d'élections générales",
-        "La reconstruction complète des infrastructures",
-        "Le départ total des forces américaines",
-        "Le désarmement entier du Hamas"
-      ],
-      "reponse": 3,
-      "explication": "Les autorités israéliennes refusent d'amorcer le retrait de leurs troupes tant que le Hamas ne sera pas entièrement désarmé.",
-      "lien": "https://www.france24.com/fr/moyen-orient/20261129-isra%C3%ABl-autorise-le-d%C3%A9ploiement-%C3%A0-gaza-de-la-force-de-stabilisation-pr%C3%A9vue-par-le-cessez-le-feu",
-      "image": "https://s.france24.com/media/display/10afd498-ec39-11f1-8f27-77d069279b82/w:1024/p:16x9/AP26312588697056.jpg"
-    },
-    {
-      "id": "db9400a20f",
-      "date": "2026-11-29",
-      "type": "actu",
-      "question": "Quel athlète a récemment annoncé sa candidature à l'élection présidentielle française ?",
-      "choix": [
-        "Martin Fourcade",
-        "Tony Estanguet",
-        "Kylian Mbappé",
-        "Teddy Riner"
-      ],
-      "reponse": 3,
-      "explication": "Le judoka Teddy Riner a affirmé son intention de mener sa candidature à l'élection présidentielle jusqu'à son terme.",
-      "lien": "https://www.lemonde.fr/politique/article/2026/11/29/teddy-riner-entend-aller-au-bout-de-sa-candidature-a-la-presidentielle-je-n-ai-jamais-commence-un-combat-pour-ne-pas-le-finir_6816388_823448.html",
-      "image": "https://img.lemde.fr/2026/11/27/467/0/3733/1866/644/322/60/0/40ea049_upload-1-dqqiscd4onxb-lewisjoly-lemonde-riner-27-11-009.JPG"
-    },
-    {
-      "id": "198d1a685e",
-      "date": "2026-11-29",
-      "type": "actu",
-      "question": "Quelle équipe l'équipe de France de rugby a-t-elle battue en finale pour remporter son premier titre mondial ?",
-      "choix": [
-        "La Nouvelle-Zélande",
-        "L'Australie",
-        "L'Angleterre",
-        "L'Afrique du Sud"
-      ],
-      "reponse": 3,
-      "explication": "Le XV de France s'est imposé face à l'Afrique du Sud en finale pour décrocher le premier sacre planétaire de son histoire.",
-      "lien": "https://www.france24.com/fr/sports/20261129-rugby-les-bleus-ont-cru-en-eux-jusqu-au-bout-pour-d%C3%A9crocher-un-premier-sacre-plan%C3%A9taire",
-      "image": "https://s.france24.com/media/display/b574f828-ec2f-11f1-ab8c-f9cf020caef6/w:1024/p:16x9/2026-11-29T191215Z-1760447900-UP1EMBT1HCDWY-RTRMADP-3-RUGBY-UNION-NATIONSCHAMP-FRA-ZAF.jpg"
-    },
-    {
-      "id": "3255d53db0",
-      "date": "2026-11-29",
-      "type": "culture",
-      "question": "Quel dirigeant soviétique a rattaché administrativement la péninsule de Crimée à l'Ukraine ?",
-      "choix": [
-        "Nikita Khrouchtchev",
-        "Joseph Staline",
-        "Leonid Brejnev",
-        "Vladimir Lénine"
-      ],
-      "reponse": 0,
-      "explication": "La Crimée a été rattachée à l'Ukraine par Nikita Khrouchtchev pour des raisons purement logistiques.",
-      "lien": "",
-      "image": ""
-    },
-    {
-      "id": "ea55c3a51b",
-      "date": "2026-11-29",
-      "type": "culture",
-      "question": "Dans quelle ville européenne le mouvement artistique Dada est-il né pendant la Première Guerre mondiale ?",
-      "choix": [
-        "Berlin",
-        "Zurich",
-        "Paris",
-        "Vienne"
+        "La fermeture immédiate des frontières",
+        "Des essais portant sur deux vaccins expérimentaux",
+        "La distribution massive d'antibiotiques",
+        "Le confinement total de la capitale"
       ],
       "reponse": 1,
-      "explication": "Le mouvement Dada est né en plein cœur de la Première Guerre mondiale à Zurich, en Suisse.",
-      "lien": "",
-      "image": ""
+      "explication": "L'Organisation mondiale de la santé a annoncé le début d'essais portant sur deux vaccins expérimentaux pour freiner la contamination.",
+      "lien": "https://www.france24.com/fr/afrique/20261129-ebola-epidemie-virus-rd-congo-barre-6000-morts-franchie",
+      "image": "https://s.france24.com/media/display/99084ab2-ec4a-11f1-bc2c-81bc2b1dcd65/w:1024/p:16x9/2026-11-25T155306Z-406201475-RC28UOAQ45NY-RTRMADP-3-HEALTH-EBOLA-CONGO-MORGUE.jpg"
+    },
+    {
+      "id": "ee6ff69a7c",
+      "date": "2026-11-30",
+      "type": "actu",
+      "question": "Dans quelle région de la République démocratique du Congo les essais vaccinaux contre Ebola doivent-ils débuter ?",
+      "choix": [
+        "Dans le nord du pays",
+        "Dans l'est du pays",
+        "Dans le sud du pays",
+        "Dans l'ouest du pays"
+      ],
+      "reponse": 1,
+      "explication": "Les essais sur les deux vaccins expérimentaux doivent débuter dans l'est de la République démocratique du Congo.",
+      "lien": "https://www.france24.com/fr/afrique/20261129-ebola-epidemie-virus-rd-congo-barre-6000-morts-franchie",
+      "image": "https://s.france24.com/media/display/99084ab2-ec4a-11f1-bc2c-81bc2b1dcd65/w:1024/p:16x9/2026-11-25T155306Z-406201475-RC28UOAQ45NY-RTRMADP-3-HEALTH-EBOLA-CONGO-MORGUE.jpg"
     }
   ]
 }
