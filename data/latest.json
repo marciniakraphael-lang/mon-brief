@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
-  "mode": "morning",
-  "updated": "2026-11-29T13:16:44.463196+01:00",
+  "mode": "evening",
+  "updated": "2026-11-29T15:58:38.992041+01:00",
   "deja_presente": [
     {
       "titre": "Manifestations : nouvelle journée de mobilisation samedi, notamment contre les violences faites aux femmes",
@@ -188,94 +188,112 @@
   ],
   "aujourdhui": [
     {
-      "titre": "Affaire Robert Boulin : le corps de l'ancien ministre, dont la mort n'a jamais été élucidée, a été exhumé pour une nouvelle autopsie, 47 ans après son décès",
-      "lien": "https://www.franceinfo.fr/faits-divers/affaire-robert-boulin-le-corps-de-l-ancien-ministre-dont-la-mort-n-a-jamais-ete-elucidee-a-ete-exhume-pour-une-nouvelle-autopsie-45-ans-apres-son-deces_8305695.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-11-29T13:04:48+01:00",
-      "resume": "Le corps de l'ancien ministre français Robert Boulin a été exhumé jeudi, 47 ans après son décès dont les causes n'ont jamais été élucidées. Une autopsie a été réalisée le lendemain, et le parquet de Nanterre attend désormais les résultats des expertises toxicologiques.",
-      "contexte": "L'affaire Robert Boulin, du nom de ce ministre retrouvé mort dans un étang en 1979, fait l'objet de demandes répétées de la part de sa famille pour faire reconnaître la thèse de l'assassinat politique plutôt que du suicide. Ces nouvelles investigations judiciaires s'inscrivent dans une démarche de longue haleine pour lever le secret sur des dossiers dits sensibles de la Ve République.",
-      "image": "https://www.franceinfo.fr/pictures/7d4QArjOYm3GDaJazOxls7-_q4o/0x0:768x432/432x243/filters:format(jpg)/2026/11/29/6b0c0e5c0f1d5009080632.jpg"
-    },
-    {
-      "titre": "France - Afrique du Sud : Rassie Erasmus, maître du jeu avant le jeu et grand absent de la finale du Championnat des nations",
-      "lien": "https://www.lemonde.fr/sport/article/2026/11/29/france-afrique-du-sud-rassie-erasmus-maitre-du-jeu-avant-le-jeu-et-grand-absent-de-la-finale-du-championnat-des-nations_6816337_3242.html",
-      "source": "Le Monde",
-      "date": "2026-11-29T13:00:06+01:00",
-      "resume": "Rassie Erasmus, le sélectionneur et stratège sud-africain à l'origine de deux titres mondiaux avec les Springboks, sera le grand absent physique de la finale du Championnat des nations à Twickenham. Malgré son absence, il demeure au centre des attentions avant le match contre la France.",
-      "contexte": "Dans le rugby moderne, l'influence des directeurs de la performance ou des sélectionneurs dépasse souvent le simple cadre du bord de terrain. La tactique et la communication psychologique menées par des figures comme Rassie Erasmus constituent des éléments clés de la préparation des grandes finales internationales.",
-      "image": "https://img.lemde.fr/2026/11/17/80/0/5616/2808/644/322/60/0/28a3c12_ftp-1-u7kwkokbra4e-edf193c5051c4447a51975d5790ada9e-0-eb208197f90a4aa79c17f8415f8928de.jpg"
-    },
-    {
-      "titre": "Le RN reste \"un parti refuge pour les identitaires\", selon le patron du Conseil représentatif des institutions juives de France",
-      "lien": "https://www.franceinfo.fr/politique/front-national/le-rn-reste-un-parti-refuge-pour-les-identitaires-selon-le-patron-du-conseil-representatif-des-institutions-juives-de-france_8305545.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-11-29T12:44:30+01:00",
-      "resume": "Le Rassemblement national reste un « parti refuge pour les identitaires », selon le président du Conseil représentatif des institutions juives de France (Crif), Yonathan Arfi. Il accuse le parti d'extrême droite de mettre la dénonciation de l'antisémitisme « au service d'un agenda politique ».",
-      "contexte": "Les débats sur la ligne idéologique du Rassemblement national et sur sa gestion de l'histoire de ses cadres et de ses soutiens refont régulièrement surface dans le débat public français. Les organisations communautaires et politiques surveillent de près la stratégie de normalisation menée par le parti.",
-      "image": "https://www.franceinfo.fr/pictures/P1gsgwfkr1oNkAtRx3qqLhI2fsI/0x0:5315x2989/432x243/filters:format(jpg)/2026/11/29/6b0bf24c19104482285523.jpg"
-    },
-    {
-      "titre": "Douze interpellations après des heurts aux abords de la convention des jeunes du RN à Paris",
-      "lien": "https://www.lemonde.fr/politique/article/2026/11/29/douze-interpellations-apres-des-heurts-aux-abords-de-la-convention-des-jeunes-du-rn-a-paris_6816335_823448.html",
-      "source": "Le Monde",
-      "date": "2026-11-29T12:31:57+01:00",
-      "resume": "Douze personnes ont été interpellées à la suite de heurts survenus aux abords de la convention des jeunes du RN à Paris. D'après la préfecture de police, un policier a été blessé à la mâchoire et hospitalisé, tandis que deux agents du service sécurité du RN et plusieurs autres personnes ont été légèrement blessés.",
-      "contexte": "Les rassemblements politiques organisés par des partis aux lignes clivantes donnent souvent lieu à des tensions entre militants et forces de l'ordre ou contre-manifestants. La sécurisation de ces événements mobilise d'importants effectifs policiers pour prévenir les débordements sur la voie publique.",
-      "image": "https://img.lemde.fr/2026/11/28/688/0/8256/4128/644/322/60/0/52fff93_ftp-1-1agdz3hp8cn6-afp-d8wq7gw.jpg"
-    },
-    {
-      "titre": "Violents affrontements, sept policiers blessés, une enquête ouverte... Ce que l'on sait de la manifestation contre le banquet du Canon français à Biarritz",
-      "lien": "https://www.franceinfo.fr/politique/violents-affrontements-sept-policiers-blesses-une-enquete-ouverte-ce-que-l-on-sait-de-la-manifestation-contre-le-banquet-du-canon-francais-a-biarritz_8305512.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-11-29T12:24:01+01:00",
-      "resume": "Une manifestation organisée contre le banquet du Canon français a dégénéré en violents affrontements avec les forces de l'ordre samedi à Biarritz. Sept policiers ont été blessés au cours de ces incidents et une enquête a été ouverte pour déterminer les responsabilités.",
-      "contexte": "Les tensions lors de rassemblements publics témoignent d'un climat social et politique marqué par des oppositions radicales entre différents mouvements idéologiques. Les autorités locales déploient généralement des mesures de sécurité strictes pour contenir les risques de violences urbaines.",
-      "image": "https://www.franceinfo.fr/pictures/gUDM7bTnVUnLDFXXij3lFdmvGnA/0x51:2048x1203/432x243/filters:format(jpg)/2026/11/29/6b0bf501431db850715743.jpg"
-    },
-    {
-      "titre": "Sept nouveaux jihadistes français ont été condamnés à la perpétuité en Irak, dont Quentin Le Brun",
-      "lien": "https://www.franceinfo.fr/monde/proche-orient/offensive-jihadiste-en-irak/sept-nouveaux-jihadistes-francais-ont-ete-condamnes-a-la-perpetuite-en-irak-dont-quentin-le-brun_8305548.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-11-29T12:21:06+01:00",
-      "resume": "Sept nouveaux jihadistes français ont été condamnés à la perpétuité en Irak. Ces condamnations ont été prononcées dans le cadre du procès de 47 islamistes radicaux français qui avaient été transférés de Syrie vers l'Irak en 2025.",
-      "contexte": "La question du jugement des combattants étrangers de l'organisation État islamique capturés au Proche-Orient a souvent fait l'objet de transferts vers des juridictions locales en l'absence de rapatriement massif vers la France. Ces procès aboutissent généralement à de très lourdes peines, dont la réclusion à perpétuité, conformément aux lois antiterroristes locales.",
-      "image": "https://www.franceinfo.fr/pictures/eXqd6KSEUZcWFNXGuRstN8Svg44/3x0:1024x574/432x243/filters:format(jpg)/2026/11/29/6b0becb9ac7c0604573166.jpg"
-    },
-    {
-      "titre": "Refoulée par le Costa Rica, la rapporteure de l'ONU pour les Palestiniens dénonce des \"pressions\"",
-      "lien": "https://www.franceinfo.fr/monde/palestine/refoulee-par-le-costa-rica-la-rapporteure-de-l-onu-pour-les-palestiniens-denonce-des-pressions_8305473.html#xtor=RSS-3-%5Bmonde%5D",
+      "titre": "En Allemagne, un parti populiste issu de la gauche approuve une collaboration ponctuelle avec l'extrême droite",
+      "lien": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-un-parti-de-gauche-radicale-approuve-une-collaboration-ponctuelle-avec-l-extreme-droite_8304822.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "franceinfo Monde",
-      "date": "2026-11-29T12:07:47+01:00",
-      "resume": "Francesca Albanese, rapporteure spéciale de l'ONU pour les Palestiniens, a été refoulée par le Costa Rica et a dénoncé des « pressions ». Elle fait face à de vives attaques en raison de ses prises de position qualifiant de « génocide » les actions menées par Israël à Gaza et en Cisjordanie.",
-      "contexte": "Le rôle des rapporteurs des Nations unies suscite régulièrement des controverses diplomatiques intenses, en particulier sur le dossier israélo-palestinien. Les accusations portées par ces experts indépendants et les réactions des gouvernements alliés d'Israël illustrent les profondes divisions sur la qualification juridique des hostilités.",
-      "image": "https://www.franceinfo.fr/pictures/PZULXIHdUea-NRBmhYK9seaw79s/0x0:1200x675/432x243/filters:format(jpg)/2026/11/29/6b0bd60959d58165203335.jpg"
+      "date": "2026-11-29T15:29:49+01:00",
+      "resume": "En Allemagne, le parti anti-immigration BSW, issu de la gauche, a approuvé une collaboration ponctuelle avec le parti d'extrême droite AfD. Cette décision intervient après les élections régionales de début septembre en Saxe-Anhalt, où l'AfD est arrivée en tête sans toutefois obtenir la majorité absolue, disposant notamment des cinq élus du BSW pour peser au parlement.",
+      "contexte": "Ce rapprochement entre des forces politiques aux marges de l'échiquier traditionnel illustre la complexité croissante des équilibres régionaux en Allemagne, où le cordon sanitaire autour de l'extrême droite est de plus en plus mis à l'épreuve. L'objectif est généralement pour ces formations de peser sur les décisions locales et de contourner les partis traditionnels, ce qui suscite de vives polémiques dans le paysage politique national.",
+      "image": "https://www.franceinfo.fr/pictures/k3bw2I8D2j0ciJMbT9obxsUVNiA/0x180:5620x3341/432x243/filters:format(jpg)/2026/11/28/6b0b0959ea4df150613049.jpg"
     },
     {
-      "titre": "L'armée israélienne a abattu un civil palestinien en Cisjordanie",
-      "lien": "https://www.franceinfo.fr/monde/palestine/l-armee-israelienne-a-abattu-un-civil-palestinien-en-cisjordanie_8305467.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-11-29T12:02:50+01:00",
-      "resume": "Un civil palestinien a été abattu par l'armée israélienne en Cisjordanie. Ce nouvel épisode s'inscrit dans un contexte d'intensification marquée des violences dans ce territoire occupé depuis 1967, qui se sont accrues depuis le déclenchement de la guerre à Gaza en octobre 2023.",
-      "contexte": "La Cisjordanie fait face à une recrudescence des raids militaires, des affrontements et des violences entre colons et Palestiniens. Cette situation de tension permanente nourrit l'instabilité régionale au-delà de la seule enclave de la bande de Gaza.",
-      "image": "https://www.franceinfo.fr/pictures/VLPzggtd6RMyOZfn9v89bfvv2WA/0x12:1024x588/432x243/filters:format(jpg)/2026/11/29/6b0bd09fe1d87764246869.jpg"
-    },
-    {
-      "titre": "Alexis Corbière appelle à une \"trêve générale\" à gauche \"jusqu'à la victoire totale\"",
-      "lien": "https://www.franceinfo.fr/politique/la-france-insoumise/alexis-corbiere-appelle-a-une-treve-generale-a-gauche-jusqu-a-la-victoire-totale_8305626.html#xtor=RSS-3-[lestitres]",
+      "titre": "Le navire-citerne naufragé en Méditerranée est toujours en cours de remorquage et devrait arriver mercredi à Carthagène",
+      "lien": "https://www.franceinfo.fr/environnement/pollution/le-navire-citerne-naufrage-en-mediterranee-est-toujours-en-cours-de-remorquage-et-devrait-arriver-mercredi-a-carthagene_8305818.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-11-29T12:00:03+01:00",
-      "resume": "Alexis Corbière, député de la 7e circonscription de Seine-Saint-Denis et fondateur du mouvement L’Après, a appelé à une « trêve générale » à gauche « jusqu'à la victoire totale ».",
-      "contexte": "Les appels à l'union ou à la trêve au sein de la gauche française traduisent les difficultés récurrentes des différentes forces politiques à maintenir un front uni face à leurs adversaires électoraux. La structuration des partis dissidents ou de nouvelles initiatives locales cherche à redéfinir le rapport de force interne.",
-      "image": "https://www.franceinfo.fr/pictures/IEEAD2wsojhFAiXVhPpEqq2Fr24/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/11/29/6b0bfc909058b222278827.jpg"
+      "date": "2026-11-29T15:19:42+01:00",
+      "resume": "Le navire-citerne qui avait fait naufrage en Méditerranée est actuellement en cours de remorquage vers le port espagnol de Carthagène, avec une arrivée prévue mercredi. Son chavirement initial faisait craindre une marée noire, mais aucune nouvelle nappe de pollution n'a été détectée à ce stade durant cette opération de transfert délicate.",
+      "contexte": "Ce type d'opération de sauvetage et de remorquage d'épave vise à limiter les risques écologiques majeurs pour les côtes méditerranéennes. Le transport de navires endommagés est une procédure complexe qui nécessite des mesures de sécurité renforcées pour éviter tout déversement d'hydrocarbures en mer.",
+      "image": "https://www.franceinfo.fr/pictures/bAib_y_eYzRFcxrx4XxuhCeHPWI/0x214:4032x2482/432x243/filters:format(jpg)/2026/11/29/6b0c3203310c8427644845.jpg"
     },
     {
-      "titre": "L'Ukraine restreint la diffusion d'informations sur l'impact des frappes russes",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ukraine-restreint-la-diffusion-d-informations-sur-l-impact-des-frappes-russes_8305584.html#xtor=RSS-3-[lestitres]",
+      "titre": "En Nouvelle-Calédonie, deux personnes ont été tuées et trois autres blessées dans un \"conflit ancien\" entre deux clans familiaux",
+      "lien": "https://www.franceinfo.fr/france/nouvelle-caledonie-iles-loyaute/en-nouvelle-caledonie-deux-personnes-ont-ete-tuees-et-trois-autres-blessees-dans-un-conflit-clanique_8305809.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-11-29T11:59:59+01:00",
-      "resume": "L'Ukraine a décidé de restreindre la diffusion d'informations relatives à l'impact des frappes russes sur son territoire. Le gouvernement estime que la publication de détails sur les dégâts ou l'emplacement exact des bombardements peut fournir des renseignements précieux à l'armée russe pour ajuster ses attaques futures.",
-      "contexte": "En temps de guerre, le contrôle de l'information et la censure militaire sont des mesures courantes pour préserver la sécurité des infrastructures et limiter l'efficacité des frappes ennemies. La diffusion d'images de sites touchés est strictement encadrée pour éviter toute fuite de données tactiques.",
-      "image": "https://www.franceinfo.fr/pictures/PKpXbTNhg9pHss7bVnBfbGZia9M/0x14:1200x689/432x243/filters:format(jpg)/2026/11/29/6b0bfde946115729045093.jpg"
+      "date": "2026-11-29T15:02:23+01:00",
+      "resume": "En Nouvelle-Calédonie, un conflit ancien entre deux clans familiaux a entraîné la mort de deux personnes et blessé trois autres. Deux frères âgés d'une quarantaine d'années ont été interpellés et placés en garde à vue pour meurtre et tentative de meurtre.",
+      "contexte": "Ces violences intrafamiliales ou intercommunautaires s'inscrivent parfois dans des tensions foncières ou des rivalités de longue date propres à l'archipel. La gestion de ces conflits constitue un défi persistant pour les autorités locales et les forces de l'ordre chargées de la sécurité sur place.",
+      "image": "https://www.franceinfo.fr/pictures/-D6g6mU8XmAeAZuUnrOQDcM6py8/0x58:4867x2796/432x243/filters:format(jpg)/2026/11/29/6b0c2e7aa863d842757557.jpg"
+    },
+    {
+      "titre": "Philippines : le procès de l’ex-président Rodrigo Duterte s’ouvre devant la CPI",
+      "lien": "https://www.lemonde.fr/international/article/2026/11/29/philippines-le-proces-de-l-ex-president-rodrigo-duterte-s-ouvre-devant-la-cpi_6816348_3210.html",
+      "source": "Le Monde",
+      "date": "2026-11-29T15:00:11+01:00",
+      "resume": "L'ancien président des Philippines, Rodrigo Duterte, âgé de 81 ans, est jugé à partir de lundi 30 novembre par la Cour pénale internationale pour trois crimes contre l'humanité liés à des meurtres. Les juges ont rejeté les demandes de libération provisoire de l'ancien dirigeant, dont la politique de lutte contre la drogue a fait des milliers de victimes.",
+      "contexte": "Ce procès historique devant la CPI met en lumière la responsabilité pénale internationale des dirigeants pour des violations massives des droits humains commises dans le cadre de politiques nationales. La question de l'impunité des chefs d'État pour des campagnes de répression sanglantes constitue l'un des enjeux majeurs de la justice internationale contemporaine.",
+      "image": "https://img.lemde.fr/2026/11/27/136/0/6192/3096/644/322/60/0/d24e70f_ftp-1-1ycc5schnqqq-2026-11-27t102013z-1188170818-rc2jvoa7oirz-rtrmadp-3-warcrimes-philippines-duterte.JPG"
+    },
+    {
+      "titre": "La ministre de l'Apprentissage veut concentrer les allègements de cotisations patronales sur les secteurs qui recrutent",
+      "lien": "https://www.franceinfo.fr/economie/emploi/la-ministre-de-l-apprentissage-veut-concentrer-les-allegements-de-cotisations-patronales-sur-les-secteurs-qui-recrutent_8305803.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-11-29T14:54:41+01:00",
+      "resume": "La ministre de l'Apprentissage, Sabrina Roubache, a déclaré sur Europe 1 vouloir concentrer les allègements de cotisations patronales sur les secteurs qui recrutent. Interrogée sur ce dispositif qu'elle qualifie de coûteux, elle a estimé qu'il fallait cibler en particulier les métiers en tension, notamment ceux du grand âge.",
+      "contexte": "La révision des exonérations de charges sociales fait régulièrement l'objet de débats budgétaires en France, entre la nécessité de soutenir l'emploi et l'objectif de redressement des comptes publics. L'orientation de ces aides vers des secteurs spécifiques répond à une volonté d'optimiser l'efficacité de la dépense publique face aux pénuries de main-d'œuvre.",
+      "image": "https://www.franceinfo.fr/pictures/ho3RXVBre2sSpQjiiaH3qbwOER4/0x161:4176x2510/432x243/filters:format(jpg)/2026/11/29/6b0c2ac6d5180202284325.jpg"
+    },
+    {
+      "titre": "Les Suisses favorables à un assouplissement des règles encadrant les exportations d’armes",
+      "lien": "https://www.lemonde.fr/international/article/2026/11/29/les-suisses-favorable-a-un-assouplissement-des-regles-encadrant-les-exportations-d-armes_6816319_3211.html",
+      "source": "Le Monde",
+      "date": "2026-11-29T14:52:48+01:00",
+      "resume": "Les citoyens suisses se sont montrés favorables à un assouplissement des règles encadrant les exportations d'armes. D'après les partisans de cette mesure, ce changement doit permettre de préserver la compétitivité de l'industrie suisse de défense.",
+      "contexte": "Cette question touche au cœur de la tradition de neutralité de la Suisse, qui cherche à concilier ses principes pacifistes historiques avec les réalités économiques et industrielles de son secteur militaro-industriel. Les débats sur les ventes d'armes vers l'étranger soulèvent régulièrement des questions éthiques et géopolitiques complexes.",
+      "image": "https://img.lemde.fr/2026/11/09/421/0/5919/2959/644/322/60/0/47715ef_ftp-1-jauih9j0rrx2-2026-11-09t060012z-1169312314-rc2gcoa1j2dw-rtrmadp-3-swiss-vote-arms.JPG"
+    },
+    {
+      "titre": "Présidentielle 2027 : \"Des enquêtes, j'en ai vu un certain nombre tomber dans les poubelles\", affirme Marine Le Pen en pleine affaire des \"fuites\" au profit du RN",
+      "lien": "https://www.franceinfo.fr/elections/direct-election-presidentielle-marine-le-pen-attendue-dimanche-matin-a-la-foire-des-herolles-dans-la-vienne_8305497.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-11-29T14:45:49+01:00",
+      "resume": "La campagne présidentielle de 2027 de Marine Le Pen est marquée par des accusations visant son président Jordan Bardella, soupçonné d'être l'auteur d'écrits antisémites, ainsi que par des révélations sur de possibles fuites d'enquêtes au profit du parti. Face à ces affaires, Marine Le Pen a affirmé avoir vu un certain nombre d'enquêtes tomber dans les poubelles.",
+      "contexte": "Les affaires judiciaires et les polémiques politiques influencent régulièrement la dynamique des campagnes électorales en France. Les accusations de fuites ou de publications compromettantes sont souvent instrumentalisées dans le débat public pour affaiblir les principaux favoris des scrutins à venir.",
+      "image": "https://www.franceinfo.fr/pictures/ZdTHnu9z1vwEfNTUIzVz8jFGwQI/0x22:1200x697/432x243/filters:format(jpg)/2026/11/29/6b0c252ae2bfa848439341.jpg"
+    },
+    {
+      "titre": "En Belgique, l’hôtel de ville de Namur en grande partie détruit après un incendie",
+      "lien": "https://www.lemonde.fr/international/article/2026/11/29/en-belgique-l-hotel-de-ville-de-namur-en-grande-partie-detruit-apres-un-incendie_6816347_3210.html",
+      "source": "Le Monde",
+      "date": "2026-11-29T14:37:53+01:00",
+      "resume": "En Belgique, l'hôtel de ville de Namur a été en grande partie détruit par un incendie survenu pendant la nuit. Le feu s'est déclaré pour une raison encore inconnue dans ce bâtiment en pleine rénovation, ravageant la majorité des bureaux de l'administration communale.",
+      "contexte": "La destruction de bâtiments publics historiques ou administratifs perturbe durablement le fonctionnement des services municipaux et nécessite d'importants travaux de sécurisation et de reconstruction. Les chantiers de rénovation sont parfois le théâtre d'accidents dus à la manipulation de matériel ou à des installations électriques défectueuses.",
+      "image": "https://img.lemde.fr/2026/11/29/684/0/8192/4096/644/322/60/0/eb9f0d2_ftp-1-ek7zfe3zqmf0-afp-d8xu2up.jpg"
+    },
+    {
+      "titre": "EN DIRECT, élections en Espagne : 45,7 % de participation à 14 heures, selon le ministère de l’intérieur",
+      "lien": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-45-7-de-participation-a-14-heures-selon-le-ministere-de-l-interieur_6816331_3210.html",
+      "source": "Le Monde",
+      "date": "2026-11-29T14:28:20+01:00",
+      "resume": "Le ministère de l'Intérieur espagnol a enregistré un taux de participation de 45,7 % à 14 heures lors des élections en Espagne. Ce chiffre est en hausse par rapport aux précédentes élections générales de 2023, où la participation s'élevait à 40,84 % à la même heure.",
+      "contexte": "Le suivi de la participation électorale est un indicateur clé de la mobilisation citoyenne et de l'intérêt accordé aux enjeux politiques du moment. Une hausse de la participation à la mi-journée traduit souvent des enjeux électoraux perçus comme cruciaux par l'électorat.",
+      "image": "https://img.lemde.fr/2026/11/29/720/0/8640/4320/644/322/60/0/f3eaa20_ftp-1-cwqxueykcajy-3cdd297428d548a0807d622ba5ad76a4-0-d74d9c2b8dae499297e78eb2b94a8d74.jpg"
+    },
+    {
+      "titre": "\"En dessous de 5 degrés, on a 40 % d'autonomie en moins\" : quand nos batteries prennent froid",
+      "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/en-dessous-de-5-degres-on-a-40-d-autonomie-en-moins-quand-nos-batteries-prennent-froid_8305791.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-11-29T14:20:34+01:00",
+      "resume": "La baisse des températures hivernales entraîne une diminution significative de l'autonomie des batteries électriques, pouvant aller jusqu'à 40 % de perte en dessous de 5 degrés. Cette contrainte technique oblige les usagers à se montrer plus prévoyants pour éviter les pannes sur la route.",
+      "contexte": "Le comportement des batteries au lithium face au froid est une limite physique bien documentée qui affecte aussi bien les véhicules électriques que les appareils nomades. Les fabricants et les utilisateurs doivent adapter leurs usages pour composer avec cette baisse de performance saisonnière.",
+      "image": "https://www.franceinfo.fr/pictures/esGdCNnyF4ASTKy6weqkGBqOBak/0x0:1920x1080/432x243/filters:format(jpg)/2026/11/29/6b0c252b60049095797046.jpg"
+    },
+    {
+      "titre": "\"Il y a de beaux espaces et on s'y sent bien\" : le maire de Grigny veut recevoir des influenceurs et redorer l'image de sa ville",
+      "lien": "https://www.franceinfo.fr/internet/reseaux-sociaux/reportage-il-y-a-de-beaux-espaces-et-on-s-y-sent-bien-le-maire-de-grigny-veut-recevoir-des-influenceurs-et-redorer-l-image-de-sa-ville_8303553.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-11-29T14:02:24+01:00",
+      "resume": "Le maire de Grigny, dans l'Essonne, Philippe Rio, s'apprête à recevoir une vingtaine d'influenceurs pour faire visiter sa ville. Cette opération de communication a pour objectif de montrer un autre visage de la commune et de redorer son image, en s'éloignant de la perception liée à sa criminalité.",
+      "contexte": "De nombreuses municipalités touchées par des stéréotypes négatifs ou des problèmes d'insécurité utilisent les réseaux sociaux et les créateurs de contenu pour attirer un nouveau public et valoriser leurs atouts locaux. Cette stratégie de communication vise à casser l'image stigmatisante véhiculée par les médias traditionnels.",
+      "image": "https://www.franceinfo.fr/pictures/q7Dg78ahNHifrm9MkyhTl4IZKt8/0x378:4032x2646/432x243/filters:format(jpg)/2026/11/27/6b09c3aa3d51d345129465.jpg"
+    },
+    {
+      "titre": "En Israël, Benyamin Nétanyahou et Gadi Eisenkot ont constaté leurs \"profondes divergences\" lors de négociations en vue de former un gouvernement",
+      "lien": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/benyamin-netanyahou-propose-a-gadi-eisenkot-d-etre-le-premier-a-occuper-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-dirige-par-alternance_8304942.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-11-29T14:01:06+01:00",
+      "resume": "En Israël, Benyamin Nétanyahou et Gadi Eisenkot ont acté leurs profondes divergences lors de négociations pour former un gouvernement, qui se sont achevées dimanche sans accord. Gadi Eisenkot avait préalablement fait savoir qu'il refusait de partager le pouvoir avec son rival.",
+      "contexte": "Les tractations pour la formation de gouvernements de coalition en Israël se heurtent traditionnellement à des rivalités personnelles marquées et à des divergences programmatiques profondes. Ces impasses politiques reflètent la fragmentation de la classe politique israélienne et la difficulté de bâtir des majorités stables.",
+      "image": "https://www.franceinfo.fr/pictures/JX4F4bskV89z_MZJlf0T0dGIDaU/0x0:5088x2862/432x243/filters:format(jpg)/2026/11/28/6b0b12d5444b3299656184.jpg"
     }
   ],
   "culture": [
@@ -301,5 +319,118 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Anthony_van_Dyck_-_Daedalus_and_Icarus_-_Google_Art_Project.jpg/960px-Anthony_van_Dyck_-_Daedalus_and_Icarus_-_Google_Art_Project.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     }
   ],
-  "quiz_jour": []
+  "quiz_jour": [
+    {
+      "id": "49c04d2b86",
+      "date": "2026-11-29",
+      "type": "actu",
+      "question": "Quel type de parti politique allemand, issu de la gauche et anti-immigration, a approuvé une collaboration ponctuelle avec l'AfD ?",
+      "choix": [
+        "La CDU",
+        "Le parti SPD",
+        "Le parti BSW",
+        "Les Verts"
+      ],
+      "reponse": 2,
+      "explication": "Le parti anti-immigration BSW, issu de la gauche, a approuvé une collaboration ponctuelle avec le parti d'extrême droite AfD en Allemagne.",
+      "lien": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-un-parti-de-gauche-radicale-approuve-une-collaboration-ponctuelle-avec-l-extreme-droite_8304822.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/k3bw2I8D2j0ciJMbT9obxsUVNiA/0x180:5620x3341/432x243/filters:format(jpg)/2026/11/28/6b0b0959ea4df150613049.jpg"
+    },
+    {
+      "id": "7e1f5386ab",
+      "date": "2026-11-29",
+      "type": "actu",
+      "question": "Vers quel port espagnol a été acheminé le navire-citerne qui avait fait naufrage en Méditerranée ?",
+      "choix": [
+        "Valence",
+        "Carthagène",
+        "Malaga",
+        "Barcelone"
+      ],
+      "reponse": 1,
+      "explication": "Le navire-citerne a été remorqué vers le port espagnol de Carthagène avec une arrivée prévue mercredi.",
+      "lien": "https://www.franceinfo.fr/environnement/pollution/le-navire-citerne-naufrage-en-mediterranee-est-toujours-en-cours-de-remorquage-et-devrait-arriver-mercredi-a-carthagene_8305818.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/bAib_y_eYzRFcxrx4XxuhCeHPWI/0x214:4032x2482/432x243/filters:format(jpg)/2026/11/29/6b0c3203310c8427644845.jpg"
+    },
+    {
+      "id": "94706b827a",
+      "date": "2026-11-29",
+      "type": "actu",
+      "question": "Devant quelle juridiction internationale l'ancien président philippin Rodrigo Duterte est-il jugé pour crimes contre l'humanité ?",
+      "choix": [
+        "La Cour européenne des droits de l'homme",
+        "La Cour internationale de justice",
+        "Le Tribunal pénal international pour l'Asie",
+        "La Cour pénale internationale"
+      ],
+      "reponse": 3,
+      "explication": "Rodrigo Duterte est jugé à partir de lundi par la Cour pénale internationale (CPI) pour trois crimes contre l'humanité.",
+      "lien": "https://www.lemonde.fr/international/article/2026/11/29/philippines-le-proces-de-l-ex-president-rodrigo-duterte-s-ouvre-devant-la-cpi_6816348_3210.html",
+      "image": "https://img.lemde.fr/2026/11/27/136/0/6192/3096/644/322/60/0/d24e70f_ftp-1-1ycc5schnqqq-2026-11-27t102013z-1188170818-rc2jvoa7oirz-rtrmadp-3-warcrimes-philippines-duterte.JPG"
+    },
+    {
+      "id": "2af75886b0",
+      "date": "2026-11-29",
+      "type": "actu",
+      "question": "Quel bâtiment public important a été en grande partie détruit par un incendie nocturne à Namur, en Belgique ?",
+      "choix": [
+        "Le palais de justice",
+        "La bibliothèque centrale",
+        "L'hôtel de ville",
+        "Le théâtre municipal"
+      ],
+      "reponse": 2,
+      "explication": "L'hôtel de ville de Namur a été en grande partie détruit par un incendie survenu pendant la nuit alors qu'il était en rénovation.",
+      "lien": "https://www.lemonde.fr/international/article/2026/11/29/en-belgique-l-hotel-de-ville-de-namur-en-grande-partie-detruit-apres-un-incendie_6816347_3210.html",
+      "image": "https://img.lemde.fr/2026/11/29/684/0/8192/4096/644/322/60/0/eb9f0d2_ftp-1-ek7zfe3zqmf0-afp-d8xu2up.jpg"
+    },
+    {
+      "id": "a23745e13f",
+      "date": "2026-11-29",
+      "type": "actu",
+      "question": "Quelle perte maximale d'autonomie les batteries électriques peuvent-elles subir lorsque les températures descendent sous la barre des 5 degrés ?",
+      "choix": [
+        "40 %",
+        "10 %",
+        "20 %",
+        "30 %"
+      ],
+      "reponse": 0,
+      "explication": "L'article indique que sous la baisse des températures, les batteries électriques peuvent perdre jusqu'à 40 % d'autonomie en dessous de 5 degrés.",
+      "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/en-dessous-de-5-degres-on-a-40-d-autonomie-en-moins-quand-nos-batteries-prennent-froid_8305791.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/esGdCNnyF4ASTKy6weqkGBqOBak/0x0:1920x1080/432x243/filters:format(jpg)/2026/11/29/6b0c252b60049095797046.jpg"
+    },
+    {
+      "id": "c82906395a",
+      "date": "2026-11-29",
+      "type": "culture",
+      "question": "Quel dirigeant soviétique a rattaché administrativement la péninsule de Crimée à la République soviétique d'Ukraine ?",
+      "choix": [
+        "Nikita Khrouchtchev",
+        "Vladimir Lénine",
+        "Leonid Brejnev",
+        "Joseph Staline"
+      ],
+      "reponse": 0,
+      "explication": "C'est Nikita Khrouchtchev qui a rattaché la Crimée à l'Ukraine pour des raisons purement logistiques à l'époque de l'URSS.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "0696925103",
+      "date": "2026-11-29",
+      "type": "culture",
+      "question": "Dans quelle ville suisse le mouvement artistique Dada est-il né pendant la Première Guerre mondiale ?",
+      "choix": [
+        "Genève",
+        "Zurich",
+        "Lausanne",
+        "Berne"
+      ],
+      "reponse": 1,
+      "explication": "Le mouvement Dada est né en plein cœur de la Première Guerre mondiale à Zurich, au sein du Cabaret Voltaire.",
+      "lien": "",
+      "image": ""
+    }
+  ]
 }

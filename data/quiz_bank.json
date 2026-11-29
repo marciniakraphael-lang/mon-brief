@@ -8282,6 +8282,118 @@
       "explication": "La limite principale du troc est la nécessité d'une double coïncidence des besoins entre les parties.",
       "lien": "",
       "image": ""
+    },
+    {
+      "id": "49c04d2b86",
+      "date": "2026-11-29",
+      "type": "actu",
+      "question": "Quel type de parti politique allemand, issu de la gauche et anti-immigration, a approuvé une collaboration ponctuelle avec l'AfD ?",
+      "choix": [
+        "La CDU",
+        "Le parti SPD",
+        "Le parti BSW",
+        "Les Verts"
+      ],
+      "reponse": 2,
+      "explication": "Le parti anti-immigration BSW, issu de la gauche, a approuvé une collaboration ponctuelle avec le parti d'extrême droite AfD en Allemagne.",
+      "lien": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-un-parti-de-gauche-radicale-approuve-une-collaboration-ponctuelle-avec-l-extreme-droite_8304822.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/k3bw2I8D2j0ciJMbT9obxsUVNiA/0x180:5620x3341/432x243/filters:format(jpg)/2026/11/28/6b0b0959ea4df150613049.jpg"
+    },
+    {
+      "id": "7e1f5386ab",
+      "date": "2026-11-29",
+      "type": "actu",
+      "question": "Vers quel port espagnol a été acheminé le navire-citerne qui avait fait naufrage en Méditerranée ?",
+      "choix": [
+        "Valence",
+        "Carthagène",
+        "Malaga",
+        "Barcelone"
+      ],
+      "reponse": 1,
+      "explication": "Le navire-citerne a été remorqué vers le port espagnol de Carthagène avec une arrivée prévue mercredi.",
+      "lien": "https://www.franceinfo.fr/environnement/pollution/le-navire-citerne-naufrage-en-mediterranee-est-toujours-en-cours-de-remorquage-et-devrait-arriver-mercredi-a-carthagene_8305818.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/bAib_y_eYzRFcxrx4XxuhCeHPWI/0x214:4032x2482/432x243/filters:format(jpg)/2026/11/29/6b0c3203310c8427644845.jpg"
+    },
+    {
+      "id": "94706b827a",
+      "date": "2026-11-29",
+      "type": "actu",
+      "question": "Devant quelle juridiction internationale l'ancien président philippin Rodrigo Duterte est-il jugé pour crimes contre l'humanité ?",
+      "choix": [
+        "La Cour européenne des droits de l'homme",
+        "La Cour internationale de justice",
+        "Le Tribunal pénal international pour l'Asie",
+        "La Cour pénale internationale"
+      ],
+      "reponse": 3,
+      "explication": "Rodrigo Duterte est jugé à partir de lundi par la Cour pénale internationale (CPI) pour trois crimes contre l'humanité.",
+      "lien": "https://www.lemonde.fr/international/article/2026/11/29/philippines-le-proces-de-l-ex-president-rodrigo-duterte-s-ouvre-devant-la-cpi_6816348_3210.html",
+      "image": "https://img.lemde.fr/2026/11/27/136/0/6192/3096/644/322/60/0/d24e70f_ftp-1-1ycc5schnqqq-2026-11-27t102013z-1188170818-rc2jvoa7oirz-rtrmadp-3-warcrimes-philippines-duterte.JPG"
+    },
+    {
+      "id": "2af75886b0",
+      "date": "2026-11-29",
+      "type": "actu",
+      "question": "Quel bâtiment public important a été en grande partie détruit par un incendie nocturne à Namur, en Belgique ?",
+      "choix": [
+        "Le palais de justice",
+        "La bibliothèque centrale",
+        "L'hôtel de ville",
+        "Le théâtre municipal"
+      ],
+      "reponse": 2,
+      "explication": "L'hôtel de ville de Namur a été en grande partie détruit par un incendie survenu pendant la nuit alors qu'il était en rénovation.",
+      "lien": "https://www.lemonde.fr/international/article/2026/11/29/en-belgique-l-hotel-de-ville-de-namur-en-grande-partie-detruit-apres-un-incendie_6816347_3210.html",
+      "image": "https://img.lemde.fr/2026/11/29/684/0/8192/4096/644/322/60/0/eb9f0d2_ftp-1-ek7zfe3zqmf0-afp-d8xu2up.jpg"
+    },
+    {
+      "id": "a23745e13f",
+      "date": "2026-11-29",
+      "type": "actu",
+      "question": "Quelle perte maximale d'autonomie les batteries électriques peuvent-elles subir lorsque les températures descendent sous la barre des 5 degrés ?",
+      "choix": [
+        "40 %",
+        "10 %",
+        "20 %",
+        "30 %"
+      ],
+      "reponse": 0,
+      "explication": "L'article indique que sous la baisse des températures, les batteries électriques peuvent perdre jusqu'à 40 % d'autonomie en dessous de 5 degrés.",
+      "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/en-dessous-de-5-degres-on-a-40-d-autonomie-en-moins-quand-nos-batteries-prennent-froid_8305791.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/esGdCNnyF4ASTKy6weqkGBqOBak/0x0:1920x1080/432x243/filters:format(jpg)/2026/11/29/6b0c252b60049095797046.jpg"
+    },
+    {
+      "id": "c82906395a",
+      "date": "2026-11-29",
+      "type": "culture",
+      "question": "Quel dirigeant soviétique a rattaché administrativement la péninsule de Crimée à la République soviétique d'Ukraine ?",
+      "choix": [
+        "Nikita Khrouchtchev",
+        "Vladimir Lénine",
+        "Leonid Brejnev",
+        "Joseph Staline"
+      ],
+      "reponse": 0,
+      "explication": "C'est Nikita Khrouchtchev qui a rattaché la Crimée à l'Ukraine pour des raisons purement logistiques à l'époque de l'URSS.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "0696925103",
+      "date": "2026-11-29",
+      "type": "culture",
+      "question": "Dans quelle ville suisse le mouvement artistique Dada est-il né pendant la Première Guerre mondiale ?",
+      "choix": [
+        "Genève",
+        "Zurich",
+        "Lausanne",
+        "Berne"
+      ],
+      "reponse": 1,
+      "explication": "Le mouvement Dada est né en plein cœur de la Première Guerre mondiale à Zurich, au sein du Cabaret Voltaire.",
+      "lien": "",
+      "image": ""
     }
   ]
 }
