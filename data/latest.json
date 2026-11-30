@@ -1,69 +1,187 @@
 {
   "date": "2026-11-30",
-  "mode": "evening",
-  "updated": "2026-11-30T00:46:05.658820+01:00",
-  "deja_presente": [],
+  "mode": "morning",
+  "updated": "2026-11-30T15:05:59.791034+01:00",
+  "deja_presente": [
+    {
+      "titre": "Affaire Robert Boulin : le corps de l'ancien ministre, dont la mort n'a jamais été élucidée, a été exhumé pour une nouvelle autopsie, 47 ans après son décès",
+      "lien": "https://www.franceinfo.fr/faits-divers/affaire-robert-boulin-le-corps-de-l-ancien-ministre-dont-la-mort-n-a-jamais-ete-elucidee-a-ete-exhume-pour-une-nouvelle-autopsie-45-ans-apres-son-deces_8305695.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-11-29T13:04:48+01:00",
+      "resume": "Le corps de l'ancien ministre français Robert Boulin a été exhumé jeudi, 47 ans après son décès dont les causes n'ont jamais été élucidées. Une autopsie a été réalisée le lendemain, et le parquet de Nanterre attend désormais les résultats des expertises toxicologiques.",
+      "contexte": "L'affaire Robert Boulin, du nom de ce ministre retrouvé mort dans un étang en 1979, fait l'objet de demandes répétées de la part de sa famille pour faire reconnaître la thèse de l'assassinat politique plutôt que du suicide. Ces nouvelles investigations judiciaires s'inscrivent dans une démarche de longue haleine pour lever le secret sur des dossiers dits sensibles de la Ve République.",
+      "image": "https://www.franceinfo.fr/pictures/7d4QArjOYm3GDaJazOxls7-_q4o/0x0:768x432/432x243/filters:format(jpg)/2026/11/29/6b0c0e5c0f1d5009080632.jpg"
+    },
+    {
+      "titre": "France - Afrique du Sud : Rassie Erasmus, maître du jeu avant le jeu et grand absent de la finale du Championnat des nations",
+      "lien": "https://www.lemonde.fr/sport/article/2026/11/29/france-afrique-du-sud-rassie-erasmus-maitre-du-jeu-avant-le-jeu-et-grand-absent-de-la-finale-du-championnat-des-nations_6816337_3242.html",
+      "source": "Le Monde",
+      "date": "2026-11-29T13:00:06+01:00",
+      "resume": "Rassie Erasmus, le sélectionneur et stratège sud-africain à l'origine de deux titres mondiaux avec les Springboks, sera le grand absent physique de la finale du Championnat des nations à Twickenham. Malgré son absence, il demeure au centre des attentions avant le match contre la France.",
+      "contexte": "Dans le rugby moderne, l'influence des directeurs de la performance ou des sélectionneurs dépasse souvent le simple cadre du bord de terrain. La tactique et la communication psychologique menées par des figures comme Rassie Erasmus constituent des éléments clés de la préparation des grandes finales internationales.",
+      "image": "https://img.lemde.fr/2026/11/17/80/0/5616/2808/644/322/60/0/28a3c12_ftp-1-u7kwkokbra4e-edf193c5051c4447a51975d5790ada9e-0-eb208197f90a4aa79c17f8415f8928de.jpg"
+    },
+    {
+      "titre": "Le RN reste \"un parti refuge pour les identitaires\", selon le patron du Conseil représentatif des institutions juives de France",
+      "lien": "https://www.franceinfo.fr/politique/front-national/le-rn-reste-un-parti-refuge-pour-les-identitaires-selon-le-patron-du-conseil-representatif-des-institutions-juives-de-france_8305545.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-11-29T12:44:30+01:00",
+      "resume": "Le Rassemblement national reste un « parti refuge pour les identitaires », selon le président du Conseil représentatif des institutions juives de France (Crif), Yonathan Arfi. Il accuse le parti d'extrême droite de mettre la dénonciation de l'antisémitisme « au service d'un agenda politique ».",
+      "contexte": "Les débats sur la ligne idéologique du Rassemblement national et sur sa gestion de l'histoire de ses cadres et de ses soutiens refont régulièrement surface dans le débat public français. Les organisations communautaires et politiques surveillent de près la stratégie de normalisation menée par le parti.",
+      "image": "https://www.franceinfo.fr/pictures/P1gsgwfkr1oNkAtRx3qqLhI2fsI/0x0:5315x2989/432x243/filters:format(jpg)/2026/11/29/6b0bf24c19104482285523.jpg"
+    },
+    {
+      "titre": "Douze interpellations après des heurts aux abords de la convention des jeunes du RN à Paris",
+      "lien": "https://www.lemonde.fr/politique/article/2026/11/29/douze-interpellations-apres-des-heurts-aux-abords-de-la-convention-des-jeunes-du-rn-a-paris_6816335_823448.html",
+      "source": "Le Monde",
+      "date": "2026-11-29T12:31:57+01:00",
+      "resume": "Douze personnes ont été interpellées à la suite de heurts survenus aux abords de la convention des jeunes du RN à Paris. D'après la préfecture de police, un policier a été blessé à la mâchoire et hospitalisé, tandis que deux agents du service sécurité du RN et plusieurs autres personnes ont été légèrement blessés.",
+      "contexte": "Les rassemblements politiques organisés par des partis aux lignes clivantes donnent souvent lieu à des tensions entre militants et forces de l'ordre ou contre-manifestants. La sécurisation de ces événements mobilise d'importants effectifs policiers pour prévenir les débordements sur la voie publique.",
+      "image": "https://img.lemde.fr/2026/11/28/688/0/8256/4128/644/322/60/0/52fff93_ftp-1-1agdz3hp8cn6-afp-d8wq7gw.jpg"
+    },
+    {
+      "titre": "Violents affrontements, sept policiers blessés, une enquête ouverte... Ce que l'on sait de la manifestation contre le banquet du Canon français à Biarritz",
+      "lien": "https://www.franceinfo.fr/politique/violents-affrontements-sept-policiers-blesses-une-enquete-ouverte-ce-que-l-on-sait-de-la-manifestation-contre-le-banquet-du-canon-francais-a-biarritz_8305512.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-11-29T12:24:01+01:00",
+      "resume": "Une manifestation organisée contre le banquet du Canon français a dégénéré en violents affrontements avec les forces de l'ordre samedi à Biarritz. Sept policiers ont été blessés au cours de ces incidents et une enquête a été ouverte pour déterminer les responsabilités.",
+      "contexte": "Les tensions lors de rassemblements publics témoignent d'un climat social et politique marqué par des oppositions radicales entre différents mouvements idéologiques. Les autorités locales déploient généralement des mesures de sécurité strictes pour contenir les risques de violences urbaines.",
+      "image": "https://www.franceinfo.fr/pictures/gUDM7bTnVUnLDFXXij3lFdmvGnA/0x51:2048x1203/432x243/filters:format(jpg)/2026/11/29/6b0bf501431db850715743.jpg"
+    },
+    {
+      "titre": "Sept nouveaux jihadistes français ont été condamnés à la perpétuité en Irak, dont Quentin Le Brun",
+      "lien": "https://www.franceinfo.fr/monde/proche-orient/offensive-jihadiste-en-irak/sept-nouveaux-jihadistes-francais-ont-ete-condamnes-a-la-perpetuite-en-irak-dont-quentin-le-brun_8305548.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-11-29T12:21:06+01:00",
+      "resume": "Sept nouveaux jihadistes français ont été condamnés à la perpétuité en Irak. Ces condamnations ont été prononcées dans le cadre du procès de 47 islamistes radicaux français qui avaient été transférés de Syrie vers l'Irak en 2025.",
+      "contexte": "La question du jugement des combattants étrangers de l'organisation État islamique capturés au Proche-Orient a souvent fait l'objet de transferts vers des juridictions locales en l'absence de rapatriement massif vers la France. Ces procès aboutissent généralement à de très lourdes peines, dont la réclusion à perpétuité, conformément aux lois antiterroristes locales.",
+      "image": "https://www.franceinfo.fr/pictures/eXqd6KSEUZcWFNXGuRstN8Svg44/3x0:1024x574/432x243/filters:format(jpg)/2026/11/29/6b0becb9ac7c0604573166.jpg"
+    },
+    {
+      "titre": "Refoulée par le Costa Rica, la rapporteure de l'ONU pour les Palestiniens dénonce des \"pressions\"",
+      "lien": "https://www.franceinfo.fr/monde/palestine/refoulee-par-le-costa-rica-la-rapporteure-de-l-onu-pour-les-palestiniens-denonce-des-pressions_8305473.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-11-29T12:07:47+01:00",
+      "resume": "Francesca Albanese, rapporteure spéciale de l'ONU pour les Palestiniens, a été refoulée par le Costa Rica et a dénoncé des « pressions ». Elle fait face à de vives attaques en raison de ses prises de position qualifiant de « génocide » les actions menées par Israël à Gaza et en Cisjordanie.",
+      "contexte": "Le rôle des rapporteurs des Nations unies suscite régulièrement des controverses diplomatiques intenses, en particulier sur le dossier israélo-palestinien. Les accusations portées par ces experts indépendants et les réactions des gouvernements alliés d'Israël illustrent les profondes divisions sur la qualification juridique des hostilités.",
+      "image": "https://www.franceinfo.fr/pictures/PZULXIHdUea-NRBmhYK9seaw79s/0x0:1200x675/432x243/filters:format(jpg)/2026/11/29/6b0bd60959d58165203335.jpg"
+    },
+    {
+      "titre": "L'armée israélienne a abattu un civil palestinien en Cisjordanie",
+      "lien": "https://www.franceinfo.fr/monde/palestine/l-armee-israelienne-a-abattu-un-civil-palestinien-en-cisjordanie_8305467.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-11-29T12:02:50+01:00",
+      "resume": "Un civil palestinien a été abattu par l'armée israélienne en Cisjordanie. Ce nouvel épisode s'inscrit dans un contexte d'intensification marquée des violences dans ce territoire occupé depuis 1967, qui se sont accrues depuis le déclenchement de la guerre à Gaza en octobre 2023.",
+      "contexte": "La Cisjordanie fait face à une recrudescence des raids militaires, des affrontements et des violences entre colons et Palestiniens. Cette situation de tension permanente nourrit l'instabilité régionale au-delà de la seule enclave de la bande de Gaza.",
+      "image": "https://www.franceinfo.fr/pictures/VLPzggtd6RMyOZfn9v89bfvv2WA/0x12:1024x588/432x243/filters:format(jpg)/2026/11/29/6b0bd09fe1d87764246869.jpg"
+    },
+    {
+      "titre": "Alexis Corbière appelle à une \"trêve générale\" à gauche \"jusqu'à la victoire totale\"",
+      "lien": "https://www.franceinfo.fr/politique/la-france-insoumise/alexis-corbiere-appelle-a-une-treve-generale-a-gauche-jusqu-a-la-victoire-totale_8305626.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-11-29T12:00:03+01:00",
+      "resume": "Alexis Corbière, député de la 7e circonscription de Seine-Saint-Denis et fondateur du mouvement L’Après, a appelé à une « trêve générale » à gauche « jusqu'à la victoire totale ».",
+      "contexte": "Les appels à l'union ou à la trêve au sein de la gauche française traduisent les difficultés récurrentes des différentes forces politiques à maintenir un front uni face à leurs adversaires électoraux. La structuration des partis dissidents ou de nouvelles initiatives locales cherche à redéfinir le rapport de force interne.",
+      "image": "https://www.franceinfo.fr/pictures/IEEAD2wsojhFAiXVhPpEqq2Fr24/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/11/29/6b0bfc909058b222278827.jpg"
+    },
+    {
+      "titre": "L'Ukraine restreint la diffusion d'informations sur l'impact des frappes russes",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ukraine-restreint-la-diffusion-d-informations-sur-l-impact-des-frappes-russes_8305584.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-11-29T11:59:59+01:00",
+      "resume": "L'Ukraine a décidé de restreindre la diffusion d'informations relatives à l'impact des frappes russes sur son territoire. Le gouvernement estime que la publication de détails sur les dégâts ou l'emplacement exact des bombardements peut fournir des renseignements précieux à l'armée russe pour ajuster ses attaques futures.",
+      "contexte": "En temps de guerre, le contrôle de l'information et la censure militaire sont des mesures courantes pour préserver la sécurité des infrastructures et limiter l'efficacité des frappes ennemies. La diffusion d'images de sites touchés est strictement encadrée pour éviter toute fuite de données tactiques.",
+      "image": "https://www.franceinfo.fr/pictures/PKpXbTNhg9pHss7bVnBfbGZia9M/0x14:1200x689/432x243/filters:format(jpg)/2026/11/29/6b0bfde946115729045093.jpg"
+    }
+  ],
   "depuis_hier": [],
   "aujourdhui": [
     {
-      "titre": "Épidémie d'Ebola : la barre des 6 000 morts franchie en RD Congo",
-      "lien": "https://www.france24.com/fr/afrique/20261129-ebola-epidemie-virus-rd-congo-barre-6000-morts-franchie",
+      "titre": "🔴 Affaire du financement libyen : Nicolas Sarkozy condamné à cinq ans de prison ferme",
+      "lien": "https://www.france24.com/fr/france/20261130-france-en-direct-nicolas-sarkozy-fixe-cour-appel-paris-dans-affaire-du-financement-libyen-de-sa-campagne-presidentielle-de-2012",
+      "source": "France 24 · franceinfo",
+      "date": "2026-11-30T15:03:23+01:00",
+      "resume": "L'ancien président français Nicolas Sarkozy, ainsi que Brice Hortefeux et Claude Guéant, ont été reconnus coupables d'association de malfaiteurs dans l'affaire du financement libyen. La cour d'appel de Paris a estimé qu'un pacte corruptif avait bien été conclu avec les autorités libyennes après son élection. Nicolas Sarkozy a en revanche été relaxé du chef de corruption passive en raison de son immunité présidentielle, avant d'être condamné à une peine de cinq ans de prison ferme.",
+      "contexte": "Cette décision judiciaire marque un nouveau rebondissement marquant dans l'un des dossiers politico-financiers les plus scrutés de la Ve République. Les poursuites judiciaires contre des personnalités de premier plan soulignent l'indépendance de la justice face au pouvoir politique, bien que les immunités présidentielles continuent de jouer un rôle juridique complexe. Les condamnations prononcées en appel ouvrent la voie à de possibles pourvois en cassation.",
+      "image": "https://www.franceinfo.fr/pictures/bFJr8zTirvb_DoNKLIJBV7ZF4zc/0x0:2993x1683/432x243/filters:format(jpg)/2026/11/30/6b0d6c6f22066362942489.jpg"
+    },
+    {
+      "titre": "Meta s'engage à faciliter le signalement de contenus illicites sur Instagram et Facebook, conformément à la réglementation européenne",
+      "lien": "https://www.franceinfo.fr/internet/reseaux-sociaux/facebook/meta-s-engage-a-faciliter-le-signalement-de-contenus-illicites-sur-instagram-et-facebook-conformement-a-la-reglementation-europeenne_8306973.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-11-30T14:54:14+01:00",
+      "resume": "Meta s'est engagé à faciliter le signalement de contenus illicites sur Instagram et Facebook, tels que des images pédopornographiques ou des messages à caractère terroriste. Selon la Commission européenne, il sera désormais possible de signaler ces contenus en deux clics, contre onze à vingt clics auparavant. Cette modification intervient pour se conformer à la nouvelle réglementation européenne.",
+      "contexte": "Cette initiative découle de l'application stricte des réglementations européennes visant à responsabiliser les grandes plateformes technologiques face aux contenus illégaux. L'objectif est généralement d'accélérer la modération et de protéger les utilisateurs en réduisant la circulation de contenus dangereux en ligne. Les géants du numérique font face à des pressions réglementaires croissantes sous peine de lourdes sanctions financières.",
+      "image": "https://www.franceinfo.fr/pictures/78WR03Ui0wFcTCYTqxaxUIvZuiU/0x255:4896x3009/432x243/filters:format(jpg)/2026/11/30/6b0d7e7ed9940562393949.jpg"
+    },
+    {
+      "titre": "\"Incertitude\", \"peur\", \"joie\"… Les Espagnols réagissent à la victoire de la droite et de l'extrême droite aux législatives nationales",
+      "lien": "https://www.franceinfo.fr/monde/espagne/incertitude-peur-joie-les-espagnols-reagissent-a-la-victoire-de-la-droite-et-de-l-extreme-droite-aux-legislatives-nationales_8306985.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde · France 24",
+      "date": "2026-11-30T14:37:18+01:00",
+      "resume": "La droite et l'extrême droite ont remporté les élections législatives anticipées en Espagne qui se sont tenues le dimanche 29 novembre. Le Parti populaire, mené par Alberto Núñez Feijóo, est arrivé largement en tête et pourrait devenir le prochain Premier ministre. Ce scrutin met fin à huit années de gouvernement socialiste dirigé par Pedro Sánchez et est marqué par la forte poussée du parti d'extrême droite Vox, qui pourrait faire son entrée au gouvernement.",
+      "contexte": "Ce basculement politique en Espagne s'inscrit dans une tendance plus large de recomposition du paysage politique européen, où les forces conservatrices et populistes gagnent du terrain. L'arrivée potentielle de Vox au pouvoir représente un tournant historique pour le pays depuis la fin du franquisme. Les négociations pour former une coalition gouvernementale s'annoncent déterminantes pour la stabilité politique de l'Espagne.",
+      "image": "https://www.franceinfo.fr/pictures/SE7xDNiopPuDV1PW7PqqHDHrgiU/13x0:1419x791/432x243/filters:format(jpg)/2026/11/30/6b0d7bf650435351973953.jpg"
+    },
+    {
+      "titre": "Présidentielle 2027 : Bruno Retailleau, bousculé par David Lisnard dans les sondages, croit encore à une remontée",
+      "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/30/presidentielle-2027-bruno-retailleau-bouscule-par-david-lisnard-dans-les-sondages-croit-encore-a-une-remontee_6816635_6205049.html",
+      "source": "Le Monde",
+      "date": "2026-11-30T14:30:05+01:00",
+      "resume": "Le candidat des Républicains pour l'élection présidentielle de 2027, Bruno Retailleau, se retrouve bousculé dans les sondages par le maire de Cannes, David Lisnard. Bruno Retailleau s'est donné jusqu'au mois de février pour redresser sa situation. Il compte défendre l'idée d'une primaire ou, à défaut, de débats lors d'une réunion organisée par Gérard Larcher avec les autres candidats de la droite et du centre.",
+      "contexte": "À l'approche de l'échéance présidentielle, les partis politiques cherchent à structurer leur offre et à départager leurs potentiels candidats pour éviter l'émiettement des voix. Les tensions internes et la concurrence dans les sondages illustrent la difficulté pour la droite traditionnelle de s'unir derrière un leader incontesté. La mise en place de primaires ou de débats internes est une méthode classique pour tenter de relancer une dynamique de campagne.",
+      "image": "https://img.lemde.fr/2026/11/13/1000/0/6000/3000/644/322/60/0/233cf7b_upload-1-6398gn5w3vhj-cbi1356091.jpg"
+    },
+    {
+      "titre": "En images : ce que contient le disque d’or à l’attention des « extraterrestres » arrimé à Voyager 1",
+      "lien": "https://www.lemonde.fr/sciences/article/2026/11/30/en-images-ce-que-contient-le-disque-d-or-a-l-attention-des-extraterrestres-arrime-a-voyager-1_6816633_1650684.html",
+      "source": "Le Monde",
+      "date": "2026-11-30T14:00:05+01:00",
+      "resume": "La sonde Voyager 1, lancée en 1977, transporte à son bord un disque d'or destiné à d'éventuelles civilisations extraterrestres. Ce dispositif contient des sons de la Terre, des salutations prononcées en 55 langues, de la musique ainsi que 116 illustrations et photographies. Ces éléments ont été choisis pour servir de vitrine de la planète et témoignent de l'époque de leur conception.",
+      "contexte": "L'envoi de sondes spatiales dotées de messages culturels s'inscrit dans l'histoire de l'exploration spatiale des années 1970, marquée par l'espoir de communiquer avec une vie intelligente extraterrestre. Aujourd'hui, ces objets spatiaux sont devenus des témoins iconiques de l'histoire scientifique et technologique humaine. Voyager 1 poursuit sa route aux confins du système solaire, constituant l'objet fabriqué par l'homme le plus éloigné de la Terre.",
+      "image": "https://img.lemde.fr/2026/11/27/0/0/2389/1194/644/322/60/0/2c58092_upload-1-es258cf1hc41-voyager-record-cover-446eb9.jpg"
+    },
+    {
+      "titre": "OM-Levski Sofia : « Les pouvoirs publics “condamnent avec la plus grande fermeté” les violences dans les stades qu’ils ne se donnent pas la peine d’éviter »",
+      "lien": "https://www.lemonde.fr/sport/article/2026/11/30/om-levski-sofia-les-pouvoirs-publics-condamnent-avec-la-plus-grande-fermete-les-violences-dans-les-stades-qu-ils-ne-se-donnent-pas-la-peine-d-eviter_6816632_3242.html",
+      "source": "Le Monde",
+      "date": "2026-11-30T14:00:03+01:00",
+      "resume": "Des incidents graves ont eu lieu au Stade-Vélodrome le jeudi 26 novembre lors de la rencontre entre l'OM et Levski Sofia. Les pouvoirs publics ont condamné ces violences avec la plus grande fermeté. Selon des critiques formulées dans les médias, ces événements mettent en lumière l'insuffisance de la doctrine française actuelle en matière de gestion des supporteurs.",
+      "contexte": "La question de la sécurité dans les stades de football demeure un défi récurrent pour les autorités sportives et étatiques en France. Les affrontements récurrents soulèvent des interrogations sur l'efficacité des mesures d'interdiction de stade et sur la coordination entre les clubs, les supporters et les forces de l'ordre. La recherche d'un équilibre entre prévention des violences et liberté des supporters reste un sujet de débat permanent.",
+      "image": "https://img.lemde.fr/2026/11/28/122/0/3909/1954/644/322/60/0/668eea5_ftp-1-fnwaxrk9gsul-afp-d8vt9gm.jpg"
+    },
+    {
+      "titre": "Quand les forêts font leurs valises",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/plan-b-l-%C3%A9conomie-autrement/20261130-quand-les-forets-font-leurs-valises-incendies-feux-secheresse-pluie-climat-canicule-bois-migration-assistee",
       "source": "France 24",
-      "date": "2026-11-30T00:37:40+01:00",
-      "resume": "En République démocratique du Congo, l'épidémie d'Ebola a franchi le cap des 6 000 décès pour plus de 12 000 cas recensés depuis la mi-mai, selon un bilan communiqué dimanche par les autorités locales. Pour tenter d'endiguer la progression du virus, des essais portant sur deux vaccins expérimentaux doivent débuter ce lundi dans l'est du pays. Cette initiative a été annoncée par l'Organisation mondiale de la santé afin de freiner la contamination dans cette région.",
-      "contexte": "Le virus Ebola entraîne des fièvres hémorragiques particulièrement virulentes et mortelles, ce qui en fait une menace sanitaire récurrente et redoutée en Afrique centrale. Dans l'est de la RD Congo, les ripostes épidémiques se heurtent souvent à des défis logistiques et à un contexte sécuritaire instable qui compliquent le travail des équipes soignantes. Le recours à des vaccins expérimentaux est généralement crucial pour tester des solutions thérapeutiques innovantes et espérer stopper la transmission au sein des communautés les plus vulnérables.",
-      "image": "https://s.france24.com/media/display/99084ab2-ec4a-11f1-bc2c-81bc2b1dcd65/w:1024/p:16x9/2026-11-25T155306Z-406201475-RC28UOAQ45NY-RTRMADP-3-HEALTH-EBOLA-CONGO-MORGUE.jpg"
+      "date": "2026-11-30T13:56:53+01:00",
+      "resume": "Les arbres se déplacent naturellement, à l'image d'un chêne qui parcourt environ 200 mètres par an, mais le changement climatique progresse de 5 à 30 fois plus rapidement. Les zones humides changent d'altitude et de latitude sous l'effet de ces bouleversements climatiques. En conséquence, une espèce d'arbres sur trois est actuellement menacée d'extinction dans le monde.",
+      "contexte": "Le réchauffement climatique perturbe durablement les écosystèmes forestiers qui ne parviennent pas toujours à s'adapter au rythme des mutations environnementales. La disparition d'une part importante des espèces d'arbres menace la biodiversité globale ainsi que la régulation du climat terrestre. Les scientifiques alertent régulièrement sur la nécessité de préserver ces milieux naturels face à l'accélération des pressions climatiques.",
+      "image": "https://s.france24.com/media/display/a514fcb2-ecbb-11f1-902a-1991d4929b54/w:1024/p:16x9/Pix-Migration-assiste%CC%81e-fore%CC%82t-EP-73.png"
     }
   ],
-  "culture": [],
-  "quiz_jour": [
+  "culture": [
     {
-      "id": "4c0e101322",
-      "date": "2026-11-30",
-      "type": "actu",
-      "question": "Quel seuil de décès l'épidémie d'Ebola a-t-elle récemment franchi en République démocratique du Congo ?",
-      "choix": [
-        "1 000 décès",
-        "10 000 décès",
-        "3 000 décès",
-        "6 000 décès"
-      ],
-      "reponse": 3,
-      "explication": "Selon les autorités locales, l'épidémie d'Ebola a franchi le cap des 6 000 décès pour plus de 12 000 cas recensés en RD Congo.",
-      "lien": "https://www.france24.com/fr/afrique/20261129-ebola-epidemie-virus-rd-congo-barre-6000-morts-franchie",
-      "image": "https://s.france24.com/media/display/99084ab2-ec4a-11f1-bc2c-81bc2b1dcd65/w:1024/p:16x9/2026-11-25T155306Z-406201475-RC28UOAQ45NY-RTRMADP-3-HEALTH-EBOLA-CONGO-MORGUE.jpg"
+      "theme": "économie",
+      "titre": "La tragédie des communs",
+      "texte": "Ce concept économique et écologique décrit comment des individus, agissant de manière rationnelle et guidés par leur seul intérêt personnel, finissent par épuiser une ressource partagée et limitée. L'exemple historique le plus célèbre est celui d'un pâturage communal où chaque éleveur a intérêt à ajouter des bêtes, car il profite seul du profit tout en partageant la perte avec les autres. Rapidement, la surutilisation mène à la destruction totale de la prairie, pourtant vitale pour tous. Cette théorie met en lumière la nécessité d'une régulation collective ou de droits de propriété pour préserver les biens communs. Elle s'applique aujourd'hui à des enjeux majeurs comme la surpêche dans les océans ou le réchauffement climatique.",
+      "a_retenir": "Sans régulation, l'intérêt individuel à court terme conduit inévitablement à la destruction des ressources partagées.",
+      "image": ""
     },
     {
-      "id": "d442e73992",
-      "date": "2026-11-30",
-      "type": "actu",
-      "question": "Quelle mesure a été annoncée par l'OMS pour tenter d'endiguer la propagation d'Ebola en RD Congo ?",
-      "choix": [
-        "La fermeture immédiate des frontières",
-        "Des essais portant sur deux vaccins expérimentaux",
-        "La distribution massive d'antibiotiques",
-        "Le confinement total de la capitale"
-      ],
-      "reponse": 1,
-      "explication": "L'Organisation mondiale de la santé a annoncé le début d'essais portant sur deux vaccins expérimentaux pour freiner la contamination.",
-      "lien": "https://www.france24.com/fr/afrique/20261129-ebola-epidemie-virus-rd-congo-barre-6000-morts-franchie",
-      "image": "https://s.france24.com/media/display/99084ab2-ec4a-11f1-bc2c-81bc2b1dcd65/w:1024/p:16x9/2026-11-25T155306Z-406201475-RC28UOAQ45NY-RTRMADP-3-HEALTH-EBOLA-CONGO-MORGUE.jpg"
+      "theme": "santé et corps humain",
+      "titre": "L'effet placebo",
+      "texte": "L'effet placebo désigne l'amélioration de l'état de santé d'un patient qui ne découle pas d'un traitement actif, mais de la conviction psychologique qu'il est en train de recevoir un soin efficace. Le simple fait d'avaler une pilule inoffensive ou de recevoir une injection d'eau saline peut enclencher des réactions biologiques mesurables dans le cerveau. Ce phénomène prouve l'existence d'une puissante connexion entre le mental et le corps, capable de stimuler la production naturelle de substances antidouleurs comme les endorphines. Les médecins et chercheurs doivent en tenir compte lors des essais cliniques pour s'assurer qu'un nouveau médicament est réellement plus performant qu'une simple suggestion psychologique.",
+      "a_retenir": "Le cerveau humain peut déclencher de véritables guérisons physiques sous la seule influence de la croyance en un traitement.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Cebocap.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
-      "id": "ee6ff69a7c",
-      "date": "2026-11-30",
-      "type": "actu",
-      "question": "Dans quelle région de la République démocratique du Congo les essais vaccinaux contre Ebola doivent-ils débuter ?",
-      "choix": [
-        "Dans le nord du pays",
-        "Dans l'est du pays",
-        "Dans le sud du pays",
-        "Dans l'ouest du pays"
-      ],
-      "reponse": 1,
-      "explication": "Les essais sur les deux vaccins expérimentaux doivent débuter dans l'est de la République démocratique du Congo.",
-      "lien": "https://www.france24.com/fr/afrique/20261129-ebola-epidemie-virus-rd-congo-barre-6000-morts-franchie",
-      "image": "https://s.france24.com/media/display/99084ab2-ec4a-11f1-bc2c-81bc2b1dcd65/w:1024/p:16x9/2026-11-25T155306Z-406201475-RC28UOAQ45NY-RTRMADP-3-HEALTH-EBOLA-CONGO-MORGUE.jpg"
+      "theme": "histoire",
+      "titre": "L'Année des quatre empereurs",
+      "texte": "L'année 69 de notre ère fut marquée par une instabilité politique extraordinaire à la tête de l'Empire romain, suite au suicide de Néron qui mit fin à la dynastie julio-claudienne. En l'espace de douze mois seulement, quatre généraux se succédèrent sur le trône impérial : Galba, Othon, Vitellius et enfin Vespasien. Cette période de guerre civile sanglante révéla au grand jour que le pouvoir suprême ne se transmettait plus seulement par le sang ou le Sénat, mais qu'il pouvait aussi être conquis par les légions militaires en province. Vespasien parvint finalement à rétablir l'ordre durable et fonda la dynastie des Flaviens, qui allait notamment faire construire le Colisée.",
+      "a_retenir": "L'année 69 a prouvé que les légions romaines faisaient et défaisaient les empereurs, plongeant Rome dans une violente guerre civile.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/Year_of_the_Four_Emperors.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     }
-  ]
+  ],
+  "quiz_jour": []
 }
