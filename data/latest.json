@@ -1,191 +1,206 @@
 {
   "date": "2026-12-01",
-  "mode": "evening",
-  "updated": "2026-12-01T09:22:52.648445+01:00",
-  "deja_presente": [],
-  "depuis_hier": [],
-  "aujourdhui": [
+  "mode": "morning",
+  "updated": "2026-12-01T22:41:33.630414+01:00",
+  "deja_presente": [
     {
-      "titre": "\"Non, le chômage n'arrive pas qu'aux autres\" : le chômage est très loin d'être exceptionnel dans une carrière, démontre une étude de l'Unedic",
-      "lien": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/non-le-chomage-n-arrive-pas-qu-aux-autres-le-chomage-est-tres-loin-d-etre-exceptionnel-dans-une-carriere-demontre-une-etude-de-l-unedic_8285672.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-01T09:07:21+01:00",
-      "resume": "L'Unedic a publié lundi une étude intitulée \"Les Français et le chômage : (presque) tous concernés\". Cette analyse vise à déconstruire les images préconçues sur les chômeurs et démontre que le chômage est une expérience ordinaire qui dépasse largement les stéréotypes au cours d'une carrière.",
-      "contexte": "Cette démarche de communication institutionnelle intervient régulièrement pour objectiver la réalité du marché du travail et rappeler que la précarité professionnelle peut toucher une grande partie de la population active. L'objectif est généralement de sensibiliser le public et d'orienter les politiques de l'emploi en s'appuyant sur des données statistiques concrètes.",
-      "image": "https://www.franceinfo.fr/pictures/FbuZ0z1xFu4FclDOGskPFBk_V9M/0x202:3879x2383/432x243/filters:format(jpg)/2026/12/01/6b0e7c9fc40f0551700284.jpg"
+      "titre": "🔴 Affaire du financement libyen : Nicolas Sarkozy condamné à cinq ans de prison ferme",
+      "lien": "https://www.france24.com/fr/france/20261130-france-en-direct-nicolas-sarkozy-fixe-cour-appel-paris-dans-affaire-du-financement-libyen-de-sa-campagne-presidentielle-de-2012",
+      "source": "France 24 · franceinfo",
+      "date": "2026-11-30T15:03:23+01:00",
+      "resume": "L'ancien président français Nicolas Sarkozy, ainsi que Brice Hortefeux et Claude Guéant, ont été reconnus coupables d'association de malfaiteurs dans l'affaire du financement libyen. La cour d'appel de Paris a estimé qu'un pacte corruptif avait bien été conclu avec les autorités libyennes après son élection. Nicolas Sarkozy a en revanche été relaxé du chef de corruption passive en raison de son immunité présidentielle, avant d'être condamné à une peine de cinq ans de prison ferme.",
+      "contexte": "Cette décision judiciaire marque un nouveau rebondissement marquant dans l'un des dossiers politico-financiers les plus scrutés de la Ve République. Les poursuites judiciaires contre des personnalités de premier plan soulignent l'indépendance de la justice face au pouvoir politique, bien que les immunités présidentielles continuent de jouer un rôle juridique complexe. Les condamnations prononcées en appel ouvrent la voie à de possibles pourvois en cassation.",
+      "image": "https://www.franceinfo.fr/pictures/bFJr8zTirvb_DoNKLIJBV7ZF4zc/0x0:2993x1683/432x243/filters:format(jpg)/2026/11/30/6b0d6c6f22066362942489.jpg"
     },
     {
-      "titre": "Les voitures électriques ont dominé les ventes de véhicules neufs pour la première fois en France au mois de novembre",
-      "lien": "https://www.franceinfo.fr/economie/transports/les-voitures-electriques-ont-domine-les-ventes-de-vehicules-neufs-pour-la-premiere-fois-en-france-au-mois-de-novembre_8308161.html#xtor=RSS-3-[lestitres]",
+      "titre": "Meta s'engage à faciliter le signalement de contenus illicites sur Instagram et Facebook, conformément à la réglementation européenne",
+      "lien": "https://www.franceinfo.fr/internet/reseaux-sociaux/facebook/meta-s-engage-a-faciliter-le-signalement-de-contenus-illicites-sur-instagram-et-facebook-conformement-a-la-reglementation-europeenne_8306973.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-01T09:05:27+01:00",
-      "resume": "En novembre, les voitures électriques ont dominé pour la première fois les ventes de véhicules neufs en France en représentant 47% des immatriculations. Elles dépassent ainsi les modèles hybrides qui atteignent 40%, tandis que les ventes de véhicules à essence et diesel chutent en raison de la flambée des prix des carburants.",
-      "contexte": "Cette évolution marque un tournant dans le parc automobile français, porté par les incitations gouvernementales, les restrictions de circulation dans les grandes métropoles et la hausse des coûts des énergies fossiles. Cela accélère la transition vers une mobilité décarbonée, tout en posant de nouveaux défis en matière d'infrastructures de recharge et de production électrique.",
-      "image": "https://www.franceinfo.fr/pictures/Rsn-i4dz_NJaPI-mNCAnhJqpgF4/0x0:5000x2812/432x243/filters:format(jpg)/2026/12/01/6b0e760482e02217142372.jpg"
+      "date": "2026-11-30T14:54:14+01:00",
+      "resume": "Meta s'est engagé à faciliter le signalement de contenus illicites sur Instagram et Facebook, tels que des images pédopornographiques ou des messages à caractère terroriste. Selon la Commission européenne, il sera désormais possible de signaler ces contenus en deux clics, contre onze à vingt clics auparavant. Cette modification intervient pour se conformer à la nouvelle réglementation européenne.",
+      "contexte": "Cette initiative découle de l'application stricte des réglementations européennes visant à responsabiliser les grandes plateformes technologiques face aux contenus illégaux. L'objectif est généralement d'accélérer la modération et de protéger les utilisateurs en réduisant la circulation de contenus dangereux en ligne. Les géants du numérique font face à des pressions réglementaires croissantes sous peine de lourdes sanctions financières.",
+      "image": "https://www.franceinfo.fr/pictures/78WR03Ui0wFcTCYTqxaxUIvZuiU/0x255:4896x3009/432x243/filters:format(jpg)/2026/11/30/6b0d7e7ed9940562393949.jpg"
     },
     {
-      "titre": "EN DIRECT, grève du 1ᵉʳ décembre : suivez les manifestations avec nos envoyés spéciaux à Paris, Lyon, Marseille, Toulouse et Lille",
-      "lien": "https://www.lemonde.fr/societe/live/2026/12/01/en-direct-greve-du-1-decembre-suivez-les-manifestations-avec-nos-envoyes-speciaux-a-paris-lyon-marseille-toulouse-et-lille_6816914_3224.html",
+      "titre": "\"Incertitude\", \"peur\", \"joie\"… Les Espagnols réagissent à la victoire de la droite et de l'extrême droite aux législatives nationales",
+      "lien": "https://www.franceinfo.fr/monde/espagne/incertitude-peur-joie-les-espagnols-reagissent-a-la-victoire-de-la-droite-et-de-l-extreme-droite-aux-legislatives-nationales_8306985.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde · France 24",
+      "date": "2026-11-30T14:37:18+01:00",
+      "resume": "La droite et l'extrême droite ont remporté les élections législatives anticipées en Espagne qui se sont tenues le dimanche 29 novembre. Le Parti populaire, mené par Alberto Núñez Feijóo, est arrivé largement en tête et pourrait devenir le prochain Premier ministre. Ce scrutin met fin à huit années de gouvernement socialiste dirigé par Pedro Sánchez et est marqué par la forte poussée du parti d'extrême droite Vox, qui pourrait faire son entrée au gouvernement.",
+      "contexte": "Ce basculement politique en Espagne s'inscrit dans une tendance plus large de recomposition du paysage politique européen, où les forces conservatrices et populistes gagnent du terrain. L'arrivée potentielle de Vox au pouvoir représente un tournant historique pour le pays depuis la fin du franquisme. Les négociations pour former une coalition gouvernementale s'annoncent déterminantes pour la stabilité politique de l'Espagne.",
+      "image": "https://www.franceinfo.fr/pictures/SE7xDNiopPuDV1PW7PqqHDHrgiU/13x0:1419x791/432x243/filters:format(jpg)/2026/11/30/6b0d7bf650435351973953.jpg"
+    },
+    {
+      "titre": "Présidentielle 2027 : Bruno Retailleau, bousculé par David Lisnard dans les sondages, croit encore à une remontée",
+      "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/30/presidentielle-2027-bruno-retailleau-bouscule-par-david-lisnard-dans-les-sondages-croit-encore-a-une-remontee_6816635_6205049.html",
       "source": "Le Monde",
-      "date": "2026-12-01T09:04:37+01:00",
-      "resume": "Un appel à la grève interprofessionnelle a lieu ce 1er décembre avec des manifestations prévues à Paris, Lyon, Marseille, Toulouse et Lille. Portée notamment par les syndicats de la fonction publique pour réclamer la revalorisation des grilles indiciaires et du point d'indice, cette mobilisation marque la quatrième du genre depuis la rentrée et rassemble également des lycéens et étudiants.",
-      "contexte": "Les contestations liées au pouvoir d'achat et à la revalorisation des salaires dans la fonction publique s'inscrivent dans un climat social tendu marqué par l'inflation. Ces mouvements visent à maintenir la pression sur le gouvernement pour obtenir des revalorisations indiciaires face à la hausse du coût de la vie.",
-      "image": "https://img.lemde.fr/2026/12/01/209/0/1029/514/644/322/60/0/1a55d4b_upload-1-n9hsshsi7hz9-5h9a2025.jpg"
+      "date": "2026-11-30T14:30:05+01:00",
+      "resume": "Le candidat des Républicains pour l'élection présidentielle de 2027, Bruno Retailleau, se retrouve bousculé dans les sondages par le maire de Cannes, David Lisnard. Bruno Retailleau s'est donné jusqu'au mois de février pour redresser sa situation. Il compte défendre l'idée d'une primaire ou, à défaut, de débats lors d'une réunion organisée par Gérard Larcher avec les autres candidats de la droite et du centre.",
+      "contexte": "À l'approche de l'échéance présidentielle, les partis politiques cherchent à structurer leur offre et à départager leurs potentiels candidats pour éviter l'émiettement des voix. Les tensions internes et la concurrence dans les sondages illustrent la difficulté pour la droite traditionnelle de s'unir derrière un leader incontesté. La mise en place de primaires ou de débats internes est une méthode classique pour tenter de relancer une dynamique de campagne.",
+      "image": "https://img.lemde.fr/2026/11/13/1000/0/6000/3000/644/322/60/0/233cf7b_upload-1-6398gn5w3vhj-cbi1356091.jpg"
     },
     {
-      "titre": "Un octogénaire qui a tué sa femme gravement malade est acquitté une nouvelle fois",
-      "lien": "https://www.lemonde.fr/societe/article/2026/12/01/un-octogenaire-qui-a-tue-sa-femme-gravement-malade-est-acquitte-une-nouvelle-fois_6817154_3224.html",
+      "titre": "En images : ce que contient le disque d’or à l’attention des « extraterrestres » arrimé à Voyager 1",
+      "lien": "https://www.lemonde.fr/sciences/article/2026/11/30/en-images-ce-que-contient-le-disque-d-or-a-l-attention-des-extraterrestres-arrime-a-voyager-1_6816633_1650684.html",
       "source": "Le Monde",
-      "date": "2026-12-01T08:57:21+01:00",
-      "resume": "Bernard Pallot a été acquitté une nouvelle fois pour avoir mortellement étranglé sa femme en 2021 à la demande de cette dernière. L'épouse octogénaire souffrait de plusieurs pathologies lourdes, notamment d'une affection pulmonaire chronique et d'ostéoporose.",
-      "contexte": "Ce type deaffaire relance régulièrement le débat sociétal et juridique autour de la fin de vie, de l'assistance au suicide et de l'empathie des juges face à des situations de détresse extrême. Les enjeux portent sur l'application stricte du code pénal d'un côté et la prise en compte de la compassion et du contexte humain de l'autre.",
-      "image": "https://img.lemde.fr/2026/09/07/250/0/3000/1500/644/322/60/0/882b2d9_upload-1-czkuxeohewln-frame-1276.jpg"
+      "date": "2026-11-30T14:00:05+01:00",
+      "resume": "La sonde Voyager 1, lancée en 1977, transporte à son bord un disque d'or destiné à d'éventuelles civilisations extraterrestres. Ce dispositif contient des sons de la Terre, des salutations prononcées en 55 langues, de la musique ainsi que 116 illustrations et photographies. Ces éléments ont été choisis pour servir de vitrine de la planète et témoignent de l'époque de leur conception.",
+      "contexte": "L'envoi de sondes spatiales dotées de messages culturels s'inscrit dans l'histoire de l'exploration spatiale des années 1970, marquée par l'espoir de communiquer avec une vie intelligente extraterrestre. Aujourd'hui, ces objets spatiaux sont devenus des témoins iconiques de l'histoire scientifique et technologique humaine. Voyager 1 poursuit sa route aux confins du système solaire, constituant l'objet fabriqué par l'homme le plus éloigné de la Terre.",
+      "image": "https://img.lemde.fr/2026/11/27/0/0/2389/1194/644/322/60/0/2c58092_upload-1-es258cf1hc41-voyager-record-cover-446eb9.jpg"
     },
     {
-      "titre": "\"Veuillez rester en sécurité\" : Volodymyr Zelensky prévient d'une possible attaque russe de missiles sur Kiev et d'autres villes d'Ukraine",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/veuillez-rester-en-securite-volodymyr-zelensky-previent-d-une-possible-attaque-russe-de-missiles-sur-kiev-et-d-autres-villes-d-ukraine_8308200.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-01T08:51:00+01:00",
-      "resume": "Volodymyr Zelensky a mis en garde la population contre une possible attaque russe de missiles visant Kiev et d'autres villes ukrainiennes, invitant les habitants à rester en sécurité. Les Ukrainiens, confrontés à un manque de munitions pour intercepter les missiles balistiques russes, redoutent un hiver particulièrement difficile après près de cinq ans de guerre.",
-      "contexte": "Les frappes contre les infrastructures énergétiques et civiles sont une stratégie récurrente en période hivernale pour affaiblir le moral de la population et perturber les services essentiels. La persistance du conflit met à rude épreuve la résilience ukrainienne et la continuité de l'aide militaire et humanitaire internationale.",
-      "image": "https://www.franceinfo.fr/pictures/5jwrsunYI9AvQHe3YZ87engYLzE/0x311:5100x3179/432x243/filters:format(jpg)/2026/12/01/6b0e7ae239b04018897881.jpg"
+      "titre": "OM-Levski Sofia : « Les pouvoirs publics “condamnent avec la plus grande fermeté” les violences dans les stades qu’ils ne se donnent pas la peine d’éviter »",
+      "lien": "https://www.lemonde.fr/sport/article/2026/11/30/om-levski-sofia-les-pouvoirs-publics-condamnent-avec-la-plus-grande-fermete-les-violences-dans-les-stades-qu-ils-ne-se-donnent-pas-la-peine-d-eviter_6816632_3242.html",
+      "source": "Le Monde",
+      "date": "2026-11-30T14:00:03+01:00",
+      "resume": "Des incidents graves ont eu lieu au Stade-Vélodrome le jeudi 26 novembre lors de la rencontre entre l'OM et Levski Sofia. Les pouvoirs publics ont condamné ces violences avec la plus grande fermeté. Selon des critiques formulées dans les médias, ces événements mettent en lumière l'insuffisance de la doctrine française actuelle en matière de gestion des supporteurs.",
+      "contexte": "La question de la sécurité dans les stades de football demeure un défi récurrent pour les autorités sportives et étatiques en France. Les affrontements récurrents soulèvent des interrogations sur l'efficacité des mesures d'interdiction de stade et sur la coordination entre les clubs, les supporters et les forces de l'ordre. La recherche d'un équilibre entre prévention des violences et liberté des supporters reste un sujet de débat permanent.",
+      "image": "https://img.lemde.fr/2026/11/28/122/0/3909/1954/644/322/60/0/668eea5_ftp-1-fnwaxrk9gsul-afp-d8vt9gm.jpg"
     },
     {
-      "titre": "Le nombre de nouvelles contaminations au VIH stagne, malgré les progrès du dépistage",
-      "lien": "https://www.franceinfo.fr/sante/le-nombre-de-nouvelles-contaminations-au-vih-stagne-malgre-les-progres-du-depistage_8308188.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-01T08:49:36+01:00",
-      "resume": "En France, Santé Publique France constate une hausse de 7% du nombre de dépistages du Sida, bien que le nombre de nouvelles contaminations stagne. Parallèlement, en Russie, une agence sanitaire alerte sur une épidémie de Sida qualifiée de \"généralisée\" touchant 27 régions sur 85, pointant un grand nombre de personnes ignorant leur séropositivité.",
-      "contexte": "La stagnation des contaminations malgré l'augmentation des dépistages témoigne de la persistance du virus et de la nécessité de diversifier les outils de prévention comme la PrEP. En Russie, la situation épidémique s'explique souvent par des facteurs structurels tels que des politiques de santé publique parfois insuffisantes ou des tabous persistants autour des populations à risque.",
-      "image": "https://www.franceinfo.fr/pictures/2f9U_juApi-mmD6H4eUDSZNGz2Y/0x53:1024x629/432x243/filters:format(jpg)/2026/12/01/6b0e7c05e2f18565576914.jpg"
-    },
-    {
-      "titre": "Déclin de la social-démocratie européenne: \"Qu'est-ce qui a mal tourné?\"",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261201-social-d%C3%A9mocratie-europ%C3%A9enne-qu-est-ce-qui-a-mal-tourn%C3%A9",
+      "titre": "Quand les forêts font leurs valises",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/plan-b-l-%C3%A9conomie-autrement/20261130-quand-les-forets-font-leurs-valises-incendies-feux-secheresse-pluie-climat-canicule-bois-migration-assistee",
       "source": "France 24",
-      "date": "2026-12-01T08:48:49+01:00",
-      "resume": "La presse commente la démission de Pedro Sanchez de la tête du parti socialiste espagnol à la suite de sa défaite aux élections législatives, perçue comme le symptôme d'une bascule et du déclin de la social-démocratie à l'échelle européenne.",
-      "contexte": "Le paysage politique européen connaît depuis plusieurs années une recomposition marquée par l'affaiblissement des partis traditionnels de centre-gauche et de centre-droit, au profit de forces politiques populistes ou radicales. Cette évolution s'explique par la difficulté des sociaux-démocrates à répondre aux crises économiques et migratoires perçues par les électeurs.",
-      "image": "https://s.france24.com/media/display/a0e34806-ed51-11f1-909b-1991d4929b54/w:1024/p:16x9/1-LA-REPUBBLICA-UE-GAUCHE.png"
-    },
-    {
-      "titre": "Risque de perturbations sur le trafic aérien en France au début des vacances de fin d’année",
-      "lien": "https://www.franceinfo.fr/replay-radio/le-brief-eco/risque-de-perturbations-sur-le-trafic-aerien-en-france-au-debut-des-vacances-de-fin-d-annee_8285642.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-01T08:41:40+01:00",
-      "resume": "Deux syndicats du groupe Aéroports de Paris (la CGT et Force Ouvrière) ont déposé un préavis de grève du 17 au 20 décembre pour réclamer des améliorations en matière de salaires et d'emploi. Ce mouvement fait redouter des perturbations sur le trafic aérien en France au tout début des vacances de fin d'année.",
-      "contexte": "Les périodes de vacances scolaires sont stratégiques pour les syndicats qui choisissent ces moments de forte affluence pour maximiser l'impact de leurs revendications salariales. L'objectif est généralement d'obtenir l'ouverture de négociations avec la direction en exerçant une pression médiatique et opérationnelle forte.",
-      "image": "https://www.franceinfo.fr/pictures/O3TeOXwVES21MSULEtGI9mBR4Gg/0x300:5760x3540/432x243/filters:format(jpg)/2026/12/01/6b0e78ff6b112376736365.jpg"
-    },
-    {
-      "titre": "Marine Tondelier annonce que Les Ecologistes ont conclu un accord avec LFI et souhaite \"faire campagne pour que Jean-Luc Mélenchon gagne\" la présidentielle",
-      "lien": "https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-01T08:41:10+01:00",
-      "resume": "Marine Tondelier a annoncé que Les Écologistes ont conclu un accord avec La France insoumise (LFI) et souhaite faire campagne pour que Jean-Luc Mélenchon remporte la prochaine élection présidentielle. Concernant son propre retrait officiel de la course, elle a indiqué que ce sont les électeurs écologistes qui trancheront lors d'un vote interne prévu au début du mois de décembre.",
-      "contexte": "Ces accords s'inscrivent dans une stratégie de rassemblement de la gauche en vue des échéances électorales majeures, afin d'éviter l'émiettement des voix au premier tour. Les négociations d'appareils se heurtent toutefois régulièrement à des divergences programmatiques et aux arbitrages de la base militante.",
-      "image": "https://www.franceinfo.fr/pictures/4-Spc7yjQOoRd2VYA85tLrxRmhg/0x0:1920x1080/432x243/filters:format(jpg)/2026/11/30/6b0de2a43735f102379208.jpg"
-    },
-    {
-      "titre": "Les immigrés arrivant en France sont-ils \"en moyenne plus diplômés que la population française\" ?",
-      "lien": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-les-immigres-arrivant-en-france-sont-ils-en-moyenne-plus-diplomes-que-la-population-francaise_8285675.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-01T08:30:34+01:00",
-      "resume": "Najat Vallaud-Belkacem, présidente de France Terre d'Asile, a affirmé que 52% des immigrés arrivant en France seraient diplômés de l'enseignement supérieur, contre 48% pour la moyenne de la population française. Cette déclaration soulève la question de la véracité de ces chiffres et de la qualification réelle des nouveaux arrivants.",
-      "contexte": "Le niveau de qualification des personnes immigrées est un sujet récurrent dans le débat public sur l'immigration et l'intégration économique. Les statistiques sur ce sujet nécessitent des analyses nuancées selon l'origine géographique, les motifs d'immigration et la reconnaissance des diplômes étrangers sur le marché du travail français.",
-      "image": "https://www.franceinfo.fr/pictures/0-WDcfjOkW3L4k7hiqnbhg1G7AI/0x221:4252x2613/432x243/filters:format(jpg)/2026/12/01/6b0e77585d3cb909501061.jpg"
-    },
-    {
-      "titre": "Les prix de l'alimentation seront \"globalement en hausse\" en 2027, estime l'Observatoire société et consommation",
-      "lien": "https://www.franceinfo.fr/economie/les-prix-de-l-alimentation-seront-globalement-en-hausse-en-2027-estime-l-observatoire-societe-et-consommation_8308158.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-01T08:30:13+01:00",
-      "resume": "Selon l'Observatoire société et consommation, les prix de l'alimentation devraient être globalement en hausse en 2027. L'organisme nuance toutefois en précisant que certains produits seront épargnés, notamment ceux des marques de distributeurs ainsi que les laitages, les œufs et les huiles dont la hausse devrait être limitée.",
-      "contexte": "Les prévisions d'inflation alimentaire s'appuient sur l'évolution des coûts de production, des matières premières et de la logistique mondiale. Ces hausses continues pèsent durablement sur le pouvoir d'achat des ménages et modifient les comportements d'achat au profit des enseignes de distribution et des premiers prix.",
-      "image": "https://www.franceinfo.fr/pictures/2YCcpoU0k3oUEKw-YuxhdCZ8bEM/120x0:1080x540/432x243/filters:format(jpg)/2026/12/01/6b0e7769e1406062756267.jpg"
+      "date": "2026-11-30T13:56:53+01:00",
+      "resume": "Les arbres se déplacent naturellement, à l'image d'un chêne qui parcourt environ 200 mètres par an, mais le changement climatique progresse de 5 à 30 fois plus rapidement. Les zones humides changent d'altitude et de latitude sous l'effet de ces bouleversements climatiques. En conséquence, une espèce d'arbres sur trois est actuellement menacée d'extinction dans le monde.",
+      "contexte": "Le réchauffement climatique perturbe durablement les écosystèmes forestiers qui ne parviennent pas toujours à s'adapter au rythme des mutations environnementales. La disparition d'une part importante des espèces d'arbres menace la biodiversité globale ainsi que la régulation du climat terrestre. Les scientifiques alertent régulièrement sur la nécessité de préserver ces milieux naturels face à l'accélération des pressions climatiques.",
+      "image": "https://s.france24.com/media/display/a514fcb2-ecbb-11f1-902a-1991d4929b54/w:1024/p:16x9/Pix-Migration-assiste%CC%81e-fore%CC%82t-EP-73.png"
     }
   ],
-  "culture": [],
-  "quiz_jour": [
+  "depuis_hier": [
     {
-      "id": "e0d1d4257b",
-      "date": "2026-12-01",
-      "type": "actu",
-      "question": "Quel type de véhicules a dominé pour la première fois les ventes de véhicules neufs en France au mois de novembre ?",
-      "choix": [
-        "Les véhicules à essence",
-        "Les voitures diesel",
-        "Les voitures électriques",
-        "Les véhicules hybrides"
-      ],
-      "reponse": 2,
-      "explication": "En novembre, les voitures électriques ont représenté 47% des immatriculations, devançant pour la première fois les véhicules hybrides.",
-      "lien": "https://www.franceinfo.fr/economie/transports/les-voitures-electriques-ont-domine-les-ventes-de-vehicules-neufs-pour-la-premiere-fois-en-france-au-mois-de-novembre_8308161.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/Rsn-i4dz_NJaPI-mNCAnhJqpgF4/0x0:5000x2812/432x243/filters:format(jpg)/2026/12/01/6b0e760482e02217142372.jpg"
+      "titre": "\"Nicolas Sarkozy est le seul bénéficiaire\" : comment la cour d'appel de Paris justifie sa condamnation à cinq ans de prison ferme pour association de malfaiteurs",
+      "lien": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/nicolas-sarkozy-est-le-seul-beneficiaire-comment-la-cour-d-appel-de-paris-justifie-sa-condamnation-a-cinq-ans-de-prison-ferme-pour-association-de-malfaiteurs_8307243.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-11-30T21:10:24+01:00",
+      "resume": "L'ancien président français Nicolas Sarkozy a vu sa condamnation à cinq ans de prison ferme pour association de malfaiteurs confirmée par la cour d'appel de Paris dans le cadre de l'affaire du financement libyen de sa campagne de 2007. Il a toutefois été relaxé de trois autres délits et ne sera pas incarcéré en attendant l'examen de son pourvoi en cassation.",
+      "contexte": "Cette décision judiciaire s'inscrit dans un dossier au long cours concernant des soupçons de financement occulte de la campagne présidentielle de 2007 par le régime libyen de Mouammar Kadhafi. Les poursuites et condamnations dans ce type de dossier illustrent la mise en cause inédite d'anciens dirigeants de la République, avec des enjeux majeurs autour de la probité en politique et de l'indépendance de la justice.",
+      "image": "https://www.franceinfo.fr/pictures/-IvGxowKtVhi1dX8eXHNXUvgKDI/0x0:6000x3375/432x243/filters:format(jpg)/2026/11/30/6b0dc59081fe3653652347.jpg"
     },
     {
-      "id": "5aac7d4b21",
-      "date": "2026-12-01",
-      "type": "actu",
-      "question": "Quelle a été l'issue judiciaire pour Bernard Pallot, qui avait étranglé sa femme gravement malade en 2021 ?",
-      "choix": [
-        "Il a écopé de dix ans de prison ferme",
-        "Il a été acquitté une nouvelle fois",
-        "Il a été condamné à la réclusion criminelle à perpétuité",
-        "Il a bénéficié d'une amnistie présidentielle"
-      ],
-      "reponse": 1,
-      "explication": "Bernard Pallot a été acquitté une nouvelle fois pour avoir mis fin aux jours de son épouse à la demande de cette dernière, qui souffrait de lourdes pathologies.",
-      "lien": "https://www.lemonde.fr/societe/article/2026/12/01/un-octogenaire-qui-a-tue-sa-femme-gravement-malade-est-acquitte-une-nouvelle-fois_6817154_3224.html",
-      "image": "https://img.lemde.fr/2026/09/07/250/0/3000/1500/644/322/60/0/882b2d9_upload-1-czkuxeohewln-frame-1276.jpg"
-    },
-    {
-      "id": "190dd897e4",
-      "date": "2026-12-01",
-      "type": "actu",
-      "question": "Quels syndicats ont déposé un préavis de grève du 17 au 20 décembre pour les Aéroports de Paris ?",
-      "choix": [
-        "Unsa et CFE-CGC",
-        "Solidaires et FSU",
-        "La CFDT et la CFTC",
-        "La CGT et Force Ouvrière"
-      ],
-      "reponse": 3,
-      "explication": "Le préavis de grève a été déposé par les syndicats CGT et Force Ouvrière du groupe Aéroports de Paris.",
-      "lien": "https://www.franceinfo.fr/replay-radio/le-brief-eco/risque-de-perturbations-sur-le-trafic-aerien-en-france-au-debut-des-vacances-de-fin-d-annee_8285642.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/O3TeOXwVES21MSULEtGI9mBR4Gg/0x300:5760x3540/432x243/filters:format(jpg)/2026/12/01/6b0e78ff6b112376736365.jpg"
-    },
-    {
-      "id": "b276e92e85",
-      "date": "2026-12-01",
-      "type": "actu",
-      "question": "Quelle institution a publié l'étude intitulée 'Les Français et le chômage : (presque) tous concernés' ?",
-      "choix": [
-        "Pôle Emploi",
-        "L'Unedic",
-        "L'INSEE",
-        "Le Ministère du Travail"
-      ],
-      "reponse": 1,
-      "explication": "C'est l'Unedic qui a publié cette étude visant à démontrer que le chômage est une expérience ordinaire au cours d'une carrière.",
-      "lien": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/non-le-chomage-n-arrive-pas-qu-aux-autres-le-chomage-est-tres-loin-d-etre-exceptionnel-dans-une-carriere-demontre-une-etude-de-l-unedic_8285672.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/FbuZ0z1xFu4FclDOGskPFBk_V9M/0x202:3879x2383/432x243/filters:format(jpg)/2026/12/01/6b0e7c9fc40f0551700284.jpg"
-    },
-    {
-      "id": "9aef00438e",
-      "date": "2026-12-01",
-      "type": "actu",
-      "question": "Quelle tendance concernant le dépistage du Sida a été constatée par Santé Publique France ?",
-      "choix": [
-        "Une suppression des campagnes de dépistage",
-        "Une baisse de 15% des dépistages",
-        "Une hausse de 7% du nombre de dépistages",
-        "Une stagnation totale du nombre de tests"
-      ],
-      "reponse": 2,
-      "explication": "Santé Publique France a constaté une hausse de 7% du nombre de dépistages du Sida dans le pays.",
-      "lien": "https://www.franceinfo.fr/sante/le-nombre-de-nouvelles-contaminations-au-vih-stagne-malgre-les-progres-du-depistage_8308188.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/2f9U_juApi-mmD6H4eUDSZNGz2Y/0x53:1024x629/432x243/filters:format(jpg)/2026/12/01/6b0e7c05e2f18565576914.jpg"
+      "titre": "Des fouilles sont en cours dans l'enquête sur la disparition de Marion Wagon en 1996 à Agen",
+      "lien": "https://www.franceinfo.fr/faits-divers/des-fouilles-sont-en-cours-dans-l-enquete-sur-la-disparition-de-marion-wagon-en-1996-a-agen_8306727.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-11-30T17:34:07+01:00",
+      "resume": "Des fouilles ont débuté à Agen dans le cadre de l'enquête sur la disparition de Marion Wagon, survenue le 14 novembre 1996 alors que la fillette âgée de 10 ans rentrait de l'école. Cette relance des investigations intervient après un appel à témoins lancé en novembre par le pôle spécialisé dans les affaires non élucidées, dit pôle \"cold cases\".",
+      "contexte": "Ce dossier est l'un des faits divers les plus marquants de ces dernières décennies en France, symbole de la difficulté de résoudre certaines affaires anciennes malgré la mobilisation des familles et des enquêteurs. La création du pôle national des \"cold cases\" permet aujourd'hui de mutualiser les moyens et d'appliquer de nouvelles technologies ou méthodes d'investigation pour tenter de percer le mystère de telles disparitions.",
+      "image": "https://www.franceinfo.fr/pictures/uoUifP4y0OzUHtKdl0Mtn6aJcIo/0x0:3798x2136/432x243/filters:format(jpg)/2026/11/30/6b0d579524a35967559152.jpg"
     }
-  ]
+  ],
+  "aujourdhui": [
+    {
+      "titre": "La Cour des comptes déplore un système carcéral \"en surchauffe\" face à la surpopulation des prisons",
+      "lien": "https://www.franceinfo.fr/societe/prisons/la-cour-des-comptes-deplore-un-systeme-carceral-en-surchauffe-face-a-la-surpopulation-des-prisons_8310105.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-01T22:26:08+01:00",
+      "resume": "La Cour des comptes a publié mardi soir un rapport alarmant qualifiant le système carcéral français de \"en surchauffe\" en raison de la surpopulation endémique des prisons qui a atteint ses limites d'adaptation. Les Sages préconisent de développer massivement les peines alternatives à l'incarcération, présentées comme moins onéreuses et plus performantes pour lutter contre la récidive.",
+      "contexte": "La surpopulation chronique des prisons françaises est régulièrement pointée du doigt par les instances nationales et internationales, qui rappellent les conditions de détention indignes et le manque de moyens chronique. Développer les alternatives à la prison se heurte toutefois souvent à des résistances politiques et culturelles, les mesures d'aménagement de peine étant parfois perçues comme un manque de fermeté par une partie de l'opinion publique.",
+      "image": "https://www.franceinfo.fr/pictures/3owY3rJeKkp408fvsMSt7UcMyxs/0x0:1024x576/432x243/filters:format(jpg)/2026/12/01/6b0f3b2cb3f11195562007.jpg"
+    },
+    {
+      "titre": "Hausse du Smic : que font nos voisins européens en matière de salaire minimum ?",
+      "lien": "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/hausse-du-smic-que-font-nos-voisins-europeens-en-matiere-de-salaire-minimum_8310108.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-01T22:22:29+01:00",
+      "resume": "Le salaire minimum net a augmenté de 24 euros par mois pour atteindre 1 501 euros et 94 centimes le 1er décembre, après une décision du gouvernement d'avancer d'un mois la revalorisation initialement prévue en janvier en y ajoutant un coup de pouce. Cette mesure relance le débat sur le niveau du salaire minimum en France par rapport aux autres pays européens.",
+      "contexte": "La revalorisation du Smic intervient dans un contexte d'inflation élevée pesant sur le pouvoir d'achat des ménages les plus modestes. L'évolution du salaire minimum fait l'objet de comparaisons fréquentes au sein de l'Union européenne, où les politiques salariales et les seuils légaux varient fortement d'un État membre à l'autre.",
+      "image": "https://www.franceinfo.fr/pictures/MOzKmTCOIMy9Eqiqc66pbDgnl4g/0x32:1172x692/432x243/filters:format(jpg)/2026/12/01/6b0f3a589133f729543956.jpg"
+    },
+    {
+      "titre": "L'acteur américain Willem Dafoe présidera le jury de la Berlinale 2027",
+      "lien": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-willem-dafoe-presidera-le-jury-de-la-berlinale-2027_8310096.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-01T22:13:33+01:00",
+      "resume": "L'acteur américain Willem Dafoe a été désigné pour présider le jury de la Berlinale 2027. Il aura notamment pour mission d'éviter les tensions et polémiques politiques, en particulier celles liées au conflit au Proche-Orient qui avaient marqué les éditions précédentes du festival de cinéma allemand.",
+      "contexte": "Les grands festivals internationaux de cinéma sont de plus en plus souvent le théâtre de prises de position politiques et de controverses géopolitiques, reflétant les fractures du monde actuel. Le choix d'un président de jury reconnu et expérimenté vise traditionnellement à recentrer l'événement sur les critères artistiques et à pacifier les débats.",
+      "image": "https://www.franceinfo.fr/pictures/t72cI43bgyAtJVeU7H2hnrlKi24/0x0:1200x675/432x243/filters:format(jpg)/2026/12/01/6b0f358207eb1142417259.jpg"
+    },
+    {
+      "titre": "Attaques chimiques en Syrie : le Liban va livrer à la France l'ex-général Bassam al-Hassan",
+      "lien": "https://www.france24.com/fr/france/20261201-attaques-chimiques-syrie-liban-va-livrer-france-g%C3%A9n%C3%A9ral-bassam-al-hassan-ancien-conseiller-bachar-al-assad",
+      "source": "France 24",
+      "date": "2026-12-01T22:02:32+01:00",
+      "resume": "Le Liban s'apprête à extrader vers la France l'ancien général Bassam al-Hassan, ex-conseiller stratégique de l'ancien président syrien Bachar al-Assad. Arrêté à Beyrouth, il fait l'objet d'un mandat d'arrêt international émis en 2023 pour complicité de crimes contre l'humanité et de guerre en lien avec des attaques chimiques menées en Syrie.",
+      "contexte": "Cette extradition s'inscrit dans le cadre de la justice internationale et de l'exercice de la compétence universelle par certains États, dont la France, pour juger les crimes les plus graves commis hors de leurs frontières. C'est une étape importante pour documenter et poursuivre les exactions imputées au régime syrien durant la guerre civile.",
+      "image": "https://s.france24.com/media/display/9dbd3bc8-edc4-11f1-a00b-7f8fe5b7a3f8/w:1024/p:16x9/AFP-20191022-1LM794-v7-HighRes-CorrectionSyriaConflictIdlibAssad.jpg"
+    },
+    {
+      "titre": "La Russie frappe Kiev en plein jour",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-frappe-kiev-en-plein-jour_8310048.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-01T22:00:02+01:00",
+      "resume": "La Russie a mené une frappe en plein jour sur Kiev, provoquant la mort d'au moins cinq personnes et faisant des dizaines de blessés dans la capitale ukrainienne. Selon le président ukrainien, Moscou a simultanément lancé environ 40 missiles et près de 100 drones à travers le pays.",
+      "contexte": "Ces attaques massives s'inscrivent dans la stratégie de bombardements réguliers menée par la Russie contre les infrastructures critiques et les zones urbaines de l'Ukraine pour briser le moral de la population. Elles soulignent l'intensité persistante du conflit et les besoins constants de Kiev en matière de défense antiaérienne.",
+      "image": "https://www.franceinfo.fr/pictures/iYuwEP4WcK5UJemNI815kVbdU8Y/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/01/6b0f2759cf1bf862123298.jpg"
+    },
+    {
+      "titre": "Nvidia : Jensen Huang devant le Congrès américain",
+      "lien": "https://www.franceinfo.fr/internet/nvidia/nvidia-jensen-huang-devant-le-congres-americain_8310081.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-01T21:35:59+01:00",
+      "resume": "Jensen Huang, le patron de l'entreprise américaine Nvidia, a comparu mardi 1er décembre devant le Congrès américain pour nier avoir transmis des informations sensibles à une ressortissante chinoise soupçonnée d'espionnage, avec qui il entretenait une relation intime. Démissionnaire à la suite de ce scandale mêlant espionnage et adultère, il avait par la suite été réhabilité grâce au soutien de Donald Trump.",
+      "contexte": "Ce cas met en lumière la porosité croissante entre les sphères de la tech, la sécurité nationale américaine et la rivalité géopolitique avec la Chine. Les dirigeants d'entreprises stratégiques d'intelligence artificielle et de semi-conducteurs font l'objet d'une surveillance accrue de la part des autorités de Washington en raison des enjeux technologiques et de défense.",
+      "image": "https://www.franceinfo.fr/pictures/N4kqn2QxUaW0-zCcTyORpeK6Mqs/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/01/6b0f2f7f7c1a0197563516.png"
+    },
+    {
+      "titre": "Le Sénégal appelle la France à \"ouvrir l'intégralité des archives\" sur le massacre de tirailleurs à Thiaroye en 1944",
+      "lien": "https://www.franceinfo.fr/monde/afrique/senegal/le-senegal-appelle-la-france-a-ouvrir-l-integralite-des-archives-sur-le-massacre-de-tirailleurs-a-thiaroye-en-1944_8310045.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-01T21:35:21+01:00",
+      "resume": "Le Sénégal a officiellement demandé à la France d'ouvrir l'intégralité de ses archives concernant le massacre de tirailleurs sénégalais commis à Thiaroye en 1944. Cette requête vise à éclaircir les zones d'ombre persistant sur le nombre exact de victimes, leur identité, les circonstances précises du drame et les lieux de leur sépulture.",
+      "contexte": "La question mémorielle et la déclassification des archives coloniales constituent des sujets de tension récurrents mais aussi des pistes d'apaisement entre la France et ses anciens partenaires africains. L'objectif affiché des autorités est souvent de solder le passé en faisant la pleine lumière sur des épisodes tragiques longtemps occultés.",
+      "image": "https://www.franceinfo.fr/pictures/PGkWMzCpm1OGOszpCg1GQowt9rU/0x257:4032x2525/432x243/filters:format(jpg)/2026/12/01/6b0f2e8b2ad1a348970710.jpg"
+    },
+    {
+      "titre": "Une action judiciaire collective inédite lancée par d'anciens élèves contre la congrégation des écoles lasalliennes",
+      "lien": "https://www.franceinfo.fr/faits-divers/justice-proces/une-action-judiciaire-collective-inedite-lancee-par-d-anciens-eleves-contre-la-congregation-des-ecoles-lasalliennes_8310069.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-01T21:30:30+01:00",
+      "resume": "Une action judiciaire collective inédite a été initiée par d'anciens élèves contre la congrégation des écoles lasalliennes pour demander réparation face à des faits de violences physiques, sexuelles et d'humiliations perpétrés depuis les années 1960. La grande majorité des 125 agresseurs identifiés dans ce dossier sont aujourd'hui décédés.",
+      "contexte": "Cette démarche s'inscrit dans le sillage de la libération de la parole concernant les violences sexuelles commises au sein d'institutions religieuses et éducatives. Les victimes cherchent désormais des réparations collectives et une reconnaissance institutionnelle de la responsabilité des ordres et congrégations dans ces dysfonctionnements passés.",
+      "image": "https://www.franceinfo.fr/pictures/AB36ox6gqITR72c28awqzS0mC_4/0x0:1200x675/432x243/filters:format(jpg)/2026/12/01/6b0f2e5364725988922014.jpeg"
+    },
+    {
+      "titre": "\"Cette note est illégale\" : le député RN Jean-Philippe Tanguy annonce saisir la justice après l'étude de l'entourage du ministre du Travail qui critique la réforme des retraites de Marine Le Pen",
+      "lien": "https://www.franceinfo.fr/politique/front-national/cette-note-est-illegale-le-depute-rn-philippe-tanguy-annonce-saisir-la-justice-apres-l-etude-de-l-entourage-du-ministre-du-travail-qui-critique-la-reforme-des-retraites-de-marine-le-pen_8309823.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-01T21:07:52+01:00",
+      "resume": "Le député Rassemblement national Jean-Philippe Tanguy a annoncé son intention de saisir la justice via l'article 40 du code de procédure pénale après la diffusion d'une note émanant de l'entourage du ministre du Travail critiquant ouvertement la réforme des retraites portée par Marine Le Pen. Il interroge la légalité de cette étude et l'utilisation de moyens publics à des fins politiques.",
+      "contexte": "L'utilisation des services de l'État et des administrations centrales pour produire des notes d'analyse politique ou décortiquer les programmes des opposants est une pratique ancienne mais régulièrement dénoncée par les oppositions comme un détournement de ressources publiques. Ces polémiques traduisent la forte conflictualité du débat parlementaire autour des questions sociales et budgétaires.",
+      "image": "https://www.franceinfo.fr/pictures/BLZV39Lx81JXcbjxLOKm_KQ6mkE/0x25:1024x601/432x243/filters:format(jpg)/2026/12/01/6b0efe3405f4a161422012.jpg"
+    },
+    {
+      "titre": "Accord LFI-Les Écologistes : les concessions sur l’international seront-elles respectées ?",
+      "lien": "https://www.france24.com/fr/france/20261201-presidentielle-2027-accord-la-france-insoumise-les-ecologistes-doutes-concessions-jean-luc-melenchon-personnellement-engage-marine-tondelier",
+      "source": "France 24",
+      "date": "2026-12-01T21:02:58+01:00",
+      "resume": "Après douze jours de négociations, La France insoumise et Les Écologistes ont scellé un accord prévoyant le retrait de Marine Tondelier au profit de Jean-Luc Mélenchon pour l'élection présidentielle de 2027, assorti de concessions de LFI sur les questions internationales. Bien que certains observateurs et alliés doutent du respect de ces compromis, Jean-Luc Mélenchon a assuré mardi soir être \"personnellement engagé par l'accord, au mot près\".",
+      "contexte": "Ce type d'accord d'appareil illustre les tentatives de la gauche française de se structurer et de surmonter ses divisions en vue du prochain scrutin présidentiel. La question de la politique étrangère, notamment l'Europe et les conflits internationaux, reste l'un des points les plus délicats et sujets à friction au sein des coalitions de gauche.",
+      "image": "https://s.france24.com/media/display/70673e44-edb0-11f1-af5c-f3f429403790/w:1024/p:16x9/main-JLM-MT.png"
+    }
+  ],
+  "culture": [
+    {
+      "theme": "histoire",
+      "titre": "Le partage du monde à Tordesillas",
+      "texte": "En 1494, les couronnes d'Espagne et de Portugal signent un accord majeur dans la ville espagnole de Tordesillas. Sous l'égide de la papauté, ce traité vise à résoudre les rivalités nées des récentes expéditions maritimes vers le continent américain. Les deux royaumes tracent une ligne imaginaire traversant l'océan Atlantique, à environ 370 lieues à l'ouest des îles du Cap-Vert. Toutes les terres découvertes à l'est de ce méridien reviennent aux Portugais, tandis que les territoires situés à l'ouest sont attribués aux Espagnols. Cette démarcation explique notamment pourquoi le Brésil est devenu lusophone alors que le reste de l'Amérique du Sud a majoritairement adopté la langue espagnole.",
+      "a_retenir": "Conclu en 1494, le traité de Tordesillas a divisé le Nouveau Monde entre l'Espagne et le Portugal le long d'un méridien atlantique.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Treaty_of_Tordesillas.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "theme": "arts et littérature",
+      "titre": "L'Oulipo et l'écriture sous contrainte",
+      "texte": "Fondé en 1960 par l'écrivain Raymond Queneau et le mathématicien François Le Lionnais, l'Oulipo rassemble des créateurs aux horizons variés. Cet acronyme signifie « Ouvroir de littérature potentielle » et désigne un atelier d'expérimentation littéraire inédit. Les membres de ce collectif explorent de nouvelles formes d'expression en s'imposant des contraintes formelles rigoureuses. L'un des exemples les plus célèbres est le roman « La Disparition » de Georges Perec, entièrement rédigé sans la voyelle « e ». Loin d'étouffer la créativité, ces règles arbitraires servent de puissant stimulant pour renouveler l'écriture.",
+      "a_retenir": "L'Oulipo prouve depuis 1960 que l'invention de contraintes volontaires et rigoureuses peut libérer l'imagination littéraire.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Ambigram_Oulipo_%28disc%29.png/960px-Ambigram_Oulipo_%28disc%29.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "theme": "mythologie grecque",
+      "titre": "Le destin tragique d'Orphée",
+      "texte": "Dans la mythologie grecque, Orphée est un poète et musicien exceptionnel capable d'envoûter les bêtes sauvages et les arbres grâce à sa lyre. Inconsolable après la mort de son épouse, la nymphe Eurydice, il ose descendre vivant dans le royaume des Enfers pour la ramener parmi les vivants. Émus par la beauté de ses chants, les dieux Hadès et Perséphone acceptent sa requête sous une condition stricte. Orphée doit marcher devant elle et ne jamais se retourner pour la regarder avant d'avoir regagné la surface. Pris d'un doute angoissé à quelques pas de la sortie, il pose les yeux sur elle et la voit disparaître à tout jamais.",
+      "a_retenir": "Le mythe d'Orphée illustre le pouvoir transcendant de l'art face au deuil, mais aussi la fragilité de la confiance humaine.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Orpheus_death_Louvre_G416.jpg/960px-Orpheus_death_Louvre_G416.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    }
+  ],
+  "quiz_jour": []
 }
