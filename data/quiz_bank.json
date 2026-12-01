@@ -8650,6 +8650,86 @@
       "explication": "L'année 69 de notre ère fut marquée par la succession de quatre empereurs en l'espace de douze mois suite au suicide de Néron.",
       "lien": "",
       "image": ""
+    },
+    {
+      "id": "e0d1d4257b",
+      "date": "2026-12-01",
+      "type": "actu",
+      "question": "Quel type de véhicules a dominé pour la première fois les ventes de véhicules neufs en France au mois de novembre ?",
+      "choix": [
+        "Les véhicules à essence",
+        "Les voitures diesel",
+        "Les voitures électriques",
+        "Les véhicules hybrides"
+      ],
+      "reponse": 2,
+      "explication": "En novembre, les voitures électriques ont représenté 47% des immatriculations, devançant pour la première fois les véhicules hybrides.",
+      "lien": "https://www.franceinfo.fr/economie/transports/les-voitures-electriques-ont-domine-les-ventes-de-vehicules-neufs-pour-la-premiere-fois-en-france-au-mois-de-novembre_8308161.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/Rsn-i4dz_NJaPI-mNCAnhJqpgF4/0x0:5000x2812/432x243/filters:format(jpg)/2026/12/01/6b0e760482e02217142372.jpg"
+    },
+    {
+      "id": "5aac7d4b21",
+      "date": "2026-12-01",
+      "type": "actu",
+      "question": "Quelle a été l'issue judiciaire pour Bernard Pallot, qui avait étranglé sa femme gravement malade en 2021 ?",
+      "choix": [
+        "Il a écopé de dix ans de prison ferme",
+        "Il a été acquitté une nouvelle fois",
+        "Il a été condamné à la réclusion criminelle à perpétuité",
+        "Il a bénéficié d'une amnistie présidentielle"
+      ],
+      "reponse": 1,
+      "explication": "Bernard Pallot a été acquitté une nouvelle fois pour avoir mis fin aux jours de son épouse à la demande de cette dernière, qui souffrait de lourdes pathologies.",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/01/un-octogenaire-qui-a-tue-sa-femme-gravement-malade-est-acquitte-une-nouvelle-fois_6817154_3224.html",
+      "image": "https://img.lemde.fr/2026/09/07/250/0/3000/1500/644/322/60/0/882b2d9_upload-1-czkuxeohewln-frame-1276.jpg"
+    },
+    {
+      "id": "190dd897e4",
+      "date": "2026-12-01",
+      "type": "actu",
+      "question": "Quels syndicats ont déposé un préavis de grève du 17 au 20 décembre pour les Aéroports de Paris ?",
+      "choix": [
+        "Unsa et CFE-CGC",
+        "Solidaires et FSU",
+        "La CFDT et la CFTC",
+        "La CGT et Force Ouvrière"
+      ],
+      "reponse": 3,
+      "explication": "Le préavis de grève a été déposé par les syndicats CGT et Force Ouvrière du groupe Aéroports de Paris.",
+      "lien": "https://www.franceinfo.fr/replay-radio/le-brief-eco/risque-de-perturbations-sur-le-trafic-aerien-en-france-au-debut-des-vacances-de-fin-d-annee_8285642.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/O3TeOXwVES21MSULEtGI9mBR4Gg/0x300:5760x3540/432x243/filters:format(jpg)/2026/12/01/6b0e78ff6b112376736365.jpg"
+    },
+    {
+      "id": "b276e92e85",
+      "date": "2026-12-01",
+      "type": "actu",
+      "question": "Quelle institution a publié l'étude intitulée 'Les Français et le chômage : (presque) tous concernés' ?",
+      "choix": [
+        "Pôle Emploi",
+        "L'Unedic",
+        "L'INSEE",
+        "Le Ministère du Travail"
+      ],
+      "reponse": 1,
+      "explication": "C'est l'Unedic qui a publié cette étude visant à démontrer que le chômage est une expérience ordinaire au cours d'une carrière.",
+      "lien": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/non-le-chomage-n-arrive-pas-qu-aux-autres-le-chomage-est-tres-loin-d-etre-exceptionnel-dans-une-carriere-demontre-une-etude-de-l-unedic_8285672.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/FbuZ0z1xFu4FclDOGskPFBk_V9M/0x202:3879x2383/432x243/filters:format(jpg)/2026/12/01/6b0e7c9fc40f0551700284.jpg"
+    },
+    {
+      "id": "9aef00438e",
+      "date": "2026-12-01",
+      "type": "actu",
+      "question": "Quelle tendance concernant le dépistage du Sida a été constatée par Santé Publique France ?",
+      "choix": [
+        "Une suppression des campagnes de dépistage",
+        "Une baisse de 15% des dépistages",
+        "Une hausse de 7% du nombre de dépistages",
+        "Une stagnation totale du nombre de tests"
+      ],
+      "reponse": 2,
+      "explication": "Santé Publique France a constaté une hausse de 7% du nombre de dépistages du Sida dans le pays.",
+      "lien": "https://www.franceinfo.fr/sante/le-nombre-de-nouvelles-contaminations-au-vih-stagne-malgre-les-progres-du-depistage_8308188.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/2f9U_juApi-mmD6H4eUDSZNGz2Y/0x53:1024x629/432x243/filters:format(jpg)/2026/12/01/6b0e7c05e2f18565576914.jpg"
     }
   ]
 }
