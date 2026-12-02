@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
-  "mode": "morning",
-  "updated": "2026-12-02T02:04:11.178246+01:00",
+  "mode": "evening",
+  "updated": "2026-12-02T15:56:44.993585+01:00",
   "deja_presente": [
     {
       "titre": "La Cour des comptes déplore un système carcéral \"en surchauffe\" face à la surpopulation des prisons",
@@ -170,58 +170,112 @@
   ],
   "aujourdhui": [
     {
-      "titre": "Emmanuel Macron n’écarte pas l’idée de se représenter en 2032",
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/02/emmanuel-macron-n-ecarte-pas-l-idee-de-se-representer-en-2032_6817342_823448.html",
+      "titre": "Ecrits antisémites attribués à Jordan Bardella : le parquet de Paris ouvre une enquête pour faux et usage de faux après une plainte du président du RN",
+      "lien": "https://www.franceinfo.fr/politique/jordan-bardella/ecrits-antisemites-attribues-a-jordan-bardella-le-parquet-de-paris-ouvre-une-enquete-pour-faux-et-usage-de-faux-apres-une-plainte-du-president-du-rn_8310981.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-02T15:49:08+01:00",
+      "resume": "Le parquet de Paris a ouvert une enquête pour faux et usage de faux après le dépôt d'une plainte contre X le 10 novembre. Cette procédure fait suite à la publication d'écrits antisémites attribués à Jordan Bardella. L'avocat du président du Rassemblement national envisage désormais un complément de plainte visant directement Mediapart et Le Monde.",
+      "contexte": "Ce dossier s'inscrit dans un climat politique tendu où les personnalités publiques font régulièrement l'objet de révélations ou de polémiques médiatiques à l'approche des échéances électorales. L'enjeu pour les dirigeants politiques est de protéger leur réputation face à des accusations qu'ils estiment diffamatoires ou falsifiées, tandis que la justice doit déterminer l'authenticité des documents incriminés.",
+      "image": "https://www.franceinfo.fr/pictures/uD68bca7K0nudYC6k-g5cyZLt64/0x0:3543x1992/432x243/filters:format(jpg)/2026/12/02/6b10016aebbf4991585185.jpg"
+    },
+    {
+      "titre": "L'autoroute A9 est coupée près de Montpellier après une opération escargot de viticulteurs",
+      "lien": "https://www.franceinfo.fr/economie/crise/blocus-des-agriculteurs/l-autoroute-a9-est-coupee-pres-de-montpellier-apres-une-operation-escargot-de-viticulteurs_8311209.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-02T15:47:25+01:00",
+      "resume": "L'autoroute A9 a été coupée près de Montpellier à la suite d'une opération escargot menée par des viticulteurs. Les agriculteurs protestent ainsi contre les gardes à vue de onze de leurs collègues, suspectés de dégradations commises lors d'une manifestation le 15 novembre 2025, selon le syndicat des vignerons de l'Aude.",
+      "contexte": "Les mouvements de colère du monde agricole traduisent des tensions persistantes entre les syndicats professionnels et les autorités judiciaires ou gouvernementales. Ce type d'action vise généralement à perturber les axes de circulation majeurs pour obtenir la libération de manifestants interpellés et attirer l'attention médiatique sur leurs revendications.",
+      "image": "https://www.franceinfo.fr/pictures/iqBuwYW6lpSRgFynUOc1rFDLQfo/0x0:3285x1847/432x243/filters:format(jpg)/2026/12/02/6b102f420db14096515057.jpg"
+    },
+    {
+      "titre": "Le monde s'est réchauffé de plus de 2°C en novembre 2026 par rapport à l'ère préindustrielle, une première",
+      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/le-monde-s-est-rechauffe-de-plus-de-2-c-en-novembre-2026-par-rapport-a-l-ere-preindustrielle-une-premiere_8311164.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-02T15:47:19+01:00",
+      "resume": "Le monde a franchi un seuil inédit en novembre 2026 en enregistrant un réchauffement de plus de 2°C par rapport à l'ère préindustrielle. Le précédent record mensuel anormal datait de décembre 2023, avec des températures supérieures de 1,78°C aux normales de référence.",
+      "contexte": "Cette accélération des anomalies climatiques confirme la tendance globale au réchauffement de la planète sous l'effet des émissions de gaz à effet de serre. Ces données renforcent les alertes répétées des scientifiques sur l'urgence de respecter les objectifs de réduction des émissions fixés par les accords internationaux.",
+      "image": "https://www.franceinfo.fr/pictures/mmI9r5yG34OVJe25PGHtF0wfdlY/0x260:5000x3072/432x243/filters:format(jpg)/2026/12/02/6b102a24f2e1d497657166.jpg"
+    },
+    {
+      "titre": "Comment se porte l’école en France ? Les données-clés pour éclairer le débat",
+      "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/02/comment-se-porte-l-ecole-en-france-les-donnees-cles-pour-eclairer-le-debat_6817565_4355770.html",
       "source": "Le Monde",
-      "date": "2026-12-02T01:57:52+01:00",
-      "resume": "Le président français Emmanuel Macron a déclaré au média Politico qu'il n'excluait pas l'idée de se représenter en 2032. Limité à deux mandats consécutifs par la Constitution, il a indiqué ne pas savoir encore s'il sera « la bonne personne au bon moment » à cette échéance.",
-      "contexte": "En vertu de l'article 6 de la Constitution française, un président de la République ne peut exercer plus de deux mandats consécutifs. Évoquer l'horizon 2032, soit après une période d'inéligibilité immédiate à la magistrature suprême, relève d'une projection politique à très long terme.",
-      "image": "https://img.lemde.fr/2026/11/25/0/0/5088/2544/644/322/60/0/d74b192_ftp-1-pyg3b1dlx1ux-2026-11-25t155123z-14444477-rc23voax7vyf-rtrmadp-3-france-politics-farmers.JPG"
+      "date": "2026-12-02T15:40:54+01:00",
+      "resume": "L'école s'est imposée comme l'un des sujets centraux de la campagne présidentielle pour 2027 en France. Le débat public se focalise sur plusieurs dimensions clés, notamment le niveau scolaire des élèves, les inégalités sociales et les conditions de travail des enseignants.",
+      "contexte": "L'éducation demeure une préoccupation majeure pour les citoyens et un levier politique incontournable en période électorale. Les différentes formations politiques s'emparent traditionnellement de ce thème pour proposer des réformes structurelles, souvent axées sur les méthodes d'apprentissage, le budget alloué ou la revalorisation du métier d'enseignant.",
+      "image": "https://img.lemde.fr/2026/11/27/160/0/1920/960/644/322/60/0/36f0258_upload-1-kzkafvfpkr5a-idees-claires-2027-e-cole.jpg"
     },
     {
-      "titre": "Le Liban durcit sa position sur le Hezbollah dont les partisans bloquent des routes à Beyrouth",
-      "lien": "https://www.france24.com/fr/moyen-orient/20261201-le-liban-durcit-sa-position-sur-le-hezbollah-ses-partisans-bloquent-les-routes-%C3%A0-beyrouth",
-      "source": "France 24",
-      "date": "2026-12-02T00:34:51+01:00",
-      "resume": "Le gouvernement libanais a intensifié sa pression sur le Hezbollah en décidant de renvoyer l'affaire des explosifs saisis début octobre à Dahr el-Baïdar devant le Conseil de justice. Cette décision a provoqué la condamnation du mouvement ainsi que des blocages de routes menés par ses partisans à Beyrouth et dans sa banlieue.",
-      "contexte": "Le Liban traverse des crises politiques et institutionnelles profondes où le Hezbollah joue un rôle central à la fois politique et militaire. Les tensions autour d'enquêtes judiciaires sensibles ravivent régulièrement les risques de troubles civils dans le pays.",
-      "image": "https://s.france24.com/media/display/e792a8aa-eddd-11f1-b262-1991d4929b54/w:1024/p:16x9/2026-12-01T183737Z-789376519-RC26ZOACNSQS-RTRMADP-3-LEBANON-SECURITY-CABINET-HEZBOLLAH.jpg"
-    },
-    {
-      "titre": "Le milliardaire américain Warren Buffett, grand oracle de la finance, est mort",
-      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261201-fortune-etats-unis-milliardaire-americain-warren-buffett-mort-berkshire-hathaway",
-      "source": "France 24",
-      "date": "2026-12-02T00:25:26+01:00",
-      "resume": "Le milliardaire américain Warren Buffett, considéré comme l'un des investisseurs les plus influents au monde et septième fortune mondiale selon Forbes, est mort mardi à l'âge de 96 ans. Selon un communiqué de son entreprise Berkshire Hathaway, il s'est éteint paisiblement, quelques mois après avoir quitté ses fonctions de président pour devenir président émérite.",
-      "contexte": "Surnommé l'« oracle d'Omaha », Warren Buffett était une figure légendaire du capitalisme mondial, reconnu pour sa stratégie d'investissement à long terme et sa philanthropie. Sa disparition marque la fin d'une époque pour les marchés financiers internationaux.",
-      "image": "https://s.france24.com/media/display/51bcfc7c-eddd-11f1-9947-f3f429403790/w:1024/p:16x9/AP26320535823753.jpg"
-    },
-    {
-      "titre": "Présidentielle 2027 : le candidat communiste Fabien Roussel cherche, dans une lettre ouverte, à convaincre les électeurs \"déçus\" par la gauche",
-      "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html#xtor=RSS-3-[lestitres]",
+      "titre": "La France doit fortement accélérer son électrification pour atteindre la neutralité carbone à l'horizon 2050, estime RTE",
+      "lien": "https://www.franceinfo.fr/environnement/energie/la-france-doit-fortement-accelerer-son-electrification-pour-atteindre-la-neutralite-carbone-a-l-horizon-2050-estime-rte_8311041.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-02T00:05:32+01:00",
-      "resume": "Le chef du Parti communiste français, Fabien Roussel, a publié une lettre ouverte destinée à convaincre les électeurs « déçus » par la gauche. À travers cette démarche, il cherche à mobiliser pour faire baisser l'extrême droite et empêcher qu'elle ne conquière le pouvoir.",
-      "contexte": "À l'approche des échéances électorales et dans un paysage politique français fragmenté, les partis de gauche cherchent à élargir leur base électorale et à se positionner comme alternative face à la montée du Rassemblement national.",
-      "image": "https://www.franceinfo.fr/pictures/37tNDzXasDxsJ7yWl18dEIphLas/0x0:1024x576/432x243/filters:format(jpg)/2026/12/01/6b0ed7d055998070875945.jpg"
+      "date": "2026-12-02T15:39:26+01:00",
+      "resume": "RTE estime que la France doit fortement accélérer son électrification afin d'atteindre la neutralité carbone d'ici 2050. Ce constat est publié juste avant un conseil de politique nucléaire prévu le 8 décembre, devant valider la construction de six nouveaux réacteurs EPR2 et l'annonce de huit unités supplémentaires.",
+      "contexte": "Pour sortir des énergies fossiles et répondre aux objectifs climatiques européens, la France mise en grande partie sur l'atome et le développement des usages électriques. L'enjeu est de garantir la sécurité d'approvisionnement énergétique du pays tout en remplaçant les infrastructures vieillissantes.",
+      "image": "https://www.franceinfo.fr/pictures/SVoZ3238n95OUf5H_B31_7YQUfg/0x0:5472x3078/432x243/filters:format(jpg)/2026/12/02/6b100ff3b559a904704167.jpg"
     },
     {
-      "titre": "Mobilisation du 1er décembre : 48 000 personnes ont manifesté en France, selon le ministère de l'Intérieur, la CGT en revendique 100 000",
-      "lien": "https://www.franceinfo.fr/economie/greve/direct-greve-du-1er-decembre-des-mobilisations-prevues-dans-plus-de-150-villes-de-france-a-l-appel-notamment-de-la-cgt-et-de-la-cfdt_8308092.html#xtor=RSS-3-[lestitres]",
+      "titre": "Droit de vote à 16 ans : quels sont les pays qui ont déjà franchi le pas ?",
+      "lien": "https://www.franceinfo.fr/elections/droit-de-vote-a-16-ans-quels-sont-les-pays-qui-ont-deja-franchi-le-pas_8311110.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-02T00:05:03+01:00",
-      "resume": "Une mobilisation sociale a rassemblé 48 000 personnes en France selon le ministère de l'Intérieur, tandis que la CGT en revendique 100 000. Ces chiffres de participation marquent un net recul par rapport à la précédente journée de mobilisation du 21 novembre, qui avait réuni 82 500 manifestants selon les autorités.",
-      "contexte": "Les mouvements de grève et de manifestation en France traduisent traditionnellement le mécontentement face aux choix politiques ou économiques du gouvernement, bien que l'adhésion populaire varie selon les mots d'ordre et le contexte social.",
-      "image": "https://www.franceinfo.fr/pictures/YWDDUCgEssjAMIpQRMIa5q4b9K0/0x0:1200x675/432x243/filters:format(jpg)/2026/12/01/6b0ee62350ec2581394275.jpg"
+      "date": "2026-12-02T15:27:25+01:00",
+      "resume": "Plusieurs organisations lycéennes et le parti La France insoumise réclament l'abaissement de l'âge du droit de vote à 16 ans. Plusieurs pays étrangers autorisent déjà les jeunes de 16 ans ou plus à participer aux scrutins électoraux.",
+      "contexte": "Cette proposition vise à encourager la participation citoyenne des jeunes dès le lycée et à intégrer leurs préoccupations dans le débat démocratique. Les opposants à cette mesure avancent généralement des arguments liés à la maturité civique et à la majorité pénale ou civile.",
+      "image": "https://www.franceinfo.fr/pictures/0q53Tor5yAtk4jO6SV6n3PYp1G0/432x243/filters:format(jpg)/2026/09/25/6ab639a505798961010275.jpg"
     },
     {
-      "titre": "Nvidia, symbole de la guerre technologique entre les Etats-Unis et la Chine",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261201-nvidia-symbole-de-la-guerre-technologique-entre-les-etats-unis-et-la-chine",
+      "titre": "EN DIRECT, guerre en Ukraine : une attaque de drones russes sur Kiev fait 4 morts et 17 blessés",
+      "lien": "https://www.lemonde.fr/international/live/2026/12/02/en-direct-guerre-en-ukraine-une-attaque-de-drones-russes-sur-kiev-fait-quatre-morts-et-17-blesses_6816226_3210.html",
+      "source": "Le Monde",
+      "date": "2026-12-02T15:22:30+01:00",
+      "resume": "Une attaque de drones russes menée contre Kiev a fait 4 morts et 17 blessés, selon un bilan récent. Cette frappe s'ajoute au bombardement d'une gare routière au centre de Kharkiv, qui a causé la mort de 6 personnes et fait 13 blessés, poussant le président Volodymyr Zelensky à réclamer un renforcement de la défense antiaérienne ukrainienne.",
+      "contexte": "Ces attaques s'inscrivent dans le cadre du conflit armé en cours entre la Russie et l'Ukraine, marqué par des frappes régulières sur les zones urbaines et les infrastructures civiles. L'objectif militaire et stratégique est souvent d'affaiblir le moral de la population et de saturer les systèmes de défense antiaérienne fournis par les Occidentaux.",
+      "image": "https://img.lemde.fr/2026/12/02/684/0/8192/4096/644/322/60/0/a9b0a2b_ftp-1-beoqyn1erh5v-2026-12-02t142018z-2111826951-rc2qzoaj3zbi-rtrmadp-3-ukraine-crisis-attack-kyiv.JPG"
+    },
+    {
+      "titre": "\"On a l'impression d'avoir vraiment une utilité au quotidien\" : le service civique en territoire rural séduit les jeunes",
+      "lien": "https://www.franceinfo.fr/societe/service-civique-obligatoire/on-a-l-impression-d-avoir-vraiment-une-utilite-au-quotidien-le-service-civique-en-territoire-rural-seduit-les-jeunes_8311059.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-02T15:17:51+01:00",
+      "resume": "Le service civique en territoire rural séduit de plus en plus de jeunes, à l'image de Pierre et Louise, engagés à Caderousse dans le Vaucluse. Les participants estiment trouver dans ces petites communes une échelle humaine et une utilité concrète au quotidien, loin du rythme effréné des grandes métropoles.",
+      "contexte": "Ce dispositif d'engagement volontaire permet à des jeunes de s'investir dans des missions d'intérêt général tout en dynamisant des zones rurales souvent confrontées à des besoins d'accompagnement social ou culturel. C'est également un outil d'insertion et de découverte professionnelle très prisé.",
+      "image": "https://www.franceinfo.fr/pictures/XCE5H4WEn3EjeBR_td59lrXqfgs/0x173:3223x1986/432x243/filters:format(jpg)/2026/12/02/6b101f1bf3e13641589593.jpg"
+    },
+    {
+      "titre": "Marine Le Pen veut un référendum sur le « principe de précaution », dans l’objectif de le retirer de la Constitution",
+      "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/environnement-marine-le-pen-veut-un-referendum-pour-retirer-le-principe-de-precaution-dans-l-objectif-de-modifier-la-constitution_6817558_6205049.html",
+      "source": "Le Monde",
+      "date": "2026-12-02T15:08:01+01:00",
+      "resume": "Marine Le Pen a exprimé le souhait d'organiser un référendum portant sur le « principe de précaution » afin de le retirer de la Constitution. La candidate du Rassemblement national prévient toutefois qu'il faudra que le Conseil constitutionnel accepte la volonté populaire en matière de réformes constitutionnelles.",
+      "contexte": "Cette proposition s'inscrit dans la stratégie politique de la candidate nationaliste visant à modifier les institutions et à écarter certains verrous juridiques qu'elle juge contraignants pour l'action publique ou économique. Le principe de précaution, inscrit dans la Constitution française en 2005, est régulièrement critiqué par certains acteurs politiques ou industriels qui l'accusent de freiner l'innovation.",
+      "image": "https://img.lemde.fr/2026/12/02/429/0/5528/2764/644/322/60/0/19d1aac_ftp-1-eywykr7e2lrm-afp-d9988ta.jpg"
+    },
+    {
+      "titre": "Au Liban, nuit de colère après la décision du gouvernement de poursuivre des membres du Hezbollah devant une justice d’exception",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/02/au-liban-nuit-de-colere-apres-la-decision-du-gouvernement-de-poursuivre-des-membres-du-hezbollah-devant-une-justice-d-exception_6817556_3210.html",
+      "source": "Le Monde",
+      "date": "2026-12-02T15:00:02+01:00",
+      "resume": "Le gouvernement libanais a décidé de renvoyer des membres du mouvement armé Hezbollah devant le Conseil de justice, une instance exceptionnelle, pour transport d'armes. Cette décision inédite a provoqué une nuit de colère et de vives contestations de la part du groupe chiite.",
+      "contexte": "Cette initiative gouvernementale représente un défi direct à l'influence et au monopole armé du Hezbollah au Liban, dans un contexte de fragilité politique et sécuritaire extrême. Le recours à une juridiction d'exception illustre la volonté des autorités de reprendre le contrôle de la sécurité intérieure face à une milice lourdement armée.",
+      "image": "https://img.lemde.fr/2026/12/01/500/0/6000/3000/644/322/60/0/6c5413c_ftp-1-490cdp0qqgkm-2026-12-01t182253z-1791268002-rc26zoacgr8e-rtrmadp-3-lebanon-security-cabinet-hezbollah.JPG"
+    },
+    {
+      "titre": "Un \"made in Israël\" mensonger : des produits des colonies israéliennes exportés en France",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/focus/20261202-un-made-in-isra%C3%ABl-mensonger-des-produits-des-colonies-isra%C3%A9liennes-export%C3%A9s-en-france",
       "source": "France 24",
-      "date": "2026-12-02T00:03:49+01:00",
-      "resume": "Le cofondateur et dirigeant de Nvidia, Jensen Huang, doit s'exprimer devant la Chambre des représentants américaine dans le cadre des tensions technologiques entre les États-Unis et la Chine. Les autorités de Washington s'intéressent aux relations entre l'entreprise et la firme Megaspeed, soupçonnée d'avoir aidé Pékin à contourner les restrictions sur l'exportation de semi-conducteurs de pointe.",
-      "contexte": "Les semi-conducteurs de dernière génération sont au cœur de la rivalité géopolitique et économique entre Washington et Pékin, en raison de leur importance cruciale pour le développement de l'intelligence artificielle et des technologies militaires. Les États-Unis imposent des contrôles stricts pour limiter l'accès de la Chine à ces technologies de pointe.",
-      "image": "https://s.france24.com/media/display/62bc43aa-edda-11f1-a740-f9cf020caef6/w:1024/p:16x9/Jensen-Huang.png"
+      "date": "2026-12-02T14:54:15+01:00",
+      "resume": "Des produits cultivés ou fabriqués dans les colonies israéliennes en Cisjordanie sont exportés vers la France en dissimulant leur origine réelle sous un « made in Israël » mensonger. Une proposition de loi a été déposée par la gauche à l'Assemblée nationale pour interdire ces importations, bien que cette pratique contrevienne déjà aux règlements européens en vigueur.",
+      "contexte": "La question du marquage et de l'importation des produits issus des territoires occupés est un sujet géopolitique sensible, lié au respect du droit international et des accords commerciaux. Si l'Union européenne impose un étiquetage spécifique, les contrôles et l'application stricte de ces règles font l'objet de vifs débats politiques en France.",
+      "image": "https://s.france24.com/media/display/1418358c-edb3-11f1-b24e-f3f429403790/w:1024/p:16x9/EN-NW-OOV-ECRAN-FREEZE-CISJORDANIE-PRODUITS-BAIN-Lauren.jpg"
+    },
+    {
+      "titre": "Le masque chirurgical doit être porté dans tous les hôpitaux publics de Paris pour faire face à l'épidémie de bronchiolite en Ile-de-France",
+      "lien": "https://www.franceinfo.fr/sante/le-masque-chirurgical-doit-etre-porte-dans-tous-les-hopitaux-publics-de-paris-pour-faire-face-a-l-epidemie-de-bronchiolite-en-ile-de-france_8311083.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-02T14:53:42+01:00",
+      "resume": "Le port du masque chirurgical est désormais obligatoire dans tous les hôpitaux publics de Paris afin de faire face à l'épidémie de bronchiolite en Île-de-France. Cette affection respiratoire débute généralement à la mi-octobre pour s'achever à la fin de l'hiver, avec un pic épidémique traditionnellement observé en décembre.",
+      "contexte": "Les autorités sanitaires prennent régulièrement des mesures de prévention dans les structures de soins pour protéger les populations les plus vulnérables, en particulier les nourrissons, contre les virus hivernaux. Cette décision vise à limiter la saturation des services pédiatriques pendant la période de forte circulation virale.",
+      "image": "https://www.franceinfo.fr/pictures/2vlbzpCljN2uiSMcfbMbJwKX4VE/0x226:5000x3039/432x243/filters:format(jpg)/2026/12/02/6b101e0081c0a282152463.jpg"
     }
   ],
   "culture": [
@@ -247,5 +301,118 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/8/81/Bioluminescencekils.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     }
   ],
-  "quiz_jour": []
+  "quiz_jour": [
+    {
+      "id": "5f0f8d17e5",
+      "date": "2026-12-02",
+      "type": "actu",
+      "question": "Quelle institution a ouvert une enquête pour faux et usage de faux après une plainte du président du RN concernant des écrits antisémites ?",
+      "choix": [
+        "L'Assemblée nationale",
+        "Le Conseil constitutionnel",
+        "La Cour de cassation",
+        "Le parquet de Paris"
+      ],
+      "reponse": 3,
+      "explication": "Le parquet de Paris a ouvert une enquête suite à une plainte déposée par le président du Rassemblement national.",
+      "lien": "https://www.franceinfo.fr/politique/jordan-bardella/ecrits-antisemites-attribues-a-jordan-bardella-le-parquet-de-paris-ouvre-une-enquete-pour-faux-et-usage-de-faux-apres-une-plainte-du-president-du-rn_8310981.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/uD68bca7K0nudYC6k-g5cyZLt64/0x0:3543x1992/432x243/filters:format(jpg)/2026/12/02/6b10016aebbf4991585185.jpg"
+    },
+    {
+      "id": "8d1a0c74e7",
+      "date": "2026-12-02",
+      "type": "actu",
+      "question": "Près de quelle ville française l'autoroute A9 a-t-elle été coupée à la suite d'une opération escargot de viticulteurs ?",
+      "choix": [
+        "Bordeaux",
+        "Montpellier",
+        "Marseille",
+        "Toulouse"
+      ],
+      "reponse": 1,
+      "explication": "L'autoroute A9 a été coupée près de Montpellier par des viticulteurs protestant contre les gardes à vue de leurs collègues.",
+      "lien": "https://www.franceinfo.fr/economie/crise/blocus-des-agriculteurs/l-autoroute-a9-est-coupee-pres-de-montpellier-apres-une-operation-escargot-de-viticulteurs_8311209.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/iqBuwYW6lpSRgFynUOc1rFDLQfo/0x0:3285x1847/432x243/filters:format(jpg)/2026/12/02/6b102f420db14096515057.jpg"
+    },
+    {
+      "id": "ca63d0176e",
+      "date": "2026-12-02",
+      "type": "actu",
+      "question": "Quel seuil de réchauffement climatique mondial a été franchi en novembre 2026 par rapport à l'ère préindustrielle ?",
+      "choix": [
+        "Plus de 1,5°C",
+        "Plus de 1°C",
+        "Plus de 2°C",
+        "Plus de 3°C"
+      ],
+      "reponse": 2,
+      "explication": "Le monde a enregistré en novembre 2026 un réchauffement de plus de 2°C par rapport à l'ère préindustrielle, une première.",
+      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/le-monde-s-est-rechauffe-de-plus-de-2-c-en-novembre-2026-par-rapport-a-l-ere-preindustrielle-une-premiere_8311164.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/mmI9r5yG34OVJe25PGHtF0wfdlY/0x260:5000x3072/432x243/filters:format(jpg)/2026/12/02/6b102a24f2e1d497657166.jpg"
+    },
+    {
+      "id": "473fb5d9d7",
+      "date": "2026-12-02",
+      "type": "actu",
+      "question": "Quelle ville ukrainienne a subi une attaque de drones russes ayant fait 4 morts et 17 blessés ?",
+      "choix": [
+        "Odessa",
+        "Kharkiv",
+        "Kiev",
+        "Lviv"
+      ],
+      "reponse": 2,
+      "explication": "Une attaque de drones russes sur Kiev a fait 4 morts et 17 blessés, tandis qu'un bombardement a touché Kharkiv.",
+      "lien": "https://www.lemonde.fr/international/live/2026/12/02/en-direct-guerre-en-ukraine-une-attaque-de-drones-russes-sur-kiev-fait-quatre-morts-et-17-blesses_6816226_3210.html",
+      "image": "https://img.lemde.fr/2026/12/02/684/0/8192/4096/644/322/60/0/a9b0a2b_ftp-1-beoqyn1erh5v-2026-12-02t142018z-2111826951-rc2qzoaj3zbi-rtrmadp-3-ukraine-crisis-attack-kyiv.JPG"
+    },
+    {
+      "id": "3ee9cfd2e8",
+      "date": "2026-12-02",
+      "type": "actu",
+      "question": "Quel port de protection est devenu obligatoire dans les hôpitaux publics de Paris face à l'épidémie de bronchiolite ?",
+      "choix": [
+        "Le masque en tissu",
+        "La visière de protection",
+        "Le masque FFP2",
+        "Le masque chirurgical"
+      ],
+      "reponse": 3,
+      "explication": "Le port du masque chirurgical est obligatoire dans tous les hôpitaux publics parisiens pour faire face à la bronchiolite.",
+      "lien": "https://www.franceinfo.fr/sante/le-masque-chirurgical-doit-etre-porte-dans-tous-les-hopitaux-publics-de-paris-pour-faire-face-a-l-epidemie-de-bronchiolite-en-ile-de-france_8311083.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/2vlbzpCljN2uiSMcfbMbJwKX4VE/0x226:5000x3039/432x243/filters:format(jpg)/2026/12/02/6b101e0081c0a282152463.jpg"
+    },
+    {
+      "id": "70a734c61e",
+      "date": "2026-12-02",
+      "type": "culture",
+      "question": "Quelle enzyme est responsable de l'oxydation de la luciférine lors du phénomène de bioluminescence marine ?",
+      "choix": [
+        "L'amylase",
+        "La luciférase",
+        "La catalase",
+        "La pepsine"
+      ],
+      "reponse": 1,
+      "explication": "La production lumineuse de la bioluminescence résulte de l'oxydation de la luciférine sous l'action d'une enzyme appelée luciférase.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "03a87b88e8",
+      "date": "2026-12-02",
+      "type": "culture",
+      "question": "Quel processus biologique majeur se produit spécifiquement durant la phase de sommeil lent profond ?",
+      "choix": [
+        "La digestion rapide des repas",
+        "L'accélération du rythme cardiaque",
+        "Le nettoyage des déchets métaboliques par le système glymphatique",
+        "La production de globules blancs"
+      ],
+      "reponse": 2,
+      "explication": "Pendant le sommeil lent profond, le système glymphatique s'active pour nettoyer les déchets accumulés dans le cerveau.",
+      "lien": "",
+      "image": ""
+    }
+  ]
 }

@@ -8730,6 +8730,118 @@
       "explication": "Santé Publique France a constaté une hausse de 7% du nombre de dépistages du Sida dans le pays.",
       "lien": "https://www.franceinfo.fr/sante/le-nombre-de-nouvelles-contaminations-au-vih-stagne-malgre-les-progres-du-depistage_8308188.html#xtor=RSS-3-[lestitres]",
       "image": "https://www.franceinfo.fr/pictures/2f9U_juApi-mmD6H4eUDSZNGz2Y/0x53:1024x629/432x243/filters:format(jpg)/2026/12/01/6b0e7c05e2f18565576914.jpg"
+    },
+    {
+      "id": "5f0f8d17e5",
+      "date": "2026-12-02",
+      "type": "actu",
+      "question": "Quelle institution a ouvert une enquête pour faux et usage de faux après une plainte du président du RN concernant des écrits antisémites ?",
+      "choix": [
+        "L'Assemblée nationale",
+        "Le Conseil constitutionnel",
+        "La Cour de cassation",
+        "Le parquet de Paris"
+      ],
+      "reponse": 3,
+      "explication": "Le parquet de Paris a ouvert une enquête suite à une plainte déposée par le président du Rassemblement national.",
+      "lien": "https://www.franceinfo.fr/politique/jordan-bardella/ecrits-antisemites-attribues-a-jordan-bardella-le-parquet-de-paris-ouvre-une-enquete-pour-faux-et-usage-de-faux-apres-une-plainte-du-president-du-rn_8310981.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/uD68bca7K0nudYC6k-g5cyZLt64/0x0:3543x1992/432x243/filters:format(jpg)/2026/12/02/6b10016aebbf4991585185.jpg"
+    },
+    {
+      "id": "8d1a0c74e7",
+      "date": "2026-12-02",
+      "type": "actu",
+      "question": "Près de quelle ville française l'autoroute A9 a-t-elle été coupée à la suite d'une opération escargot de viticulteurs ?",
+      "choix": [
+        "Bordeaux",
+        "Montpellier",
+        "Marseille",
+        "Toulouse"
+      ],
+      "reponse": 1,
+      "explication": "L'autoroute A9 a été coupée près de Montpellier par des viticulteurs protestant contre les gardes à vue de leurs collègues.",
+      "lien": "https://www.franceinfo.fr/economie/crise/blocus-des-agriculteurs/l-autoroute-a9-est-coupee-pres-de-montpellier-apres-une-operation-escargot-de-viticulteurs_8311209.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/iqBuwYW6lpSRgFynUOc1rFDLQfo/0x0:3285x1847/432x243/filters:format(jpg)/2026/12/02/6b102f420db14096515057.jpg"
+    },
+    {
+      "id": "ca63d0176e",
+      "date": "2026-12-02",
+      "type": "actu",
+      "question": "Quel seuil de réchauffement climatique mondial a été franchi en novembre 2026 par rapport à l'ère préindustrielle ?",
+      "choix": [
+        "Plus de 1,5°C",
+        "Plus de 1°C",
+        "Plus de 2°C",
+        "Plus de 3°C"
+      ],
+      "reponse": 2,
+      "explication": "Le monde a enregistré en novembre 2026 un réchauffement de plus de 2°C par rapport à l'ère préindustrielle, une première.",
+      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/le-monde-s-est-rechauffe-de-plus-de-2-c-en-novembre-2026-par-rapport-a-l-ere-preindustrielle-une-premiere_8311164.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/mmI9r5yG34OVJe25PGHtF0wfdlY/0x260:5000x3072/432x243/filters:format(jpg)/2026/12/02/6b102a24f2e1d497657166.jpg"
+    },
+    {
+      "id": "473fb5d9d7",
+      "date": "2026-12-02",
+      "type": "actu",
+      "question": "Quelle ville ukrainienne a subi une attaque de drones russes ayant fait 4 morts et 17 blessés ?",
+      "choix": [
+        "Odessa",
+        "Kharkiv",
+        "Kiev",
+        "Lviv"
+      ],
+      "reponse": 2,
+      "explication": "Une attaque de drones russes sur Kiev a fait 4 morts et 17 blessés, tandis qu'un bombardement a touché Kharkiv.",
+      "lien": "https://www.lemonde.fr/international/live/2026/12/02/en-direct-guerre-en-ukraine-une-attaque-de-drones-russes-sur-kiev-fait-quatre-morts-et-17-blesses_6816226_3210.html",
+      "image": "https://img.lemde.fr/2026/12/02/684/0/8192/4096/644/322/60/0/a9b0a2b_ftp-1-beoqyn1erh5v-2026-12-02t142018z-2111826951-rc2qzoaj3zbi-rtrmadp-3-ukraine-crisis-attack-kyiv.JPG"
+    },
+    {
+      "id": "3ee9cfd2e8",
+      "date": "2026-12-02",
+      "type": "actu",
+      "question": "Quel port de protection est devenu obligatoire dans les hôpitaux publics de Paris face à l'épidémie de bronchiolite ?",
+      "choix": [
+        "Le masque en tissu",
+        "La visière de protection",
+        "Le masque FFP2",
+        "Le masque chirurgical"
+      ],
+      "reponse": 3,
+      "explication": "Le port du masque chirurgical est obligatoire dans tous les hôpitaux publics parisiens pour faire face à la bronchiolite.",
+      "lien": "https://www.franceinfo.fr/sante/le-masque-chirurgical-doit-etre-porte-dans-tous-les-hopitaux-publics-de-paris-pour-faire-face-a-l-epidemie-de-bronchiolite-en-ile-de-france_8311083.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/2vlbzpCljN2uiSMcfbMbJwKX4VE/0x226:5000x3039/432x243/filters:format(jpg)/2026/12/02/6b101e0081c0a282152463.jpg"
+    },
+    {
+      "id": "70a734c61e",
+      "date": "2026-12-02",
+      "type": "culture",
+      "question": "Quelle enzyme est responsable de l'oxydation de la luciférine lors du phénomène de bioluminescence marine ?",
+      "choix": [
+        "L'amylase",
+        "La luciférase",
+        "La catalase",
+        "La pepsine"
+      ],
+      "reponse": 1,
+      "explication": "La production lumineuse de la bioluminescence résulte de l'oxydation de la luciférine sous l'action d'une enzyme appelée luciférase.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "03a87b88e8",
+      "date": "2026-12-02",
+      "type": "culture",
+      "question": "Quel processus biologique majeur se produit spécifiquement durant la phase de sommeil lent profond ?",
+      "choix": [
+        "La digestion rapide des repas",
+        "L'accélération du rythme cardiaque",
+        "Le nettoyage des déchets métaboliques par le système glymphatique",
+        "La production de globules blancs"
+      ],
+      "reponse": 2,
+      "explication": "Pendant le sommeil lent profond, le système glymphatique s'active pour nettoyer les déchets accumulés dans le cerveau.",
+      "lien": "",
+      "image": ""
     }
   ]
 }
