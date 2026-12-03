@@ -2551,6 +2551,65 @@
           "image": "https://s.france24.com/media/display/62bc43aa-edda-11f1-a740-f9cf020caef6/w:1024/p:16x9/Jensen-Huang.png"
         }
       ]
+    },
+    "2026-12-03": {
+      "morning_run": "2026-12-03T03:47:57.383086+01:00",
+      "morning_items": [
+        {
+          "titre": "Haïti : les autorités lancent une nouvelle opération à Carrefour, une commune aux mains des gangs",
+          "lien": "https://www.france24.com/fr/am%C3%A9riques/20261203-haiti-carrefour-nouvelle-operation-gangs-police-armee-salvador",
+          "source": "France 24",
+          "date": "2026-12-03T03:02:37+01:00",
+          "resume": "Une opération conjointe de la police et de l'armée haïtiennes, menée en partenariat avec des mercenaires étrangers et des soldats salvadoriens, était en cours à Carrefour, une commune côtière limitrophe de Port-au-Prince contrôlée depuis trois ans par un gang. En parallèle, le Premier ministre a inauguré sous forte protection la réouverture d'un grand hôpital au cœur de la capitale.",
+          "contexte": "Haïti fait face à une crise sécuritaire majeure caractérisée par le contrôle de vastes zones urbaines par des gangs lourdement armés, paralysant les services publics et l'économie. L'intervention de forces étrangères ou de soutien spécialisé est devenue une option récurrente pour tenter de rétablir l'ordre face à l'incapacité des forces locales seules.",
+          "image": "https://s.france24.com/media/display/55d93bdc-eebd-11f1-a1b2-7347ce762d59/w:1024/p:16x9/AP26336799959122.jpg"
+        },
+        {
+          "titre": "Fusillade de Fort Hood en 2009 : le sursis accordé au tireur rejeté en appel",
+          "lien": "https://www.france24.com/fr/am%C3%A9riques/20261203-fusillade-fort-hood-2009-execution-nidal-hassan-sursis-accorde-tireur-rejete-appel",
+          "source": "France 24 · Le Monde",
+          "date": "2026-12-03T02:41:23+01:00",
+          "resume": "Une cour d'appel américaine a rejeté la décision d'un juge de première instance qui avait suspendu l'exécution par peloton de Nidal Hasan, condamné à mort pour la fusillade meurtrière commise en 2009 sur la base militaire de Fort Hood au Texas. Cette tuerie s'était soldée par la mort de treize personnes.",
+          "contexte": "Le système judiciaire américain connaît parfois des procédures complexes et des rebondissements de dernière minute concernant l'application de la peine capitale, un sujet qui reste source de débats intenses aux États-Unis. Les affaires impliquant des crimes commis au sein de l'armée relèvent de juridictions militaires spécifiques.",
+          "image": "https://s.france24.com/media/display/9fb0bf4a-ed15-11f1-a262-f9cf020caef6/w:1024/p:16x9/AP26328678871562.jpg"
+        },
+        {
+          "titre": "Affaire Nvidia : le ministre du commerce américain sera auditionné par le Congrès",
+          "lien": "https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-le-ministre-du-commerce-americain-sera-auditionne-par-le-congres_6817705_3210.html",
+          "source": "Le Monde",
+          "date": "2026-12-03T01:36:21+01:00",
+          "resume": "Le ministre du commerce américain, Howard Lutnick, a accepté de témoigner sous serment le 17 décembre devant le comité des affaires bancaires du Sénat. Il devrait être interrogé sur son rôle dans l'acquisition de puces du géant technologique Nvidia par la Chine.",
+          "contexte": "Les restrictions sur l'exportation de technologies de pointe, en particulier les semi-conducteurs avancés vers la Chine, constituent un enjeu stratégique majeur de la rivalité technologique et géopolitique entre Washington et Pékin. Le contrôle parlementaire vise à s'assurer du respect des règles de sécurité nationale par l'administration américaine.",
+          "image": "https://img.lemde.fr/2026/12/02/203/0/2433/1216/644/322/60/0/eb215a2_ftp-1-djh1qa5vvdab-2026-12-02t013920z-1828599852-rc2vnma8z9tp-rtrmadp-3-nvidia-ceo-lutnick.JPG"
+        },
+        {
+          "titre": "L'Assemblée nationale adopte un texte pour autoriser dans certains cas des tests d'anomalies chromosomiques sur les embryons dans le cadre d'une PMA",
+          "lien": "https://www.franceinfo.fr/societe/l-assemblee-nationale-adopte-un-texte-pour-autoriser-dans-certains-cas-des-tests-d-anomalies-chromosomiques-sur-les-embryons-dans-le-cadre-pma_8311797.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-03T00:52:00+01:00",
+          "resume": "L'Assemblée nationale a adopté un texte visant à autoriser, dans certains cas, des tests d'anomalies chromosomiques sur les embryons dans le cadre d'une procréation médicalement assistée (PMA). Ce test, nommé diagnostic préimplantatoire des aneuploïdies (DPI-A), permet de vérifier qu'un embryon possède un nombre normal de chromosomes avant son implantation utérine.",
+          "contexte": "L'évolution des lois de bioéthique soulève régulièrement des débats éthiques, médicaux et sociétaux profonds sur la sélection et le dépistage embryonnaire. L'objectif affiché de ces procédures est souvent d'augmenter les chances de succès des grossesses et de limiter les risques de fausses couches ou de maladies génétiques.",
+          "image": "https://www.franceinfo.fr/pictures/Pf6RPBkG4vv5EGh9nTmGIq-T4pU/0x190:3662x2250/432x243/filters:format(jpg)/2026/12/03/6b10a37457f41995677695.jpg"
+        },
+        {
+          "titre": "De nouvelles frappes russes ont fait au moins 24 morts en Ukraine, dont dix à Kiev",
+          "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/huit-morts-dans-des-frappes-russes-a-kiev-et-sa-region-l-ambassade-d-allemagne-endommagee_8311467.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo · Le Monde",
+          "date": "2026-12-03T00:33:41+01:00",
+          "resume": "De nouvelles frappes russes ont fait au moins 24 morts en Ukraine, dont dix à Kiev, dans le cadre d'attaques intensifiées par Moscou à l'approche de l'hiver. La France a réagi par la voix du Quai d'Orsay en condamnant fermement ces bombardements qu'elle qualifie de 'choix de l'escalade'.",
+          "contexte": "Les frappes contre les infrastructures civiles et énergétiques ukrainiennes se multiplient traditionnellement à l'approche de la saison froide, une stratégie visant à affaiblir le moral de la population et la résistance du pays. Cette situation maintient une forte tension diplomatique entre la Russie et les pays occidentaux soutenant l'Ukraine.",
+          "image": "https://www.franceinfo.fr/pictures/VivRvrZSeRteEGgLwHq_kwj-j6E/0x358:4160x2698/432x243/filters:format(jpg)/2026/12/02/6b10499d154cf283360749.jpg"
+        },
+        {
+          "titre": "Présidentielle 2027 : \"J'irai au bout de cette campagne\", assure Teddy Riner, qui dément tout retrait de sa candidature",
+          "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-03T00:10:48+01:00",
+          "resume": "Le sportif Teddy Riner a assuré qu'il irait au bout de sa campagne présidentielle pour 2027 et a démenti tout retrait de sa candidature. Depuis son entrée en lice début novembre, il a toutefois enchaîné plusieurs difficultés et des départs en série au sein de son équipe de campagne.",
+          "contexte": "L'engagement de personnalités issues du sport ou de la société civile dans la course à l'élection présidentielle suscite souvent un fort intérêt médiatique, mais se heurte fréquemment à la complexité de l'exercice politique professionnel et à la structuration d'une équipe de campagne solide.",
+          "image": "https://www.franceinfo.fr/pictures/AdjQ37sSSN7sr7AhuE09sfxxIXo/0x319:8256x4963/432x243/filters:format(jpg)/2026/12/02/6b108e9eef3a3127721822.jpg"
+        }
+      ]
     }
   },
   "culture_seen": [
@@ -2664,6 +2723,9 @@
     "Le destin tragique d'Orphée",
     "Le rôle du sommeil lent profond",
     "L'effet Giffen",
-    "La bioluminescence marine"
+    "La bioluminescence marine",
+    "Le royaume d'Eswatini",
+    "La tectonique des plaques",
+    "La garantie légale de conformité"
   ]
 }
