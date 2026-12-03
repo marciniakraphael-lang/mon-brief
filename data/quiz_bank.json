@@ -8842,6 +8842,118 @@
       "explication": "Pendant le sommeil lent profond, le système glymphatique s'active pour nettoyer les déchets accumulés dans le cerveau.",
       "lien": "",
       "image": ""
+    },
+    {
+      "id": "4b0559fcc5",
+      "date": "2026-12-03",
+      "type": "actu",
+      "question": "Comment Downing Street a-t-il qualifié le document diplomatique dont la fuite a entraîné la convocation des ambassadeurs français et britannique par Moscou ?",
+      "choix": [
+        "Une simple rumeur sans fondement",
+        "Un document authentique et confidentiel",
+        "Un rapport officiel périmé",
+        "Un faux"
+      ],
+      "reponse": 3,
+      "explication": "Une porte-parole de Downing Street a affirmé qu'il s'agissait d'un faux.",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/moscou-convoque-les-ambassadeurs-francais-et-britannique-apres-la-fuite-d-un-faux-document-selon-paris-et-londres_8313240.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/nwGKPITgu5DYoIhM42TYNx2quZE/0x58:3174x1843/432x243/filters:format(jpg)/2026/12/03/6b11bf9f7af43557437152.jpg"
+    },
+    {
+      "id": "19efe6aba7",
+      "date": "2026-12-03",
+      "type": "actu",
+      "question": "Quel comportement est reproché à Frédéric Chatillon et Axel Loustau dans le cadre de l'enquête sur le Rassemblement national ?",
+      "choix": [
+        "D'avoir détourné des fonds européens",
+        "D'avoir surfacturé des prestations d'impression",
+        "D'avoir organisé des réunions illégales",
+        "D'avoir falsifié des bulletins de vote"
+      ],
+      "reponse": 1,
+      "explication": "Ils sont soupçonnés d'avoir délibérément surfacturé des prestations d'impression pour maximiser les remboursements de l'État.",
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/03/frais-de-campagnes-du-rn-frederic-chatillon-et-axel-loustau-soupconnes-d-avoir-gonfle-des-factures-de-leurs-prestations-places-en-garde-a-vue_6817939_823448.html",
+      "image": "https://img.lemde.fr/2019/11/28/20/0/5900/2946/644/322/60/0/1c4c4b0_uS9-xMjvacTgDx4okfSx_vM6.jpg"
+    },
+    {
+      "id": "5a943ff9da",
+      "date": "2026-12-03",
+      "type": "actu",
+      "question": "Quelle mesure la direction du lycée Arthur-Rimbaud d'Istres a-t-elle prise après des tirs de mortiers d'artifice contre l'établissement ?",
+      "choix": [
+        "La suppression des cours de la semaine",
+        "L'exclusion immédiate de tous les élèves",
+        "La fermeture définitive du lycée",
+        "Le basculement des cours en enseignement à distance"
+      ],
+      "reponse": 3,
+      "explication": "La direction a décidé de basculer l'ensemble des cours de la journée en enseignement à distance suite au droit de retrait du personnel.",
+      "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/une-personne-interpellee-dans-les-bouches-du-rhone-apres-des-tirs-de-mortiers-d-artifice-contre-un-lycee-a-istres_8313219.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/xrWbOwmjsumczb2sa4ElirIM4cs/0x0:1200x675/432x243/filters:format(jpg)/2026/12/03/6b11b2ae3898a110328794.jpg"
+    },
+    {
+      "id": "f2f14ae731",
+      "date": "2026-12-03",
+      "type": "actu",
+      "question": "Quel phénomène naturel ciblé par le texte fragilise près de douze millions de maisons en France ?",
+      "choix": [
+        "Les glissements de terrain",
+        "Le retrait-gonflement des argiles",
+        "L'érosion côtière",
+        "La remontée des nappes phréatiques"
+      ],
+      "reponse": 1,
+      "explication": "Le dispositif adopté par les députés cible particulièrement le phénomène de retrait-gonflement des argiles.",
+      "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/secheresse/les-deputes-adoptent-a-l-unanimite-un-texte-pour-mieux-indemniser-les-degats-causes-par-la-secheresse_8313195.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/R-FjaT6b1aspGR6fSpwj-N8H0gw/0x277:8640x5137/432x243/filters:format(jpg)/2026/12/03/6b11af6b718ef318088536.jpg"
+    },
+    {
+      "id": "e7bf52988e",
+      "date": "2026-12-03",
+      "type": "actu",
+      "question": "Qu'a reconnu le directeur général de Nvidia, Jensen Huang, devant le Sénat américain ?",
+      "choix": [
+        "Le piratage des serveurs de l'entreprise",
+        "L'acheminement clandestin de puces en Chine",
+        "L'espionnage de la société Megaspeed",
+        "La faillite imminente de son entreprise"
+      ],
+      "reponse": 1,
+      "explication": "Jensen Huang a reconnu que des puces produites par son entreprise avaient été acheminées clandestinement en Chine.",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261203-puces-nvidia-jensen-huang-aux-aveux",
+      "image": "https://s.france24.com/media/display/a440faa0-ef42-11f1-b876-bb901a9e300d/w:1024/p:16x9/Francais-2026-12-03T17-06-48-053Z.jpg"
+    },
+    {
+      "id": "f44d7bae78",
+      "date": "2026-12-03",
+      "type": "culture",
+      "question": "Qu'appelle-t-on le 'point Némo' ?",
+      "choix": [
+        "Le lieu le plus chaud de la planète",
+        "Le point le plus profond de la fosse des Mariannes",
+        "Le pôle d'inaccessibilité pacifique, le plus éloigné de toute terre",
+        "Le centre magnétique de l'océan Atlantique"
+      ],
+      "reponse": 2,
+      "explication": "Le point Némo est le pôle d'inaccessibilité pacifique, c'est-à-dire l'endroit de l'océan le plus éloigné de toute terre émergée.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "61483f39f0",
+      "date": "2026-12-03",
+      "type": "culture",
+      "question": "Sur quelle règle locale repose la complexité du vol en nuée (murmuration) des étourneaux ?",
+      "choix": [
+        "Chaque oiseau réagit instantanément aux mouvements de ses sept plus proches voisins",
+        "Les trajectoires sont dictées par le champ magnétique terrestre",
+        "Les oiseaux suivent les courants d'air chaud",
+        "Chaque oiseau suit aveuglément un chef désigné"
+      ],
+      "reponse": 0,
+      "explication": "Chaque individu réagit simplement et instantanément aux mouvements de ses sept plus proches voisins.",
+      "lien": "",
+      "image": ""
     }
   ]
 }
