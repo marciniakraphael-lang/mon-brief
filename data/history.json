@@ -2648,97 +2648,79 @@
       ]
     },
     "2026-12-04": {
-      "morning_run": "2026-12-04T05:38:28.180386+01:00",
+      "morning_run": "2026-12-04T07:56:35.056851+01:00",
       "morning_items": [
-        {
-          "titre": "« J’aurais dû être plus prudent » : bousculé par les sénateurs américains, Jensen Huang reconnaît que les puces Nvidia ont fait l’objet d’un trafic vers la Chine",
-          "lien": "https://www.lemonde.fr/international/article/2026/12/04/j-aurais-du-etre-plus-prudent-bouscule-par-les-senateurs-americains-jensen-huang-reconnait-que-les-puces-nvidia-ont-fait-l-objet-d-un-trafic-vers-la-chine_6818173_3210.html",
-          "source": "Le Monde · franceinfo Monde",
-          "date": "2026-12-04T05:28:28+01:00",
-          "resume": "Le PDG de Nvidia, Jensen Huang, a été vivement interrogé par la commission bancaire du Sénat américain lors d'une audience très suivie. Les parlementaires l'ont questionné au sujet d'un scandale associant adultère, espionnage et contrebande qui secoue l'entreprise depuis plus d'un mois. Face aux élus, le dirigeant a reconnu qu'il aurait dû se montrer plus prudent et a admis l'existence d'un trafic de puces vers la Chine, tout en affirmant qu'il n'avait pas été mis au courant de ce risque.",
-          "contexte": "Ces auditions interviennent alors que les États-Unis imposent de strictes restrictions à l'exportation de composants technologiques avancés, perçus comme cruciaux pour le développement militaire et l'intelligence artificielle en Chine. L'affaire prend ainsi la dimension d'un enjeu de sécurité nationale, alimentant les pressions politiques sur les géants de la tech pour garantir l'étanchéité de leurs chaînes d'approvisionnement.",
-          "image": "https://img.lemde.fr/2026/12/03/112/0/4476/2238/644/322/60/0/99a1225_ftp-1-o2p5u6c2qqok-afp-d9e837e.jpg"
-        },
-        {
-          "titre": "L’interminable chantier de la réforme du lycée en toile de fond du mouvement lycéen",
-          "lien": "https://www.lemonde.fr/societe/article/2026/12/04/l-interminable-chantier-de-la-reforme-du-lycee-en-toile-de-fond-du-mouvement-lyceen_6818172_3224.html",
-          "source": "Le Monde",
-          "date": "2026-12-04T05:00:28+01:00",
-          "resume": "La contestation lycéenne en cours s'inscrit sur fond de critiques persistantes contre la réforme du baccalauréat et de l'enseignement secondaire initiée en 2019 par l'ancien ministre Jean-Michel Blanquer. Bien que mise en œuvre rapidement, cette restructuration des filières n'a jamais trouvé d'équilibre stable selon les observateurs du système éducatif. Les effets de ce modèle continuent d'alimenter les revendications et le mécontentement des élèves mobilisés.",
-          "contexte": "La suppression des traditionnelles filières générale (L, ES, S) au profit d'un choix de spécialités à la carte visait à moderniser le parcours des lycéens, mais elle a suscité de vives critiques sur l'organisation des emplois du temps et l'égalité des chances face aux filières sélectives. Ces tensions structurelles ressurgissent fréquemment lors des mouvements sociaux dans le secteur de l'éducation.",
-          "image": "https://img.lemde.fr/2026/10/22/869/0/5000/2500/644/322/60/0/6efa418_upload-1-1cwv16t05jh6-kzihnioglu-pol-edouard-geffray-20102026-54.jpg"
-        },
-        {
-          "titre": "Guerre en Ukraine : les alliés cherchent à faire bloc avec Kiev pour asphyxier les routes maritimes russes",
-          "lien": "https://www.lemonde.fr/international/article/2026/12/04/guerre-en-ukraine-les-allies-cherchent-a-faire-bloc-avec-kiev-pour-asphyxier-les-routes-maritimes-russes_6818170_3210.html",
-          "source": "Le Monde",
-          "date": "2026-12-04T05:00:16+01:00",
-          "resume": "Une conférence internationale consacrée à la lutte contre la « flotte fantôme » russe est organisée à Paris sous l'impulsion de la France et du Royaume-Uni. Cette réunion a pour but d'améliorer la coordination entre l'Ukraine et ses pays partenaires, notamment par le partage de renseignements maritimes. L'initiative vise à resserrer le contrôle sur les navires utilisés pour contourner les sanctions internationales.",
-          "contexte": "Depuis l'instauration d'embargos et de plafonds de prix sur les hydrocarbures russes, Moscou s'appuie largement sur des pétroliers vétustes ou naviguant sous pavillons de complaisance pour continuer à exporter son pétrole. Bloquer ces routes maritimes et ces flux financiers représente pour les Occidentaux un moyen direct de réduire les recettes budgétaires consacrées à l'effort de guerre.",
-          "image": "https://img.lemde.fr/2026/01/23/171/0/2048/1024/644/322/60/0/2324814_ftp-1-gkjnv4w8y5tm-5966351-01-06.jpg"
-        },
-        {
-          "titre": "ENQUETE. Matthieu Pigasse : les réseaux du \"banquier de gauche\" au pays de Trump",
-          "lien": "https://www.franceinfo.fr/enquetes-franceinfo/enquete-matthieu-pigasse-les-reseaux-du-banquier-de-gauche-au-pays-de-trump_8313234.html#xtor=RSS-3-%5Bmonde%5D",
-          "source": "franceinfo Monde",
-          "date": "2026-12-04T05:00:02+01:00",
-          "resume": "Une enquête menée par la cellule investigation de Radio France s'intéresse aux réseaux d'affaires du banquier Matthieu Pigasse et à son obtention d'un contrat de restructuration de la dette publique du Venezuela. L'homme d'affaires, par ailleurs connu pour revendiquer publiquement ses attaches politiques à gauche, a bénéficié pour cette opération du soutien d'un proche de Donald Trump. Les investigations retracent les ramifications de ce montage financier entre Caracas, Paris et Hollywood.",
-          "contexte": "La renégociation des dettes souveraines de pays soumis à des sanctions internationales implique des montages financiers et juridiques très complexes. Les intermédiaires doivent naviguer entre les contraintes diplomatiques et les cercles d'influence transnationaux, ce qui suscite régulièrement des interrogations sur la compatibilité entre engagements idéologiques affichés et opportunités financières.",
-          "image": "https://www.franceinfo.fr/pictures/Z6_JC38ru5MVwuIdmD3u2YlwzDY/0x234:4500x2766/432x243/filters:format(jpg)/2026/05/27/6a16864022dd5161916010.jpg"
-        },
-        {
-          "titre": "Edmundo Gonzalez Urrutia, ex-candidat de l'opposition au Venezuela, est de retour d'exil",
-          "lien": "https://www.france24.com/fr/am%C3%A9riques/20261204-venezuela-edmundo-gonzalez-urrutia-ex-candidat-opposition-de-retour-d-exil",
-          "source": "France 24",
-          "date": "2026-12-04T04:24:36+01:00",
-          "resume": "L'ancien candidat de l'opposition à l'élection présidentielle vénézuélienne, Edmundo González Urrutia, est rentré à Caracas jeudi soir au terme de plus de deux ans d'exil en Espagne. Il a été accueilli à son arrivée par la dirigeante de l'opposition, María Corina Machado.",
-          "contexte": "Ce retour intervient dans un climat politique vénézuélien toujours tendu, marqué par des contestations électorales et de fortes pressions internationales sur le pouvoir en place. La présence physique de figures majeures de l'opposition sur le territoire national cherche généralement à remobiliser les partisans locaux et à relancer le dialogue sur la transition démocratique.",
-          "image": "https://s.france24.com/media/display/9b2d3246-ed7a-11f0-90b0-005056a97e36/w:1024/p:16x9/AP25029696674356.jpg"
-        },
-        {
-          "titre": "Le Sénat réduit de 400 millions d’euros l’aide médicale d’Etat pour les sans papiers",
-          "lien": "https://www.lemonde.fr/politique/article/2026/12/04/le-senat-reduit-de-400-millions-d-euros-l-aide-medicale-d-etat-pour-les-sans-papiers_6818068_823448.html",
-          "source": "Le Monde",
-          "date": "2026-12-04T02:52:13+01:00",
-          "resume": "Le Sénat a voté jeudi une diminution de 400 millions d'euros des crédits alloués à l'aide médicale de l'État (AME) destinée aux personnes sans papiers, fixant l'enveloppe à 800 millions d'euros. Les sénateurs ont par ailleurs durci les conditions d'accès et préconisé une révision du panier de soins pris en charge. Ces mesures, notamment défendues par Bruno Retailleau, ont rencontré l'opposition du gouvernement et des groupes de gauche.",
-          "contexte": "L'AME fait l'objet de débats récurrents au Parlement, la droite souhaitant en restreindre la portée budgétaire et limiter ce qu'elle perçoit comme un facteur d'attractivité migratoire. À l'inverse, ses défenseurs et les acteurs de la santé soulignent qu'un accès précoce aux soins évite l'engorgement des urgences et prévient la diffusion de maladies infectieuses.",
-          "image": "https://img.lemde.fr/2026/12/04/405/0/5904/2952/644/322/60/0/32be26a_upload-1-ynu3iwooiz4r-afp-20261001-c9xf34g-v1-highres-francepoliticssenatevote.jpg"
-        },
-        {
-          "titre": "Scandale bancaire au Paraguay : une deuxième phase de restitution de fonds commence",
-          "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261204-paraguay-ueno-scandale-bancaire-deuxieme-phase-restitution-fonds",
-          "source": "France 24",
-          "date": "2026-12-04T02:43:12+01:00",
-          "resume": "Une seconde phase d'indemnisation débute vendredi au Paraguay à la suite de la faillite de la banque Ueno, prévoyant le versement de sommes pouvant atteindre 40 000 dollars supplémentaires aux épargnants touchés. Cette crise financière avait provoqué la destitution puis la mise en examen de l'ancien chef de l'État Santiago Peña. Il lui était reproché d'avoir accordé des faveurs indues à cet établissement bancaire.",
-          "contexte": "L'effondrement d'un établissement financier fragilise souvent la confiance dans l'ensemble du système bancaire d'un pays et menace l'épargne populaire. Les procédures de restitution supervisées par les autorités visent à restaurer la stabilité économique et à apaiser une crise institutionnelle majeure causée par des soupçons de corruption au sommet de l'État.",
-          "image": "https://s.france24.com/media/display/ebe791e8-ef83-11f1-a6bd-bb901a9e300d/w:1024/p:16x9/AP26313615634204.jpg"
-        },
-        {
-          "titre": "Le militant écologiste et propalestinien suédois Andreas Malm interpellé à Paris",
-          "lien": "https://www.lemonde.fr/societe/article/2026/12/04/le-militant-ecologiste-et-propalestinien-suedois-andreas-malm-interpelle-a-paris_6818035_3224.html",
-          "source": "Le Monde",
-          "date": "2026-12-04T01:51:08+01:00",
-          "resume": "Le militant suédois pour le climat et la cause propalestinienne Andreas Malm a été arrêté par les forces de l'ordre à Paris et placé en centre de rétention administrative. Les raisons officielles de son interpellation n'ont pas été communiquées par les autorités. L'auteur et activiste devait participer vendredi à une conférence organisée à l'université de la Sorbonne.",
-          "contexte": "Andreas Malm est une figure intellectuelle connue pour ses théories prônant le sabotage d'infrastructures polluantes au nom de l'urgence écologique. Son placement en rétention peut être lié à des vérifications administratives de séjour ou à des mesures d'ordre public, dans un contexte de vigilance accrue des autorités autour des prises de parole militantes perçues comme radicales.",
-          "image": "https://img.lemde.fr/2026/12/04/581/0/2976/1488/644/322/60/0/94e91d2_upload-1-7o1h6irpid6g-afp-20220911-1422672944-v2-highres-2022torontointernationalfilmfestivalhowtoblo.jpg"
-        },
-        {
-          "titre": "Nouvelle journée de mobilisation des pompiers professionnels vendredi",
-          "lien": "https://www.lemonde.fr/societe/article/2026/12/04/nouvelle-journee-de-mobilisation-des-pompiers-professionnels-vendredi_6818002_3224.html",
-          "source": "Le Monde",
-          "date": "2026-12-04T01:36:38+01:00",
-          "resume": "Une nouvelle journée de grève et de manifestations a été annoncée pour vendredi par l'intersyndicale des sapeurs-pompiers professionnels en France. Les organisations syndicales réclament une augmentation des budgets alloués aux services départementaux d'incendie et de secours (SDIS) ainsi qu'une revalorisation des salaires. Elles exigent également que soit officiellement reconnue leur exposition professionnelle régulière à des agents toxiques et cancérogènes.",
-          "contexte": "Les services de secours font face à un alourdissement constant de leurs missions d'urgence, souvent accentué par les carences du système médical dans certains territoires et l'impact des crises climatiques. Les revendications sanitaires sur les fumées toxiques font écho à des alertes médicales croissantes concernant les risques accrus de maladies graves chez les pompiers au cours de leur carrière.",
-          "image": "https://img.lemde.fr/2026/11/05/1033/0/6500/3250/644/322/60/0/a5469c1_upload-1-j0zlf3gamzdf-kzihnioglu-sens-auxerre-mobilisation-05112026-24.jpg"
-        },
         {
           "titre": "Guerre en Ukraine : la Russie intensifie ses frappes sur Kiev et vise les infrastructures civiles",
           "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-la-russie-intensifie-ses-frappes-sur-kiev-et-vise-les-infrastructures-civiles_8313288.html#xtor=RSS-3-%5Bmonde%5D",
-          "source": "franceinfo Monde · franceinfo",
-          "date": "2026-12-04T00:03:30+01:00",
-          "resume": "La Russie a intensifié ses attaques en Ukraine en envoyant plus de 1 000 drones en une semaine, ciblant en particulier des infrastructures civiles à Kiev. Les autorités russes ont justifié ces frappes en invoquant des opérations militaires menées par l'Ukraine sur le territoire russe. En réponse à cette escalade, l'Allemagne a promis de renforcer son aide militaire et de fournir davantage de missiles de défense aérienne à Kiev, tout en invitant ses alliés à faire de même.",
-          "contexte": "Les frappes répétées contre les réseaux énergétiques et civils ukrainiens visent généralement à affaiblir la logistique adverse et le moral des populations en période de grand froid. Pour l'Ukraine, le renforcement de la défense antiaérienne est devenu une priorité absolue pour protéger ses villes, ce qui pousse les pays européens à accroître leurs livraisons de munitions et de systèmes d'interception.",
+          "source": "franceinfo Monde · France 24",
+          "date": "2026-12-04T07:50:19+01:00",
+          "resume": "La Russie a intensifié ses frappes sur l'Ukraine au cours de la semaine écoulée, envoyant plus de 1 000 drones et ciblant notamment des infrastructures civiles, des postes électriques ainsi que l'Opéra national de Kiev en pleine répétition. Ces attaques ont privé d'électricité la ville de Dnipro et sa région. Face à cette escalade, l'Allemagne a promis de renforcer son aide militaire à Kiev, tandis que Moscou justifie ses actions par les opérations ukrainiennes menées sur le sol russe.",
+          "contexte": "Cette recrudescence des bombardements s'inscrit dans la stratégie russe d'affaiblissement du réseau énergétique ukrainien à l'approche de la période hivernale, visant à briser le moral de la population. En réponse, les alliés occidentaux de l'Ukraine tentent d'accroitre leur soutien en équipements de défense antiaérienne pour contrer ces vagues de drones et de missiles.",
           "image": "https://www.franceinfo.fr/pictures/oivr9NY0GOIEWxcAaXxJ2XTDOr8/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/03/6b11d10b42489091407710.jpg"
+        },
+        {
+          "titre": "Hommage national aux victimes de l'attentat raciste dans les Yvelines : \"Un moment essentiel pour continuer à avancer\", estime le maire de La Verrière",
+          "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/direct-suivez-la-ceremonie-d-hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-presidee-par-sebastien-lecornu_8312757.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-04T07:39:42+01:00",
+          "resume": "Un hommage national a été rendu vendredi aux victimes de l'attentat raciste de Trappes et La Verrière dans la cour des Invalides, à Paris, lors d'une cérémonie présidée par Sébastien Lecornu en présence de trois victimes et de leurs familles. Six semaines après les faits, l'ambiance reste lourde et loin d'être revenue à la normale dans les communes des Yvelines.",
+          "contexte": "Les cérémonies d'hommage national constituent des moments solennels de recueillement pour la nation et de soutien aux proches endeuillés après des actes terroristes. Elles soulignent également la difficulté pour les communautés locales touchées de se reconstruire durablement au quotidien.",
+          "image": "https://www.franceinfo.fr/pictures/L8FLbQ3j7qmmpM9TVsIWAkYKcNI/0x175:5472x3253/432x243/filters:format(jpg)/2026/12/03/6b117f4524ffe294107373.jpg"
+        },
+        {
+          "titre": "En Norvège, le comité Nobel dans la tourmente après l'éviction inédite de son président",
+          "lien": "https://www.franceinfo.fr/monde/prix-nobel/en-norvege-le-comite-nobel-dans-la-tourmente-apres-l-eviction-inedite-de-son-president_8313801.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-04T07:39:13+01:00",
+          "resume": "À une semaine de la remise du prix Nobel de la paix, le comité Nobel est plongé dans une crise institutionnelle après l'éviction inédite de son président. Cette décision a été prise par le Parti travailliste en Norvège.",
+          "contexte": "Bien que le comité Nobel soit censé agir de manière indépendante des gouvernements, ses liens historiques avec la vie politique norvégienne suscitent parfois des tensions. Ce type de bouleversement institutionnel en amont de l'annonce du lauréat est extrêmement rare et interroge sur la gouvernance de l'institution.",
+          "image": "https://www.franceinfo.fr/pictures/aEbukXIJJIJFmJOGhc7vT5t22ZE/0x0:4735x2663/432x243/filters:format(jpg)/2026/12/04/6b1260017f8cd354480617.jpg"
+        },
+        {
+          "titre": "Les sénateurs réduisent à nouveau le budget de l'aide médicale d'Etat pour les étrangers sans-papiers",
+          "lien": "https://www.franceinfo.fr/sante/les-senateurs-reduisent-a-nouveau-le-budget-de-l-aide-medicale-d-etat-pour-les-etrangers-sans-papiers_8313780.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-04T07:32:17+01:00",
+          "resume": "Les sénateurs ont réduit de nouveau le budget de l'aide médicale d'État (AME) destinée aux étrangers sans-papiers, une mesure notamment portée par le candidat des Républicains Bruno Retailleau. Toutefois, cette disposition pourrait ne pas être retenue par le gouvernement dans la version finale du budget.",
+          "contexte": "La question de l'accès aux soins pour les sans-papiers et le financement de l'AME font régulièrement l'objet de vifs débats parlementaires entre la droite et la gauche, cristallisant les oppositions sur la politique migratoire et la maîtrise des dépenses de santé.",
+          "image": "https://www.franceinfo.fr/pictures/ZZRsmEg5WnFU1WC3Gt6zPSRV35o/0x692:7008x4634/432x243/filters:format(jpg)/2026/12/04/6b1259c52e32b268468159.jpg"
+        },
+        {
+          "titre": "Deux enquêtes ouvertes concernant le député RN Sébastien Chenu, notamment pour \"détournement de fonds publics\"",
+          "lien": "https://www.franceinfo.fr/politique/front-national/deux-enquetes-ouvertes-concernant-le-depute-rn-sebastien-chenu-notamment-pour-detournement-de-fonds-publics_8313609.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-04T07:24:49+01:00",
+          "resume": "Deux enquêtes ont été ouvertes concernant le député RN Sébastien Chenu, notamment pour des faits de 'détournement de fonds publics'. Le président du groupe du Rassemblement national à l'Assemblée a formellement contesté toute infraction pénale, dénonçant une manœuvre politique.",
+          "contexte": "Les enquêtes visant des personnalités politiques de premier plan sont fréquemment scrutées de près par l'opinion publique et les médias, soulevant des questions sur la probité des élus. Les concernés ont coutume de plaider la mise en cause politique pour disqualifier les procédures judiciaires.",
+          "image": "https://www.franceinfo.fr/pictures/BLORm85bKldEhszOqNpdUTtAbm0/0x585:5616x3744/432x243/filters:format(jpg)/2026/12/04/6b124f53c4028233072543.jpg"
+        },
+        {
+          "titre": "\"On ne quitte pas le navire sur un coup de tête\" : rester ou partir, le dilemme des préfets en cas d'accession au pouvoir de Marine Le Pen",
+          "lien": "https://www.franceinfo.fr/elections/on-ne-quitte-pas-le-navire-sur-un-coup-de-tete-rester-ou-partir-le-dilemme-des-prefets-en-cas-d-accession-au-pouvoir-de-marine-le-pen_8311050.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-04T07:10:14+01:00",
+          "resume": "À l'approche de l'élection présidentielle de 2027, plusieurs préfets s'interrogent sous couvert d'anonymat sur la perspective d'une accession au pouvoir de Marine Le Pen. Entre questionnements professionnels et convictions personnelles, ces représentants de l'État font face au dilemme de rester en poste ou de quitter leurs fonctions en cas de changement majeur de majorité.",
+          "contexte": "La haute fonction publique est traditionnellement tenue à un strict devoir de réserve et de loyauté envers le gouvernement en place, quel qu'il soit. L'hypothèse de l'arrivée au pouvoir de l'extrême droite soulève toutefois des interrogations inédites sur l'adhésion des grands commis de l'État à un nouveau projet politique.",
+          "image": "https://www.franceinfo.fr/pictures/z28OnhDah2g3KhMyHcnFqd7feWk/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/03/6b11718a79c83602464752.jpg"
+        },
+        {
+          "titre": "Malgré leur efficacité contre les intoxications mortelles, l'installation des détecteurs de monoxyde de carbone n'est pas un réflexe pour les foyers français",
+          "lien": "https://www.franceinfo.fr/sante/malgre-leur-efficacite-contre-les-intoxications-mortelles-l-installation-des-detecteurs-de-monoxyde-de-carbone-n-est-pas-un-reflexe-pour-les-foyers-francais_8313222.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-04T07:04:52+01:00",
+          "resume": "Selon une étude menée par l'Anses, l'installation de détecteurs de monoxyde de carbone n'est pas un réflexe pour les foyers français, malgré leur efficacité prouvée contre les intoxications mortelles et leur capacité à sauver des vies face à ce gaz indolore.",
+          "contexte": "Le monoxyde de carbone est un gaz toxique émis par des appareils de chauffage défectueux ou une mauvaise ventilation, particulièrement dangereux en période hivernale. Les autorités sanitaires mènent régulièrement des campagnes de prévention pour inciter à s'équiper de détecteurs homologués et à faire vérifier les installations.",
+          "image": "https://www.franceinfo.fr/pictures/cvolhvX6VuFNNSt0dHVbjf3XpNE/0x196:3777x2321/432x243/filters:format(jpg)/2026/12/03/6b11cdd312b13407648972.jpg"
+        },
+        {
+          "titre": "Cette enquête montre les raisons du stress et d'impact sur la santé mentale des jeunes",
+          "lien": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/cette-enquete-montre-les-raisons-du-stress-et-d-impact-sur-la-sante-mentale-des-jeunes_8313054.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-04T07:00:02+01:00",
+          "resume": "Un rapport intitulé Mentalo, fruit de recherches menées depuis 2024 sur la santé mentale des jeunes de 11 à 24 ans, met en évidence les principales sources de stress chez cette population. Selon les constats de l'enquête, c'est la scolarité qui affecte le plus la santé mentale des jeunes.",
+          "contexte": "La dégradation de la santé mentale des adolescents et des jeunes adultes est devenue un sujet de préoccupation croissante pour les professionnels de santé et les autorités éducatives. La pression liée aux performances scolaires et aux incertitudes sur l'avenir est souvent pointée du doigt pour expliquer cette tendance.",
+          "image": "https://www.franceinfo.fr/pictures/p2XeiZb4QlZKJ6b_uLc87zCyqmY/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/03/6b119a7bf20c7537483229.jpg"
         }
       ]
     }
@@ -2863,6 +2845,9 @@
     "L'histoire du biathlon",
     "Les accords Sykes-Picot et le Proche-Orient",
     "L'origine inattendue du Bluetooth",
-    "L'invention du volley-ball"
+    "L'invention du volley-ball",
+    "L'effet Veblen",
+    "La trêve de Noël de 1914",
+    "Le cadavre exquis"
   ]
 }
