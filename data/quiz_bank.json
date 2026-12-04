@@ -8954,6 +8954,118 @@
       "explication": "Chaque individu réagit simplement et instantanément aux mouvements de ses sept plus proches voisins.",
       "lien": "",
       "image": ""
+    },
+    {
+      "id": "992e70e7a5",
+      "date": "2026-12-04",
+      "type": "actu",
+      "question": "Quel service de France 24 célèbre ses 20 ans en s'appuyant sur des images amateurs pour enquêter ?",
+      "choix": [
+        "CheckNews",
+        "Les Observateurs",
+        "Les Décodeurs",
+        "Le Vrai du Faux"
+      ],
+      "reponse": 1,
+      "explication": "Le service de vérification France 24 propose de découvrir les coulisses de son travail avec Les Observateurs, qui s'appuient sur des images amateurs.",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/les-observateurs/20261204-20-ans-de-france-24-dans-les-coulisses-des-observateurs",
+      "image": "https://s.france24.com/media/display/6bfb67a0-f007-11f1-b160-39135063a4e7/w:1024/p:16x9/main-20ans-lesobs-v2-1.png"
+    },
+    {
+      "id": "e9ca15f09d",
+      "date": "2026-12-04",
+      "type": "actu",
+      "question": "Quel pourcentage des cancers pourrait être évité selon le nouveau programme national de recherche sur la prévention en santé ?",
+      "choix": [
+        "Près de 40 %",
+        "Près de 60 %",
+        "Près de 20 %",
+        "Près de 80 %"
+      ],
+      "reponse": 0,
+      "explication": "L'article indique que 80 % des maladies cardio-vasculaires et près de 40 % des cancers pourraient être évités en agissant sur les facteurs modifiables.",
+      "lien": "https://www.lemonde.fr/sciences/article/2026/12/04/le-gouvernement-lance-le-premier-programme-national-de-recherche-sur-la-prevention-en-sante-nombre-de-maladies-pourraient-etre-evitees-ou-traitees-plus-tot_6818284_1650684.html",
+      "image": "https://img.lemde.fr/2026/12/04/368/0/4417/2208/644/322/60/0/6f23814_upload-1-uiradwrccgsa-afp-20240118-34fr9ex-v3-highres-francecorsicademographicsfamilychildrenmaternit.jpg"
+    },
+    {
+      "id": "3d85dfab02",
+      "date": "2026-12-04",
+      "type": "actu",
+      "question": "Combien de millions d'euros Michel Platini réclame-t-il à la FIFA en justice ?",
+      "choix": [
+        "Environ 85 millions",
+        "Environ 15 millions",
+        "Environ 35 millions",
+        "Environ 55 millions"
+      ],
+      "reponse": 3,
+      "explication": "Michel Platini assigne la FIFA en justice et exige près de 55 millions d'euros de réparation pour sa suspension de 2015 et 2016.",
+      "lien": "https://www.lemonde.fr/sport/article/2026/12/04/michel-platini-reclame-pres-de-55-millions-d-euros-a-la-fifa-de-gianni-infantino_6818281_3242.html",
+      "image": "https://img.lemde.fr/2025/08/28/416/0/5000/2500/644/322/60/0/f837439_ftp-import-images-1-ace0cwnq5tqa-5732844-01-06.jpg"
+    },
+    {
+      "id": "2f45142fcc",
+      "date": "2026-12-04",
+      "type": "actu",
+      "question": "De quelle ville François Hollande est-il actuellement député socialiste ?",
+      "choix": [
+        "Corrèze",
+        "Tulle",
+        "Ussel",
+        "Brive-la-Gaillarde"
+      ],
+      "reponse": 0,
+      "explication": "L'ancien président est décrit comme actuellement député socialiste de Corrèze, maintenant le suspense pour 2027.",
+      "lien": "https://www.franceinfo.fr/politique/francois-hollande/direct-francois-hollande-re-lui-president-regardez-le-documentaire-de-franceinfo-consacre-a-l-ex-chef-de-l-etat-qui-maintient-le-suspense-sur-ses-ambitions-pour-2027_8312727.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/ErpW5GC98ds57WMNat_2QrXFR3U/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/03/6b11d6230a046284099251.png"
+    },
+    {
+      "id": "ecbf004bd7",
+      "date": "2026-12-04",
+      "type": "actu",
+      "question": "Quel hôpital français a subi un important piratage informatique fin novembre 2026 ?",
+      "choix": [
+        "Le CHU de Lyon",
+        "Le CHU de Marseille",
+        "Le CHU de Lille",
+        "Le CHU de Bordeaux"
+      ],
+      "reponse": 3,
+      "explication": "L'article mentionne explicitement le piratage informatique du CHU de Bordeaux entraînant le vol des données de plus de quatre millions de patients.",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/on-a-eu-un-sous-investissement-en-cybersecurite-pendant-des-annees-explique-un-specialiste-apres-le-piratage-du-chu-de-bordeaux_8315175.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/NO-vsVE2wrfpdS4cOMavwuEgx_I/0x0:4297x2415/432x243/filters:format(jpg)/2021/06/03/phpe4MfHL.jpg"
+    },
+    {
+      "id": "e151c4159f",
+      "date": "2026-12-04",
+      "type": "culture",
+      "question": "Qu'est-ce que l'effet Veblen en économie ?",
+      "choix": [
+        "L'augmentation de l'attrait d'un produit de luxe lorsque son prix est particulièrement élevé",
+        "La baisse de la demande lorsque le prix d'un produit augmente",
+        "La diminution du coût de production grâce aux économies d'échelle",
+        "La stagnation des prix en période de forte inflation"
+      ],
+      "reponse": 0,
+      "explication": "L'effet Veblen désigne le comportement où un tarif particulièrement élevé renforce l'attrait d'achat pour des articles haut de gamme servant d'indicateurs de prestige.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "bfabf604e0",
+      "date": "2026-12-04",
+      "type": "culture",
+      "question": "D'où vient le nom du jeu de création collaborative 'le cadavre exquis' ?",
+      "choix": [
+        "D'un poème maudit écrit par Arthur Rimbaud",
+        "D'une formule magique inventée au Moyen Âge",
+        "Du titre d'un tableau célèbre de Salvador Dalí",
+        "De la première phrase obtenue lors de son invention par les surréalistes"
+      ],
+      "reponse": 3,
+      "explication": "Le jeu doit son nom à la toute première proposition obtenue lors de son invention par les surréalistes dans les années 1920 : 'Le cadavre exquis boira le vin nouveau'.",
+      "lien": "",
+      "image": ""
     }
   ]
 }

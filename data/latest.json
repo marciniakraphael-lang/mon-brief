@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
-  "mode": "morning",
-  "updated": "2026-12-04T07:56:35.056851+01:00",
+  "mode": "evening",
+  "updated": "2026-12-04T18:41:35.393378+01:00",
   "deja_presente": [
     {
       "titre": "De nouvelles frappes russes ont fait au moins 24 morts en Ukraine, dont dix à Kiev",
@@ -161,76 +161,103 @@
   ],
   "aujourdhui": [
     {
-      "titre": "Guerre en Ukraine : la Russie intensifie ses frappes sur Kiev et vise les infrastructures civiles",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-la-russie-intensifie-ses-frappes-sur-kiev-et-vise-les-infrastructures-civiles_8313288.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde · France 24",
-      "date": "2026-12-04T07:50:19+01:00",
-      "resume": "La Russie a intensifié ses frappes sur l'Ukraine au cours de la semaine écoulée, envoyant plus de 1 000 drones et ciblant notamment des infrastructures civiles, des postes électriques ainsi que l'Opéra national de Kiev en pleine répétition. Ces attaques ont privé d'électricité la ville de Dnipro et sa région. Face à cette escalade, l'Allemagne a promis de renforcer son aide militaire à Kiev, tandis que Moscou justifie ses actions par les opérations ukrainiennes menées sur le sol russe.",
-      "contexte": "Cette recrudescence des bombardements s'inscrit dans la stratégie russe d'affaiblissement du réseau énergétique ukrainien à l'approche de la période hivernale, visant à briser le moral de la population. En réponse, les alliés occidentaux de l'Ukraine tentent d'accroitre leur soutien en équipements de défense antiaérienne pour contrer ces vagues de drones et de missiles.",
-      "image": "https://www.franceinfo.fr/pictures/oivr9NY0GOIEWxcAaXxJ2XTDOr8/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/03/6b11d10b42489091407710.jpg"
+      "titre": "20 ans de France 24 : dans les coulisses des Observateurs",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/les-observateurs/20261204-20-ans-de-france-24-dans-les-coulisses-des-observateurs",
+      "source": "France 24",
+      "date": "2026-12-04T18:37:35+01:00",
+      "resume": "À l'occasion de ses 20 ans, le service de vérification France 24 propose de découvrir les coulisses de son travail avec les Observateurs. Cette rédaction s'appuie sur des images amateurs pour raconter l'actualité différemment. Trois journalistes reviennent sur des enquêtes emblématiques menées en Haïti, au Mali et en Iran.",
+      "contexte": "Le journalisme participatif et la vérification par l'image (fact-checking) ont pris une place centrale dans les médias modernes face à la multiplication des fausses informations en ligne. Ce type d'initiative vise à renforcer la transparence de l'information et à impliquer directement les citoyens dans le traitement de l'actualité internationale.",
+      "image": "https://s.france24.com/media/display/6bfb67a0-f007-11f1-b160-39135063a4e7/w:1024/p:16x9/main-20ans-lesobs-v2-1.png"
     },
     {
-      "titre": "Hommage national aux victimes de l'attentat raciste dans les Yvelines : \"Un moment essentiel pour continuer à avancer\", estime le maire de La Verrière",
+      "titre": "Soldats salvadoriens en Haïti : tournant sécuritaire ou opération de com du président Bukele ?",
+      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261204-soldats-salvadoriens-ha%C3%AFti-tournant-s%C3%A9curitaire-op%C3%A9ration-com-pr%C3%A9sident-bukele",
+      "source": "France 24",
+      "date": "2026-12-04T18:36:03+01:00",
+      "resume": "Des troupes salvadoriennes ont été déployées fin octobre en Haïti pour aider les forces locales à reprendre du terrain dans la capitale, Port-au-Prince. Cette dernière est en grande partie contrôlée par des gangs armés. Si l'opération a été globalement bien accueillie par les habitants, des interrogations subsistent concernant les méthodes employées et l'opacité de ce déploiement massif.",
+      "contexte": "Haïti fait face à une crise sécuritaire et humanitaire majeure marquée par l'omniprésence des gangs armés qui paralyse le pays. Le recours à des forces étrangères, notamment du Salvador dont les méthodes musclées contre la criminalité font beaucoup parler, suscite des débats sur l'efficacité et le respect des droits humains.",
+      "image": "https://s.france24.com/media/display/262caa6c-ef22-11f1-9a99-3d6b480227b1/w:1024/p:16x9/AP26331702501659.jpg"
+    },
+    {
+      "titre": "Le gouvernement lance le premier programme national de recherche sur la prévention en santé : « Nombre de maladies pourraient être évitées ou traitées plus tôt »",
+      "lien": "https://www.lemonde.fr/sciences/article/2026/12/04/le-gouvernement-lance-le-premier-programme-national-de-recherche-sur-la-prevention-en-sante-nombre-de-maladies-pourraient-etre-evitees-ou-traitees-plus-tot_6818284_1650684.html",
+      "source": "Le Monde",
+      "date": "2026-12-04T18:30:00+01:00",
+      "resume": "Le gouvernement a lancé vendredi le premier programme national de recherche sur la prévention en santé, doté d'un budget de 62,5 millions d'euros sur cinq ans. Ce plan vise notamment à identifier les expositions évitables et à hiérarchiser les risques, en se concentrant en priorité sur les enfants et adolescents. L'objectif est d'agir sur les facteurs modifiables tels que le tabac ou les polluants, sachant que 80 % des maladies cardio-vascularies et près de 40 % des cancers pourraient ainsi être évités.",
+      "contexte": "La prévention en santé publique représente un enjeu économique et social majeur pour réduire la charge pesant sur le système de soins. Mieux cibler les facteurs de risque environnementaux et comportementaux permet généralement de limiter l'apparition de maladies chroniques coûteuses et invalidantes à long terme.",
+      "image": "https://img.lemde.fr/2026/12/04/368/0/4417/2208/644/322/60/0/6f23814_upload-1-uiradwrccgsa-afp-20240118-34fr9ex-v3-highres-francecorsicademographicsfamilychildrenmaternit.jpg"
+    },
+    {
+      "titre": "Michel Platini réclame près de 55 millions d’euros à la FIFA de Gianni Infantino",
+      "lien": "https://www.lemonde.fr/sport/article/2026/12/04/michel-platini-reclame-pres-de-55-millions-d-euros-a-la-fifa-de-gianni-infantino_6818281_3242.html",
+      "source": "Le Monde",
+      "date": "2026-12-04T18:21:52+01:00",
+      "resume": "L'ancien capitaine de l'équipe de France de football Michel Platini assigne la FIFA en justice et exige près de 55 millions d'euros de réparation. Il réclame cette somme pour compenser les préjudices subis lors de sa suspension prononcée par l'instance internationale en 2015 et 2016. Une audience de mise en état doit se tenir mardi à Marseille.",
+      "contexte": "Cette démarche s'inscrit dans la suite judiciaire des affaires de corruption et des sanctions qui ont secoué les instances dirigeantes du football mondial au milieu des années 2010. Les recours juridiques de ce type visent souvent à contester la légitimité des suspensions et à obtenir des compensations financières pour atteinte à la réputation.",
+      "image": "https://img.lemde.fr/2025/08/28/416/0/5000/2500/644/322/60/0/f837439_ftp-import-images-1-ace0cwnq5tqa-5732844-01-06.jpg"
+    },
+    {
+      "titre": "Iran : une photo prouve que les Gardiens de la Révolution utilisent des terminaux Starlink",
+      "lien": "https://www.france24.com/fr/moyen-orient/20261204-photo-preuve-iran-utilise-starlink-contre-etats-unis",
+      "source": "France 24",
+      "date": "2026-12-04T18:20:50+01:00",
+      "resume": "Une photo publiée sur les réseaux sociaux par des comptes proches des Gardiens de la révolution prouve que l'Iran utilise des terminaux Starlink. Cette découverte des Observateurs de France 24 contredit les récents démentis formulés par la société d'Elon Musk concernant l'utilisation militaire de son service Internet par satellite dans le cadre du conflit avec les États-Unis.",
+      "contexte": "Les technologies de communication par satellite comme Starlink jouent un rôle géopolitique croissant en offrant des connexions Internet résistantes aux censures étatiques ou aux destructions d'infrastructures. Leur utilisation par des régimes ou des forces armées sous sanctions pose des questions complexes de régulation et de sécurité internationale.",
+      "image": "https://s.france24.com/media/display/2404fdc2-efd4-11f1-827a-6f4f4903fd92/w:1024/p:16x9/starlink-in-Iran.jpg"
+    },
+    {
+      "titre": "Trois hommes mis en examen dans l'enquête sur Brixhub, un moteur de recherche illicite qui revend des données personnelles volées",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-franceinfo-trois-hommes-mis-en-examen-dans-l-enquete-sur-brixhub-un-moteur-de-recherche-illicite-qui-revend-des-donnees-personnelles-volees_8315079.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-04T18:18:43+01:00",
+      "resume": "Quatre hommes âgés de 15 à 21 ans ont été interpellés fin novembre dans l'enquête sur Brixhub, un moteur de recherche illicite. Trois d'entre eux ont été mis en examen. Le site revendait des données personnelles provenant généralement de piratages et concernant plusieurs millions de personnes.",
+      "contexte": "Le vol et la revente de données personnelles constituent un marché noir lucratif sur Internet, alimenté par la fréquence croissante des cyberattaques contre des entreprises et des services publics. Les autorités renforcent la traque des administrateurs de plateformes facilitant l'accès à ces informations dérobées.",
+      "image": "https://www.franceinfo.fr/pictures/lpBBOBIkIxO4hBiuWt3gwA4fKyM/0x0:6238x3508/432x243/filters:format(jpg)/2026/12/04/6b12edff33157057347362.jpg"
+    },
+    {
+      "titre": "\"François Hollande, (re)lui président ?\" : regardez le documentaire de franceinfo consacré à l'ex-chef de l'Etat, qui maintient le suspense sur ses ambitions pour 2027",
+      "lien": "https://www.franceinfo.fr/politique/francois-hollande/direct-francois-hollande-re-lui-president-regardez-le-documentaire-de-franceinfo-consacre-a-l-ex-chef-de-l-etat-qui-maintient-le-suspense-sur-ses-ambitions-pour-2027_8312727.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-04T18:15:01+01:00",
+      "resume": "L'ancien président de la République François Hollande maintient le suspense sur ses ambitions pour l'élection présidentielle de 2027. Actuellement député socialiste de Corrèze, il a indiqué vouloir attendre le mois de février pour se prononcer clairement sur une éventuelle candidature.",
+      "contexte": "À l'approche de l'élection présidentielle, les personnalités politiques multiplient les prises de parole et les formats médiatiques pour tester leur popularité et préparer le terrain. Le retour d'anciens dirigeants sur le devant de la scène s'inscrit souvent dans des recompositions partisanes complexes.",
+      "image": "https://www.franceinfo.fr/pictures/ErpW5GC98ds57WMNat_2QrXFR3U/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/03/6b11d6230a046284099251.png"
+    },
+    {
+      "titre": "Frais de campagne du RN : Axel Loustau et Frédéric Chatillon mis en examen, soupçonnés d’avoir gonflé des factures de leurs prestations",
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/04/frais-de-campagne-du-rn-axel-loustau-et-frederic-chatillon-mis-en-examen-soupconnes-d-avoir-gonfle-des-factures-de-leurs-prestations_6818280_823448.html",
+      "source": "Le Monde · franceinfo",
+      "date": "2026-12-04T18:08:12+01:00",
+      "resume": "Axel Loustau et Frédéric Chatillon, deux anciens membres du GUD et proches de Marine Le Pen, ont été mis en examen et placés sous contrôle judiciaire. Ils sont soupçonnés d'avoir surfacturé des prestations publicitaires lors des campagnes électorales du Rassemblement national pour la présidentielle et les législatives de 2022 ainsi que pour les législatives de 2024.",
+      "contexte": "Le financement des campagnes électorales et la gestion des comptes des partis politiques font l'objet de contrôles stricts en France par la Commission nationale des comptes de campagne et des financements politiques (CNCCFP). Les soupçons de surfacturation via des prestataires proches constituent une infraction régulièrement ciblée par la justice financière.",
+      "image": "https://img.lemde.fr/2026/12/04/260/0/3115/1557/644/322/60/0/133b0e3_upload-1-87uws6ey9dqz-afp-20191106-1m16jk-v1-highres-francejusticepolitcstrial.jpg"
+    },
+    {
+      "titre": "Présidentielle 2027 : Marine Le Pen dénonce \"une stratégie de la tension de LFI\" après le blocage du convoi de Jordan Bardella en Guadeloupe",
+      "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-la-vie-politique-est-de-plus-en-plus-violente-deplore-le-ministre-des-comptes-publics-apres-le-blocage-du-convoi-de-jordan-bardella_8313810.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-04T18:07:42+01:00",
+      "resume": "La présidente du Rassemblement national Marine Le Pen a dénoncé une « stratégie de la tension de LFI » après le blocage du convoi de Jordan Bardella en Guadeloupe. Ce déplacement a été perturbé par quelques dizaines de militants qui ont chahuté le président du parti.",
+      "contexte": "Les déplacements des personnalités politiques dans les outre-mer ou lors de campagnes sont fréquemment l'occasion de mobilisations locales tendues. Ces incidents illustrent la polarisation du débat politique national qui se répercute parfois de manière vive sur le terrain.",
+      "image": "https://www.franceinfo.fr/pictures/mAdvh1Ms-ioDqrjnCFQV_3MYOU0/0x287:5528x3397/432x243/filters:format(jpg)/2026/12/04/6b1292de5bbfe809700464.jpg"
+    },
+    {
+      "titre": "Attentat raciste de Trappes et La Verrière : une marche citoyenne en mémoire de Pengo Bossio Wangi et des autres victimes a eu lieu à Paris",
       "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/direct-suivez-la-ceremonie-d-hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-presidee-par-sebastien-lecornu_8312757.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-04T07:39:42+01:00",
-      "resume": "Un hommage national a été rendu vendredi aux victimes de l'attentat raciste de Trappes et La Verrière dans la cour des Invalides, à Paris, lors d'une cérémonie présidée par Sébastien Lecornu en présence de trois victimes et de leurs familles. Six semaines après les faits, l'ambiance reste lourde et loin d'être revenue à la normale dans les communes des Yvelines.",
-      "contexte": "Les cérémonies d'hommage national constituent des moments solennels de recueillement pour la nation et de soutien aux proches endeuillés après des actes terroristes. Elles soulignent également la difficulté pour les communautés locales touchées de se reconstruire durablement au quotidien.",
-      "image": "https://www.franceinfo.fr/pictures/L8FLbQ3j7qmmpM9TVsIWAkYKcNI/0x175:5472x3253/432x243/filters:format(jpg)/2026/12/03/6b117f4524ffe294107373.jpg"
+      "date": "2026-12-04T18:06:57+01:00",
+      "resume": "Une marche citoyenne a eu lieu à Paris entre la place de la République et celle de la Bastille en mémoire de Pengo Bossio Wangi et des autres victimes de l'attentat raciste de Trappes et La Verrière. Cette mobilisation a été initiée par la mère et les deux sœurs du jeune homme de 26 ans tué dans l'attaque.",
+      "contexte": "Les marches blanches et citoyennes organisées par les proches de victimes de crimes racistes ou violents servent à la fois d'exutoire pour le deuil familial et d'appel public à la justice et à la lutte contre les discriminations. Elles rassemblent généralement des soutiens militants et associatifs.",
+      "image": "https://www.franceinfo.fr/pictures/UE9DKePAl1FahYgeXiHq3960imI/0x202:7942x4669/432x243/filters:format(jpg)/2026/12/04/6b12c8b198e13536953555.jpg"
     },
     {
-      "titre": "En Norvège, le comité Nobel dans la tourmente après l'éviction inédite de son président",
-      "lien": "https://www.franceinfo.fr/monde/prix-nobel/en-norvege-le-comite-nobel-dans-la-tourmente-apres-l-eviction-inedite-de-son-president_8313801.html#xtor=RSS-3-[lestitres]",
+      "titre": "\"On a eu un sous-investissement en cybersécurité pendant des années\", explique un spécialiste après le piratage du CHU de Bordeaux",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/on-a-eu-un-sous-investissement-en-cybersecurite-pendant-des-annees-explique-un-specialiste-apres-le-piratage-du-chu-de-bordeaux_8315175.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-04T07:39:13+01:00",
-      "resume": "À une semaine de la remise du prix Nobel de la paix, le comité Nobel est plongé dans une crise institutionnelle après l'éviction inédite de son président. Cette décision a été prise par le Parti travailliste en Norvège.",
-      "contexte": "Bien que le comité Nobel soit censé agir de manière indépendante des gouvernements, ses liens historiques avec la vie politique norvégienne suscitent parfois des tensions. Ce type de bouleversement institutionnel en amont de l'annonce du lauréat est extrêmement rare et interroge sur la gouvernance de l'institution.",
-      "image": "https://www.franceinfo.fr/pictures/aEbukXIJJIJFmJOGhc7vT5t22ZE/0x0:4735x2663/432x243/filters:format(jpg)/2026/12/04/6b1260017f8cd354480617.jpg"
-    },
-    {
-      "titre": "Les sénateurs réduisent à nouveau le budget de l'aide médicale d'Etat pour les étrangers sans-papiers",
-      "lien": "https://www.franceinfo.fr/sante/les-senateurs-reduisent-a-nouveau-le-budget-de-l-aide-medicale-d-etat-pour-les-etrangers-sans-papiers_8313780.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-04T07:32:17+01:00",
-      "resume": "Les sénateurs ont réduit de nouveau le budget de l'aide médicale d'État (AME) destinée aux étrangers sans-papiers, une mesure notamment portée par le candidat des Républicains Bruno Retailleau. Toutefois, cette disposition pourrait ne pas être retenue par le gouvernement dans la version finale du budget.",
-      "contexte": "La question de l'accès aux soins pour les sans-papiers et le financement de l'AME font régulièrement l'objet de vifs débats parlementaires entre la droite et la gauche, cristallisant les oppositions sur la politique migratoire et la maîtrise des dépenses de santé.",
-      "image": "https://www.franceinfo.fr/pictures/ZZRsmEg5WnFU1WC3Gt6zPSRV35o/0x692:7008x4634/432x243/filters:format(jpg)/2026/12/04/6b1259c52e32b268468159.jpg"
-    },
-    {
-      "titre": "Deux enquêtes ouvertes concernant le député RN Sébastien Chenu, notamment pour \"détournement de fonds publics\"",
-      "lien": "https://www.franceinfo.fr/politique/front-national/deux-enquetes-ouvertes-concernant-le-depute-rn-sebastien-chenu-notamment-pour-detournement-de-fonds-publics_8313609.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-04T07:24:49+01:00",
-      "resume": "Deux enquêtes ont été ouvertes concernant le député RN Sébastien Chenu, notamment pour des faits de 'détournement de fonds publics'. Le président du groupe du Rassemblement national à l'Assemblée a formellement contesté toute infraction pénale, dénonçant une manœuvre politique.",
-      "contexte": "Les enquêtes visant des personnalités politiques de premier plan sont fréquemment scrutées de près par l'opinion publique et les médias, soulevant des questions sur la probité des élus. Les concernés ont coutume de plaider la mise en cause politique pour disqualifier les procédures judiciaires.",
-      "image": "https://www.franceinfo.fr/pictures/BLORm85bKldEhszOqNpdUTtAbm0/0x585:5616x3744/432x243/filters:format(jpg)/2026/12/04/6b124f53c4028233072543.jpg"
-    },
-    {
-      "titre": "\"On ne quitte pas le navire sur un coup de tête\" : rester ou partir, le dilemme des préfets en cas d'accession au pouvoir de Marine Le Pen",
-      "lien": "https://www.franceinfo.fr/elections/on-ne-quitte-pas-le-navire-sur-un-coup-de-tete-rester-ou-partir-le-dilemme-des-prefets-en-cas-d-accession-au-pouvoir-de-marine-le-pen_8311050.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-04T07:10:14+01:00",
-      "resume": "À l'approche de l'élection présidentielle de 2027, plusieurs préfets s'interrogent sous couvert d'anonymat sur la perspective d'une accession au pouvoir de Marine Le Pen. Entre questionnements professionnels et convictions personnelles, ces représentants de l'État font face au dilemme de rester en poste ou de quitter leurs fonctions en cas de changement majeur de majorité.",
-      "contexte": "La haute fonction publique est traditionnellement tenue à un strict devoir de réserve et de loyauté envers le gouvernement en place, quel qu'il soit. L'hypothèse de l'arrivée au pouvoir de l'extrême droite soulève toutefois des interrogations inédites sur l'adhésion des grands commis de l'État à un nouveau projet politique.",
-      "image": "https://www.franceinfo.fr/pictures/z28OnhDah2g3KhMyHcnFqd7feWk/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/03/6b11718a79c83602464752.jpg"
-    },
-    {
-      "titre": "Malgré leur efficacité contre les intoxications mortelles, l'installation des détecteurs de monoxyde de carbone n'est pas un réflexe pour les foyers français",
-      "lien": "https://www.franceinfo.fr/sante/malgre-leur-efficacite-contre-les-intoxications-mortelles-l-installation-des-detecteurs-de-monoxyde-de-carbone-n-est-pas-un-reflexe-pour-les-foyers-francais_8313222.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-04T07:04:52+01:00",
-      "resume": "Selon une étude menée par l'Anses, l'installation de détecteurs de monoxyde de carbone n'est pas un réflexe pour les foyers français, malgré leur efficacité prouvée contre les intoxications mortelles et leur capacité à sauver des vies face à ce gaz indolore.",
-      "contexte": "Le monoxyde de carbone est un gaz toxique émis par des appareils de chauffage défectueux ou une mauvaise ventilation, particulièrement dangereux en période hivernale. Les autorités sanitaires mènent régulièrement des campagnes de prévention pour inciter à s'équiper de détecteurs homologués et à faire vérifier les installations.",
-      "image": "https://www.franceinfo.fr/pictures/cvolhvX6VuFNNSt0dHVbjf3XpNE/0x196:3777x2321/432x243/filters:format(jpg)/2026/12/03/6b11cdd312b13407648972.jpg"
-    },
-    {
-      "titre": "Cette enquête montre les raisons du stress et d'impact sur la santé mentale des jeunes",
-      "lien": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/cette-enquete-montre-les-raisons-du-stress-et-d-impact-sur-la-sante-mentale-des-jeunes_8313054.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-04T07:00:02+01:00",
-      "resume": "Un rapport intitulé Mentalo, fruit de recherches menées depuis 2024 sur la santé mentale des jeunes de 11 à 24 ans, met en évidence les principales sources de stress chez cette population. Selon les constats de l'enquête, c'est la scolarité qui affecte le plus la santé mentale des jeunes.",
-      "contexte": "La dégradation de la santé mentale des adolescents et des jeunes adultes est devenue un sujet de préoccupation croissante pour les professionnels de santé et les autorités éducatives. La pression liée aux performances scolaires et aux incertitudes sur l'avenir est souvent pointée du doigt pour expliquer cette tendance.",
-      "image": "https://www.franceinfo.fr/pictures/p2XeiZb4QlZKJ6b_uLc87zCyqmY/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/03/6b119a7bf20c7537483229.jpg"
+      "date": "2026-12-04T18:00:49+01:00",
+      "resume": "Le CHU de Bordeaux a subi un piratage informatique le 23 novembre 2026, entraînant le vol des données de plus de quatre millions de patients. Selon le spécialiste Gérôme Billois, ces attaques permettent aux cybercriminels de monétiser les informations dérobées de plusieurs manières, tout en soulignant l'existence d'un sous-investissement chronique en cybersécurité.",
+      "contexte": "Les établissements de santé constituent des cibles privilégiées pour les cybercriminels en raison de la valeur des données médicales et personnelles qu'ils hébergent, ainsi que de la criticité de leurs systèmes. Ces incidents mettent en lumière la vulnérabilité des infrastructures publiques face aux rançongiciels et aux vols massifs de données.",
+      "image": "https://www.franceinfo.fr/pictures/NO-vsVE2wrfpdS4cOMavwuEgx_I/0x0:4297x2415/432x243/filters:format(jpg)/2021/06/03/phpe4MfHL.jpg"
     }
   ],
   "culture": [
@@ -256,5 +283,118 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Cadavre_exquis_color_b_def.jpg/960px-Cadavre_exquis_color_b_def.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     }
   ],
-  "quiz_jour": []
+  "quiz_jour": [
+    {
+      "id": "992e70e7a5",
+      "date": "2026-12-04",
+      "type": "actu",
+      "question": "Quel service de France 24 célèbre ses 20 ans en s'appuyant sur des images amateurs pour enquêter ?",
+      "choix": [
+        "CheckNews",
+        "Les Observateurs",
+        "Les Décodeurs",
+        "Le Vrai du Faux"
+      ],
+      "reponse": 1,
+      "explication": "Le service de vérification France 24 propose de découvrir les coulisses de son travail avec Les Observateurs, qui s'appuient sur des images amateurs.",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/les-observateurs/20261204-20-ans-de-france-24-dans-les-coulisses-des-observateurs",
+      "image": "https://s.france24.com/media/display/6bfb67a0-f007-11f1-b160-39135063a4e7/w:1024/p:16x9/main-20ans-lesobs-v2-1.png"
+    },
+    {
+      "id": "e9ca15f09d",
+      "date": "2026-12-04",
+      "type": "actu",
+      "question": "Quel pourcentage des cancers pourrait être évité selon le nouveau programme national de recherche sur la prévention en santé ?",
+      "choix": [
+        "Près de 40 %",
+        "Près de 60 %",
+        "Près de 20 %",
+        "Près de 80 %"
+      ],
+      "reponse": 0,
+      "explication": "L'article indique que 80 % des maladies cardio-vasculaires et près de 40 % des cancers pourraient être évités en agissant sur les facteurs modifiables.",
+      "lien": "https://www.lemonde.fr/sciences/article/2026/12/04/le-gouvernement-lance-le-premier-programme-national-de-recherche-sur-la-prevention-en-sante-nombre-de-maladies-pourraient-etre-evitees-ou-traitees-plus-tot_6818284_1650684.html",
+      "image": "https://img.lemde.fr/2026/12/04/368/0/4417/2208/644/322/60/0/6f23814_upload-1-uiradwrccgsa-afp-20240118-34fr9ex-v3-highres-francecorsicademographicsfamilychildrenmaternit.jpg"
+    },
+    {
+      "id": "3d85dfab02",
+      "date": "2026-12-04",
+      "type": "actu",
+      "question": "Combien de millions d'euros Michel Platini réclame-t-il à la FIFA en justice ?",
+      "choix": [
+        "Environ 85 millions",
+        "Environ 15 millions",
+        "Environ 35 millions",
+        "Environ 55 millions"
+      ],
+      "reponse": 3,
+      "explication": "Michel Platini assigne la FIFA en justice et exige près de 55 millions d'euros de réparation pour sa suspension de 2015 et 2016.",
+      "lien": "https://www.lemonde.fr/sport/article/2026/12/04/michel-platini-reclame-pres-de-55-millions-d-euros-a-la-fifa-de-gianni-infantino_6818281_3242.html",
+      "image": "https://img.lemde.fr/2025/08/28/416/0/5000/2500/644/322/60/0/f837439_ftp-import-images-1-ace0cwnq5tqa-5732844-01-06.jpg"
+    },
+    {
+      "id": "2f45142fcc",
+      "date": "2026-12-04",
+      "type": "actu",
+      "question": "De quelle ville François Hollande est-il actuellement député socialiste ?",
+      "choix": [
+        "Corrèze",
+        "Tulle",
+        "Ussel",
+        "Brive-la-Gaillarde"
+      ],
+      "reponse": 0,
+      "explication": "L'ancien président est décrit comme actuellement député socialiste de Corrèze, maintenant le suspense pour 2027.",
+      "lien": "https://www.franceinfo.fr/politique/francois-hollande/direct-francois-hollande-re-lui-president-regardez-le-documentaire-de-franceinfo-consacre-a-l-ex-chef-de-l-etat-qui-maintient-le-suspense-sur-ses-ambitions-pour-2027_8312727.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/ErpW5GC98ds57WMNat_2QrXFR3U/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/03/6b11d6230a046284099251.png"
+    },
+    {
+      "id": "ecbf004bd7",
+      "date": "2026-12-04",
+      "type": "actu",
+      "question": "Quel hôpital français a subi un important piratage informatique fin novembre 2026 ?",
+      "choix": [
+        "Le CHU de Lyon",
+        "Le CHU de Marseille",
+        "Le CHU de Lille",
+        "Le CHU de Bordeaux"
+      ],
+      "reponse": 3,
+      "explication": "L'article mentionne explicitement le piratage informatique du CHU de Bordeaux entraînant le vol des données de plus de quatre millions de patients.",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/on-a-eu-un-sous-investissement-en-cybersecurite-pendant-des-annees-explique-un-specialiste-apres-le-piratage-du-chu-de-bordeaux_8315175.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/NO-vsVE2wrfpdS4cOMavwuEgx_I/0x0:4297x2415/432x243/filters:format(jpg)/2021/06/03/phpe4MfHL.jpg"
+    },
+    {
+      "id": "e151c4159f",
+      "date": "2026-12-04",
+      "type": "culture",
+      "question": "Qu'est-ce que l'effet Veblen en économie ?",
+      "choix": [
+        "L'augmentation de l'attrait d'un produit de luxe lorsque son prix est particulièrement élevé",
+        "La baisse de la demande lorsque le prix d'un produit augmente",
+        "La diminution du coût de production grâce aux économies d'échelle",
+        "La stagnation des prix en période de forte inflation"
+      ],
+      "reponse": 0,
+      "explication": "L'effet Veblen désigne le comportement où un tarif particulièrement élevé renforce l'attrait d'achat pour des articles haut de gamme servant d'indicateurs de prestige.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "bfabf604e0",
+      "date": "2026-12-04",
+      "type": "culture",
+      "question": "D'où vient le nom du jeu de création collaborative 'le cadavre exquis' ?",
+      "choix": [
+        "D'un poème maudit écrit par Arthur Rimbaud",
+        "D'une formule magique inventée au Moyen Âge",
+        "Du titre d'un tableau célèbre de Salvador Dalí",
+        "De la première phrase obtenue lors de son invention par les surréalistes"
+      ],
+      "reponse": 3,
+      "explication": "Le jeu doit son nom à la toute première proposition obtenue lors de son invention par les surréalistes dans les années 1920 : 'Le cadavre exquis boira le vin nouveau'.",
+      "lien": "",
+      "image": ""
+    }
+  ]
 }
