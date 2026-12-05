@@ -1,69 +1,251 @@
 {
   "date": "2026-12-05",
-  "mode": "evening",
-  "updated": "2026-12-05T01:42:53.900371+01:00",
-  "deja_presente": [],
-  "depuis_hier": [],
-  "aujourdhui": [
+  "mode": "morning",
+  "updated": "2026-12-05T13:19:44.169817+01:00",
+  "deja_presente": [
     {
-      "titre": "Récession, dette, pouvoir d'achat : la France décroche-t-elle ?",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261204-r%C3%A9cession-dette-pouvoir-d-achat-la-france-d%C3%A9croche-t-elle",
-      "source": "France 24",
-      "date": "2026-12-05T00:23:28+01:00",
-      "resume": "L'économiste Sylvain Bersinger est intervenu sur France 24 pour livrer son analyse de la santé économique de la France. Le constat met en avant un pays confronté à une récession et à un endettement lourd. Parallèlement, les investissements se trouvent au point mort et les tensions sur le marché du travail font craindre une remontée du chômage.",
-      "contexte": "Cette situation s'inscrit dans un climat de ralentissement économique européen, influencé par les répercussions de l'inflation et le coût accru du crédit. Un endettement élevé contraint généralement les marges de manœuvre de l'État, réduisant sa capacité à stimuler la croissance ou à investir. Si ces difficultés économiques se prolongent, elles risquent de peser durablement sur les finances publiques et sur le pouvoir d'achat des ménages.",
-      "image": "https://s.france24.com/media/display/55ee73be-f032-11f1-9111-bb901a9e300d/w:1024/p:16x9/FR-20261204-213008-214011-CS.jpg"
+      "titre": "Guerre en Ukraine : la Russie intensifie ses frappes sur Kiev et vise les infrastructures civiles",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-la-russie-intensifie-ses-frappes-sur-kiev-et-vise-les-infrastructures-civiles_8313288.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde · France 24",
+      "date": "2026-12-04T07:50:19+01:00",
+      "resume": "La Russie a intensifié ses frappes sur l'Ukraine au cours de la semaine écoulée, envoyant plus de 1 000 drones et ciblant notamment des infrastructures civiles, des postes électriques ainsi que l'Opéra national de Kiev en pleine répétition. Ces attaques ont privé d'électricité la ville de Dnipro et sa région. Face à cette escalade, l'Allemagne a promis de renforcer son aide militaire à Kiev, tandis que Moscou justifie ses actions par les opérations ukrainiennes menées sur le sol russe.",
+      "contexte": "Cette recrudescence des bombardements s'inscrit dans la stratégie russe d'affaiblissement du réseau énergétique ukrainien à l'approche de la période hivernale, visant à briser le moral de la population. En réponse, les alliés occidentaux de l'Ukraine tentent d'accroitre leur soutien en équipements de défense antiaérienne pour contrer ces vagues de drones et de missiles.",
+      "image": "https://www.franceinfo.fr/pictures/oivr9NY0GOIEWxcAaXxJ2XTDOr8/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/03/6b11d10b42489091407710.jpg"
+    },
+    {
+      "titre": "Hommage national aux victimes de l'attentat raciste dans les Yvelines : \"Un moment essentiel pour continuer à avancer\", estime le maire de La Verrière",
+      "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/direct-suivez-la-ceremonie-d-hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-presidee-par-sebastien-lecornu_8312757.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-04T07:39:42+01:00",
+      "resume": "Un hommage national a été rendu vendredi aux victimes de l'attentat raciste de Trappes et La Verrière dans la cour des Invalides, à Paris, lors d'une cérémonie présidée par Sébastien Lecornu en présence de trois victimes et de leurs familles. Six semaines après les faits, l'ambiance reste lourde et loin d'être revenue à la normale dans les communes des Yvelines.",
+      "contexte": "Les cérémonies d'hommage national constituent des moments solennels de recueillement pour la nation et de soutien aux proches endeuillés après des actes terroristes. Elles soulignent également la difficulté pour les communautés locales touchées de se reconstruire durablement au quotidien.",
+      "image": "https://www.franceinfo.fr/pictures/L8FLbQ3j7qmmpM9TVsIWAkYKcNI/0x175:5472x3253/432x243/filters:format(jpg)/2026/12/03/6b117f4524ffe294107373.jpg"
+    },
+    {
+      "titre": "En Norvège, le comité Nobel dans la tourmente après l'éviction inédite de son président",
+      "lien": "https://www.franceinfo.fr/monde/prix-nobel/en-norvege-le-comite-nobel-dans-la-tourmente-apres-l-eviction-inedite-de-son-president_8313801.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-04T07:39:13+01:00",
+      "resume": "À une semaine de la remise du prix Nobel de la paix, le comité Nobel est plongé dans une crise institutionnelle après l'éviction inédite de son président. Cette décision a été prise par le Parti travailliste en Norvège.",
+      "contexte": "Bien que le comité Nobel soit censé agir de manière indépendante des gouvernements, ses liens historiques avec la vie politique norvégienne suscitent parfois des tensions. Ce type de bouleversement institutionnel en amont de l'annonce du lauréat est extrêmement rare et interroge sur la gouvernance de l'institution.",
+      "image": "https://www.franceinfo.fr/pictures/aEbukXIJJIJFmJOGhc7vT5t22ZE/0x0:4735x2663/432x243/filters:format(jpg)/2026/12/04/6b1260017f8cd354480617.jpg"
+    },
+    {
+      "titre": "Les sénateurs réduisent à nouveau le budget de l'aide médicale d'Etat pour les étrangers sans-papiers",
+      "lien": "https://www.franceinfo.fr/sante/les-senateurs-reduisent-a-nouveau-le-budget-de-l-aide-medicale-d-etat-pour-les-etrangers-sans-papiers_8313780.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-04T07:32:17+01:00",
+      "resume": "Les sénateurs ont réduit de nouveau le budget de l'aide médicale d'État (AME) destinée aux étrangers sans-papiers, une mesure notamment portée par le candidat des Républicains Bruno Retailleau. Toutefois, cette disposition pourrait ne pas être retenue par le gouvernement dans la version finale du budget.",
+      "contexte": "La question de l'accès aux soins pour les sans-papiers et le financement de l'AME font régulièrement l'objet de vifs débats parlementaires entre la droite et la gauche, cristallisant les oppositions sur la politique migratoire et la maîtrise des dépenses de santé.",
+      "image": "https://www.franceinfo.fr/pictures/ZZRsmEg5WnFU1WC3Gt6zPSRV35o/0x692:7008x4634/432x243/filters:format(jpg)/2026/12/04/6b1259c52e32b268468159.jpg"
+    },
+    {
+      "titre": "Deux enquêtes ouvertes concernant le député RN Sébastien Chenu, notamment pour \"détournement de fonds publics\"",
+      "lien": "https://www.franceinfo.fr/politique/front-national/deux-enquetes-ouvertes-concernant-le-depute-rn-sebastien-chenu-notamment-pour-detournement-de-fonds-publics_8313609.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-04T07:24:49+01:00",
+      "resume": "Deux enquêtes ont été ouvertes concernant le député RN Sébastien Chenu, notamment pour des faits de 'détournement de fonds publics'. Le président du groupe du Rassemblement national à l'Assemblée a formellement contesté toute infraction pénale, dénonçant une manœuvre politique.",
+      "contexte": "Les enquêtes visant des personnalités politiques de premier plan sont fréquemment scrutées de près par l'opinion publique et les médias, soulevant des questions sur la probité des élus. Les concernés ont coutume de plaider la mise en cause politique pour disqualifier les procédures judiciaires.",
+      "image": "https://www.franceinfo.fr/pictures/BLORm85bKldEhszOqNpdUTtAbm0/0x585:5616x3744/432x243/filters:format(jpg)/2026/12/04/6b124f53c4028233072543.jpg"
+    },
+    {
+      "titre": "\"On ne quitte pas le navire sur un coup de tête\" : rester ou partir, le dilemme des préfets en cas d'accession au pouvoir de Marine Le Pen",
+      "lien": "https://www.franceinfo.fr/elections/on-ne-quitte-pas-le-navire-sur-un-coup-de-tete-rester-ou-partir-le-dilemme-des-prefets-en-cas-d-accession-au-pouvoir-de-marine-le-pen_8311050.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-04T07:10:14+01:00",
+      "resume": "À l'approche de l'élection présidentielle de 2027, plusieurs préfets s'interrogent sous couvert d'anonymat sur la perspective d'une accession au pouvoir de Marine Le Pen. Entre questionnements professionnels et convictions personnelles, ces représentants de l'État font face au dilemme de rester en poste ou de quitter leurs fonctions en cas de changement majeur de majorité.",
+      "contexte": "La haute fonction publique est traditionnellement tenue à un strict devoir de réserve et de loyauté envers le gouvernement en place, quel qu'il soit. L'hypothèse de l'arrivée au pouvoir de l'extrême droite soulève toutefois des interrogations inédites sur l'adhésion des grands commis de l'État à un nouveau projet politique.",
+      "image": "https://www.franceinfo.fr/pictures/z28OnhDah2g3KhMyHcnFqd7feWk/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/03/6b11718a79c83602464752.jpg"
+    },
+    {
+      "titre": "Malgré leur efficacité contre les intoxications mortelles, l'installation des détecteurs de monoxyde de carbone n'est pas un réflexe pour les foyers français",
+      "lien": "https://www.franceinfo.fr/sante/malgre-leur-efficacite-contre-les-intoxications-mortelles-l-installation-des-detecteurs-de-monoxyde-de-carbone-n-est-pas-un-reflexe-pour-les-foyers-francais_8313222.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-04T07:04:52+01:00",
+      "resume": "Selon une étude menée par l'Anses, l'installation de détecteurs de monoxyde de carbone n'est pas un réflexe pour les foyers français, malgré leur efficacité prouvée contre les intoxications mortelles et leur capacité à sauver des vies face à ce gaz indolore.",
+      "contexte": "Le monoxyde de carbone est un gaz toxique émis par des appareils de chauffage défectueux ou une mauvaise ventilation, particulièrement dangereux en période hivernale. Les autorités sanitaires mènent régulièrement des campagnes de prévention pour inciter à s'équiper de détecteurs homologués et à faire vérifier les installations.",
+      "image": "https://www.franceinfo.fr/pictures/cvolhvX6VuFNNSt0dHVbjf3XpNE/0x196:3777x2321/432x243/filters:format(jpg)/2026/12/03/6b11cdd312b13407648972.jpg"
+    },
+    {
+      "titre": "Cette enquête montre les raisons du stress et d'impact sur la santé mentale des jeunes",
+      "lien": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/cette-enquete-montre-les-raisons-du-stress-et-d-impact-sur-la-sante-mentale-des-jeunes_8313054.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-04T07:00:02+01:00",
+      "resume": "Un rapport intitulé Mentalo, fruit de recherches menées depuis 2024 sur la santé mentale des jeunes de 11 à 24 ans, met en évidence les principales sources de stress chez cette population. Selon les constats de l'enquête, c'est la scolarité qui affecte le plus la santé mentale des jeunes.",
+      "contexte": "La dégradation de la santé mentale des adolescents et des jeunes adultes est devenue un sujet de préoccupation croissante pour les professionnels de santé et les autorités éducatives. La pression liée aux performances scolaires et aux incertitudes sur l'avenir est souvent pointée du doigt pour expliquer cette tendance.",
+      "image": "https://www.franceinfo.fr/pictures/p2XeiZb4QlZKJ6b_uLc87zCyqmY/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/03/6b119a7bf20c7537483229.jpg"
     }
   ],
-  "culture": [],
-  "quiz_jour": [
+  "depuis_hier": [
     {
-      "id": "29b42dd86d",
-      "date": "2026-12-05",
-      "type": "actu",
-      "question": "Selon l'analyse de l'économiste Sylvain Bersinger, quelle évolution craint-on sur le marché du travail en France ?",
-      "choix": [
-        "Une vague massive de démissions",
-        "Une baisse généralisée des salaires",
-        "Une pénurie durable de main-d'œuvre",
-        "Une remontée du chômage"
-      ],
-      "reponse": 3,
-      "explication": "Le texte indique que les tensions sur le marché du travail font craindre une remontée du chômage.",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261204-r%C3%A9cession-dette-pouvoir-d-achat-la-france-d%C3%A9croche-t-elle",
-      "image": "https://s.france24.com/media/display/55ee73be-f032-11f1-9111-bb901a9e300d/w:1024/p:16x9/FR-20261204-213008-214011-CS.jpg"
+      "titre": "La décision pour l'appel d'offres des droits TV de la Ligue 1 reportée de plusieurs jours par la Ligue de football professionnel",
+      "lien": "https://www.franceinfo.fr/sports/foot/ligue-1/la-decision-pour-l-appel-d-offres-des-droits-tv-de-la-ligue-1-reportee-de-plusieurs-jours-par-la-ligue-de-football-professionnel_8315460.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-04T23:28:21+01:00",
+      "resume": "La Ligue de football professionnel a décidé de reporter de plusieurs jours sa décision concernant l'attribution de l'appel d'offres des droits de diffusion audiovisuelle de la Ligue 1. L'instance devait initialement statuer après le premier tour de cet appel d'offres, mais elle a repoussé la tenue de son conseil d'administration. Les nouveaux délais pour la délibération finale n'ont pas encore été précisés.",
+      "contexte": "La vente des droits télévisés constitue la principale source de revenus pour les clubs de football professionnel en France, conditionnant leurs budgets et leurs recrutements. Face aux incertitudes du marché des médias et au modèle économique parfois frileux des diffuseurs traditionnels ou des plateformes de streaming, les négociations s'avèrent particulièrement complexes. Un retard dans le processus traduit généralement des offres financières jugées insuffisantes par les dirigeants du football français.",
+      "image": "https://www.franceinfo.fr/pictures/8DJ2ODo00-eH1qjcowMHHEuv52E/0x38:3150x1809/432x243/filters:format(jpg)/2026/10/08/6ac773bce2354394821580.jpg"
     },
     {
-      "id": "c3a067fd8e",
-      "date": "2026-12-05",
-      "type": "actu",
-      "question": "D'après l'analyse économique diffusée sur France 24, dans quel état se trouvent actuellement les investissements en France ?",
-      "choix": [
-        "En légère reprise",
-        "En forte progression",
-        "Au point mort",
-        "À un niveau record"
-      ],
-      "reponse": 2,
-      "explication": "L'article mentionne que, parallèlement à la récession et à la dette, les investissements se trouvent au point mort.",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261204-r%C3%A9cession-dette-pouvoir-d-achat-la-france-d%C3%A9croche-t-elle",
-      "image": "https://s.france24.com/media/display/55ee73be-f032-11f1-9111-bb901a9e300d/w:1024/p:16x9/FR-20261204-213008-214011-CS.jpg"
+      "titre": "Guerre en Ukraine : Moscou relaie une fausse conversation entre Emmanuel Macron et le Premier ministre britannique",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-moscou-relaie-une-fausse-conversation-entre-emmanuel-macron-et-le-premier-ministre-britannique_8315376.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-04T21:29:46+01:00",
+      "resume": "Moscou et des médias prorusses ont diffusé une prétendue conversation entre le président français Emmanuel Macron et le Premier ministre britannique Andy Burnham. Selon cet enregistrement, le dirigeant français affirmerait vouloir prolonger le conflit en Ukraine. Paris et Londres ont fermement dénoncé un document entièrement faux après la convocation de leurs représentants diplomatiques respectifs en Russie. À cette occasion, l'ambassadeur français a déclaré qu'il était temps que les Européens participent aux pourparlers sur l'Ukraine.",
+      "contexte": "Cette polémique intervient dans un climat de forte guerre informationnelle entre la Russie et les pays occidentaux alliés de Kiev. L'utilisation et la fabrication de fausses communications visent généralement à fragiliser le front diplomatique occidental et à alimenter la propagande interne en Russie. L'incident met en relief les tensions persistantes autour de l'implication et du rôle des nations européennes dans les futures négociations de paix.",
+      "image": "https://www.franceinfo.fr/pictures/xqd-hQRYSw3coIymFPmt2ES8Ntc/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/04/6b132264dcbb9034059578.jpg"
     },
     {
-      "id": "61c1eba457",
-      "date": "2026-12-05",
-      "type": "actu",
-      "question": "Quel économiste est intervenu sur France 24 pour livrer son analyse sur la situation économique de la France ?",
-      "choix": [
-        "Philippe Aghion",
-        "Jean Tirole",
-        "Sylvain Bersinger",
-        "Thomas Piketty"
-      ],
-      "reponse": 2,
-      "explication": "C'est l'économiste Sylvain Bersinger qui est intervenu sur France 24 pour partager son constat sur la santé économique du pays.",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261204-r%C3%A9cession-dette-pouvoir-d-achat-la-france-d%C3%A9croche-t-elle",
-      "image": "https://s.france24.com/media/display/55ee73be-f032-11f1-9111-bb901a9e300d/w:1024/p:16x9/FR-20261204-213008-214011-CS.jpg"
+      "titre": "Incendie dans un site nucléaire en Russie",
+      "lien": "https://www.franceinfo.fr/monde/russie/incendie-dans-un-site-nucleaire-en-russie_8315373.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-04T21:03:49+01:00",
+      "resume": "Une explosion s'est produite dans un centre de munitions situé sur le site nucléaire fermé de Sarov, à 400 kilomètres à l'est de Moscou. La déflagration a provoqué un incendie et causé la mort de cinq personnes. Les autorités russes ont affirmé qu'aucun rejet radioactif n'avait été enregistré dans la zone à la suite du sinistre.",
+      "contexte": "La ville de Sarov est un haut lieu secret de la recherche nucléaire et de l'armement atomique russe depuis l'époque soviétique. Tout accident survenant dans de telles infrastructures ultrasensibles soulève immédiatement des craintes de contamination environnementale ainsi que des interrogations sur la sécurité industrielle du pays. La communication officielle autour de ces événements reste traditionnellement très contrôlée et restreinte par l'État russe.",
+      "image": "https://www.franceinfo.fr/pictures/L9LbxN7greBetIY5he71XEuCKic/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/04/6b131c8a63da4544454798.jpg"
+    },
+    {
+      "titre": "Kim Jong-un : une escapade chinoise en grande pompe",
+      "lien": "https://www.franceinfo.fr/monde/coree-du-nord/kim-jong-un/kim-jong-un-une-escapade-chinoise-en-grande-pompe_8315316.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-04T21:00:02+01:00",
+      "resume": "Le dirigeant nord-coréen Kim Jong-un a achevé une visite d'État de trois jours en Chine, marquée par la conclusion de ce qu'il a qualifié d'importants accords commerciaux. L'accueil en grande pompe réservé par Pékin s'est conclu par une séquence médiatisée où le dirigeant apparaissait tout sourire en train de faire du shopping. Ce déplacement a permis à Pyongyang de raffermir publiquement ses liens avec Xi Jinping.",
+      "contexte": "Isolée sur l'échiquier mondial en raison des sanctions internationales frappant ses programmes nucléaire et balistique, la Corée du Nord dépend économiquement de son puissant voisin chinois. Pour Kim Jong-un, cette mise en scène sert à asseoir sa légitimité internationale aux côtés des chefs d'État de premier plan. Pékin cherche pour sa part à maintenir son influence géopolitique sur la péninsule coréenne face aux pressions occidentales.",
+      "image": "https://www.franceinfo.fr/pictures/lv06jNkJkiIxhhRUrHF8LUY9xjU/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/04/6b130a882548e736232923.png"
+    },
+    {
+      "titre": "John Bolton, ex-conseiller de Donald Trump devenu son adversaire, condamné à six mois de prison",
+      "lien": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamne-a-six-mois-de-prison_8315325.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-04T20:57:07+01:00",
+      "resume": "John Bolton, ancien conseiller à la sécurité nationale de Donald Trump devenu par la suite l'un de ses opposants, a été condamné à six mois de prison par la justice américaine. Il avait plaidé coupable en juin de rétention de documents relevant de la défense nationale. Cette condamnation résulte d'un accord conclu avec l'accusation, qui prévoyait initialement une peine pouvant aller jusqu'à cinq ans d'emprisonnement.",
+      "contexte": "La gestion des archives confidentielles et de la documentation classifiée est un sujet judiciaire récurrent et hautement sensible aux États-Unis pour les hauts responsables de l'administration. La procédure visant John Bolton intervient dans un climat politique polarisé où plusieurs figures de premier plan ont été visées par des enquêtes similaires. Ce verdict met un terme à une longue bataille légale entre l'ancien diplomate et la justice fédérale.",
+      "image": "https://www.franceinfo.fr/pictures/3ZxeTef8O2666fAEp-X56ctgrnI/0x0:1200x675/432x243/filters:format(jpg)/2026/12/04/6b1314bff2d3d498153517.jpg"
+    },
+    {
+      "titre": "Frédéric Chatillon et Axel Loustau, deux anciens proches de Marine Le Pen, ont été mis en examen, soupçonnés de surfacturations dans de récentes campagnes du RN",
+      "lien": "https://www.franceinfo.fr/politique/front-national/frederic-chatillon-et-axel-loustau-deux-anciens-proches-de-marine-le-pen-ont-ete-mis-en-examen-soupconnes-de-surfacturations-dans-de-recentes-campagnes-du-rn_8314914.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-04T18:05:11+01:00",
+      "resume": "Frédéric Chatillon et Axel Loustau, deux anciens proches de Marine Le Pen âgés de 58 et 55 ans, ont été mis en examen par la justice française. Ils sont soupçonnés d'avoir procédé à des surfacturations à l'occasion de récentes campagnes électorales du Rassemblement national. Conformément aux réquisitions du parquet, les deux hommes ont été placés sous contrôle judiciaire.",
+      "contexte": "Cette affaire s'ajoute aux divers dossiers judiciaires portant sur le financement des campagnes du parti d'extrême droite au cours des dernières années. Les prestataires historiques et militants gravitant autour de la communication du mouvement sont régulièrement scrutés par les juges d'instruction pour de potentielles irrégularités financières. Pour le Rassemblement national, ces procédures continuent de peser sur son image publique et sa gestion comptable.",
+      "image": "https://www.franceinfo.fr/pictures/MBk-7A0OKExzCM21OG_1rIe-tWg/0x0:5315x2989/432x243/filters:format(jpg)/2026/12/04/6b12eb2702118557472234.jpg"
+    },
+    {
+      "titre": "Le militant écologiste et propalestinien Andreas Malm, arrêté à Paris, a été expulsé vers la Suède",
+      "lien": "https://www.franceinfo.fr/environnement/militants-pour-l-environnement/le-militant-ecologiste-et-propalestinien-andreas-malm-arrete-a-paris-a-ete-expulse-vers-la-suede_8315082.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-04T17:54:08+01:00",
+      "resume": "Le militant écologiste et propalestinien d'origine suédoise Andreas Malm a été arrêté à Paris puis expulsé vers son pays d'origine par les autorités françaises. L'universitaire de 49 ans devait donner une conférence à l'université Paris 1 Panthéon-Sorbonne. Le ministre de l'Intérieur a précisé que le chercheur faisait l'objet d'une interdiction de séjour sur le territoire national.",
+      "contexte": "Andreas Malm est un théoricien influent du mouvement écologiste radical, connu pour ses écrits légitimant le sabotage industriel face au réchauffement climatique. Les autorités françaises adoptent une surveillance accrue vis-à-vis des militants internationaux accusés de promouvoir des actions directes ou des troubles à l'ordre public. Son expulsion illustre le durcissement administratif appliqué aux figures contestataires étrangères dans un contexte de tensions autour des mobilisations écologistes et propalestiniennes.",
+      "image": "https://www.franceinfo.fr/pictures/Lv3VN42OyLMt3cRiAAr3CXRJNoA/0x0:5000x2812/432x243/filters:format(jpg)/2026/12/04/6b12e7fea89c4146603720.jpg"
     }
-  ]
+  ],
+  "aujourdhui": [
+    {
+      "titre": "Le chef d’orchestre français Alain Lombard est mort à l’âge de 86 ans",
+      "lien": "https://www.lemonde.fr/disparitions/article/2026/12/05/le-chef-d-orchestre-francais-alain-lombard-est-mort-a-l-age-de-86-ans_6818552_3382.html",
+      "source": "Le Monde",
+      "date": "2026-12-05T12:42:51+01:00",
+      "resume": "Le chef d'orchestre français Alain Lombard s'est éteint à l'âge de 86 ans. Au cours de sa longue carrière, il a notamment été à la tête des orchestres et opéras de Paris, Strasbourg et Bordeaux. Le président de la République lui a rendu hommage en saluant sa direction musicale flamboyante.",
+      "contexte": "Alain Lombard a marqué le paysage musical classique de la seconde moitié du XXe siècle en France et sur la scène internationale. Directeur artistique exigeant, il a largement contribué au rayonnement symphonique en région, en hissant plusieurs formations françaises au rang des grands orchestres européens. Sa disparition clôt un pan important de l'histoire musicale et lyrique nationale.",
+      "image": "https://img.lemde.fr/2026/12/05/392/0/1648/824/644/322/60/0/3ef0a31_upload-1-5apodsq2ixlj-afp-20041116-par117221-v1002-highres-musiqueconcertsoutienlombard.jpg"
+    },
+    {
+      "titre": "Un tramway et une voiture entrent en collision près de Lyon, dix blessés dont un grave",
+      "lien": "https://www.franceinfo.fr/faits-divers/accident/un-tramway-et-une-voiture-entrent-en-collision-pres-de-lyon-dix-blesses-dont-un-grave_8315457.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-05T12:41:22+01:00",
+      "resume": "Une violente collision s'est produite entre un tramway et une voiture à Vénissieux, dans la banlieue de Lyon, provoquant le déraillement de la rame. L'accident a fait dix blessés, dont une personne dans un état grave. Trente-six sapeurs-pompiers ont été mobilisés sur place pour porter assistance aux victimes. Sept passagers du tramway ont été évacués vers l'hôpital en urgence relative en raison de blessures légères.",
+      "contexte": "Les accidents impliquant des tramways et des véhicules individuels aux intersections urbaines restent une source majeure de perturbations et de risques corporels dans les métropoles. Les collisions résultent le plus souvent d'un non-respect des règles de priorité ou de feux de signalisation sur les voies dédiées. Les autorités ouvrent généralement une enquête technique et policière pour déterminer les responsabilités précises des conducteurs.",
+      "image": "https://www.franceinfo.fr/pictures/g9kepFRQM495iOccZufGhMhe9m4/0x80:1024x656/432x243/filters:format(jpg)/2026/12/04/6b133df65204d649663876.jpg"
+    },
+    {
+      "titre": "Maxime Grousset sacré champion du monde du 100 m papillon en petit bassin",
+      "lien": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/maxime-grousset-sacre-champion-du-monde-en-petit-bassin-du-100-m-papillon_8315967.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-05T12:33:08+01:00",
+      "resume": "Le nageur français Maxime Grousset a été couronné champion du monde du 100 mètres papillon en petit bassin. L'athlète néo-calédonien a signé cette victoire au lendemain de l'obtention d'une médaille d'argent décrochée avec le relais tricolore du 4 x 200 mètres nage libre. Il s'agit de sa deuxième récompense lors de cette semaine de compétition.",
+      "contexte": "Les épreuves en bassin de 25 mètres constituent un rendez-vous hivernal exigeant qui valorise particulièrement la technique des virages et les coulées sous-marines. Déjà performant sur la scène internationale en grand bassin, Maxime Grousset confirme son statut de leader de la natation tricolore masculine. Ce titre valide son excellente forme et sa régularité au plus haut niveau mondial.",
+      "image": "https://www.franceinfo.fr/pictures/em0gfpzZAZWK1RF3REL5MY4iaOI/0x388:3732x2488/432x243/filters:format(jpg)/2026/12/05/6b13e4297c7ca357509400.jpg"
+    },
+    {
+      "titre": "Pour leur première participation à l'Eurovision, les Canadiens choisissent le chanteur TALK, un artiste qui revendique sa singularité et un côté théâtral",
+      "lien": "https://www.franceinfo.fr/culture/musique/pour-leur-premiere-participation-a-l-eurovision-les-canadiens-choisissent-le-chanteur-talk-un-artiste-qui-revendique-sa-singularite-et-un-cote-theatral_8316045.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-05T12:15:02+01:00",
+      "resume": "Le Canada a désigné le chanteur TALK pour être son représentant lors de sa première participation historique au concours de l'Eurovision. Cet artiste de 30 ans originaire de l'Ontario, qui revendique une forte singularité artistique et un penchant pour le théâtral, s'exprime aussi bien en français qu'en anglais. Il devient ainsi le premier chanteur à concourir pour un pays nord-américain dans cet événement musical.",
+      "contexte": "L'Eurovision élargit progressivement ses frontières en intégrant des pays situés en dehors du continent européen, à l'image de la participation de l'Australie depuis plusieurs années. La participation du Canada marque une nouvelle étape dans l'internationalisation et l'audience mondiale du show télévisé. Le choix d'un profil bilingue reflète également le double héritage linguistique du pays auprès du public international.",
+      "image": "https://www.franceinfo.fr/pictures/8anHZ-67rWTZQ1K75qoQGQ8ZlwE/0x138:5230x3080/432x243/filters:format(jpg)/2026/12/05/6b13ea1681cb7355694741.jpg"
+    },
+    {
+      "titre": "Derrière les banquets du Canon Français “il y a un projet politique, un projet d’extrême droite” dit le sénateur écologiste Yannick Jadot",
+      "lien": "https://www.franceinfo.fr/societe/le-canon-francais/derriere-les-banquets-du-canon-francais-il-y-a-un-projet-politique-un-projet-d-extreme-droite-dit-le-senateur-ecologiste-yannick-jadot_8316081.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-05T12:07:37+01:00",
+      "resume": "Le sénateur écologiste Yannick Jadot a publiquement dénoncé les banquets organisés par l'association du Canon Français, y voyant un projet politique affilié à l'extrême droite et soutenu par Pierre-Édouard Stérin. Ces déclarations interviennent alors qu'un nouveau rassemblement de cette nature se tient à Vannes. L'élu a plaidé pour des lieux de convivialité ouverts et a soutenu l'initiative des « couscous de la République » portée par Raphaël Glucksmann.",
+      "contexte": "La gastronomie et la convivialité rurale deviennent de plus en plus des terrains de bataille culturelle et de communication politique en France. L'entrepreneur conservateur Pierre-Édouard Stérin investit régulièrement dans des projets destinés à promouvoir des valeurs traditionnelles et patriotiques. L'opposition de gauche s'inquiète de l'usage de ces événements festifs comme vecteurs d'influence idéologique et tente de proposer des modèles alternatifs de sociabilité républicaine.",
+      "image": "https://www.franceinfo.fr/pictures/P3NOvMIy1yJUP5xV1BBjr1IlsH8/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/05/6b13f0710d0db460383651.jpg"
+    },
+    {
+      "titre": "Ouganda : inquiétude après la disparition d'une militante",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261205-ouganda-inqui%C3%A9tude-apr%C3%A8s-la-disparition-d-une-militante",
+      "source": "France 24",
+      "date": "2026-12-05T12:03:40+01:00",
+      "resume": "En Ouganda, les avocats de la militante Praise Alokin Opoloje ont officiellement saisi la justice à la suite de sa disparition inexpliquée survenue à l'aéroport d'Entebbe le 25 novembre. La jeune femme de 27 ans n'a donné aucune nouvelle depuis son arrivée sur le territoire national. Cet événement alimente les inquiétudes croissantes concernant des détentions secrètes et des enlèvements ciblant l'opposition politique dans le pays.",
+      "contexte": "Le pouvoir ougandais fait régulièrement l'objet de critiques de la part des organisations de défense des droits humains pour ses méthodes de répression contre la dissidence. Les déclarations publiques de figures militaires influentes, telles que le général Muhoozi Kainerugaba, revendiquant l'arrestation d'opposants hors du cadre légal, renforcent un climat de défiance. La saisine des tribunaux par les familles et avocats vise souvent à forcer les services de sécurité à reconnaître officiellement la garde à vue des détenus.",
+      "image": "https://s.france24.com/media/display/98f3f4ea-f096-11f1-9dec-7347ce762d59/w:1024/p:16x9/FR-20261204-215137-215323-CS.jpg"
+    },
+    {
+      "titre": "Téléthon 2026 : Jean-Jacques Goldman fait une apparition surprise et offre son Grammy Award à la tombola",
+      "lien": "https://www.lemonde.fr/sante/article/2026/12/05/telethon-2026-jean-jacques-goldman-fait-une-apparition-surprise-et-offre-son-grammy-award-a-la-tombola_6818549_1651302.html",
+      "source": "Le Monde",
+      "date": "2026-12-05T12:02:45+01:00",
+      "resume": "Le chanteur Jean-Jacques Goldman a créé la surprise en intervenant en visioconférence sur France 3 lors de la 40ᵉ édition du Téléthon. À cette occasion, il a salué le parrain de l'événement Patrick Fiori et a fait don de son propre trophée des Grammy Awards pour la tombola caritative. Cette récompense lui avait été décernée en 1997 pour son travail sur un album à succès de Céline Dion.",
+      "contexte": "Très discret dans les médias depuis son retrait de la scène musicale, chaque apparition de Jean-Jacques Goldman bénéficie d'une forte résonance auprès du grand public français. Le Téléthon repose chaque année sur la générosité populaire et l'implication de personnalités de premier plan pour financer la recherche sur les maladies génétiques rares. Le don d'un objet personnel de cette valeur symbolique constitue un levier médiatique important pour stimuler les dons des téléspectateurs.",
+      "image": "https://img.lemde.fr/2026/12/05/154/0/2880/1440/644/322/60/0/3ef52ae_upload-1-oyiuda9kosgd-capture-d-e-cran-2026-12-05-a-11-16-41.png"
+    },
+    {
+      "titre": "Tunisie : le débat sur la congélation des ovocytes",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261205-tunisie-le-d%C3%A9bat-sur-la-cong%C3%A9lation-des-ovocytes",
+      "source": "France 24",
+      "date": "2026-12-05T12:02:36+01:00",
+      "resume": "En Tunisie, un débat émerge quant à la révision du cadre légal encadrant la congélation des ovocytes, une pratique autorisée par la loi depuis 2001 mais sous des conditions très strictes. Des médecins, gynécologues, sociologues et féministes réclament un assouplissement de cette législation. Ils mettent en avant l'augmentation de l'âge au mariage, la baisse de la natalité et la hausse du nombre de divorces pour justifier cette demande.",
+      "contexte": "La Tunisie a longtemps fait figure de pionnière dans le monde arabe en matière de droits des femmes et de santé reproductive grâce au Code du statut personnel. Face aux mutations sociodémographiques actuelles, de nombreuses femmes reportent leur projet de maternité pour des raisons professionnelles ou personnelles. L'élargissement de l'accès à la préservation de la fertilité pour des raisons dites sociétales pose toutefois des questions d'éthique médicale et de consensus politique au sein du pays.",
+      "image": "https://s.france24.com/media/display/0171d100-f096-11f1-a8a1-bb901a9e300d/w:1024/p:16x9/FR-20261204-214955-215136-CS.jpg"
+    },
+    {
+      "titre": "Éthiopie : Abiy Ahmed pourrait rester au pouvoir jusqu'en 2039",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261205-%C3%A9thiopie-abiy-ahmed-pourrait-rester-au-pouvoir-jusqu-en-2039",
+      "source": "France 24",
+      "date": "2026-12-05T11:59:45+01:00",
+      "resume": "Le Parlement éthiopien a adopté une vaste réforme constitutionnelle qui réorganise le fonctionnement institutionnel du pays et abroge le droit des communautés ethniques à faire sécession. En vertu de ce nouveau cadre, le Premier ministre Abiy Ahmed devrait devenir président en avril prochain pour un mandat de six ans, avec une possibilité de réélection par les parlementaires. Ces modifications législatives pourraient permettre au dirigeant de rester à la tête de l'État jusqu'en 2039.",
+      "contexte": "L'Éthiopie repose historiquement sur un fédéralisme ethnique instauré dans les années 1990, qui a souvent alimenté de graves conflits territoriaux et des velléités indépendantistes, notamment dans la région du Tigré. En renforçant le pouvoir central et en limitant les droits des nationalités régionales, Abiy Ahmed entend consolider l'unité nationale du pays. Cependant, ses opposants dénoncent souvent une dérive autoritaire destinée à verrouiller l'appareil politique à son profit.",
+      "image": "https://s.france24.com/media/display/53afe520-f095-11f1-8729-3d6b480227b1/w:1024/p:16x9/FR-20261204-214809-214930-CS.jpg"
+    }
+  ],
+  "culture": [
+    {
+      "theme": "arts et littérature",
+      "titre": "Le sfumato, la brume de Léonard de Vinci",
+      "texte": "Le sfumato, qui signifie littéralement 'enfumé' en italien, est une technique picturale qui consiste à estomper les contours pour créer des transitions imperceptibles entre l'ombre et la lumière. Popularisée à la Renaissance, cette approche permet de donner une impression de volume, de douceur et de profondeur atmosphérique aux figures. Léonard de Vinci en est le maître absolu, superposant de multiples couches de glacis extrêmement fines pour faire disparaître tout coup de pinceau visible. Ce procédé est particulièrement célèbre pour avoir façonné le sourire énigmatique et le regard vaporeux de Mona Lisa dans 'La Joconde'. Grâce au sfumato, la peinture a rompu avec les lignes trop rigides pour insuffler une illusion inédite de réalisme et de vie.",
+      "a_retenir": "Le sfumato adoucit les contours par des dégradés subtils pour donner une illusion de relief et de mystère aux visages peints.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/960px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "theme": "vie courante (argent, droit, logement, cuisine, consommation)",
+      "titre": "La trêve hivernale en matière de logement",
+      "texte": "En France, la trêve hivernale est une période durant laquelle les expulsions locatives ne peuvent pas être exécutées par la force publique. Elle s'étend traditionnellement du premier novembre à la fin du mois de mars de l'année suivante afin de protéger les personnes vulnérables contre les grands froids. Cette mesure trouve son origine historique dans l'appel bouleversant de l'abbé Pierre durant l'hiver particulièrement rude de 1954. Pendant cette parenthèse, la loi interdit également aux fournisseurs d'énergie de couper l'électricité ou le gaz pour impayés dans les résidences principales. Pour autant, les dettes accumulées ne sont pas effacées et les recours juridiques des propriétaires restent valables une fois la saison terminée.",
+      "a_retenir": "La trêve hivernale suspend temporairement les expulsions et les coupures d'énergie en hiver sans pour autant annuler les dettes du locataire.",
+      "image": ""
+    },
+    {
+      "theme": "science",
+      "titre": "L'effet Doppler et le décalage des ondes",
+      "texte": "L'effet Doppler désigne la variation de fréquence d'une onde perçue par un observateur lorsque la source de cette onde se déplace par rapport à lui. On l'expérimente couramment au passage d'une ambulance : la sirène paraît plus aiguë lorsqu'elle approche et devient brusquement plus grave dès qu'elle s'éloigne. En se déplaçant, la source compresse en effet les ondes sonores devant elle et les étire à l'arrière. Ce phénomène physique, théorisé au dix-neuvième siècle par Christian Doppler, s'applique tout aussi bien aux ondes lumineuses. En observant le décalage vers le rouge de la lumière émise par les astres lointains, les astronomes ont ainsi pu démontrer que l'Univers est en pleine expansion.",
+      "a_retenir": "L'effet Doppler modifie la fréquence perçue d'une onde en mouvement, expliquant la tonalité changeante d'une sirène et l'expansion de l'Univers.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Doppler_Effect.gif?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    }
+  ],
+  "quiz_jour": []
 }
