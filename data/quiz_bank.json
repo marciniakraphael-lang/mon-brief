@@ -9114,6 +9114,118 @@
       "explication": "C'est l'économiste Sylvain Bersinger qui est intervenu sur France 24 pour partager son constat sur la santé économique du pays.",
       "lien": "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261204-r%C3%A9cession-dette-pouvoir-d-achat-la-france-d%C3%A9croche-t-elle",
       "image": "https://s.france24.com/media/display/55ee73be-f032-11f1-9111-bb901a9e300d/w:1024/p:16x9/FR-20261204-213008-214011-CS.jpg"
+    },
+    {
+      "id": "33764e6f43",
+      "date": "2026-12-05",
+      "type": "actu",
+      "question": "De quel pourcentage la France a-t-elle décidé de réduire la délivrance de visas touristiques aux citoyens russes ?",
+      "choix": [
+        "75 %",
+        "50 %",
+        "20 %",
+        "30 %"
+      ],
+      "reponse": 1,
+      "explication": "La France a acté une réduction de 50 % des visas touristiques accordés aux ressortissants russes et un renforcement de la surveillance de leurs diplomates.",
+      "lien": "https://www.franceinfo.fr/monde/russie/la-france-va-baisser-de-50-le-nombre-de-visas-touristiques-octroyes-aux-ressortissants-russes_8316204.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/PDi1OmTtYrnHqrZ8HQzniL8u25c/0x0:8256x4644/432x243/filters:format(jpg)/2026/12/05/6b14151bc3c27896517727.jpg"
+    },
+    {
+      "id": "00144780dc",
+      "date": "2026-12-05",
+      "type": "actu",
+      "question": "Pourquoi le coup d'envoi du match de football entre Manchester United et Coventry a-t-il dû être retardé ?",
+      "choix": [
+        "Le blocage du bus des joueurs par des supporters",
+        "Une grève surprise des arbitres",
+        "Une panne d'éclairage au stade",
+        "Des conditions météorologiques dangereuses"
+      ],
+      "reponse": 0,
+      "explication": "Le trajet du car transportant l'équipe de Manchester United a été bloqué par une manifestation de supporters, empêchant l'équipe d'arriver à l'heure.",
+      "lien": "https://www.franceinfo.fr/sports/foot/manchester-united/le-coup-d-envoi-de-manchester-united-coventry-reporte-apres-une-manifestation-de-supporters-ayant-bloque-la-route-du-bus-mancunien_8316249.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/wb6JY86hmle3MvT8vU1za7gTNag/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/05/6b141dec1e712222592365.jpg"
+    },
+    {
+      "id": "9757a796b1",
+      "date": "2026-12-05",
+      "type": "actu",
+      "question": "Dans quel pays européen les célébrations de la Saint-Nicolas constituent-elles une tradition hivernale majeure bénéficiant d'une ferveur comparable à Noël ?",
+      "choix": [
+        "Le Portugal",
+        "L'Italie",
+        "L'Espagne",
+        "Les Pays-Bas"
+      ],
+      "reponse": 3,
+      "explication": "Aux Pays-Bas, la fête de Saint-Nicolas est un temps fort du calendrier culturel où friandises et cadeaux sont distribués aux enfants.",
+      "lien": "https://www.franceinfo.fr/decouverte/noel/ca-fait-vraiment-partie-de-la-culture-la-grande-feerie-de-saint-nicolas-enchante-les-pays-bas_8316201.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/aqJxVg2EuKXPK7MZcx0z96cBHoo/0x62:1306x797/432x243/filters:format(jpg)/2026/12/05/6b14104674f95791124857.png"
+    },
+    {
+      "id": "7d271fbe25",
+      "date": "2026-12-05",
+      "type": "actu",
+      "question": "Quel membre du gouvernement a jugé inacceptable le maintien en fonction du député Raphaël Arnault après des révélations du « Figaro » ?",
+      "choix": [
+        "Bruno Retailleau",
+        "Gérald Darmanin",
+        "Michel Barnier",
+        "Didier Migaud"
+      ],
+      "reponse": 0,
+      "explication": "Le ministre de l'Intérieur Bruno Retailleau a estimé « impossible qu'on laisse siéger » l'élu LFI à la suite de révélations sur ses échanges après la mort de Quentin Deranque.",
+      "lien": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-apres-des-revelations-du-figaro-bruno-retailleau-juge-impossible-qu-on-laisse-sieger-le-depute-lfi-raphael-arnault_8316177.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/m6hiI7_A9yWCuTBoe9CFWny-e9M/0x0:8192x4608/432x243/filters:format(jpg)/2026/12/05/6b1406d5dc68b650959113.jpg"
+    },
+    {
+      "id": "09bddac35c",
+      "date": "2026-12-05",
+      "type": "actu",
+      "question": "Aux États-Unis, que dénoncent principalement les riverains au sujet des drones de livraison testés par Amazon ?",
+      "choix": [
+        "Des accidents réguliers avec des oiseaux",
+        "Le bruit permanent et les risques pour la vie privée",
+        "Des pertes fréquentes de colis",
+        "Le coût excessif des frais de transport"
+      ],
+      "reponse": 1,
+      "explication": "Les habitants des zones survolées se plaignent des nuisances sonores répétées des engins et des menaces potentielles pour leur vie privée.",
+      "lien": "https://www.franceinfo.fr/internet/drones/reportage-ils-nous-survolent-tout-le-temps-aux-etats-unis-les-drones-de-livraison-d-amazon-derangent-et-inquietent-les-habitants_8315919.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/zt_gTJHjeXSTCL7uQDVEWFQl8Og/0x382:4080x2677/432x243/filters:format(jpg)/2026/12/05/6b13ee872aec8085424600.jpg"
+    },
+    {
+      "id": "7a326bf240",
+      "date": "2026-12-05",
+      "type": "culture",
+      "question": "Quelle technique picturale, consistant à estomper les contours par de fins glacis et rendue célèbre par Léonard de Vinci, signifie « enfumé » en italien ?",
+      "choix": [
+        "Le sfumato",
+        "L'impasto",
+        "Le repentir",
+        "Le clair-obscur"
+      ],
+      "reponse": 0,
+      "explication": "Le sfumato permet de créer des transitions douces et vaporeuses entre l'ombre et la lumière, procédé illustré notamment sur le visage de La Joconde.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "bed54734c5",
+      "date": "2026-12-05",
+      "type": "culture",
+      "question": "Quel événement historique est à l'origine de la création de la trêve hivernale en matière d'expulsion locative en France ?",
+      "choix": [
+        "La crise du logement de Mai 68",
+        "Les grèves ouvrières de 1936",
+        "L'appel de l'abbé Pierre durant l'hiver 1954",
+        "La canicule de l'été 1976"
+      ],
+      "reponse": 2,
+      "explication": "La trêve hivernale a été mise en place suite à l'appel poignant lancé par l'abbé Pierre durant la vague de froid mortelle de l'hiver 1954.",
+      "lien": "",
+      "image": ""
     }
   ]
 }
