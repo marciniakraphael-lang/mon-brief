@@ -9066,6 +9066,54 @@
       "explication": "Le jeu doit son nom à la toute première proposition obtenue lors de son invention par les surréalistes dans les années 1920 : 'Le cadavre exquis boira le vin nouveau'.",
       "lien": "",
       "image": ""
+    },
+    {
+      "id": "29b42dd86d",
+      "date": "2026-12-05",
+      "type": "actu",
+      "question": "Selon l'analyse de l'économiste Sylvain Bersinger, quelle évolution craint-on sur le marché du travail en France ?",
+      "choix": [
+        "Une vague massive de démissions",
+        "Une baisse généralisée des salaires",
+        "Une pénurie durable de main-d'œuvre",
+        "Une remontée du chômage"
+      ],
+      "reponse": 3,
+      "explication": "Le texte indique que les tensions sur le marché du travail font craindre une remontée du chômage.",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261204-r%C3%A9cession-dette-pouvoir-d-achat-la-france-d%C3%A9croche-t-elle",
+      "image": "https://s.france24.com/media/display/55ee73be-f032-11f1-9111-bb901a9e300d/w:1024/p:16x9/FR-20261204-213008-214011-CS.jpg"
+    },
+    {
+      "id": "c3a067fd8e",
+      "date": "2026-12-05",
+      "type": "actu",
+      "question": "D'après l'analyse économique diffusée sur France 24, dans quel état se trouvent actuellement les investissements en France ?",
+      "choix": [
+        "En légère reprise",
+        "En forte progression",
+        "Au point mort",
+        "À un niveau record"
+      ],
+      "reponse": 2,
+      "explication": "L'article mentionne que, parallèlement à la récession et à la dette, les investissements se trouvent au point mort.",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261204-r%C3%A9cession-dette-pouvoir-d-achat-la-france-d%C3%A9croche-t-elle",
+      "image": "https://s.france24.com/media/display/55ee73be-f032-11f1-9111-bb901a9e300d/w:1024/p:16x9/FR-20261204-213008-214011-CS.jpg"
+    },
+    {
+      "id": "61c1eba457",
+      "date": "2026-12-05",
+      "type": "actu",
+      "question": "Quel économiste est intervenu sur France 24 pour livrer son analyse sur la situation économique de la France ?",
+      "choix": [
+        "Philippe Aghion",
+        "Jean Tirole",
+        "Sylvain Bersinger",
+        "Thomas Piketty"
+      ],
+      "reponse": 2,
+      "explication": "C'est l'économiste Sylvain Bersinger qui est intervenu sur France 24 pour partager son constat sur la santé économique du pays.",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261204-r%C3%A9cession-dette-pouvoir-d-achat-la-france-d%C3%A9croche-t-elle",
+      "image": "https://s.france24.com/media/display/55ee73be-f032-11f1-9111-bb901a9e300d/w:1024/p:16x9/FR-20261204-213008-214011-CS.jpg"
     }
   ]
 }

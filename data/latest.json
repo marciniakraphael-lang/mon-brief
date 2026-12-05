@@ -1,400 +1,69 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "mode": "evening",
-  "updated": "2026-12-04T18:41:35.393378+01:00",
-  "deja_presente": [
-    {
-      "titre": "De nouvelles frappes russes ont fait au moins 24 morts en Ukraine, dont dix à Kiev",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/huit-morts-dans-des-frappes-russes-a-kiev-et-sa-region-l-ambassade-d-allemagne-endommagee_8311467.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-03T06:53:22+01:00",
-      "resume": "De nouvelles frappes russes ont fait au moins 24 morts en Ukraine, dont dix à Kiev, intensifiant les bombardements à l'approche de l'hiver. L'une de ces frappes a coûté la vie à un musicien dans le bâtiment de l'Opéra national d'Ukraine en plein milieu d'une répétition de ballet. En réaction, l'institution fondée au XIXe siècle a décidé d'annuler toutes ses prochaines représentations.",
-      "contexte": "La Russie mène des attaques régulières contre les infrastructures et les grands centres urbains ukrainiens dans le but d'affaiblir le moral de la population et de perturber le fonctionnement du pays. Les frappes répétées à l'approche de la saison froide visent traditionnellement les réseaux énergétiques et culturels pour détruire le patrimoine et le quotidien ukrainien. Cette situation illustre la persistance d'un conflit de haute intensité qui touche directement les civils et les institutions artistiques.",
-      "image": "https://www.franceinfo.fr/pictures/VivRvrZSeRteEGgLwHq_kwj-j6E/0x358:4160x2698/432x243/filters:format(jpg)/2026/12/02/6b10499d154cf283360749.jpg"
-    },
-    {
-      "titre": "\"C'est une question de santé publique, féministe et de droit du travail\" : le cancer du sein sera-t-il reconnu comme maladie professionnelle ?",
-      "lien": "https://www.franceinfo.fr/sante/cancer/c-est-une-question-de-sante-publique-feministe-et-de-droit-du-travail-le-cancer-du-sein-sera-t-il-reconnu-comme-maladie-professionnelle_8311584.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-03T06:46:20+01:00",
-      "resume": "Le groupe écologiste a déposé une proposition de résolution à l'Assemblée nationale pour inciter le gouvernement à inscrire le cancer du sein dans le tableau des maladies professionnelles. Les porteurs du texte estiment qu'il s'agit d'un enjeu majeur de santé publique, de droit du travail et de cause féministe.",
-      "contexte": "La reconnaissance d'une pathologie en tant que maladie professionnelle permet d'améliorer l'indemnisation des malades et de renforcer la prévention au travail en identifiant les facteurs de risque liés à l'activité professionnelle (expositions chimiques, horaires décalés, stress). Cette démarche législative s'inscrit dans un débat plus large sur la prise en compte des spécificités de santé des femmes dans le milieu professionnel. Les débats parlementaires devront évaluer la faisabilité médicale et financière d'une telle inscription.",
-      "image": "https://www.franceinfo.fr/pictures/SBjxNpSa0QMuLE_1ZXs04aNMm70/0x281:5410x3324/432x243/filters:format(jpg)/2026/12/02/6b10633391686727187540.jpg"
-    },
-    {
-      "titre": "\"La coupe rase devrait être l'exception\" : une proposition de loi veut limiter au maximum cette pratique dans les forêts françaises",
-      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/forets/reportage-la-coupe-rase-devrait-etre-l-exception-une-proposition-de-loi-veut-limiter-au-maximum-cette-pratique-dans-les-forets-francaises_8311446.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-03T06:44:54+01:00",
-      "resume": "Une proposition de loi déposée dans le cadre de la niche parlementaire écologiste vise à limiter strictement les coupes rases dans les forêts françaises. Cette pratique, qui consiste à abattre l'ensemble des arbres d'une même parcelle, concerne actuellement 61 000 hectares de forêts chaque année en France.",
-      "contexte": "Les coupes rases font l'objet de vifs débats entre défenseurs de l'environnement, qui dénoncent un appauvrissement de la biodiversité et une dégradation des sols, et certains acteurs de la filière bois, qui y voient un outil de gestion forestière efficace. Avec le changement climatique, la préservation des écosystèmes forestiers et de leur résilience est devenue un enjeu politique majeur. Le texte cherche à imposer la coupe rase comme une exception plutôt que comme une règle systématique.",
-      "image": "https://www.franceinfo.fr/pictures/Qk1nPthVRd-j5WUCobeSBSQTsqA/0x322:6192x3805/432x243/filters:format(jpg)/2026/12/02/6b10514615441547209824.jpg"
-    },
-    {
-      "titre": "Le budget de plusieurs campagnes de prévention 2026 revu à la baisse par Santé publique France",
-      "lien": "https://www.franceinfo.fr/sante/info-radio-france-le-budget-de-plusieurs-campagnes-de-prevention-2026-revu-a-la-baisse-par-sante-publique-france_8312154.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-03T06:42:52+01:00",
-      "resume": "Selon les informations de France Inter, Santé publique France a revu à la baisse le budget de plusieurs campagnes de prévention prévues pour 2026. Cette réduction des dépenses en communication de l'institution publique entraîne mécaniquement des actions de sensibilisation moins efficaces auprès des publics ciblés.",
-      "contexte": "Les restrictions budgétaires touchant les agences sanitaires publiques s'inscrivent dans un contexte général de maîtrise des dépenses publiques et de réduction des déficits de l'État. La baisse des crédits alloués à la prévention est régulièrement critiquée par les professionnels de santé, qui redoutent une hausse future des coûts de prise en charge des maladies évitables. Les arbitrages financiers obligent les institutions à cibler prioritairement leurs interventions au détriment des campagnes de grande envergure.",
-      "image": "https://www.franceinfo.fr/pictures/6P4gBn-SAb3NeYlaBs6HqHwdoVw/0x403:4300x2822/432x243/filters:format(jpg)/2026/12/03/6b11014280a3a092830616.jpg"
-    },
-    {
-      "titre": "\"Il y a une forme de pragmatisme\" : comment Marine Tondelier s'est résolue à rallier LFI malgré son passif avec Jean-Luc Mélenchon",
-      "lien": "https://www.franceinfo.fr/elections/il-y-a-une-forme-de-pragmatisme-comment-marine-tondelier-s-est-resolue-a-rallier-lfi-malgre-son-passif-avec-jean-luc-melenchon_8311224.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-03T06:31:36+01:00",
-      "resume": "La patronne des Écologistes, Marine Tondelier, s'est résolue à négocier un accord électoral avec La France insoumise (LFI), malgré son passif politique avec Jean-Luc Mélenchon. S'il est validé par les adhérents de son parti, cet accord la conduira à se retirer de la course présidentielle au profit du candidat insoumis.",
-      "contexte": "À l'approche de l'élection présidentielle de 2027, les partis de gauche cherchent à peser sur le scrutin en évitant l'éparpillement des candidatures qui avait pénalisé leur camp lors des scrutins précédents. Ce rapprochement pragmatique illustre les compromis politiques nécessaires pour construire une candidature unique, malgré des divergences programmatiques et historiques profondes. L'avenir de cette alliance dépend désormais de la base militante écologiste.",
-      "image": "https://www.franceinfo.fr/pictures/HUykvpTfqKTADB7-2Wp7XjfBWig/0x0:8192x4608/432x243/filters:format(jpg)/2026/12/02/6b10512074347253849565.jpg"
-    },
-    {
-      "titre": "\"Il n'assure pas une grossesse, mais évite des souffrances\" : des femmes racontent leur combat pour autoriser le DPI-A, ce test génétique d'embryons",
-      "lien": "https://www.franceinfo.fr/societe/pma/il-n-assure-pas-une-grossesse-mais-evite-des-souffrances-des-femmes-racontent-leur-combat-pour-autoriser-le-dpi-a-ce-test-genetique-d-embryons_8284544.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-03T06:29:26+01:00",
-      "resume": "Les députés ont adopté mercredi 2 décembre une proposition de loi transpartisane sur le diagnostic préimplantatoire des aneuploïdies (DPI-A). Cet examen médical, réalisé lors d'une procédure de PMA, permet de vérifier qu'un embryon possède un nombre normal de chromosomes avant son implantation dans l'utérus.",
-      "contexte": "L'évolution des techniques de procréation médicalement assistée (PMA) soulève régulièrement des débats éthiques et sociétaux sur les limites de la sélection embryonnaire en France. Les partisans du DPI-A soulignent qu'il permet de réduire les risques d'échecs de grossesse et les souffrances psychologiques des parents, tandis que les opposants redoutent un glissement vers une sélection eugéniste. Le texte adopté marque une nouvelle étape dans l'encadrement législatif de la bioéthique.",
-      "image": "https://www.franceinfo.fr/pictures/1YpfD0Mvb3FfMQjRhKkZsUlxlmM/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/01/6b0ebc5339e0c448148612.jpg"
-    },
-    {
-      "titre": "Présidentielle 2027 : le second quinquennat d'Emmanuel Macron \"sera le plus raté de la Ve République\", juge Edouard Philippe",
-      "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-03T06:28:40+01:00",
-      "resume": "Edouard Philippe, candidat à l'élection présidentielle, a vertement critiqué le bilan du second quinquennat d'Emmanuel Macron, qu'il qualifie de \"plus raté de la Ve République\". Il a notamment reproché à l'exécutif d'avoir relâché la discipline budgétaire et laissé \"les vannes ouvertes\" après la crise du Covid-19, se targuant d'avoir lui-même ramené le déficit sous la barre des 3 % par le passé.",
-      "contexte": "À mesure que se profile l'échéance de 2027, les anciens alliés de la majorité présidentielle se positionnent en concurrents pour incarner l'alternative libérale et réformatrice. La question de la dette publique et du respect des critères européens de déficit est devenue un angle d'attaque privilégié pour critiquer la gestion économique du gouvernement actuel. Ces passes d'armes illustrent la recomposition en cours du centre et de la droite en vue de la succession d'Emmanuel Macron.",
-      "image": "https://www.franceinfo.fr/pictures/lXqobUmb-BZcNpZqTFEl3dz3jCc/0x430:8256x5074/432x243/filters:format(jpg)/2026/12/03/6b10fd5278afb487512518.jpg"
-    },
-    {
-      "titre": "Le bilan de l'inondation catastrophique du 26 août au Népal passe à 5 366 morts, après la décision de déclarer mortes 3 915 personnes portées disparues",
-      "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/crues-meurtrieres-au-nepal-et-au-tibet/le-bilan-officiel-de-l-inondation-catastrophique-du-26-aout-au-nepal-passe-a-5-366-morts-apres-la-decision-de-declarer-mortes-3-915-personnes-portees-disparues_8312052.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-03T06:12:44+01:00",
-      "resume": "Le bilan de l'inondation catastrophique survenue le 26 août au Népal s'est alourdi à 5 366 morts, après la décision officielle de déclarer décédées 3 915 personnes qui étaient jusqu'alors portées disparues. Un précédent rapport faisait également état de dizaines de victimes et de disparus sur le territoire tibétain en Chine, sans mise à jour récente de la part de Pékin.",
-      "contexte": "Les catastrophes naturelles d'ampleur exceptionnelle, aggravées par le changement climatique, frappent régulièrement la région himalayenne en raison de la mousson et de la fragilité des reliefs. L'évaluation tardive et difficile du nombre exact de victimes témoigne de l'isolement de certaines zones rurales touchées et des limites logistiques des secours locaux. Cette tragédie souligne la vulnérabilité accrue des populations face aux risques climatiques extrêmes.",
-      "image": "https://www.franceinfo.fr/pictures/xBpfknjKqJhnXbJceEmOxSe4Awc/0x285:5472x3363/432x243/filters:format(jpg)/2026/12/03/6b10f9ff141d2820112514.jpg"
-    },
-    {
-      "titre": "Incendie de Crans-Montana : les versions contradictoires des Moretti sur la mousse du Constellation",
-      "lien": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/incendie-de-crans-montana-les-versions-contradictoires-des-moretti-sur-la-mousse-du-constellation_8311680.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-03T06:06:09+01:00",
-      "resume": "Près d'un an après l'incendie du bar Le Constellation à Crans-Montana, qui avait fait 41 morts et 115 blessés, l'un des rescapés prénommé Hugo témoigne de sa longue convalescence. En parallèle, l'affaire judiciaire se poursuit avec des versions contradictoires fournies par la famille Moretti au sujet de la mousse isolante présente dans l'établissement.",
-      "contexte": "Les drames collectifs impliquant des ERP (établissements recevant du public) font l'objet d'enquêtes approfondies pour déterminer les responsabilités pénales en matière de sécurité et de conformité des matériaux. La question de l'inflammabilité de la mousse utilisée dans les locaux est souvent au cœur des expertises techniques pour identifier les manquements. Pour les victimes et leurs proches, le chemin de la reconstruction physique et psychologique s'inscrit dans la durée.",
-      "image": "https://www.franceinfo.fr/pictures/7kXotCdvBJ75v_LC16M6Vhd-BE0/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/02/6b107eb887b0e835124008.jpg"
-    },
-    {
-      "titre": "Règle bleue, fuites, stockage... Ce que proposent les candidats à la présidentielle pour la gestion de l'eau",
-      "lien": "https://www.franceinfo.fr/elections/regle-bleue-fuites-stockage-ce-que-proposent-les-candidats-a-la-presidentielle-pour-la-gestion-de-l-eau_8309367.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-03T06:02:53+01:00",
-      "resume": "Face aux canicules historiques et aux sécheresses généralisées de l'été dernier, la gestion de l'eau est devenue un thème central pour les candidats à la présidentielle. Diverses propositions émergent dans le débat public, allant de la règle bleue aux mesures sur les fuites et les capacités de stockage de cette ressource essentielle.",
-      "contexte": "Le réchauffement climatique entraîne des tensions croissantes sur la ressource en eau en France, impactant à la fois l'agriculture, la production d'énergie et la consommation des ménages. Les politiques publiques doivent désormais anticiper des périodes de sécheresse de plus en plus fréquentes et sévères par des investissements dans les infrastructures. La gestion de l'eau s'impose ainsi comme un enjeu électoral incontournable pour l'avenir du pays.",
-      "image": "https://www.franceinfo.fr/pictures/IEM_KyIBfBcwIOeic-fw8ptRnn0/0x236:3000x1923/432x243/filters:format(jpg)/2026/12/01/6b0eed908cb82001137235.jpg"
-    }
-  ],
-  "depuis_hier": [
-    {
-      "titre": "Présidentielle 2027 : \"Un candidat unique à gauche ne permet pas de gagner”, affirme Fabien Roussel, qui promet d'être \"sur la ligne de départ\" en avril",
-      "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-un-candidat-unique-a-gauche-ne-permet-pas-de-gagner-affirme-fabien-roussel-qui-promet-d-etre-sur-la-ligne-de-depart-en-avril_8313291.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-03T23:50:28+01:00",
-      "resume": "Fabien Roussel a affirmé jeudi sur France 2 qu'un candidat unique à gauche ne permettait pas de gagner l'élection présidentielle de 2027. Il a confirmé sa propre participation au scrutin dès le mois d'avril. Il a également rejeté la proximité de ses électeurs avec Jean-Luc Mélenchon et Raphaël Glucksmann.",
-      "contexte": "À l'approche de l'élection présidentielle de 2027, la question des alliances et de l'union de la gauche fait l'objet de vives discussions entre les différentes formations politiques. Certains partis cherchent à se démarquer pour exister dans le débat public et capitaliser sur leur propre électorat, tandis que d'autres plaident pour un rassemblement afin d'éviter l'élimination dès le premier tour.",
-      "image": "https://www.franceinfo.fr/pictures/yE_zbJTnAHkY9LW-i9lLc4Wic4Q/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/03/6b11d7d24cf0d998519850.jpg"
-    },
-    {
-      "titre": "Un supporter marseillais mis en examen après des violences lors du match OM-Levski Sofia",
-      "lien": "https://www.franceinfo.fr/sports/foot/un-supporter-marseillais-mis-en-examen-apres-des-violences-lors-du-match-om-levski-sofia_8313360.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-03T23:30:13+01:00",
-      "resume": "Un supporter marseillais a été mis en examen après des violences commises lors du match entre l'OM et le Levski Sofia. Interpellé et placé en garde à vue mardi, l'individu possède un casier judiciaire comportant 16 mentions, notamment pour des faits de violences selon le parquet.",
-      "contexte": "Les incidents violents dans le football professionnel font régulièrement l'objet de poursuites judiciaires en France, les autorités cherchant à renforcer la sécurité autour des enceintes sportives. La récidive et le profil des individus impliqués relancent souvent le débat sur l'efficacité des interdictions de stade et les mesures de prévention de la violence dans les tribunes.",
-      "image": "https://www.franceinfo.fr/pictures/xMxraLvaqZ2o5y5D3X0TMHhbAes/0x0:3831x2154/432x243/filters:format(jpg)/2026/12/03/6b11ec57a4bcf043409673.jpg"
-    },
-    {
-      "titre": "VIDEO. Maroc, les lions de l'X",
-      "lien": "https://www.franceinfo.fr/replay-magazine/france-2/envoye-special/video-maroc-les-lions-de-l-x_8306670.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-03T23:13:26+01:00",
-      "resume": "Vingt-trois jeunes Marocains ont été admis cette année au concours ultra-sélectif de l'École polytechnique en France. Un reportage met en lumière leur parcours et la manière dont ils ont été repérés et préparés dans leur pays pour intégrer cet établissement d'excellence.",
-      "contexte": "Les classes préparatoires et les grandes écoles françaises continuent d'attirer des étudiants étrangers de haut niveau, en particulier issus du continent africain. Cette filière d'excellence témoigne des liens étroits de coopération éducative et du vivier de talents académiques présents à l'international.",
-      "image": "https://www.franceinfo.fr/pictures/_2tgBdK5D0oI4UKj1pSSQ2SebFo/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/03/6b11e9783d721164038009.jpg"
-    },
-    {
-      "titre": "Emmanuel Macron annonce trois nouveaux projets de petits réacteurs nucléaires innovants",
-      "lien": "https://www.franceinfo.fr/environnement/energie/nucleaire/emmanuel-macron-annonce-trois-nouveaux-projets-de-petits-reacteurs-nucleaires-innovants_8313339.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-03T22:30:19+01:00",
-      "resume": "Le chef de l'État Emmanuel Macron a annoncé la création de trois nouveaux projets de petits réacteurs nucléaires innovants. Il a également confirmé qu'il officialiserait mardi la construction de huit nouveaux grands réacteurs nucléaires EPR, venant s'ajouter aux six lancés en 2022.",
-      "contexte": "Cette relance de la filière nucléaire française répond aux objectifs de transition énergétique, d'indépendance d'approvisionnement et de réduction des émissions de gaz à effet de serre. Le développement de petits réacteurs modulaires (SMR) représente par ailleurs un pari technologique et industriel pour l'avenir du secteur.",
-      "image": "https://www.franceinfo.fr/pictures/B3GItL3mTdPQIBY99JusQBGND4s/0x382:5315x3372/432x243/filters:format(jpg)/2026/12/03/6b11de2bd4943091750396.jpg"
-    },
-    {
-      "titre": "Jensen Huang face au Congrès américain : \"Vous croyez qu'Elvis est toujours en vie ?\"",
-      "lien": "https://www.franceinfo.fr/internet/nvidia/jensen-huang-face-au-congres-americain-vous-croyez-qu-elvis-est-toujours-en-vie_8313324.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-03T22:09:08+01:00",
-      "resume": "Le PDG de Nvidia, Jensen Huang, a comparu jeudi 3 décembre devant la commission bancaire du Sénat américain. Il a été interrogé dans le cadre d'un scandale mêlant adultère, espionnage et contrebande qui secoue l'entreprise américaine depuis plus d'un mois, un dossier qualifié par certains de 'Watergate d'aujourd'hui'.",
-      "contexte": "Les auditions parlementaires de dirigeants de grandes entreprises technologiques illustrent la surveillance accrue exercée par les régulateurs et les élus américains sur le secteur de la tech. Les révélations d'affaires de mœurs ou d'espionnage industriel au sein de géants de cette envergure entraînent souvent des répercussions politiques et boursières majeures.",
-      "image": "https://www.franceinfo.fr/pictures/OleG0QFMO9YHek8ixsVYHMoRjKo/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/03/6b11da4f7dcf3025085955.jpg"
-    },
-    {
-      "titre": "Présidentielle 2027 : le phénomène Lisnard siphonne la droite du Sud-Est",
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/03/presidentielle-2027-le-phenomene-lisnard-siphonne-la-droite-du-sud-est_6817948_823448.html",
-      "source": "Le Monde · franceinfo",
-      "date": "2026-12-03T22:04:54+01:00",
-      "resume": "David Lisnard, maire de Cannes et candidat à l'élection présidentielle de 2027, a réuni une quarantaine de maires et 2,000 personnes lors d'un meeting à Salon-de-Provence, siphonnant la droite du Sud-Est. De son côté, Édouard Philippe a exclu jeudi au micro de ICI RCFM d'abandonner la course à la présidentielle, malgré des sondages en baisse et la montée de son rival.",
-      "contexte": "À mesure que l'échéance présidentielle se rapproche, les tractations et les rivalités s'intensifient au sein de la droite et du centre pour s'imposer comme le principal opposant ou le candidat naturel de cette famille politique. La multiplication des candidatures et la concurrence locale rebattent les cartes des soutiens parmi les élus locaux.",
-      "image": "https://img.lemde.fr/2026/12/03/258/0/5780/2890/644/322/60/0/68ed656_ftp-1-5qnug1niyrz5-afp-d9ej7wl.jpg"
-    },
-    {
-      "titre": "Les crédits des Monuments nationaux vont augmenter jusqu'à 12 millions d'euros par an d'ici 2029 pour s'adapter au changement climatique",
-      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/les-credits-des-monuments-nationaux-vont-augmenter-jusqu-a-12-millions-d-euros-par-an-d-ici-2029-pour-s-adapter-au-changement-climatique_8313300.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-03T21:45:51+01:00",
-      "resume": "Les crédits alloués aux Monuments nationaux vont augmenter jusqu'à 12 millions d'euros par an d'ici 2029. D'après un rapport présenté jeudi par la présidente de l'institution Marie Lavandier, cette rallonge budgétaire doit permettre de faire face aux menaces de la montée des eaux, des sécheresses et des fissures qui pèsent sur les 110 sites gérés.",
-      "contexte": "Le patrimoine culturel mondial et national fait face à des défis inédits en raison du changement climatique, qui accélère la dégradation des pierres et fragilise les structures anciennes. Les institutions publiques doivent ainsi adapter leurs budgets de maintenance et de restauration pour préserver ces sites historiques.",
-      "image": "https://www.franceinfo.fr/pictures/HeTU2L2TUbZOUSv9z6sCR9OlfQA/0x372:3775x2495/432x243/filters:format(jpg)/2026/12/03/6b11d4e6306e3114184592.jpg"
-    }
-  ],
+  "updated": "2026-12-05T01:42:53.900371+01:00",
+  "deja_presente": [],
+  "depuis_hier": [],
   "aujourdhui": [
     {
-      "titre": "20 ans de France 24 : dans les coulisses des Observateurs",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/les-observateurs/20261204-20-ans-de-france-24-dans-les-coulisses-des-observateurs",
+      "titre": "Récession, dette, pouvoir d'achat : la France décroche-t-elle ?",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261204-r%C3%A9cession-dette-pouvoir-d-achat-la-france-d%C3%A9croche-t-elle",
       "source": "France 24",
-      "date": "2026-12-04T18:37:35+01:00",
-      "resume": "À l'occasion de ses 20 ans, le service de vérification France 24 propose de découvrir les coulisses de son travail avec les Observateurs. Cette rédaction s'appuie sur des images amateurs pour raconter l'actualité différemment. Trois journalistes reviennent sur des enquêtes emblématiques menées en Haïti, au Mali et en Iran.",
-      "contexte": "Le journalisme participatif et la vérification par l'image (fact-checking) ont pris une place centrale dans les médias modernes face à la multiplication des fausses informations en ligne. Ce type d'initiative vise à renforcer la transparence de l'information et à impliquer directement les citoyens dans le traitement de l'actualité internationale.",
-      "image": "https://s.france24.com/media/display/6bfb67a0-f007-11f1-b160-39135063a4e7/w:1024/p:16x9/main-20ans-lesobs-v2-1.png"
-    },
-    {
-      "titre": "Soldats salvadoriens en Haïti : tournant sécuritaire ou opération de com du président Bukele ?",
-      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261204-soldats-salvadoriens-ha%C3%AFti-tournant-s%C3%A9curitaire-op%C3%A9ration-com-pr%C3%A9sident-bukele",
-      "source": "France 24",
-      "date": "2026-12-04T18:36:03+01:00",
-      "resume": "Des troupes salvadoriennes ont été déployées fin octobre en Haïti pour aider les forces locales à reprendre du terrain dans la capitale, Port-au-Prince. Cette dernière est en grande partie contrôlée par des gangs armés. Si l'opération a été globalement bien accueillie par les habitants, des interrogations subsistent concernant les méthodes employées et l'opacité de ce déploiement massif.",
-      "contexte": "Haïti fait face à une crise sécuritaire et humanitaire majeure marquée par l'omniprésence des gangs armés qui paralyse le pays. Le recours à des forces étrangères, notamment du Salvador dont les méthodes musclées contre la criminalité font beaucoup parler, suscite des débats sur l'efficacité et le respect des droits humains.",
-      "image": "https://s.france24.com/media/display/262caa6c-ef22-11f1-9a99-3d6b480227b1/w:1024/p:16x9/AP26331702501659.jpg"
-    },
-    {
-      "titre": "Le gouvernement lance le premier programme national de recherche sur la prévention en santé : « Nombre de maladies pourraient être évitées ou traitées plus tôt »",
-      "lien": "https://www.lemonde.fr/sciences/article/2026/12/04/le-gouvernement-lance-le-premier-programme-national-de-recherche-sur-la-prevention-en-sante-nombre-de-maladies-pourraient-etre-evitees-ou-traitees-plus-tot_6818284_1650684.html",
-      "source": "Le Monde",
-      "date": "2026-12-04T18:30:00+01:00",
-      "resume": "Le gouvernement a lancé vendredi le premier programme national de recherche sur la prévention en santé, doté d'un budget de 62,5 millions d'euros sur cinq ans. Ce plan vise notamment à identifier les expositions évitables et à hiérarchiser les risques, en se concentrant en priorité sur les enfants et adolescents. L'objectif est d'agir sur les facteurs modifiables tels que le tabac ou les polluants, sachant que 80 % des maladies cardio-vascularies et près de 40 % des cancers pourraient ainsi être évités.",
-      "contexte": "La prévention en santé publique représente un enjeu économique et social majeur pour réduire la charge pesant sur le système de soins. Mieux cibler les facteurs de risque environnementaux et comportementaux permet généralement de limiter l'apparition de maladies chroniques coûteuses et invalidantes à long terme.",
-      "image": "https://img.lemde.fr/2026/12/04/368/0/4417/2208/644/322/60/0/6f23814_upload-1-uiradwrccgsa-afp-20240118-34fr9ex-v3-highres-francecorsicademographicsfamilychildrenmaternit.jpg"
-    },
-    {
-      "titre": "Michel Platini réclame près de 55 millions d’euros à la FIFA de Gianni Infantino",
-      "lien": "https://www.lemonde.fr/sport/article/2026/12/04/michel-platini-reclame-pres-de-55-millions-d-euros-a-la-fifa-de-gianni-infantino_6818281_3242.html",
-      "source": "Le Monde",
-      "date": "2026-12-04T18:21:52+01:00",
-      "resume": "L'ancien capitaine de l'équipe de France de football Michel Platini assigne la FIFA en justice et exige près de 55 millions d'euros de réparation. Il réclame cette somme pour compenser les préjudices subis lors de sa suspension prononcée par l'instance internationale en 2015 et 2016. Une audience de mise en état doit se tenir mardi à Marseille.",
-      "contexte": "Cette démarche s'inscrit dans la suite judiciaire des affaires de corruption et des sanctions qui ont secoué les instances dirigeantes du football mondial au milieu des années 2010. Les recours juridiques de ce type visent souvent à contester la légitimité des suspensions et à obtenir des compensations financières pour atteinte à la réputation.",
-      "image": "https://img.lemde.fr/2025/08/28/416/0/5000/2500/644/322/60/0/f837439_ftp-import-images-1-ace0cwnq5tqa-5732844-01-06.jpg"
-    },
-    {
-      "titre": "Iran : une photo prouve que les Gardiens de la Révolution utilisent des terminaux Starlink",
-      "lien": "https://www.france24.com/fr/moyen-orient/20261204-photo-preuve-iran-utilise-starlink-contre-etats-unis",
-      "source": "France 24",
-      "date": "2026-12-04T18:20:50+01:00",
-      "resume": "Une photo publiée sur les réseaux sociaux par des comptes proches des Gardiens de la révolution prouve que l'Iran utilise des terminaux Starlink. Cette découverte des Observateurs de France 24 contredit les récents démentis formulés par la société d'Elon Musk concernant l'utilisation militaire de son service Internet par satellite dans le cadre du conflit avec les États-Unis.",
-      "contexte": "Les technologies de communication par satellite comme Starlink jouent un rôle géopolitique croissant en offrant des connexions Internet résistantes aux censures étatiques ou aux destructions d'infrastructures. Leur utilisation par des régimes ou des forces armées sous sanctions pose des questions complexes de régulation et de sécurité internationale.",
-      "image": "https://s.france24.com/media/display/2404fdc2-efd4-11f1-827a-6f4f4903fd92/w:1024/p:16x9/starlink-in-Iran.jpg"
-    },
-    {
-      "titre": "Trois hommes mis en examen dans l'enquête sur Brixhub, un moteur de recherche illicite qui revend des données personnelles volées",
-      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-franceinfo-trois-hommes-mis-en-examen-dans-l-enquete-sur-brixhub-un-moteur-de-recherche-illicite-qui-revend-des-donnees-personnelles-volees_8315079.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-04T18:18:43+01:00",
-      "resume": "Quatre hommes âgés de 15 à 21 ans ont été interpellés fin novembre dans l'enquête sur Brixhub, un moteur de recherche illicite. Trois d'entre eux ont été mis en examen. Le site revendait des données personnelles provenant généralement de piratages et concernant plusieurs millions de personnes.",
-      "contexte": "Le vol et la revente de données personnelles constituent un marché noir lucratif sur Internet, alimenté par la fréquence croissante des cyberattaques contre des entreprises et des services publics. Les autorités renforcent la traque des administrateurs de plateformes facilitant l'accès à ces informations dérobées.",
-      "image": "https://www.franceinfo.fr/pictures/lpBBOBIkIxO4hBiuWt3gwA4fKyM/0x0:6238x3508/432x243/filters:format(jpg)/2026/12/04/6b12edff33157057347362.jpg"
-    },
-    {
-      "titre": "\"François Hollande, (re)lui président ?\" : regardez le documentaire de franceinfo consacré à l'ex-chef de l'Etat, qui maintient le suspense sur ses ambitions pour 2027",
-      "lien": "https://www.franceinfo.fr/politique/francois-hollande/direct-francois-hollande-re-lui-president-regardez-le-documentaire-de-franceinfo-consacre-a-l-ex-chef-de-l-etat-qui-maintient-le-suspense-sur-ses-ambitions-pour-2027_8312727.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-04T18:15:01+01:00",
-      "resume": "L'ancien président de la République François Hollande maintient le suspense sur ses ambitions pour l'élection présidentielle de 2027. Actuellement député socialiste de Corrèze, il a indiqué vouloir attendre le mois de février pour se prononcer clairement sur une éventuelle candidature.",
-      "contexte": "À l'approche de l'élection présidentielle, les personnalités politiques multiplient les prises de parole et les formats médiatiques pour tester leur popularité et préparer le terrain. Le retour d'anciens dirigeants sur le devant de la scène s'inscrit souvent dans des recompositions partisanes complexes.",
-      "image": "https://www.franceinfo.fr/pictures/ErpW5GC98ds57WMNat_2QrXFR3U/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/03/6b11d6230a046284099251.png"
-    },
-    {
-      "titre": "Frais de campagne du RN : Axel Loustau et Frédéric Chatillon mis en examen, soupçonnés d’avoir gonflé des factures de leurs prestations",
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/04/frais-de-campagne-du-rn-axel-loustau-et-frederic-chatillon-mis-en-examen-soupconnes-d-avoir-gonfle-des-factures-de-leurs-prestations_6818280_823448.html",
-      "source": "Le Monde · franceinfo",
-      "date": "2026-12-04T18:08:12+01:00",
-      "resume": "Axel Loustau et Frédéric Chatillon, deux anciens membres du GUD et proches de Marine Le Pen, ont été mis en examen et placés sous contrôle judiciaire. Ils sont soupçonnés d'avoir surfacturé des prestations publicitaires lors des campagnes électorales du Rassemblement national pour la présidentielle et les législatives de 2022 ainsi que pour les législatives de 2024.",
-      "contexte": "Le financement des campagnes électorales et la gestion des comptes des partis politiques font l'objet de contrôles stricts en France par la Commission nationale des comptes de campagne et des financements politiques (CNCCFP). Les soupçons de surfacturation via des prestataires proches constituent une infraction régulièrement ciblée par la justice financière.",
-      "image": "https://img.lemde.fr/2026/12/04/260/0/3115/1557/644/322/60/0/133b0e3_upload-1-87uws6ey9dqz-afp-20191106-1m16jk-v1-highres-francejusticepolitcstrial.jpg"
-    },
-    {
-      "titre": "Présidentielle 2027 : Marine Le Pen dénonce \"une stratégie de la tension de LFI\" après le blocage du convoi de Jordan Bardella en Guadeloupe",
-      "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-la-vie-politique-est-de-plus-en-plus-violente-deplore-le-ministre-des-comptes-publics-apres-le-blocage-du-convoi-de-jordan-bardella_8313810.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-04T18:07:42+01:00",
-      "resume": "La présidente du Rassemblement national Marine Le Pen a dénoncé une « stratégie de la tension de LFI » après le blocage du convoi de Jordan Bardella en Guadeloupe. Ce déplacement a été perturbé par quelques dizaines de militants qui ont chahuté le président du parti.",
-      "contexte": "Les déplacements des personnalités politiques dans les outre-mer ou lors de campagnes sont fréquemment l'occasion de mobilisations locales tendues. Ces incidents illustrent la polarisation du débat politique national qui se répercute parfois de manière vive sur le terrain.",
-      "image": "https://www.franceinfo.fr/pictures/mAdvh1Ms-ioDqrjnCFQV_3MYOU0/0x287:5528x3397/432x243/filters:format(jpg)/2026/12/04/6b1292de5bbfe809700464.jpg"
-    },
-    {
-      "titre": "Attentat raciste de Trappes et La Verrière : une marche citoyenne en mémoire de Pengo Bossio Wangi et des autres victimes a eu lieu à Paris",
-      "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/direct-suivez-la-ceremonie-d-hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-presidee-par-sebastien-lecornu_8312757.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-04T18:06:57+01:00",
-      "resume": "Une marche citoyenne a eu lieu à Paris entre la place de la République et celle de la Bastille en mémoire de Pengo Bossio Wangi et des autres victimes de l'attentat raciste de Trappes et La Verrière. Cette mobilisation a été initiée par la mère et les deux sœurs du jeune homme de 26 ans tué dans l'attaque.",
-      "contexte": "Les marches blanches et citoyennes organisées par les proches de victimes de crimes racistes ou violents servent à la fois d'exutoire pour le deuil familial et d'appel public à la justice et à la lutte contre les discriminations. Elles rassemblent généralement des soutiens militants et associatifs.",
-      "image": "https://www.franceinfo.fr/pictures/UE9DKePAl1FahYgeXiHq3960imI/0x202:7942x4669/432x243/filters:format(jpg)/2026/12/04/6b12c8b198e13536953555.jpg"
-    },
-    {
-      "titre": "\"On a eu un sous-investissement en cybersécurité pendant des années\", explique un spécialiste après le piratage du CHU de Bordeaux",
-      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/on-a-eu-un-sous-investissement-en-cybersecurite-pendant-des-annees-explique-un-specialiste-apres-le-piratage-du-chu-de-bordeaux_8315175.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-04T18:00:49+01:00",
-      "resume": "Le CHU de Bordeaux a subi un piratage informatique le 23 novembre 2026, entraînant le vol des données de plus de quatre millions de patients. Selon le spécialiste Gérôme Billois, ces attaques permettent aux cybercriminels de monétiser les informations dérobées de plusieurs manières, tout en soulignant l'existence d'un sous-investissement chronique en cybersécurité.",
-      "contexte": "Les établissements de santé constituent des cibles privilégiées pour les cybercriminels en raison de la valeur des données médicales et personnelles qu'ils hébergent, ainsi que de la criticité de leurs systèmes. Ces incidents mettent en lumière la vulnérabilité des infrastructures publiques face aux rançongiciels et aux vols massifs de données.",
-      "image": "https://www.franceinfo.fr/pictures/NO-vsVE2wrfpdS4cOMavwuEgx_I/0x0:4297x2415/432x243/filters:format(jpg)/2021/06/03/phpe4MfHL.jpg"
+      "date": "2026-12-05T00:23:28+01:00",
+      "resume": "L'économiste Sylvain Bersinger est intervenu sur France 24 pour livrer son analyse de la santé économique de la France. Le constat met en avant un pays confronté à une récession et à un endettement lourd. Parallèlement, les investissements se trouvent au point mort et les tensions sur le marché du travail font craindre une remontée du chômage.",
+      "contexte": "Cette situation s'inscrit dans un climat de ralentissement économique européen, influencé par les répercussions de l'inflation et le coût accru du crédit. Un endettement élevé contraint généralement les marges de manœuvre de l'État, réduisant sa capacité à stimuler la croissance ou à investir. Si ces difficultés économiques se prolongent, elles risquent de peser durablement sur les finances publiques et sur le pouvoir d'achat des ménages.",
+      "image": "https://s.france24.com/media/display/55ee73be-f032-11f1-9111-bb901a9e300d/w:1024/p:16x9/FR-20261204-213008-214011-CS.jpg"
     }
   ],
-  "culture": [
-    {
-      "theme": "économie",
-      "titre": "L'effet Veblen",
-      "texte": "En économie classique, la hausse du prix d'un produit entraîne logiquement une baisse de sa demande par les consommateurs. Pourtant, l'économiste et sociologue Thorstein Veblen a mis en lumière un comportement inverse propre au secteur du luxe. Pour certains articles haut de gamme, un tarif particulièrement élevé renforce l'attrait d'achat en servant d'indicateur visible de prestige. Les acquéreurs cherchent avant tout à afficher ouvertement leur réussite financière et leur statut social. Si l'entreprise décidait de baisser ses prix, le bien perdrait son caractère exclusif et son attrait chuterait brutalement.",
-      "a_retenir": "L'effet Veblen illustre la hausse paradoxale de la demande d'un bien de grand luxe lorsque son prix augmente, portée par une volonté de distinction sociale.",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/Demand_curve_of_Veblen_goods.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
-      "theme": "histoire",
-      "titre": "La trêve de Noël de 1914",
-      "texte": "Durant le premier hiver de la Première Guerre mondiale, les troupes sur le front de l'Ouest s'enlisent dans des tranchées boueuses et glaciales. Le soir du 24 décembre 1914, plusieurs régiments britanniques et allemands décident pourtant de cesser unilatéralement les combats. Des chants traditionnels s'élèvent au-dessus du no man's land, remplaçant temporairement le fracas des détonations. Des soldats s'aventurent sans armes entre les lignes pour serrer la main de leurs adversaires, partager des rations et improviser des parties de football. Sévèrement réprimées par les états-majors dès les semaines suivantes, ces fraternisations spontanées demeurent un puissant symbole de paix.",
-      "a_retenir": "La trêve de Noël de 1914 représente un épisode marquant de fraternisation humaine et spontanée entre ennemis au début de la Grande Guerre.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/1914-es_kar%C3%A1csonyi_fegyversz%C3%BCnet.jpg/960px-1914-es_kar%C3%A1csonyi_fegyversz%C3%BCnet.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "theme": "arts et littérature",
-      "titre": "Le cadavre exquis",
-      "texte": "Imaginé à Paris par des écrivains surréalistes au cours des années 1920, le cadavre exquis est un jeu de création collaborative. Chaque joueur compose un morceau de phrase ou trace un dessin sur une feuille pliée, sans jamais voir la contribution du participant précédent. Le jeu doit son nom étrange à la toute première proposition obtenue lors de son invention : « Le cadavre exquis boira le vin nouveau ». Les peintres du groupe ont rapidement adapté ce principe à l'art graphique afin de stimuler leur créativité collective. Ce procédé permet de court-circuiter le contrôle conscient de l'artiste pour laisser émerger l'inconscient et le hasard poétique.",
-      "a_retenir": "Inventé par le mouvement surréaliste, le cadavre exquis est une technique de jeu collectif où le hasard et le secret révèlent des œuvres poétiques inattendues.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Cadavre_exquis_color_b_def.jpg/960px-Cadavre_exquis_color_b_def.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    }
-  ],
+  "culture": [],
   "quiz_jour": [
     {
-      "id": "992e70e7a5",
-      "date": "2026-12-04",
+      "id": "29b42dd86d",
+      "date": "2026-12-05",
       "type": "actu",
-      "question": "Quel service de France 24 célèbre ses 20 ans en s'appuyant sur des images amateurs pour enquêter ?",
+      "question": "Selon l'analyse de l'économiste Sylvain Bersinger, quelle évolution craint-on sur le marché du travail en France ?",
       "choix": [
-        "CheckNews",
-        "Les Observateurs",
-        "Les Décodeurs",
-        "Le Vrai du Faux"
-      ],
-      "reponse": 1,
-      "explication": "Le service de vérification France 24 propose de découvrir les coulisses de son travail avec Les Observateurs, qui s'appuient sur des images amateurs.",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/les-observateurs/20261204-20-ans-de-france-24-dans-les-coulisses-des-observateurs",
-      "image": "https://s.france24.com/media/display/6bfb67a0-f007-11f1-b160-39135063a4e7/w:1024/p:16x9/main-20ans-lesobs-v2-1.png"
-    },
-    {
-      "id": "e9ca15f09d",
-      "date": "2026-12-04",
-      "type": "actu",
-      "question": "Quel pourcentage des cancers pourrait être évité selon le nouveau programme national de recherche sur la prévention en santé ?",
-      "choix": [
-        "Près de 40 %",
-        "Près de 60 %",
-        "Près de 20 %",
-        "Près de 80 %"
-      ],
-      "reponse": 0,
-      "explication": "L'article indique que 80 % des maladies cardio-vasculaires et près de 40 % des cancers pourraient être évités en agissant sur les facteurs modifiables.",
-      "lien": "https://www.lemonde.fr/sciences/article/2026/12/04/le-gouvernement-lance-le-premier-programme-national-de-recherche-sur-la-prevention-en-sante-nombre-de-maladies-pourraient-etre-evitees-ou-traitees-plus-tot_6818284_1650684.html",
-      "image": "https://img.lemde.fr/2026/12/04/368/0/4417/2208/644/322/60/0/6f23814_upload-1-uiradwrccgsa-afp-20240118-34fr9ex-v3-highres-francecorsicademographicsfamilychildrenmaternit.jpg"
-    },
-    {
-      "id": "3d85dfab02",
-      "date": "2026-12-04",
-      "type": "actu",
-      "question": "Combien de millions d'euros Michel Platini réclame-t-il à la FIFA en justice ?",
-      "choix": [
-        "Environ 85 millions",
-        "Environ 15 millions",
-        "Environ 35 millions",
-        "Environ 55 millions"
+        "Une vague massive de démissions",
+        "Une baisse généralisée des salaires",
+        "Une pénurie durable de main-d'œuvre",
+        "Une remontée du chômage"
       ],
       "reponse": 3,
-      "explication": "Michel Platini assigne la FIFA en justice et exige près de 55 millions d'euros de réparation pour sa suspension de 2015 et 2016.",
-      "lien": "https://www.lemonde.fr/sport/article/2026/12/04/michel-platini-reclame-pres-de-55-millions-d-euros-a-la-fifa-de-gianni-infantino_6818281_3242.html",
-      "image": "https://img.lemde.fr/2025/08/28/416/0/5000/2500/644/322/60/0/f837439_ftp-import-images-1-ace0cwnq5tqa-5732844-01-06.jpg"
+      "explication": "Le texte indique que les tensions sur le marché du travail font craindre une remontée du chômage.",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261204-r%C3%A9cession-dette-pouvoir-d-achat-la-france-d%C3%A9croche-t-elle",
+      "image": "https://s.france24.com/media/display/55ee73be-f032-11f1-9111-bb901a9e300d/w:1024/p:16x9/FR-20261204-213008-214011-CS.jpg"
     },
     {
-      "id": "2f45142fcc",
-      "date": "2026-12-04",
+      "id": "c3a067fd8e",
+      "date": "2026-12-05",
       "type": "actu",
-      "question": "De quelle ville François Hollande est-il actuellement député socialiste ?",
+      "question": "D'après l'analyse économique diffusée sur France 24, dans quel état se trouvent actuellement les investissements en France ?",
       "choix": [
-        "Corrèze",
-        "Tulle",
-        "Ussel",
-        "Brive-la-Gaillarde"
+        "En légère reprise",
+        "En forte progression",
+        "Au point mort",
+        "À un niveau record"
       ],
-      "reponse": 0,
-      "explication": "L'ancien président est décrit comme actuellement député socialiste de Corrèze, maintenant le suspense pour 2027.",
-      "lien": "https://www.franceinfo.fr/politique/francois-hollande/direct-francois-hollande-re-lui-president-regardez-le-documentaire-de-franceinfo-consacre-a-l-ex-chef-de-l-etat-qui-maintient-le-suspense-sur-ses-ambitions-pour-2027_8312727.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/ErpW5GC98ds57WMNat_2QrXFR3U/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/03/6b11d6230a046284099251.png"
+      "reponse": 2,
+      "explication": "L'article mentionne que, parallèlement à la récession et à la dette, les investissements se trouvent au point mort.",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261204-r%C3%A9cession-dette-pouvoir-d-achat-la-france-d%C3%A9croche-t-elle",
+      "image": "https://s.france24.com/media/display/55ee73be-f032-11f1-9111-bb901a9e300d/w:1024/p:16x9/FR-20261204-213008-214011-CS.jpg"
     },
     {
-      "id": "ecbf004bd7",
-      "date": "2026-12-04",
+      "id": "61c1eba457",
+      "date": "2026-12-05",
       "type": "actu",
-      "question": "Quel hôpital français a subi un important piratage informatique fin novembre 2026 ?",
+      "question": "Quel économiste est intervenu sur France 24 pour livrer son analyse sur la situation économique de la France ?",
       "choix": [
-        "Le CHU de Lyon",
-        "Le CHU de Marseille",
-        "Le CHU de Lille",
-        "Le CHU de Bordeaux"
+        "Philippe Aghion",
+        "Jean Tirole",
+        "Sylvain Bersinger",
+        "Thomas Piketty"
       ],
-      "reponse": 3,
-      "explication": "L'article mentionne explicitement le piratage informatique du CHU de Bordeaux entraînant le vol des données de plus de quatre millions de patients.",
-      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/on-a-eu-un-sous-investissement-en-cybersecurite-pendant-des-annees-explique-un-specialiste-apres-le-piratage-du-chu-de-bordeaux_8315175.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/NO-vsVE2wrfpdS4cOMavwuEgx_I/0x0:4297x2415/432x243/filters:format(jpg)/2021/06/03/phpe4MfHL.jpg"
-    },
-    {
-      "id": "e151c4159f",
-      "date": "2026-12-04",
-      "type": "culture",
-      "question": "Qu'est-ce que l'effet Veblen en économie ?",
-      "choix": [
-        "L'augmentation de l'attrait d'un produit de luxe lorsque son prix est particulièrement élevé",
-        "La baisse de la demande lorsque le prix d'un produit augmente",
-        "La diminution du coût de production grâce aux économies d'échelle",
-        "La stagnation des prix en période de forte inflation"
-      ],
-      "reponse": 0,
-      "explication": "L'effet Veblen désigne le comportement où un tarif particulièrement élevé renforce l'attrait d'achat pour des articles haut de gamme servant d'indicateurs de prestige.",
-      "lien": "",
-      "image": ""
-    },
-    {
-      "id": "bfabf604e0",
-      "date": "2026-12-04",
-      "type": "culture",
-      "question": "D'où vient le nom du jeu de création collaborative 'le cadavre exquis' ?",
-      "choix": [
-        "D'un poème maudit écrit par Arthur Rimbaud",
-        "D'une formule magique inventée au Moyen Âge",
-        "Du titre d'un tableau célèbre de Salvador Dalí",
-        "De la première phrase obtenue lors de son invention par les surréalistes"
-      ],
-      "reponse": 3,
-      "explication": "Le jeu doit son nom à la toute première proposition obtenue lors de son invention par les surréalistes dans les années 1920 : 'Le cadavre exquis boira le vin nouveau'.",
-      "lien": "",
-      "image": ""
+      "reponse": 2,
+      "explication": "C'est l'économiste Sylvain Bersinger qui est intervenu sur France 24 pour partager son constat sur la santé économique du pays.",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261204-r%C3%A9cession-dette-pouvoir-d-achat-la-france-d%C3%A9croche-t-elle",
+      "image": "https://s.france24.com/media/display/55ee73be-f032-11f1-9111-bb901a9e300d/w:1024/p:16x9/FR-20261204-213008-214011-CS.jpg"
     }
   ]
 }
