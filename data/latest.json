@@ -1,382 +1,94 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "mode": "evening",
-  "updated": "2026-12-05T16:08:23.821022+01:00",
-  "deja_presente": [
-    {
-      "titre": "Guerre en Ukraine : la Russie intensifie ses frappes sur Kiev et vise les infrastructures civiles",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-la-russie-intensifie-ses-frappes-sur-kiev-et-vise-les-infrastructures-civiles_8313288.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde · France 24",
-      "date": "2026-12-04T07:50:19+01:00",
-      "resume": "La Russie a intensifié ses frappes sur l'Ukraine au cours de la semaine écoulée, envoyant plus de 1 000 drones et ciblant notamment des infrastructures civiles, des postes électriques ainsi que l'Opéra national de Kiev en pleine répétition. Ces attaques ont privé d'électricité la ville de Dnipro et sa région. Face à cette escalade, l'Allemagne a promis de renforcer son aide militaire à Kiev, tandis que Moscou justifie ses actions par les opérations ukrainiennes menées sur le sol russe.",
-      "contexte": "Cette recrudescence des bombardements s'inscrit dans la stratégie russe d'affaiblissement du réseau énergétique ukrainien à l'approche de la période hivernale, visant à briser le moral de la population. En réponse, les alliés occidentaux de l'Ukraine tentent d'accroitre leur soutien en équipements de défense antiaérienne pour contrer ces vagues de drones et de missiles.",
-      "image": "https://www.franceinfo.fr/pictures/oivr9NY0GOIEWxcAaXxJ2XTDOr8/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/03/6b11d10b42489091407710.jpg"
-    },
-    {
-      "titre": "Hommage national aux victimes de l'attentat raciste dans les Yvelines : \"Un moment essentiel pour continuer à avancer\", estime le maire de La Verrière",
-      "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/direct-suivez-la-ceremonie-d-hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-presidee-par-sebastien-lecornu_8312757.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-04T07:39:42+01:00",
-      "resume": "Un hommage national a été rendu vendredi aux victimes de l'attentat raciste de Trappes et La Verrière dans la cour des Invalides, à Paris, lors d'une cérémonie présidée par Sébastien Lecornu en présence de trois victimes et de leurs familles. Six semaines après les faits, l'ambiance reste lourde et loin d'être revenue à la normale dans les communes des Yvelines.",
-      "contexte": "Les cérémonies d'hommage national constituent des moments solennels de recueillement pour la nation et de soutien aux proches endeuillés après des actes terroristes. Elles soulignent également la difficulté pour les communautés locales touchées de se reconstruire durablement au quotidien.",
-      "image": "https://www.franceinfo.fr/pictures/L8FLbQ3j7qmmpM9TVsIWAkYKcNI/0x175:5472x3253/432x243/filters:format(jpg)/2026/12/03/6b117f4524ffe294107373.jpg"
-    },
-    {
-      "titre": "En Norvège, le comité Nobel dans la tourmente après l'éviction inédite de son président",
-      "lien": "https://www.franceinfo.fr/monde/prix-nobel/en-norvege-le-comite-nobel-dans-la-tourmente-apres-l-eviction-inedite-de-son-president_8313801.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-04T07:39:13+01:00",
-      "resume": "À une semaine de la remise du prix Nobel de la paix, le comité Nobel est plongé dans une crise institutionnelle après l'éviction inédite de son président. Cette décision a été prise par le Parti travailliste en Norvège.",
-      "contexte": "Bien que le comité Nobel soit censé agir de manière indépendante des gouvernements, ses liens historiques avec la vie politique norvégienne suscitent parfois des tensions. Ce type de bouleversement institutionnel en amont de l'annonce du lauréat est extrêmement rare et interroge sur la gouvernance de l'institution.",
-      "image": "https://www.franceinfo.fr/pictures/aEbukXIJJIJFmJOGhc7vT5t22ZE/0x0:4735x2663/432x243/filters:format(jpg)/2026/12/04/6b1260017f8cd354480617.jpg"
-    },
-    {
-      "titre": "Les sénateurs réduisent à nouveau le budget de l'aide médicale d'Etat pour les étrangers sans-papiers",
-      "lien": "https://www.franceinfo.fr/sante/les-senateurs-reduisent-a-nouveau-le-budget-de-l-aide-medicale-d-etat-pour-les-etrangers-sans-papiers_8313780.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-04T07:32:17+01:00",
-      "resume": "Les sénateurs ont réduit de nouveau le budget de l'aide médicale d'État (AME) destinée aux étrangers sans-papiers, une mesure notamment portée par le candidat des Républicains Bruno Retailleau. Toutefois, cette disposition pourrait ne pas être retenue par le gouvernement dans la version finale du budget.",
-      "contexte": "La question de l'accès aux soins pour les sans-papiers et le financement de l'AME font régulièrement l'objet de vifs débats parlementaires entre la droite et la gauche, cristallisant les oppositions sur la politique migratoire et la maîtrise des dépenses de santé.",
-      "image": "https://www.franceinfo.fr/pictures/ZZRsmEg5WnFU1WC3Gt6zPSRV35o/0x692:7008x4634/432x243/filters:format(jpg)/2026/12/04/6b1259c52e32b268468159.jpg"
-    },
-    {
-      "titre": "Deux enquêtes ouvertes concernant le député RN Sébastien Chenu, notamment pour \"détournement de fonds publics\"",
-      "lien": "https://www.franceinfo.fr/politique/front-national/deux-enquetes-ouvertes-concernant-le-depute-rn-sebastien-chenu-notamment-pour-detournement-de-fonds-publics_8313609.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-04T07:24:49+01:00",
-      "resume": "Deux enquêtes ont été ouvertes concernant le député RN Sébastien Chenu, notamment pour des faits de 'détournement de fonds publics'. Le président du groupe du Rassemblement national à l'Assemblée a formellement contesté toute infraction pénale, dénonçant une manœuvre politique.",
-      "contexte": "Les enquêtes visant des personnalités politiques de premier plan sont fréquemment scrutées de près par l'opinion publique et les médias, soulevant des questions sur la probité des élus. Les concernés ont coutume de plaider la mise en cause politique pour disqualifier les procédures judiciaires.",
-      "image": "https://www.franceinfo.fr/pictures/BLORm85bKldEhszOqNpdUTtAbm0/0x585:5616x3744/432x243/filters:format(jpg)/2026/12/04/6b124f53c4028233072543.jpg"
-    },
-    {
-      "titre": "\"On ne quitte pas le navire sur un coup de tête\" : rester ou partir, le dilemme des préfets en cas d'accession au pouvoir de Marine Le Pen",
-      "lien": "https://www.franceinfo.fr/elections/on-ne-quitte-pas-le-navire-sur-un-coup-de-tete-rester-ou-partir-le-dilemme-des-prefets-en-cas-d-accession-au-pouvoir-de-marine-le-pen_8311050.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-04T07:10:14+01:00",
-      "resume": "À l'approche de l'élection présidentielle de 2027, plusieurs préfets s'interrogent sous couvert d'anonymat sur la perspective d'une accession au pouvoir de Marine Le Pen. Entre questionnements professionnels et convictions personnelles, ces représentants de l'État font face au dilemme de rester en poste ou de quitter leurs fonctions en cas de changement majeur de majorité.",
-      "contexte": "La haute fonction publique est traditionnellement tenue à un strict devoir de réserve et de loyauté envers le gouvernement en place, quel qu'il soit. L'hypothèse de l'arrivée au pouvoir de l'extrême droite soulève toutefois des interrogations inédites sur l'adhésion des grands commis de l'État à un nouveau projet politique.",
-      "image": "https://www.franceinfo.fr/pictures/z28OnhDah2g3KhMyHcnFqd7feWk/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/03/6b11718a79c83602464752.jpg"
-    },
-    {
-      "titre": "Malgré leur efficacité contre les intoxications mortelles, l'installation des détecteurs de monoxyde de carbone n'est pas un réflexe pour les foyers français",
-      "lien": "https://www.franceinfo.fr/sante/malgre-leur-efficacite-contre-les-intoxications-mortelles-l-installation-des-detecteurs-de-monoxyde-de-carbone-n-est-pas-un-reflexe-pour-les-foyers-francais_8313222.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-04T07:04:52+01:00",
-      "resume": "Selon une étude menée par l'Anses, l'installation de détecteurs de monoxyde de carbone n'est pas un réflexe pour les foyers français, malgré leur efficacité prouvée contre les intoxications mortelles et leur capacité à sauver des vies face à ce gaz indolore.",
-      "contexte": "Le monoxyde de carbone est un gaz toxique émis par des appareils de chauffage défectueux ou une mauvaise ventilation, particulièrement dangereux en période hivernale. Les autorités sanitaires mènent régulièrement des campagnes de prévention pour inciter à s'équiper de détecteurs homologués et à faire vérifier les installations.",
-      "image": "https://www.franceinfo.fr/pictures/cvolhvX6VuFNNSt0dHVbjf3XpNE/0x196:3777x2321/432x243/filters:format(jpg)/2026/12/03/6b11cdd312b13407648972.jpg"
-    },
-    {
-      "titre": "Cette enquête montre les raisons du stress et d'impact sur la santé mentale des jeunes",
-      "lien": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/cette-enquete-montre-les-raisons-du-stress-et-d-impact-sur-la-sante-mentale-des-jeunes_8313054.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-04T07:00:02+01:00",
-      "resume": "Un rapport intitulé Mentalo, fruit de recherches menées depuis 2024 sur la santé mentale des jeunes de 11 à 24 ans, met en évidence les principales sources de stress chez cette population. Selon les constats de l'enquête, c'est la scolarité qui affecte le plus la santé mentale des jeunes.",
-      "contexte": "La dégradation de la santé mentale des adolescents et des jeunes adultes est devenue un sujet de préoccupation croissante pour les professionnels de santé et les autorités éducatives. La pression liée aux performances scolaires et aux incertitudes sur l'avenir est souvent pointée du doigt pour expliquer cette tendance.",
-      "image": "https://www.franceinfo.fr/pictures/p2XeiZb4QlZKJ6b_uLc87zCyqmY/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/03/6b119a7bf20c7537483229.jpg"
-    }
-  ],
-  "depuis_hier": [
-    {
-      "titre": "La décision pour l'appel d'offres des droits TV de la Ligue 1 reportée de plusieurs jours par la Ligue de football professionnel",
-      "lien": "https://www.franceinfo.fr/sports/foot/ligue-1/la-decision-pour-l-appel-d-offres-des-droits-tv-de-la-ligue-1-reportee-de-plusieurs-jours-par-la-ligue-de-football-professionnel_8315460.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-04T23:28:21+01:00",
-      "resume": "La Ligue de football professionnel a décidé de reporter de plusieurs jours sa décision concernant l'attribution de l'appel d'offres des droits de diffusion audiovisuelle de la Ligue 1. L'instance devait initialement statuer après le premier tour de cet appel d'offres, mais elle a repoussé la tenue de son conseil d'administration. Les nouveaux délais pour la délibération finale n'ont pas encore été précisés.",
-      "contexte": "La vente des droits télévisés constitue la principale source de revenus pour les clubs de football professionnel en France, conditionnant leurs budgets et leurs recrutements. Face aux incertitudes du marché des médias et au modèle économique parfois frileux des diffuseurs traditionnels ou des plateformes de streaming, les négociations s'avèrent particulièrement complexes. Un retard dans le processus traduit généralement des offres financières jugées insuffisantes par les dirigeants du football français.",
-      "image": "https://www.franceinfo.fr/pictures/8DJ2ODo00-eH1qjcowMHHEuv52E/0x38:3150x1809/432x243/filters:format(jpg)/2026/10/08/6ac773bce2354394821580.jpg"
-    },
-    {
-      "titre": "Guerre en Ukraine : Moscou relaie une fausse conversation entre Emmanuel Macron et le Premier ministre britannique",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-moscou-relaie-une-fausse-conversation-entre-emmanuel-macron-et-le-premier-ministre-britannique_8315376.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-04T21:29:46+01:00",
-      "resume": "Moscou et des médias prorusses ont diffusé une prétendue conversation entre le président français Emmanuel Macron et le Premier ministre britannique Andy Burnham. Selon cet enregistrement, le dirigeant français affirmerait vouloir prolonger le conflit en Ukraine. Paris et Londres ont fermement dénoncé un document entièrement faux après la convocation de leurs représentants diplomatiques respectifs en Russie. À cette occasion, l'ambassadeur français a déclaré qu'il était temps que les Européens participent aux pourparlers sur l'Ukraine.",
-      "contexte": "Cette polémique intervient dans un climat de forte guerre informationnelle entre la Russie et les pays occidentaux alliés de Kiev. L'utilisation et la fabrication de fausses communications visent généralement à fragiliser le front diplomatique occidental et à alimenter la propagande interne en Russie. L'incident met en relief les tensions persistantes autour de l'implication et du rôle des nations européennes dans les futures négociations de paix.",
-      "image": "https://www.franceinfo.fr/pictures/xqd-hQRYSw3coIymFPmt2ES8Ntc/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/04/6b132264dcbb9034059578.jpg"
-    },
-    {
-      "titre": "Incendie dans un site nucléaire en Russie",
-      "lien": "https://www.franceinfo.fr/monde/russie/incendie-dans-un-site-nucleaire-en-russie_8315373.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-04T21:03:49+01:00",
-      "resume": "Une explosion s'est produite dans un centre de munitions situé sur le site nucléaire fermé de Sarov, à 400 kilomètres à l'est de Moscou. La déflagration a provoqué un incendie et causé la mort de cinq personnes. Les autorités russes ont affirmé qu'aucun rejet radioactif n'avait été enregistré dans la zone à la suite du sinistre.",
-      "contexte": "La ville de Sarov est un haut lieu secret de la recherche nucléaire et de l'armement atomique russe depuis l'époque soviétique. Tout accident survenant dans de telles infrastructures ultrasensibles soulève immédiatement des craintes de contamination environnementale ainsi que des interrogations sur la sécurité industrielle du pays. La communication officielle autour de ces événements reste traditionnellement très contrôlée et restreinte par l'État russe.",
-      "image": "https://www.franceinfo.fr/pictures/L9LbxN7greBetIY5he71XEuCKic/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/04/6b131c8a63da4544454798.jpg"
-    },
-    {
-      "titre": "Kim Jong-un : une escapade chinoise en grande pompe",
-      "lien": "https://www.franceinfo.fr/monde/coree-du-nord/kim-jong-un/kim-jong-un-une-escapade-chinoise-en-grande-pompe_8315316.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-04T21:00:02+01:00",
-      "resume": "Le dirigeant nord-coréen Kim Jong-un a achevé une visite d'État de trois jours en Chine, marquée par la conclusion de ce qu'il a qualifié d'importants accords commerciaux. L'accueil en grande pompe réservé par Pékin s'est conclu par une séquence médiatisée où le dirigeant apparaissait tout sourire en train de faire du shopping. Ce déplacement a permis à Pyongyang de raffermir publiquement ses liens avec Xi Jinping.",
-      "contexte": "Isolée sur l'échiquier mondial en raison des sanctions internationales frappant ses programmes nucléaire et balistique, la Corée du Nord dépend économiquement de son puissant voisin chinois. Pour Kim Jong-un, cette mise en scène sert à asseoir sa légitimité internationale aux côtés des chefs d'État de premier plan. Pékin cherche pour sa part à maintenir son influence géopolitique sur la péninsule coréenne face aux pressions occidentales.",
-      "image": "https://www.franceinfo.fr/pictures/lv06jNkJkiIxhhRUrHF8LUY9xjU/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/04/6b130a882548e736232923.png"
-    },
-    {
-      "titre": "John Bolton, ex-conseiller de Donald Trump devenu son adversaire, condamné à six mois de prison",
-      "lien": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamne-a-six-mois-de-prison_8315325.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-04T20:57:07+01:00",
-      "resume": "John Bolton, ancien conseiller à la sécurité nationale de Donald Trump devenu par la suite l'un de ses opposants, a été condamné à six mois de prison par la justice américaine. Il avait plaidé coupable en juin de rétention de documents relevant de la défense nationale. Cette condamnation résulte d'un accord conclu avec l'accusation, qui prévoyait initialement une peine pouvant aller jusqu'à cinq ans d'emprisonnement.",
-      "contexte": "La gestion des archives confidentielles et de la documentation classifiée est un sujet judiciaire récurrent et hautement sensible aux États-Unis pour les hauts responsables de l'administration. La procédure visant John Bolton intervient dans un climat politique polarisé où plusieurs figures de premier plan ont été visées par des enquêtes similaires. Ce verdict met un terme à une longue bataille légale entre l'ancien diplomate et la justice fédérale.",
-      "image": "https://www.franceinfo.fr/pictures/3ZxeTef8O2666fAEp-X56ctgrnI/0x0:1200x675/432x243/filters:format(jpg)/2026/12/04/6b1314bff2d3d498153517.jpg"
-    },
-    {
-      "titre": "Frédéric Chatillon et Axel Loustau, deux anciens proches de Marine Le Pen, ont été mis en examen, soupçonnés de surfacturations dans de récentes campagnes du RN",
-      "lien": "https://www.franceinfo.fr/politique/front-national/frederic-chatillon-et-axel-loustau-deux-anciens-proches-de-marine-le-pen-ont-ete-mis-en-examen-soupconnes-de-surfacturations-dans-de-recentes-campagnes-du-rn_8314914.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-04T18:05:11+01:00",
-      "resume": "Frédéric Chatillon et Axel Loustau, deux anciens proches de Marine Le Pen âgés de 58 et 55 ans, ont été mis en examen par la justice française. Ils sont soupçonnés d'avoir procédé à des surfacturations à l'occasion de récentes campagnes électorales du Rassemblement national. Conformément aux réquisitions du parquet, les deux hommes ont été placés sous contrôle judiciaire.",
-      "contexte": "Cette affaire s'ajoute aux divers dossiers judiciaires portant sur le financement des campagnes du parti d'extrême droite au cours des dernières années. Les prestataires historiques et militants gravitant autour de la communication du mouvement sont régulièrement scrutés par les juges d'instruction pour de potentielles irrégularités financières. Pour le Rassemblement national, ces procédures continuent de peser sur son image publique et sa gestion comptable.",
-      "image": "https://www.franceinfo.fr/pictures/MBk-7A0OKExzCM21OG_1rIe-tWg/0x0:5315x2989/432x243/filters:format(jpg)/2026/12/04/6b12eb2702118557472234.jpg"
-    },
-    {
-      "titre": "Le militant écologiste et propalestinien Andreas Malm, arrêté à Paris, a été expulsé vers la Suède",
-      "lien": "https://www.franceinfo.fr/environnement/militants-pour-l-environnement/le-militant-ecologiste-et-propalestinien-andreas-malm-arrete-a-paris-a-ete-expulse-vers-la-suede_8315082.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-04T17:54:08+01:00",
-      "resume": "Le militant écologiste et propalestinien d'origine suédoise Andreas Malm a été arrêté à Paris puis expulsé vers son pays d'origine par les autorités françaises. L'universitaire de 49 ans devait donner une conférence à l'université Paris 1 Panthéon-Sorbonne. Le ministre de l'Intérieur a précisé que le chercheur faisait l'objet d'une interdiction de séjour sur le territoire national.",
-      "contexte": "Andreas Malm est un théoricien influent du mouvement écologiste radical, connu pour ses écrits légitimant le sabotage industriel face au réchauffement climatique. Les autorités françaises adoptent une surveillance accrue vis-à-vis des militants internationaux accusés de promouvoir des actions directes ou des troubles à l'ordre public. Son expulsion illustre le durcissement administratif appliqué aux figures contestataires étrangères dans un contexte de tensions autour des mobilisations écologistes et propalestiniennes.",
-      "image": "https://www.franceinfo.fr/pictures/Lv3VN42OyLMt3cRiAAr3CXRJNoA/0x0:5000x2812/432x243/filters:format(jpg)/2026/12/04/6b12e7fea89c4146603720.jpg"
-    }
-  ],
+  "updated": "2026-12-06T00:53:25.369330+01:00",
+  "deja_presente": [],
+  "depuis_hier": [],
   "aujourdhui": [
     {
-      "titre": "La France va baisser de 50% le nombre de visas touristiques octroyés aux ressortissants russes",
-      "lien": "https://www.franceinfo.fr/monde/russie/la-france-va-baisser-de-50-le-nombre-de-visas-touristiques-octroyes-aux-ressortissants-russes_8316204.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-05T16:02:12+01:00",
-      "resume": "La France a pris la décision de réduire de 50 % le volume de visas touristiques délivrés aux citoyens russes. En parallèle, les autorités françaises souhaitent intensifier la surveillance des trajets effectués au sein de l'espace Schengen par les diplomates de Russie. Cette restriction marque un durcissement significatif de la politique consulaire et sécuritaire de Paris à l'égard de Moscou.",
-      "contexte": "Cette mesure s'inscrit dans le contexte des tensions persistantes entre les pays européens et la Russie depuis le début de la guerre en Ukraine. Les pays de l'Union européenne cherchent régulièrement à limiter les flux de voyageurs russes tout en réduisant les risques d'espionnage associés à la libre circulation diplomatique. L'objectif est également d'accroître la pression politique sur Moscou en restreignant les facilités de déplacement accordées à ses ressortissants.",
-      "image": "https://www.franceinfo.fr/pictures/PDi1OmTtYrnHqrZ8HQzniL8u25c/0x0:8256x4644/432x243/filters:format(jpg)/2026/12/05/6b14151bc3c27896517727.jpg"
+      "titre": "Andreas Malm expulsé : la justice rejette la demande de l’universitaire suédois de revenir en France",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/06/andreas-malm-expulse-la-justice-rejette-la-demande-de-l-universitaire-suedois-de-revenir-en-france_6818662_3224.html",
+      "source": "Le Monde",
+      "date": "2026-12-06T00:34:36+01:00",
+      "resume": "La justice française a rejeté le recours de l'universitaire et militant suédois Andreas Malm qui contestait son expulsion et demandait à pouvoir revenir en France. Cet essayiste écologiste et propalestinien avait été reconduit vers la Suède le vendredi précédent en raison de positions controversées, en particulier sur les attaques du 7-Octobre en Israël. Il avait initialement prévu de se déplacer pour rencontrer ses éditeurs le dimanche et intervenir lors d'un colloque universitaire le lundi.",
+      "contexte": "Andreas Malm est un auteur influent pour ses écrits défendant des formes d'action directe face à l'urgence climatique, ainsi que pour ses prises de position géopolitiques radicales. L'expulsion ou l'interdiction de séjour est généralement motivée par la prévention de troubles à l'ordre public ou par le rejet de discours considérés par l'administration comme contraires aux lois du pays d'accueil. Cette décision met en lumière la vigilance accrue des autorités et de la justice vis-à-vis des militants étrangers associés à des discours perçus comme radicaux.",
+      "image": "https://img.lemde.fr/2026/12/04/637/0/2976/1488/644/322/60/0/34f1aba_ftp-1-lwttu3qc4u18-afp-d9hp4ke.jpg"
     },
     {
-      "titre": "Présidentielle 2027 : Jean-Luc Mélenchon appelle à \"élargir la base électorale\" de LFI lors de son meeting au Havre",
-      "lien": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-05T15:49:09+01:00",
-      "resume": "À l'occasion d'un rassemblement public organisé au Havre en perspective de l'élection présidentielle de 2027, Jean-Luc Mélenchon a appelé à étendre l'assise électorale de La France insoumise. Ce déplacement s'inscrit dans un calendrier politique chargé pour la gauche, alors que deux autres personnalités, Raphaël Glucksmann et Fabien Roussel, préparent également leurs premiers grands meetings de campagne pour ce dimanche. La mobilisation vise à poser les jalons d'un futur rapport de forces au sein de l'opposition de gauche.",
-      "contexte": "Bien que l'échéance de 2027 soit lointaine, les différentes sensibilités de la gauche cherchent dès à présent à s'affirmer face aux divisions de l'ancienne coalition de la Nupes. Chaque parti tente d'imposer son leadership et sa vision stratégique, entre ligne radicale et positions plus sociales-démocrates. L'enjeu pour Jean-Luc Mélenchon est de conserver sa place centrale à gauche tout en convainquant au-delà de son socle traditionnel.",
-      "image": "https://www.franceinfo.fr/pictures/cAcbqeASTUYK9pkrltjBs7Tm7Qg/0x307:5906x3630/432x243/filters:format(jpg)/2026/12/05/6b141806b94cf086786861.jpg"
-    },
-    {
-      "titre": "Dominique de Villepin accuse David Lisnard de vouloir \"démanteler l'Etat\" et d'être à la tête d'un \"mouvement ultralibéral\"",
-      "lien": "https://www.franceinfo.fr/elections/dominique-de-villepin-accuse-david-lisnard-de-vouloir-demanteler-l-etat-et-d-etre-a-la-tete-d-un-mouvement-ultraliberal_8316243.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-05T15:39:20+01:00",
-      "resume": "L'ancien Premier ministre Dominique de Villepin a vivement attaqué le maire de Cannes, David Lisnard, lui reprochant de vouloir démanteler l'État par l'intermédiaire d'un mouvement qu'il qualifie d'ultralibéral. En réaction, l'édile cannois a rappelé que Dominique de Villepin n'avait jamais été élu et a critiqué son bilan à Matignon en 2005, mentionnant son refus d'écouter les protestations de la jeunesse ou le rejet du référendum européen. Cet échange public met en lumière de profondes divergences de vision sur le rôle de la puissance publique.",
-      "contexte": "Cette joute verbale illustre les lignes de fracture traditionnelles au sein de la droite française, entre souverainisme gaulliste attaché à un État fort et libéralisme économique décentralisateur. Alors que les grandes figures politiques préparent le terrain pour les futures échéances nationales, la redéfinition du rôle de l'État dans l'économie et les services publics redevient un sujet de confrontation central.",
-      "image": "https://www.franceinfo.fr/pictures/Z6yreJgZV2L8a3ZzPyTgRdetPPA/0x860:8256x5504/432x243/filters:format(jpg)/2026/12/05/6b1421bb74e7c255305130.jpg"
-    },
-    {
-      "titre": "Le coup d'envoi de Manchester United-Coventry reporté après une manifestation de supporters ayant bloqué la route du bus mancunien",
-      "lien": "https://www.franceinfo.fr/sports/foot/manchester-united/le-coup-d-envoi-de-manchester-united-coventry-reporte-apres-une-manifestation-de-supporters-ayant-bloque-la-route-du-bus-mancunien_8316249.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-05T15:24:56+01:00",
-      "resume": "La rencontre de football opposant Manchester United à Coventry a dû être retardée en raison d'une action menée par des supporters locaux. Les manifestants ont bloqué le passage du car transportant l'équipe mancunienne, empêchant son arrivée à l'heure au stade. Les Red Devils traversent une période sportive particulièrement difficile, se classant actuellement à l'avant-dernière place de la Premier League et occupant une position de relégables.",
-      "contexte": "Manchester United fait face à une crise sportive et institutionnelle majeure qui dure depuis plusieurs mois, alimentant la frustration des supporters envers la direction et les résultats du club. Les perturbations logistiques causées par les fans traduisent un niveau d'exaspération rarement atteint pour une franchise historique du football anglais. Les conséquences de cette mauvaise dynamique pourraient peser lourdement sur les finances et le prestige du club s'il ne parvient pas à se maintenir dans l'élite.",
-      "image": "https://www.franceinfo.fr/pictures/wb6JY86hmle3MvT8vU1za7gTNag/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/05/6b141dec1e712222592365.jpg"
-    },
-    {
-      "titre": "\"Ça fait vraiment partie de la culture\" : la grande féerie de Saint-Nicolas enchante les Pays-Bas",
-      "lien": "https://www.franceinfo.fr/decouverte/noel/ca-fait-vraiment-partie-de-la-culture-la-grande-feerie-de-saint-nicolas-enchante-les-pays-bas_8316201.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-05T15:19:25+01:00",
-      "resume": "Les Pays-Bas sont actuellement plongés dans les célébrations traditionnelles de la Saint-Nicolas, un événement majeur du calendrier culturel néerlandais. Selon les traditions chrétiennes, ce personnage patron des enfants distribue friandises et présents, bénéficiant d'une ferveur comparable à celle du Père Noël dans le pays. Cette coutume ancestrale continue de rythmer la vie des familles et le paysage festif néerlandais chaque hiver.",
-      "contexte": "La fête de Sinterklaas est un pilier de l'identité culturelle aux Pays-Bas et en Flandre, ancré depuis plusieurs siècles. Bien qu'elle ait fait l'objet de vifs débats sociétaux ces dernières années autour de certains aspects de son folklore traditionnel, elle reste une célébration populaire et commerciale très suivie qui inaugure la période des fêtes de fin d'année.",
-      "image": "https://www.franceinfo.fr/pictures/aqJxVg2EuKXPK7MZcx0z96cBHoo/0x62:1306x797/432x243/filters:format(jpg)/2026/12/05/6b14104674f95791124857.png"
-    },
-    {
-      "titre": "Mangas : notre sélection de Noël 2026, entre chefs-d'œuvre graphiques, nostalgie et univers fantastiques",
-      "lien": "https://www.franceinfo.fr/culture/bd/mangas/mangas-notre-selection-de-noel-2026-entre-chefs-d-uvre-graphiques-nostalgie-et-univers-fantastiques_8312994.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-05T15:04:32+01:00",
-      "resume": "Une sélection thématique propose plusieurs idées de cadeaux axées sur le manga pour les célébrations de fin d'année. Elle met en avant des artbooks de collection, des ouvrages dévoilant les coulisses de la création dans l'animation japonaise ainsi que des jeux de société inspirés de séries populaires. Cette sélection vise à faire découvrir ce domaine culturel sous des formats variés aux passionnés comme aux néophytes.",
-      "contexte": "Le marché de la bande dessinée japonaise et des produits dérivés a connu une expansion considérable en France ces dernières années, s'imposant comme l'un des segments les plus dynamiques de l'édition. L'intérêt pour les beaux livres et les déclinaisons ludiques montre que le manga touche désormais un public large et intergénérationnel, devenant une composante majeure des achats culturels de fin d'année.",
-      "image": "https://www.franceinfo.fr/pictures/jtvP-jwQZY_2tNjOrfBioYB0EBI/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/03/6b11c35e89647163603060.jpg"
-    },
-    {
-      "titre": "Chloé Oliveres : \"Je suis une 'midiniste', je suis midinette et féministe\"",
-      "lien": "https://www.franceinfo.fr/replay-radio/l-invite-culture/chloe-oliveres-je-suis-une-midiniste-je-suis-midinette-et-feministe_8293160.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-05T15:00:02+01:00",
-      "resume": "La comédienne Chloé Oliveres présente sur scène « Mon Côté Wertheimer », une création qui poursuivra sa tournée pendant une grande partie de l'année 2027. L'artiste y retrace une démarche intime menée sur plusieurs années autour de l'histoire des femmes de sa propre famille. Elle y définit sa démarche comme celle d'une « midiniste », conciliant avec humour et émotion une sensibilité sentimentale et des convictions féministes.",
-      "contexte": "Le spectacle vivant en France s'empare fréquemment des récits autobiographiques pour interroger la transmission familiale et les questions de genre. Ce type de création permet d'aborder des réflexions féministes contemporaines à travers un prisme personnel et accessible, participant au renouvellement des formes théâtrales axées sur l'intime et la mémoire des générations antérieures.",
-      "image": "https://www.franceinfo.fr/pictures/EPTCW9aHdWKDt2NQ6a6inS5yOxw/0x133:2560x1573/432x243/filters:format(jpg)/2026/12/02/6b1056e3b7092844381517.jpeg"
-    },
-    {
-      "titre": "La cuisine comme invitation au voyage à travers trois livres, passionnants et très gourmands, à dévorer sans modération pour les fêtes de fin d'année",
-      "lien": "https://www.franceinfo.fr/culture/la-cuisine-comme-invitation-au-voyage-a-travers-trois-livres-passionnants-et-tres-gourmands-a-devorer-sans-moderation-pour-les-fetes-de-fin-d-annee_8253214.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-05T14:56:46+01:00",
-      "resume": "Une sélection littéraire met en avant trois ouvrages culinaires à l'approche des fêtes de fin d'année, conçus comme des invitations au voyage. À travers la découverte de recettes, de saveurs et de coutumes venues d'ailleurs, ces publications proposent de parcourir différentes cultures gastronomiques. Les livres présentés lient le plaisir de la table à l'exploration d'horizons lointains.",
-      "contexte": "L'édition culinaire connaît traditionnellement un pic de ventes lors des fêtes de fin d'année, période propice aux repas festifs et aux cadeaux. Au-delà de simples recueils techniques de recettes, ce secteur valorise de plus en plus le patrimoine immatériel et la découverte géographique, faisant du livre de cuisine un objet culturel et d'évasion à part entière.",
-      "image": "https://www.franceinfo.fr/pictures/K5Pz2beS8qLtC0hM9X1TAxZncrs/0x34:608x377/432x243/filters:format(jpg)/2026/11/25/6b06ba948a892409833876.jpg"
-    },
-    {
-      "titre": "Mort de Quentin Deranque : après des révélations du \"Figaro\", Bruno Retailleau juge \"impossible qu'on laisse siéger\" le député LFI Raphaël Arnault",
-      "lien": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-apres-des-revelations-du-figaro-bruno-retailleau-juge-impossible-qu-on-laisse-sieger-le-depute-lfi-raphael-arnault_8316177.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-05T14:48:53+01:00",
-      "resume": "Le ministre de l'Intérieur Bruno Retailleau a estimé inacceptable le maintien en fonction du député LFI Raphaël Arnault après des révélations publiées par « Le Figaro ». D'après les informations du journal, l'élu aurait communiqué par message avec des militants antifascistes impliqués dans la mort de Quentin Deranque peu après l'agression mortelle. L'affaire suscite de vives réactions politiques réclamant des sanctions ou l'exclusion de l'élu de l'Assemblée nationale.",
-      "contexte": "Cette polémique intervient dans un climat de forte polarisation politique autour de l'extrême gauche et de l'extrême droite en France. La mise en cause d'un parlementaire dans une affaire de violences mortelles fragilise La France insoumise face aux critiques de la majorité et de la droite. Elle soulève également des questions juridiques, un ministre ne pouvant déchoir directement un député de son mandat protégé par les institutions démocratiques.",
-      "image": "https://www.franceinfo.fr/pictures/m6hiI7_A9yWCuTBoe9CFWny-e9M/0x0:8192x4608/432x243/filters:format(jpg)/2026/12/05/6b1406d5dc68b650959113.jpg"
-    },
-    {
-      "titre": "\"Ils nous survolent tout le temps\" : aux États-Unis, les drones de livraison d’Amazon dérangent et inquiètent les habitants",
-      "lien": "https://www.franceinfo.fr/internet/drones/reportage-ils-nous-survolent-tout-le-temps-aux-etats-unis-les-drones-de-livraison-d-amazon-derangent-et-inquietent-les-habitants_8315919.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-05T14:38:44+01:00",
-      "resume": "Dans plusieurs agglomérations aux États-Unis, les drones de livraison expérimentés par l'entreprise Amazon suscitent l'inquiétude grandissante des populations locales. Conçus pour transporter des colis d'un poids maximal de deux kilos sur une dizaine de kilomètres, ces engins sillonnent régulièrement l'espace aérien résidentiel. Les riverains dénoncent en particulier les nuisances sonores permanentes causées par ces survols répétés ainsi que les menaces potentielles pour le respect de leur vie privée.",
-      "contexte": "Le recours aux drones pour le transport de marchandises représente une innovation majeure dans la logistique urbaine, visant à réduire les temps de livraison et le trafic routier. Toutefois, l'acceptabilité sociale de cette technologie se heurte à des problématiques environnementales et de protection des données, notamment en raison des capteurs embarqués. Les régulateurs de l'aviation civile et les municipalités doivent désormais concilier progrès technologique et tranquillité publique.",
-      "image": "https://www.franceinfo.fr/pictures/zt_gTJHjeXSTCL7uQDVEWFQl8Og/0x382:4080x2677/432x243/filters:format(jpg)/2026/12/05/6b13ee872aec8085424600.jpg"
-    },
-    {
-      "titre": "\"Il faut que cela stoppe immédiatement\" : un agent de l'ICE a blessé grièvement un homme au Texas",
-      "lien": "https://www.franceinfo.fr/monde/usa/police-de-l-immigration-americaine/il-faut-que-cela-stoppe-immediatement-un-agent-de-l-ice-a-blesse-grievement-un-homme-au-texas_8316180.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-05T14:31:25+01:00",
-      "resume": "À San Antonio, au Texas, un membre de la police fédérale de l'immigration (ICE) a tiré sur un homme de 37 ans dans la soirée du vendredi 4 décembre, le blessant grièvement. Selon les services de l'ICE, la victime était un sans-papiers qui tentait d'échapper aux agents lors d'une opération. À la suite de cet événement, la maire démocrate locale a vivement critiqué l'intervention et demandé l'arrêt immédiat de ces méthodes jugées excessives.",
-      "contexte": "Les opérations de l'ICE sont au cœur d'un débat national récurrent sur l'usage de la force et le traitement des migrants aux États-Unis. Les tensions sont particulièrement marquées entre les autorités fédérales et les grandes métropoles administrées par des démocrates, souvent partisanes de politiques d'accueil plus modérées. Ce type d'incident relance les interrogations sur la transparence des interventions de police et le respect des droits humains des personnes en situation irrégulière.",
-      "image": "https://www.franceinfo.fr/pictures/X2N7rgr7r5oEEjnfO6-FfUlNeDo/0x45:1196x718/432x243/filters:format(jpg)/2026/12/05/6b140904b15ee853931411.png"
+      "titre": "Football : la victoire facile de l’équipe de France féminine face au Maroc ne lève pas toutes les incertitudes",
+      "lien": "https://www.lemonde.fr/sport/article/2026/12/06/football-la-victoire-facile-de-l-equipe-de-france-feminine-face-au-maroc-ne-leve-pas-toutes-les-incertitudes_6818629_3242.html",
+      "source": "Le Monde",
+      "date": "2026-12-06T00:06:21+01:00",
+      "resume": "L'équipe de France féminine de football a conclu son année par une large victoire contre le Maroc avec un score de 4 à 0, samedi à Montbéliard dans le Doubs. Ce succès fait suite à une première victoire remportée six jours plus tôt face à la sélection du Venezuela. Les observateurs soulignent cependant que ces confrontations contre des adversaires moins bien classés ne permettent pas de lever les incertitudes sur la valeur réelle des joueuses tricolores.",
+      "contexte": "Ces fenêtres de rencontres amicales servent traditionnellement à tester de nouvelles joueuses et à roder les automatismes collectifs sans la pression d'une qualification immédiate. Néanmoins, l'écart de niveau avec des équipes moins compétitives limite les enseignements tactiques face à une opposition de premier plan. L'enjeu pour le staff technique est de stabiliser le groupe avant d'affronter les grandes compétitions internationales, où le niveau d'exigence sera bien plus élevé.",
+      "image": "https://img.lemde.fr/2026/12/05/643/0/4314/2157/644/322/60/0/c1c6714_upload-1-6tldfgsmup8h-maxnewsspecialtwo824495.jpg"
     }
   ],
-  "culture": [
-    {
-      "theme": "arts et littérature",
-      "titre": "Le sfumato, la brume de Léonard de Vinci",
-      "texte": "Le sfumato, qui signifie littéralement 'enfumé' en italien, est une technique picturale qui consiste à estomper les contours pour créer des transitions imperceptibles entre l'ombre et la lumière. Popularisée à la Renaissance, cette approche permet de donner une impression de volume, de douceur et de profondeur atmosphérique aux figures. Léonard de Vinci en est le maître absolu, superposant de multiples couches de glacis extrêmement fines pour faire disparaître tout coup de pinceau visible. Ce procédé est particulièrement célèbre pour avoir façonné le sourire énigmatique et le regard vaporeux de Mona Lisa dans 'La Joconde'. Grâce au sfumato, la peinture a rompu avec les lignes trop rigides pour insuffler une illusion inédite de réalisme et de vie.",
-      "a_retenir": "Le sfumato adoucit les contours par des dégradés subtils pour donner une illusion de relief et de mystère aux visages peints.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/960px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "theme": "vie courante (argent, droit, logement, cuisine, consommation)",
-      "titre": "La trêve hivernale en matière de logement",
-      "texte": "En France, la trêve hivernale est une période durant laquelle les expulsions locatives ne peuvent pas être exécutées par la force publique. Elle s'étend traditionnellement du premier novembre à la fin du mois de mars de l'année suivante afin de protéger les personnes vulnérables contre les grands froids. Cette mesure trouve son origine historique dans l'appel bouleversant de l'abbé Pierre durant l'hiver particulièrement rude de 1954. Pendant cette parenthèse, la loi interdit également aux fournisseurs d'énergie de couper l'électricité ou le gaz pour impayés dans les résidences principales. Pour autant, les dettes accumulées ne sont pas effacées et les recours juridiques des propriétaires restent valables une fois la saison terminée.",
-      "a_retenir": "La trêve hivernale suspend temporairement les expulsions et les coupures d'énergie en hiver sans pour autant annuler les dettes du locataire.",
-      "image": ""
-    },
-    {
-      "theme": "science",
-      "titre": "L'effet Doppler et le décalage des ondes",
-      "texte": "L'effet Doppler désigne la variation de fréquence d'une onde perçue par un observateur lorsque la source de cette onde se déplace par rapport à lui. On l'expérimente couramment au passage d'une ambulance : la sirène paraît plus aiguë lorsqu'elle approche et devient brusquement plus grave dès qu'elle s'éloigne. En se déplaçant, la source compresse en effet les ondes sonores devant elle et les étire à l'arrière. Ce phénomène physique, théorisé au dix-neuvième siècle par Christian Doppler, s'applique tout aussi bien aux ondes lumineuses. En observant le décalage vers le rouge de la lumière émise par les astres lointains, les astronomes ont ainsi pu démontrer que l'Univers est en pleine expansion.",
-      "a_retenir": "L'effet Doppler modifie la fréquence perçue d'une onde en mouvement, expliquant la tonalité changeante d'une sirène et l'expansion de l'Univers.",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Doppler_Effect.gif?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    }
-  ],
+  "culture": [],
   "quiz_jour": [
     {
-      "id": "33764e6f43",
-      "date": "2026-12-05",
+      "id": "73da811515",
+      "date": "2026-12-06",
       "type": "actu",
-      "question": "De quel pourcentage la France a-t-elle décidé de réduire la délivrance de visas touristiques aux citoyens russes ?",
+      "question": "De quelle nationalité est l'universitaire et essayiste Andreas Malm, dont l'expulsion a été confirmée par la justice française ?",
       "choix": [
-        "75 %",
-        "50 %",
-        "20 %",
-        "30 %"
-      ],
-      "reponse": 1,
-      "explication": "La France a acté une réduction de 50 % des visas touristiques accordés aux ressortissants russes et un renforcement de la surveillance de leurs diplomates.",
-      "lien": "https://www.franceinfo.fr/monde/russie/la-france-va-baisser-de-50-le-nombre-de-visas-touristiques-octroyes-aux-ressortissants-russes_8316204.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/PDi1OmTtYrnHqrZ8HQzniL8u25c/0x0:8256x4644/432x243/filters:format(jpg)/2026/12/05/6b14151bc3c27896517727.jpg"
-    },
-    {
-      "id": "00144780dc",
-      "date": "2026-12-05",
-      "type": "actu",
-      "question": "Pourquoi le coup d'envoi du match de football entre Manchester United et Coventry a-t-il dû être retardé ?",
-      "choix": [
-        "Le blocage du bus des joueurs par des supporters",
-        "Une grève surprise des arbitres",
-        "Une panne d'éclairage au stade",
-        "Des conditions météorologiques dangereuses"
-      ],
-      "reponse": 0,
-      "explication": "Le trajet du car transportant l'équipe de Manchester United a été bloqué par une manifestation de supporters, empêchant l'équipe d'arriver à l'heure.",
-      "lien": "https://www.franceinfo.fr/sports/foot/manchester-united/le-coup-d-envoi-de-manchester-united-coventry-reporte-apres-une-manifestation-de-supporters-ayant-bloque-la-route-du-bus-mancunien_8316249.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/wb6JY86hmle3MvT8vU1za7gTNag/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/05/6b141dec1e712222592365.jpg"
-    },
-    {
-      "id": "9757a796b1",
-      "date": "2026-12-05",
-      "type": "actu",
-      "question": "Dans quel pays européen les célébrations de la Saint-Nicolas constituent-elles une tradition hivernale majeure bénéficiant d'une ferveur comparable à Noël ?",
-      "choix": [
-        "Le Portugal",
-        "L'Italie",
-        "L'Espagne",
-        "Les Pays-Bas"
+        "Danoise",
+        "Allemande",
+        "Norvégienne",
+        "Suédoise"
       ],
       "reponse": 3,
-      "explication": "Aux Pays-Bas, la fête de Saint-Nicolas est un temps fort du calendrier culturel où friandises et cadeaux sont distribués aux enfants.",
-      "lien": "https://www.franceinfo.fr/decouverte/noel/ca-fait-vraiment-partie-de-la-culture-la-grande-feerie-de-saint-nicolas-enchante-les-pays-bas_8316201.html#xtor=RSS-3-%5Bmonde%5D",
-      "image": "https://www.franceinfo.fr/pictures/aqJxVg2EuKXPK7MZcx0z96cBHoo/0x62:1306x797/432x243/filters:format(jpg)/2026/12/05/6b14104674f95791124857.png"
+      "explication": "Andreas Malm est un universitaire et militant suédois, reconduit vers la Suède après le rejet de son recours par la justice française.",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/06/andreas-malm-expulse-la-justice-rejette-la-demande-de-l-universitaire-suedois-de-revenir-en-france_6818662_3224.html",
+      "image": "https://img.lemde.fr/2026/12/04/637/0/2976/1488/644/322/60/0/34f1aba_ftp-1-lwttu3qc4u18-afp-d9hp4ke.jpg"
     },
     {
-      "id": "7d271fbe25",
-      "date": "2026-12-05",
+      "id": "95342a3b54",
+      "date": "2026-12-06",
       "type": "actu",
-      "question": "Quel membre du gouvernement a jugé inacceptable le maintien en fonction du député Raphaël Arnault après des révélations du « Figaro » ?",
+      "question": "Quel événement l'universitaire Andreas Malm avait-il notamment prévu de rejoindre en France avant son expulsion ?",
       "choix": [
-        "Bruno Retailleau",
-        "Gérald Darmanin",
-        "Michel Barnier",
-        "Didier Migaud"
-      ],
-      "reponse": 0,
-      "explication": "Le ministre de l'Intérieur Bruno Retailleau a estimé « impossible qu'on laisse siéger » l'élu LFI à la suite de révélations sur ses échanges après la mort de Quentin Deranque.",
-      "lien": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-apres-des-revelations-du-figaro-bruno-retailleau-juge-impossible-qu-on-laisse-sieger-le-depute-lfi-raphael-arnault_8316177.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/m6hiI7_A9yWCuTBoe9CFWny-e9M/0x0:8192x4608/432x243/filters:format(jpg)/2026/12/05/6b1406d5dc68b650959113.jpg"
-    },
-    {
-      "id": "09bddac35c",
-      "date": "2026-12-05",
-      "type": "actu",
-      "question": "Aux États-Unis, que dénoncent principalement les riverains au sujet des drones de livraison testés par Amazon ?",
-      "choix": [
-        "Des accidents réguliers avec des oiseaux",
-        "Le bruit permanent et les risques pour la vie privée",
-        "Des pertes fréquentes de colis",
-        "Le coût excessif des frais de transport"
-      ],
-      "reponse": 1,
-      "explication": "Les habitants des zones survolées se plaignent des nuisances sonores répétées des engins et des menaces potentielles pour leur vie privée.",
-      "lien": "https://www.franceinfo.fr/internet/drones/reportage-ils-nous-survolent-tout-le-temps-aux-etats-unis-les-drones-de-livraison-d-amazon-derangent-et-inquietent-les-habitants_8315919.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/zt_gTJHjeXSTCL7uQDVEWFQl8Og/0x382:4080x2677/432x243/filters:format(jpg)/2026/12/05/6b13ee872aec8085424600.jpg"
-    },
-    {
-      "id": "7a326bf240",
-      "date": "2026-12-05",
-      "type": "culture",
-      "question": "Quelle technique picturale, consistant à estomper les contours par de fins glacis et rendue célèbre par Léonard de Vinci, signifie « enfumé » en italien ?",
-      "choix": [
-        "Le sfumato",
-        "L'impasto",
-        "Le repentir",
-        "Le clair-obscur"
-      ],
-      "reponse": 0,
-      "explication": "Le sfumato permet de créer des transitions douces et vaporeuses entre l'ombre et la lumière, procédé illustré notamment sur le visage de La Joconde.",
-      "lien": "",
-      "image": ""
-    },
-    {
-      "id": "bed54734c5",
-      "date": "2026-12-05",
-      "type": "culture",
-      "question": "Quel événement historique est à l'origine de la création de la trêve hivernale en matière d'expulsion locative en France ?",
-      "choix": [
-        "La crise du logement de Mai 68",
-        "Les grèves ouvrières de 1936",
-        "L'appel de l'abbé Pierre durant l'hiver 1954",
-        "La canicule de l'été 1976"
+        "Le festival des idées de Paris",
+        "Une manifestation syndicale",
+        "Un colloque universitaire",
+        "Un sommet international sur le climat"
       ],
       "reponse": 2,
-      "explication": "La trêve hivernale a été mise en place suite à l'appel poignant lancé par l'abbé Pierre durant la vague de froid mortelle de l'hiver 1954.",
-      "lien": "",
-      "image": ""
+      "explication": "Andreas Malm avait prévu de venir en France pour rencontrer ses éditeurs et participer à un colloque universitaire.",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/06/andreas-malm-expulse-la-justice-rejette-la-demande-de-l-universitaire-suedois-de-revenir-en-france_6818662_3224.html",
+      "image": "https://img.lemde.fr/2026/12/04/637/0/2976/1488/644/322/60/0/34f1aba_ftp-1-lwttu3qc4u18-afp-d9hp4ke.jpg"
+    },
+    {
+      "id": "762d21d3d6",
+      "date": "2026-12-06",
+      "type": "actu",
+      "question": "Sur quel score l'équipe de France féminine de football s'est-elle imposée face au Maroc lors de son dernier match de l'année ?",
+      "choix": [
+        "4-0",
+        "1-0",
+        "2-1",
+        "3-0"
+      ],
+      "reponse": 0,
+      "explication": "L'équipe de France féminine a conclu son année en battant le Maroc sur le score large de 4 à 0 à Montbéliard.",
+      "lien": "https://www.lemonde.fr/sport/article/2026/12/06/football-la-victoire-facile-de-l-equipe-de-france-feminine-face-au-maroc-ne-leve-pas-toutes-les-incertitudes_6818629_3242.html",
+      "image": "https://img.lemde.fr/2026/12/05/643/0/4314/2157/644/322/60/0/c1c6714_upload-1-6tldfgsmup8h-maxnewsspecialtwo824495.jpg"
+    },
+    {
+      "id": "44d33dfc80",
+      "date": "2026-12-06",
+      "type": "actu",
+      "question": "Quelle équipe les joueuses de l'équipe de France féminine avaient-elles battue six jours avant leur rencontre face au Maroc ?",
+      "choix": [
+        "Le Venezuela",
+        "L'Afrique du Sud",
+        "La Colombie",
+        "Le Nigeria"
+      ],
+      "reponse": 0,
+      "explication": "Ce succès contre le Maroc fait suite à une première victoire remportée six jours plus tôt face à la sélection du Venezuela.",
+      "lien": "https://www.lemonde.fr/sport/article/2026/12/06/football-la-victoire-facile-de-l-equipe-de-france-feminine-face-au-maroc-ne-leve-pas-toutes-les-incertitudes_6818629_3242.html",
+      "image": "https://img.lemde.fr/2026/12/05/643/0/4314/2157/644/322/60/0/c1c6714_upload-1-6tldfgsmup8h-maxnewsspecialtwo824495.jpg"
     }
   ]
 }
