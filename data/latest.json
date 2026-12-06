@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
-  "mode": "morning",
-  "updated": "2026-12-06T13:17:27.897235+01:00",
+  "mode": "evening",
+  "updated": "2026-12-06T16:09:10.307426+01:00",
   "deja_presente": [
     {
       "titre": "Le chef d’orchestre français Alain Lombard est mort à l’âge de 86 ans",
@@ -170,85 +170,94 @@
   ],
   "aujourdhui": [
     {
-      "titre": "Emmenés par Léon Marchand, les nageurs français décrochent le bronze sur 4x100 mètres 4 nages lors des Mondiaux de natation",
-      "lien": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/emmenes-par-leon-marchand-les-nageurs-francais-decrochent-le-bronze-sur-4x100-metres-4-nages-lors-des-mondiaux-de-natation_8316996.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo · France 24",
-      "date": "2026-12-06T13:07:41+01:00",
-      "resume": "La délégation française a décroché la médaille de bronze lors du relais 4x100 mètres 4 nages aux Mondiaux de natation en petit bassin à Pékin, emmenée notamment par Léon Marchand. Les nageurs français concluent ainsi la compétition avec un total de six médailles, dont quatre en or.",
-      "contexte": "Ces championnats internationaux permettent aux meilleurs nageurs mondiaux de confirmer leur forme en fin d'année civile, en particulier pour les têtes d'affiche de la discipline. Les performances des athlètes français renforcent la position de la nation sur la scène aquatique internationale.",
-      "image": "https://www.franceinfo.fr/pictures/EyzOUPJomkSLdsN3L4fpeiCN5TY/0x151:4733x2814/432x243/filters:format(jpg)/2026/12/06/6b15481702c73253581704.jpg"
-    },
-    {
-      "titre": "Mort de Quentin Deranque : le député Raphaël Arnault doit démissionner, assure le porte-parole du gouvernement",
-      "lien": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-le-depute-raphael-arnault-doit-demissionner-assure-le-porte-parole-du-gouvernement_8317083.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-06T12:52:21+01:00",
-      "resume": "Le porte-parole du gouvernement, Mathieu Lefèvre, a estimé que le député Raphaël Arnault devrait démissionner et se faire relégitimer par ses électeurs. Cette prise de position intervient dans le cadre de vives tensions politiques autour du député suite au décès de Quentin Deranque.",
-      "contexte": "Les affaires touchant à des personnalités politiques et impliquant des faits de violence ou des controverses entraînent régulièrement des appels à la démission de la part de l'exécutif ou de l'opposition, illustrant la polarisation du débat public.",
-      "image": "https://www.franceinfo.fr/pictures/DN0_P5i2rHhlKdVDla9LCCxBZNY/0x0:4818x2710/432x243/filters:format(jpg)/2026/12/06/6b154b7599ae4953037126.jpg"
-    },
-    {
-      "titre": "Après \"Papicha\" et \"Houria\", Mounia Meddour est de retour avec \"Malika\"",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-apr%C3%A8s-papicha-et-houria-mounia-meddour-est-de-retour-avec-malika",
-      "source": "France 24",
-      "date": "2026-12-06T12:51:16+01:00",
-      "resume": "La réalisatrice Mounia Meddour, récompensée par un César pour \"Papicha\", revient au cinéma avec son nouveau film intitulé \"Malika\". Le long-métrage retrace le parcours de Malika Bellaribi, une chanteuse lyrique née dans un bidonville de Nanterre qui a surmonté ses origines pour percer dans le milieu de l'opéra.",
-      "contexte": "À travers ses œuvres, la cinéaste met en avant des figures de femmes libres et émancipées qui trouvent dans la création artistique un moyen de résistance. Ce type de récit s'inscrit dans une démarche de mise en lumière de destins inspirants issus de milieux populaires.",
-      "image": "https://s.france24.com/media/display/0d83fb98-f164-11f1-94ff-6f4f4903fd92/w:1024/p:16x9/FR-20261205-143843-144909-CS.jpg"
-    },
-    {
-      "titre": "Estonie : l'Otan s'entraîne à faire face à une éventuelle guerre avec la Russie",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-estonie-l-otan-s-entra%C3%AEne-%C3%A0-faire-face-%C3%A0-une-%C3%A9ventuelle-guerre-avec-la-russie",
-      "source": "France 24",
-      "date": "2026-12-06T12:41:55+01:00",
-      "resume": "L'Estonie accueille l'entraînement militaire international \"PIKNE\", mobilisant un millier de soldats de l'Otan ainsi que des combattants civils. Ces manœuvres en milieu urbain visent à renforcer les défenses sur le flanc est de l'Alliance et à simuler une réponse face à une éventuelle menace russe.",
-      "contexte": "Face aux tensions géopolitiques persistantes en Europe de l'Est, les pays baltes multiplient les exercices de préparation militaire pour rassurer leurs populations et dissuader toute velléité d'agression extérieure. Cette posture défensive illustre la volonté de l'Otan de consolider sa présence frontalière.",
-      "image": "https://s.france24.com/media/display/f841ec3a-f15f-11f1-9bce-bb901a9e300d/w:1024/p:16x9/FR-20261206-110434-110657-CS.jpg"
-    },
-    {
       "titre": "Les biathlètes françaises remportent à Hochfilzen le premier relais de la saison de Coupe du monde",
       "lien": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/les-biathletes-francaises-remportent-a-hochfilzen-le-premier-relais-de-la-saison-de-coupe-du-monde_8317026.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-06T12:39:19+01:00",
-      "resume": "L'équipe de France féminine de biathlon, composée de Camille Bened, Océane Michelon, Justine Braisaz-Bouchet et Julia Simon, s'est imposée lors du premier relais de la saison de Coupe du monde. Les Françaises ont réalisé une performance sans faute à Hochfilzen, en Autriche.",
-      "contexte": "Le circuit de la Coupe du monde de biathlon constitue le rendez-vous majeur de la saison pour les athlètes, les épreuves de relais mettant particulièrement à l'épreuve la régularité et la cohésion d'équipe. La France confirme ainsi son statut de grande nation dans cette discipline.",
+      "date": "2026-12-06T15:50:41+01:00",
+      "resume": "L'équipe de France de biathlon a remporté le premier relais de la saison de Coupe du monde à Hochfilzen, en Autriche, dimanche. Le quartette composé de Camille Bened, Océane Michelon, Justine Braisaz-Bouchet et Julia Simon a réalisé une performance parfaite pour s'imposer face à la concurrence.",
+      "contexte": "Cette victoire inaugurale lance idéalement la saison pour le relais féminin français, une discipline stratégique où la régularité et la cohésion d'équipe sont primoministrielles. Ce succès confirme le statut de favoris des athlètes françaises sur la scène internationale dans le cadre de la Coupe du monde.",
       "image": "https://www.franceinfo.fr/pictures/JYKRsF0s-vBA7cfQaII-5MXOUmA/0x0:3211x1806/432x243/filters:format(jpg)/2026/12/06/6b154473bc508547554603.jpg"
     },
     {
-      "titre": "En Egypte, les livreuses à scooter, reflet de la précarisation croissante de la société",
-      "lien": "https://www.lemonde.fr/afrique/article/2026/12/06/en-egypte-les-livreuses-a-scooter-reflet-de-la-precarisation-croissante-de-la-societe_6818804_3212.html",
-      "source": "Le Monde",
-      "date": "2026-12-06T12:30:08+01:00",
-      "resume": "La crise économique en Égypte pousse de plus en plus de femmes à exercer le métier de livreuse à scooter, un secteur traditionnellement réservé aux hommes. Au Caire, ces mères de famille se tournent vers les plateformes de livraison pour subvenir aux besoins de leurs proches, bien qu'elles manquent de protection sociale.",
-      "contexte": "La féminisation de certains métiers manuels ou logistiques est souvent le symptôme d'une précarisation accrue de la société et d'une inflation galopante. L'absence de régulation et de couverture sociale pour ces travailleuses indépendantes reflète les difficultés du marché du travail informel.",
-      "image": "https://img.lemde.fr/2026/12/04/591/0/3579/1789/644/322/60/0/fd3acb5_upload-1-q80nzufqq3se-dsc-6001-copy.jpg"
+      "titre": "Le chef de la branche armée du Hamas tué dans une frappe israélienne à Gaza",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-le-chef-de-la-branche-arm%C3%A9e-du-hamas-tu%C3%A9-dans-une-frappe-isra%C3%A9lienne-%C3%A0-gaza",
+      "source": "France 24",
+      "date": "2026-12-06T15:37:22+01:00",
+      "resume": "L'armée israélienne a annoncé, dimanche 6 décembre, avoir abattu le chef de la branche armée du Hamas, Nafez Sbeih, lors d'une frappe menée à Gaza dans la nuit de samedi à dimanche. Selon des résidents locaux et des services de santé, cette attaque a causé la mort de six personnes au total, dont deux enfants.",
+      "contexte": "Cette frappe s'inscrit dans le cadre du conflit armé en cours entre Israël et le Hamas, marqué par des opérations ciblées visant l'élimination des cadres dirigeants du mouvement palestinien. Ces actions visent à affaiblir la structure militaire du Hamas, mais elles continuent de peser lourdement sur les populations civiles de la bande de Gaza.",
+      "image": "https://s.france24.com/media/display/30f75648-f181-11f1-8417-bb901a9e300d/w:1024/p:16x9/FR-20261206-150330-150442-CS.jpg"
     },
     {
-      "titre": "Présidentielle 2027 : François Bayrou assure que la candidature de David Lisnard \"conduirait la France sur des chemins de désordre\"",
+      "titre": "À Paris, Raphaël Glucksmann joue gros pour son premier meeting",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-%C3%A0-paris-rapha%C3%ABl-glucksmann-joue-gros-pour-son-premier-meeting",
+      "source": "France 24 · Le Monde",
+      "date": "2026-12-06T15:34:16+01:00",
+      "resume": "Raphaël Glucksmann a tenu son premier meeting de campagne à Paris ce dimanche 6 décembre, deux mois après sa victoire à la primaire de la gauche social-démocrate, cherchant à mobiliser les socialistes et à dynamiser son équipe. Au même moment, le candidat communiste Fabien Roussel a prononcé un discours dans le Pas-de-Calais pour sa propre campagne en vue de la présidentielle 2027, tandis que d'autres mouvements politiques s'organisent au centre et à droite.",
+      "contexte": "À mesure que l'échéance de l'élection présidentielle de 2027 approche, les différentes formations politiques structurent leurs stratégies et cherchent à marquer les esprits par des démonstrations de force militante. La gauche tente de trouver de nouvelles dynamiques malgré ses divisions, tandis que le centre et la droite préparent également leurs rassemblements.",
+      "image": "https://s.france24.com/media/display/c34ea67e-f17f-11f1-9a07-6f4f4903fd92/w:1024/p:16x9/FR-20261206-131932-132231-CS.jpg"
+    },
+    {
+      "titre": "Israël : l'heure du choix pour Eisenkot, il \"pourrait présenter une coalition\"",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-isra%C3%ABl-l-heure-du-choix-pour-eisenkot-il-pourrait-pr%C3%A9senter-une-coalition",
+      "source": "France 24",
+      "date": "2026-12-06T15:33:20+01:00",
+      "resume": "L'ancien général israélien Gadi Eisenkot doit faire part ce dimanche 6 décembre de sa décision quant à sa capacité à former un gouvernement ou à demander un délai supplémentaire pour poursuivre les tractations. Cette incertitude persiste alors que la réponse de potentiels partenaires de coalition, notamment les partis ultra-orthodoxes juifs, se fait toujours attendre.",
+      "contexte": "Dans le paysage politique israélien, la formation de gouvernements de coalition nécessite de complexes négociations entre des sensibilités politiques très variées. Obtenir le soutien des partis religieux ou nationalistes est souvent indispensable pour atteindre la majorité, ce qui allonge les délais et accentue les tensions politiques.",
+      "image": "https://s.france24.com/media/display/37c3861e-f171-11f1-8adb-7347ce762d59/w:1024/p:16x9/FR-20261206-130308-131932-CS.jpg"
+    },
+    {
+      "titre": "El Niño, le plus puissant jamais observé, attendu à son pic en décembre-janvier (ONU)",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-el-ni%C3%B1o-le-plus-puissant-jamais-observ%C3%A9-attendu-%C3%A0-son-pic-en-d%C3%A9cembre-janvier-onu",
+      "source": "France 24",
+      "date": "2026-12-06T15:30:21+01:00",
+      "resume": "L'Organisation météorologique mondiale a averti jeudi 3 décembre que le phénomène climatique El Niño en cours, qualifié de plus puissant jamais observé, devrait atteindre son pic entre décembre et janvier. L'ONU estime qu'il y a 80 % de probabilité que ce phénomène persiste jusqu'au mois de mai.",
+      "contexte": "El Niño est un cycle climatique naturel qui se traduit par un réchauffement des eaux de surface dans le Pacifique tropical, entraînant des perturbations météorologiques majeures à l'échelle mondiale. Sa forte intensité fait craindre des impacts accrus sur les températures globales, les régimes de précipitations et l'agriculture dans de nombreuses régions du monde.",
+      "image": "https://s.france24.com/media/display/f117193a-f16e-11f1-b2c5-7347ce762d59/w:1024/p:16x9/FR-20261206-121158-121303-CS.jpg"
+    },
+    {
+      "titre": "\"C'est beau, c'est féerique\" : la magie de la Fête des Lumières opère à Lyon",
+      "lien": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/rhone/lyon/c-est-beau-c-est-feerique-la-magie-de-la-fete-des-lumieres-opere-a-lyon_8317140.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-06T15:28:10+01:00",
+      "resume": "La traditionnelle Fête des Lumières a débuté samedi 5 décembre à Lyon pour une durée de quatre jours, jusqu'à mardi. Cet événement propose des projections monumentales, des trompe-l'œil et des hologrammes, et devrait attirer cette année environ 2 millions de visiteurs venus du monde entier.",
+      "contexte": "Née en 1852 en hommage à la Vierge Marie, la Fête des Lumières est devenue un événement culturel et touristique incontournable qui dynamise l'économie locale lyonnaise en période hivernale. Elle illustre la mise en valeur du patrimoine urbain par l'art contemporain et l'innovation lumineuse.",
+      "image": "https://www.franceinfo.fr/pictures/rZJDyxCkjkKbsndiZzlavJe2Gak/0x83:1166x738/432x243/filters:format(jpg)/2026/12/06/6b155e67ddeeb530411690.png"
+    },
+    {
+      "titre": "Présidentielle 2027 : \"Il nous faut une gauche qui sache rassembler\" plaide le communiste Fabien Roussel pour son premier grand meeting de campagne",
       "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-06T12:28:40+01:00",
-      "resume": "Le dirigeant du MoDem, François Bayrou, a vertement critiqué la candidature de David Lisnard à l'élection présidentielle de 2027. Il a estimé qu'une telle démarche cherchait à détruire les piliers de la France et conduirait le pays vers le désordre.",
-      "contexte": "À l'approche des échéances électorales, les responsables politiques positionnent leurs forces et multiplient les mises en garde contre leurs rivaux potentiels. Les critiques visent à disqualifier les ambitions des concurrents pour s'imposer comme des remparts crédibles au sein du paysage politique.",
-      "image": "https://www.franceinfo.fr/pictures/2PmJvAfoxh2sW4HES4TSPkc3ZKk/0x390:8593x5223/432x243/filters:format(jpg)/2026/12/06/6b1546b2aa674143407957.jpg"
+      "date": "2026-12-06T15:27:02+01:00",
+      "resume": "Le député communiste Fabien Roussel a tenu son premier grand meeting de campagne dans le Pas-de-Calais, plaidant pour une gauche capable de rassembler autour du travail, du pouvoir d'achat, du climat et de la paix. Il a confirmé son intention de maintenir sa candidature du PCF pour la présidentielle 2027, en dépit du ralliement d'une majorité de ses députés à Jean-Luc Mélenchon.",
+      "contexte": "Cette initiative illustre les divisions stratégiques au sein de la gauche française entre la volonté d'une autonomie programmatique et syndicale portée par les communistes historiques et la dynamique d'union derrière la France insoumise. Les différentes forces tentent de capter l'électorat populaire dans des bassins industriels et ruraux.",
+      "image": "https://www.franceinfo.fr/pictures/WxIDE5IEivHss32iTs_UQeYx320/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/06/6b156cf15fab3499616816.jpg"
     },
     {
-      "titre": "Paris va donner le nom de Malik Oussekine, 40 ans après la mort de l'étudiant tué par la police, à l'avenue Lamoricière, baptisée d'après un figure de la colonisation de l'Algérie",
-      "lien": "https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-06T12:27:42+01:00",
-      "resume": "La ville de Paris a annoncé qu'elle allait renommer l'avenue Lamoricière en hommage à Malik Oussekine, quarante ans après la mort tragique de l'étudiant. Cette décision est officialisée lors d'une cérémonie commémorant le jeune homme d'origine algérienne, battu à mort par des policiers en 1985.",
-      "contexte": "Le débaptisement de voies publiques portant le nom de figures coloniales controversées au profit de victimes de violences policières ou de symboles mémoriels s'inscrit dans une politique de réévaluation de l'histoire urbaine. Cette démarche vise à offrir une visibilité accrue aux épisodes tragiques et aux figures oubliées des minorités.",
-      "image": "https://www.franceinfo.fr/pictures/ddu1HjySAo4KL97y7huOx_zHAe4/0x379:3637x2425/432x243/filters:format(jpg)/2026/12/06/6b15334b72e83625817336.jpg"
+      "titre": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky appelle les Etats-Unis à accentuer la pression sur Vladimir Poutine",
+      "lien": "https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-volodymyr-zelensky-appelle-les-etats-unis-a-accentuer-la-pression-sur-vladimir-poutine_6818765_3210.html",
+      "source": "Le Monde",
+      "date": "2026-12-06T15:25:12+01:00",
+      "resume": "Dans un entretien accordé au média américain Newsmax dans le cadre de la guerre en Ukraine, le président Volodymyr Zelensky a exhorté les États-Unis à accroître leur pression sur Vladimir Poutine. Selon lui, un tel soutien est indispensable pour briser le moral russe et détruire la tactique militaire de Moscou.",
+      "contexte": "Kiev cherche constamment à maintenir l'attention et le soutien indéfectible de ses alliés occidentaux, en particulier Washington, pour faire face à l'offensive russe. La pression diplomatique et économique internationale reste l'un des leviers majeurs espérés par l'Ukraine pour modifier le rapport de force sur le terrain.",
+      "image": "https://img.lemde.fr/2026/12/06/19/0/3000/1500/644/322/60/0/527c86e_ftp-1-4rmff40ecxm9-afp-d9mj7nr.jpg"
     },
     {
-      "titre": "Un condamné à mort fusillé par des soldats au Texas",
-      "lien": "https://www.franceinfo.fr/monde/usa/un-condamne-a-mort-fusille-par-des-soldats-au-texas_8317050.html#xtor=RSS-3-%5Bmonde%5D",
+      "titre": "Mondiaux en petit bassin : Léon Marchand termine en beauté, le relais français en bronze",
+      "lien": "https://www.france24.com/fr/sports/20261206-mondiaux-natation-petit-bassin-l%C3%A9on-marchand-termine-beaut%C3%A9-relais-fran%C3%A7ais-bronze",
+      "source": "France 24",
+      "date": "2026-12-06T15:18:27+01:00",
+      "resume": "Les nageurs français ont achevé les championnats du monde en petit bassin à Pékin, dimanche, en remportant une médaille de bronze lors du relais masculin 4x100 m quatre nages en 3 min 18 sec 37. Portés par Léon Marchand – auteur de quatre records du monde durant la compétition –, les Bleus se sont classés derrière les États-Unis et la Russie.",
+      "contexte": "Cette médaille vient couronner une compétition globalement réussie pour la natation française, portée par l'excellence de ses têtes d'affiche comme Léon Marchand. Les épreuves en petit bassin permettent aux athlètes de peaufiner leur technique de virage et d'explosivité dans des bassins de 25 mètres.",
+      "image": "https://s.france24.com/media/display/af9c371c-f17b-11f1-bd83-39135063a4e7/w:1024/p:16x9/AP26339694259288.jpg"
+    },
+    {
+      "titre": "\"Tout est construit autour de l'entraînement et du sport\" : les campus américains, l'eldorado des athlètes français",
+      "lien": "https://www.franceinfo.fr/sports/tout-est-construit-autour-de-l-entrainement-et-du-sport-les-campus-americains-l-eldorado-des-athletes-francais_8317134.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "franceinfo Monde",
-      "date": "2026-12-06T12:18:10+01:00",
-      "resume": "Le condamné à mort Nidal Hasan a été fusillé par des soldats au Texas, marquant une première exécution de ce type aux États-Unis depuis 1945. L'homme avait été condamné pour sa responsabilité dans l'attentat commis contre une base militaire américaine en 2009.",
-      "contexte": "Le recours à la peine capitale aux États-Unis obéit à des règles strictes selon les juridictions civiles et militaires, les exécutions par fusillade restant extrêmement rares dans l'histoire judiciaire récente du pays. Ce mode d'exécution rappelle des dispositions historiques du code de justice militaire américain.",
-      "image": "https://www.franceinfo.fr/pictures/zv8gesq_lqV54nYLVyXJ5dEsBP4/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/06/6b15445687565051307519.jpg"
+      "date": "2026-12-06T15:16:30+01:00",
+      "resume": "De nombreux étudiants sportifs français choisissent chaque année de traverser l'Atlantique pour intégrer des campus universitaires américains. Ils y bénéficient de conditions d'entraînement exceptionnelles au sein d'infrastructures sportives de grande envergure.",
+      "contexte": "Le système universitaire américain (NCAA) offre un modèle unique où le sport de haut niveau et les études supérieures sont étroitement imbriqués, disposant de budgets considérables. Pour de jeunes athlètes européens, c'est souvent un tremplin attractif pour concilier double projet et visibilité professionnelle.",
+      "image": "https://www.franceinfo.fr/pictures/1XWMdTO761SmyLk9rkp-yuctgmA/0x104:1178x767/432x243/filters:format(jpg)/2026/12/06/6b155bd454198247744545.png"
     }
   ],
   "culture": [
@@ -274,5 +283,102 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Statue_of_Liberty%2C_statue%2C_Liberty_Island%2C_New_York.jpg/960px-Statue_of_Liberty%2C_statue%2C_Liberty_Island%2C_New_York.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     }
   ],
-  "quiz_jour": []
+  "quiz_jour": [
+    {
+      "id": "1187abd090",
+      "date": "2026-12-06",
+      "type": "actu",
+      "question": "Dans quel pays s'est déroulé le premier relais de la saison de Coupe du monde de biathlon remporté par les Françaises ?",
+      "choix": [
+        "La France",
+        "La Norvège",
+        "L'Italie",
+        "L'Autriche"
+      ],
+      "reponse": 3,
+      "explication": "L'équipe de France a remporté le relais à Hochfilzen, en Autriche.",
+      "lien": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/les-biathletes-francaises-remportent-a-hochfilzen-le-premier-relais-de-la-saison-de-coupe-du-monde_8317026.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/JYKRsF0s-vBA7cfQaII-5MXOUmA/0x0:3211x1806/432x243/filters:format(jpg)/2026/12/06/6b154473bc508547554603.jpg"
+    },
+    {
+      "id": "55693760ba",
+      "date": "2026-12-06",
+      "type": "actu",
+      "question": "Selon l'Organisation météorologique mondiale, quand le phénomène climatique El Niño doit-il atteindre son pic ?",
+      "choix": [
+        "Entre décembre et janvier",
+        "En mars et avril",
+        "En septembre et octobre",
+        "Pendant l'été"
+      ],
+      "reponse": 0,
+      "explication": "L'ONU a indiqué que le phénomène El Niño atteindrait son pic entre décembre et janvier.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-el-ni%C3%B1o-le-plus-puissant-jamais-observ%C3%A9-attendu-%C3%A0-son-pic-en-d%C3%A9cembre-janvier-onu",
+      "image": "https://s.france24.com/media/display/f117193a-f16e-11f1-b2c5-7347ce762d59/w:1024/p:16x9/FR-20261206-121158-121303-CS.jpg"
+    },
+    {
+      "id": "7051e40ce1",
+      "date": "2026-12-06",
+      "type": "actu",
+      "question": "Dans quelle ville française se déroule la traditionnelle Fête des Lumières évoquée dans l'actualité ?",
+      "choix": [
+        "Strasbourg",
+        "Lyon",
+        "Paris",
+        "Marseille"
+      ],
+      "reponse": 1,
+      "explication": "La Fête des Lumières est un événement traditionnel qui se tient à Lyon.",
+      "lien": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/rhone/lyon/c-est-beau-c-est-feerique-la-magie-de-la-fete-des-lumieres-opere-a-lyon_8317140.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/rZJDyxCkjkKbsndiZzlavJe2Gak/0x83:1166x738/432x243/filters:format(jpg)/2026/12/06/6b155e67ddeeb530411690.png"
+    },
+    {
+      "id": "71be2161ec",
+      "date": "2026-12-06",
+      "type": "actu",
+      "question": "Quel nageur français a brillé en décrochant quatre records du monde lors des Mondiaux en petit bassin à Pékin ?",
+      "choix": [
+        "Camille Lacourt",
+        "Florent Manaudou",
+        "Maxime Grousset",
+        "Léon Marchand"
+      ],
+      "reponse": 3,
+      "explication": "L'article mentionne Léon Marchand comme étant l'auteur de quatre records du monde durant la compétition.",
+      "lien": "https://www.france24.com/fr/sports/20261206-mondiaux-natation-petit-bassin-l%C3%A9on-marchand-termine-beaut%C3%A9-relais-fran%C3%A7ais-bronze",
+      "image": "https://s.france24.com/media/display/af9c371c-f17b-11f1-bd83-39135063a4e7/w:1024/p:16x9/AP26339694259288.jpg"
+    },
+    {
+      "id": "c40d74d77e",
+      "date": "2026-12-06",
+      "type": "culture",
+      "question": "Quel journal a pris l'initiative de créer le Tour de France en 1903 pour augmenter ses ventes ?",
+      "choix": [
+        "L'Auto",
+        "Le Petit Journal",
+        "Le Figaro",
+        "L'Équipe"
+      ],
+      "reponse": 0,
+      "explication": "Le Tour de France a vu le jour en 1903 grâce à l'initiative du journal L'Auto, dirigé par Henri Desgrange.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "0662195124",
+      "date": "2026-12-06",
+      "type": "culture",
+      "question": "Quel célèbre ingénieur a imaginé la structure métallique interne de la statue de la Liberté ?",
+      "choix": [
+        "Alexandre Gustave Eiffel",
+        "Victor Baltard",
+        "Eugène Viollet-le-Duc",
+        "Frédéric-Auguste Bartholdi"
+      ],
+      "reponse": 0,
+      "explication": "L'ingénieur Gustave Eiffel a imaginé la robuste structure métallique interne de la statue.",
+      "lien": "",
+      "image": ""
+    }
+  ]
 }

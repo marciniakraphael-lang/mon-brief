@@ -1,66 +1,6 @@
 {
   "questions": [
     {
-      "id": "f1d236f910",
-      "date": "2026-10-26",
-      "type": "actu",
-      "question": "Quel pourcentage des voix a permis à Lula de remporter l'élection présidentielle au Brésil ?",
-      "choix": [
-        "55,2 %",
-        "48,5 %",
-        "60,1 %",
-        "51,8 %"
-      ],
-      "reponse": 3,
-      "explication": "Lula a remporté l'élection présidentielle au Brésil avec 51,8 % des voix.",
-      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/lula-dejoue-les-pronostics-en-etant-reelu-president-du-bresil_8254843.html#xtor=RSS-3-%5Bgeneral%5D"
-    },
-    {
-      "id": "d3a27e780d",
-      "date": "2026-10-26",
-      "type": "actu",
-      "question": "Quelle entreprise d'intelligence artificielle a déposé son dossier d'introduction en Bourse ?",
-      "choix": [
-        "DeepMind",
-        "Mistral AI",
-        "OpenAI",
-        "Anthropic"
-      ],
-      "reponse": 3,
-      "explication": "L'entreprise d'intelligence artificielle Anthropic a officialisé son introduction en Bourse.",
-      "lien": "https://www.lemonde.fr/economie/article/2026/10/26/anthropic-depose-son-dossier-d-introduction-en-bourse-une-etape-cle-pour-le-secteur_6800841_3234.html"
-    },
-    {
-      "id": "3acd850d60",
-      "date": "2026-10-26",
-      "type": "actu",
-      "question": "Quel est le nouveau seuil de plafonnement des classes de seconde salué par le syndicat SE-Unsa ?",
-      "choix": [
-        "25 élèves",
-        "28 élèves",
-        "32 élèves",
-        "30 élèves"
-      ],
-      "reponse": 1,
-      "explication": "Le syndicat a réagi à l'annonce du plafonnement des classes de seconde à 28 élèves.",
-      "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/une-premiere-reponse-a-une-de-nos-revendications-importantes-juge-le-syndicat-d-enseignants-se-unsa-apres-l-annonce-du-plafonnement-des-classes-de-seconde-a-28-eleves_8254780.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "32ac7ac6de",
-      "date": "2026-10-26",
-      "type": "actu",
-      "question": "Quelle autorité a mis en demeure la chaîne Europe 1 suite aux propos de sa présentatrice Christine Kelly ?",
-      "choix": [
-        "L'Arcom",
-        "Le Conseil d'État",
-        "Le CSA",
-        "L'HADOPI"
-      ],
-      "reponse": 0,
-      "explication": "C'est l'Arcom qui a prononcé la mise en demeure à l'encontre d'Europe 1.",
-      "lien": "https://www.lemonde.fr/economie/article/2026/10/26/europe-1-mise-en-demeure-par-l-arcom-apres-des-propos-de-nature-a-inciter-a-la-haine-tenus-a-l-antenne-par-sa-presentatrice-christine-kelly_6800838_3234.html"
-    },
-    {
       "id": "fdfd297002",
       "date": "2026-10-26",
       "type": "culture",
@@ -9290,6 +9230,102 @@
       "explication": "Ce succès contre le Maroc fait suite à une première victoire remportée six jours plus tôt face à la sélection du Venezuela.",
       "lien": "https://www.lemonde.fr/sport/article/2026/12/06/football-la-victoire-facile-de-l-equipe-de-france-feminine-face-au-maroc-ne-leve-pas-toutes-les-incertitudes_6818629_3242.html",
       "image": "https://img.lemde.fr/2026/12/05/643/0/4314/2157/644/322/60/0/c1c6714_upload-1-6tldfgsmup8h-maxnewsspecialtwo824495.jpg"
+    },
+    {
+      "id": "1187abd090",
+      "date": "2026-12-06",
+      "type": "actu",
+      "question": "Dans quel pays s'est déroulé le premier relais de la saison de Coupe du monde de biathlon remporté par les Françaises ?",
+      "choix": [
+        "La France",
+        "La Norvège",
+        "L'Italie",
+        "L'Autriche"
+      ],
+      "reponse": 3,
+      "explication": "L'équipe de France a remporté le relais à Hochfilzen, en Autriche.",
+      "lien": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/les-biathletes-francaises-remportent-a-hochfilzen-le-premier-relais-de-la-saison-de-coupe-du-monde_8317026.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/JYKRsF0s-vBA7cfQaII-5MXOUmA/0x0:3211x1806/432x243/filters:format(jpg)/2026/12/06/6b154473bc508547554603.jpg"
+    },
+    {
+      "id": "55693760ba",
+      "date": "2026-12-06",
+      "type": "actu",
+      "question": "Selon l'Organisation météorologique mondiale, quand le phénomène climatique El Niño doit-il atteindre son pic ?",
+      "choix": [
+        "Entre décembre et janvier",
+        "En mars et avril",
+        "En septembre et octobre",
+        "Pendant l'été"
+      ],
+      "reponse": 0,
+      "explication": "L'ONU a indiqué que le phénomène El Niño atteindrait son pic entre décembre et janvier.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-el-ni%C3%B1o-le-plus-puissant-jamais-observ%C3%A9-attendu-%C3%A0-son-pic-en-d%C3%A9cembre-janvier-onu",
+      "image": "https://s.france24.com/media/display/f117193a-f16e-11f1-b2c5-7347ce762d59/w:1024/p:16x9/FR-20261206-121158-121303-CS.jpg"
+    },
+    {
+      "id": "7051e40ce1",
+      "date": "2026-12-06",
+      "type": "actu",
+      "question": "Dans quelle ville française se déroule la traditionnelle Fête des Lumières évoquée dans l'actualité ?",
+      "choix": [
+        "Strasbourg",
+        "Lyon",
+        "Paris",
+        "Marseille"
+      ],
+      "reponse": 1,
+      "explication": "La Fête des Lumières est un événement traditionnel qui se tient à Lyon.",
+      "lien": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/rhone/lyon/c-est-beau-c-est-feerique-la-magie-de-la-fete-des-lumieres-opere-a-lyon_8317140.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/rZJDyxCkjkKbsndiZzlavJe2Gak/0x83:1166x738/432x243/filters:format(jpg)/2026/12/06/6b155e67ddeeb530411690.png"
+    },
+    {
+      "id": "71be2161ec",
+      "date": "2026-12-06",
+      "type": "actu",
+      "question": "Quel nageur français a brillé en décrochant quatre records du monde lors des Mondiaux en petit bassin à Pékin ?",
+      "choix": [
+        "Camille Lacourt",
+        "Florent Manaudou",
+        "Maxime Grousset",
+        "Léon Marchand"
+      ],
+      "reponse": 3,
+      "explication": "L'article mentionne Léon Marchand comme étant l'auteur de quatre records du monde durant la compétition.",
+      "lien": "https://www.france24.com/fr/sports/20261206-mondiaux-natation-petit-bassin-l%C3%A9on-marchand-termine-beaut%C3%A9-relais-fran%C3%A7ais-bronze",
+      "image": "https://s.france24.com/media/display/af9c371c-f17b-11f1-bd83-39135063a4e7/w:1024/p:16x9/AP26339694259288.jpg"
+    },
+    {
+      "id": "c40d74d77e",
+      "date": "2026-12-06",
+      "type": "culture",
+      "question": "Quel journal a pris l'initiative de créer le Tour de France en 1903 pour augmenter ses ventes ?",
+      "choix": [
+        "L'Auto",
+        "Le Petit Journal",
+        "Le Figaro",
+        "L'Équipe"
+      ],
+      "reponse": 0,
+      "explication": "Le Tour de France a vu le jour en 1903 grâce à l'initiative du journal L'Auto, dirigé par Henri Desgrange.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "0662195124",
+      "date": "2026-12-06",
+      "type": "culture",
+      "question": "Quel célèbre ingénieur a imaginé la structure métallique interne de la statue de la Liberté ?",
+      "choix": [
+        "Alexandre Gustave Eiffel",
+        "Victor Baltard",
+        "Eugène Viollet-le-Duc",
+        "Frédéric-Auguste Bartholdi"
+      ],
+      "reponse": 0,
+      "explication": "L'ingénieur Gustave Eiffel a imaginé la robuste structure métallique interne de la statue.",
+      "lien": "",
+      "image": ""
     }
   ]
 }
