@@ -1,119 +1,196 @@
 {
   "date": "2026-12-07",
-  "mode": "evening",
-  "updated": "2026-12-07T00:58:26.293537+01:00",
-  "deja_presente": [],
+  "mode": "morning",
+  "updated": "2026-12-07T14:55:37.250319+01:00",
+  "deja_presente": [
+    {
+      "titre": "Emmenés par Léon Marchand, les nageurs français décrochent le bronze sur 4x100 mètres 4 nages lors des Mondiaux de natation",
+      "lien": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/emmenes-par-leon-marchand-les-nageurs-francais-decrochent-le-bronze-sur-4x100-metres-4-nages-lors-des-mondiaux-de-natation_8316996.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo · France 24",
+      "date": "2026-12-06T13:07:41+01:00",
+      "resume": "La délégation française a décroché la médaille de bronze lors du relais 4x100 mètres 4 nages aux Mondiaux de natation en petit bassin à Pékin, emmenée notamment par Léon Marchand. Les nageurs français concluent ainsi la compétition avec un total de six médailles, dont quatre en or.",
+      "contexte": "Ces championnats internationaux permettent aux meilleurs nageurs mondiaux de confirmer leur forme en fin d'année civile, en particulier pour les têtes d'affiche de la discipline. Les performances des athlètes français renforcent la position de la nation sur la scène aquatique internationale.",
+      "image": "https://www.franceinfo.fr/pictures/EyzOUPJomkSLdsN3L4fpeiCN5TY/0x151:4733x2814/432x243/filters:format(jpg)/2026/12/06/6b15481702c73253581704.jpg"
+    },
+    {
+      "titre": "Mort de Quentin Deranque : le député Raphaël Arnault doit démissionner, assure le porte-parole du gouvernement",
+      "lien": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-le-depute-raphael-arnault-doit-demissionner-assure-le-porte-parole-du-gouvernement_8317083.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-06T12:52:21+01:00",
+      "resume": "Le porte-parole du gouvernement, Mathieu Lefèvre, a estimé que le député Raphaël Arnault devrait démissionner et se faire relégitimer par ses électeurs. Cette prise de position intervient dans le cadre de vives tensions politiques autour du député suite au décès de Quentin Deranque.",
+      "contexte": "Les affaires touchant à des personnalités politiques et impliquant des faits de violence ou des controverses entraînent régulièrement des appels à la démission de la part de l'exécutif ou de l'opposition, illustrant la polarisation du débat public.",
+      "image": "https://www.franceinfo.fr/pictures/DN0_P5i2rHhlKdVDla9LCCxBZNY/0x0:4818x2710/432x243/filters:format(jpg)/2026/12/06/6b154b7599ae4953037126.jpg"
+    },
+    {
+      "titre": "Après \"Papicha\" et \"Houria\", Mounia Meddour est de retour avec \"Malika\"",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-apr%C3%A8s-papicha-et-houria-mounia-meddour-est-de-retour-avec-malika",
+      "source": "France 24",
+      "date": "2026-12-06T12:51:16+01:00",
+      "resume": "La réalisatrice Mounia Meddour, récompensée par un César pour \"Papicha\", revient au cinéma avec son nouveau film intitulé \"Malika\". Le long-métrage retrace le parcours de Malika Bellaribi, une chanteuse lyrique née dans un bidonville de Nanterre qui a surmonté ses origines pour percer dans le milieu de l'opéra.",
+      "contexte": "À travers ses œuvres, la cinéaste met en avant des figures de femmes libres et émancipées qui trouvent dans la création artistique un moyen de résistance. Ce type de récit s'inscrit dans une démarche de mise en lumière de destins inspirants issus de milieux populaires.",
+      "image": "https://s.france24.com/media/display/0d83fb98-f164-11f1-94ff-6f4f4903fd92/w:1024/p:16x9/FR-20261205-143843-144909-CS.jpg"
+    },
+    {
+      "titre": "Estonie : l'Otan s'entraîne à faire face à une éventuelle guerre avec la Russie",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-estonie-l-otan-s-entra%C3%AEne-%C3%A0-faire-face-%C3%A0-une-%C3%A9ventuelle-guerre-avec-la-russie",
+      "source": "France 24",
+      "date": "2026-12-06T12:41:55+01:00",
+      "resume": "L'Estonie accueille l'entraînement militaire international \"PIKNE\", mobilisant un millier de soldats de l'Otan ainsi que des combattants civils. Ces manœuvres en milieu urbain visent à renforcer les défenses sur le flanc est de l'Alliance et à simuler une réponse face à une éventuelle menace russe.",
+      "contexte": "Face aux tensions géopolitiques persistantes en Europe de l'Est, les pays baltes multiplient les exercices de préparation militaire pour rassurer leurs populations et dissuader toute velléité d'agression extérieure. Cette posture défensive illustre la volonté de l'Otan de consolider sa présence frontalière.",
+      "image": "https://s.france24.com/media/display/f841ec3a-f15f-11f1-9bce-bb901a9e300d/w:1024/p:16x9/FR-20261206-110434-110657-CS.jpg"
+    },
+    {
+      "titre": "Les biathlètes françaises remportent à Hochfilzen le premier relais de la saison de Coupe du monde",
+      "lien": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/les-biathletes-francaises-remportent-a-hochfilzen-le-premier-relais-de-la-saison-de-coupe-du-monde_8317026.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-06T12:39:19+01:00",
+      "resume": "L'équipe de France féminine de biathlon, composée de Camille Bened, Océane Michelon, Justine Braisaz-Bouchet et Julia Simon, s'est imposée lors du premier relais de la saison de Coupe du monde. Les Françaises ont réalisé une performance sans faute à Hochfilzen, en Autriche.",
+      "contexte": "Le circuit de la Coupe du monde de biathlon constitue le rendez-vous majeur de la saison pour les athlètes, les épreuves de relais mettant particulièrement à l'épreuve la régularité et la cohésion d'équipe. La France confirme ainsi son statut de grande nation dans cette discipline.",
+      "image": "https://www.franceinfo.fr/pictures/JYKRsF0s-vBA7cfQaII-5MXOUmA/0x0:3211x1806/432x243/filters:format(jpg)/2026/12/06/6b154473bc508547554603.jpg"
+    },
+    {
+      "titre": "En Egypte, les livreuses à scooter, reflet de la précarisation croissante de la société",
+      "lien": "https://www.lemonde.fr/afrique/article/2026/12/06/en-egypte-les-livreuses-a-scooter-reflet-de-la-precarisation-croissante-de-la-societe_6818804_3212.html",
+      "source": "Le Monde",
+      "date": "2026-12-06T12:30:08+01:00",
+      "resume": "La crise économique en Égypte pousse de plus en plus de femmes à exercer le métier de livreuse à scooter, un secteur traditionnellement réservé aux hommes. Au Caire, ces mères de famille se tournent vers les plateformes de livraison pour subvenir aux besoins de leurs proches, bien qu'elles manquent de protection sociale.",
+      "contexte": "La féminisation de certains métiers manuels ou logistiques est souvent le symptôme d'une précarisation accrue de la société et d'une inflation galopante. L'absence de régulation et de couverture sociale pour ces travailleuses indépendantes reflète les difficultés du marché du travail informel.",
+      "image": "https://img.lemde.fr/2026/12/04/591/0/3579/1789/644/322/60/0/fd3acb5_upload-1-q80nzufqq3se-dsc-6001-copy.jpg"
+    },
+    {
+      "titre": "Présidentielle 2027 : François Bayrou assure que la candidature de David Lisnard \"conduirait la France sur des chemins de désordre\"",
+      "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-06T12:28:40+01:00",
+      "resume": "Le dirigeant du MoDem, François Bayrou, a vertement critiqué la candidature de David Lisnard à l'élection présidentielle de 2027. Il a estimé qu'une telle démarche cherchait à détruire les piliers de la France et conduirait le pays vers le désordre.",
+      "contexte": "À l'approche des échéances électorales, les responsables politiques positionnent leurs forces et multiplient les mises en garde contre leurs rivaux potentiels. Les critiques visent à disqualifier les ambitions des concurrents pour s'imposer comme des remparts crédibles au sein du paysage politique.",
+      "image": "https://www.franceinfo.fr/pictures/2PmJvAfoxh2sW4HES4TSPkc3ZKk/0x390:8593x5223/432x243/filters:format(jpg)/2026/12/06/6b1546b2aa674143407957.jpg"
+    },
+    {
+      "titre": "Paris va donner le nom de Malik Oussekine, 40 ans après la mort de l'étudiant tué par la police, à l'avenue Lamoricière, baptisée d'après un figure de la colonisation de l'Algérie",
+      "lien": "https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-06T12:27:42+01:00",
+      "resume": "La ville de Paris a annoncé qu'elle allait renommer l'avenue Lamoricière en hommage à Malik Oussekine, quarante ans après la mort tragique de l'étudiant. Cette décision est officialisée lors d'une cérémonie commémorant le jeune homme d'origine algérienne, battu à mort par des policiers en 1985.",
+      "contexte": "Le débaptisement de voies publiques portant le nom de figures coloniales controversées au profit de victimes de violences policières ou de symboles mémoriels s'inscrit dans une politique de réévaluation de l'histoire urbaine. Cette démarche vise à offrir une visibilité accrue aux épisodes tragiques et aux figures oubliées des minorités.",
+      "image": "https://www.franceinfo.fr/pictures/ddu1HjySAo4KL97y7huOx_zHAe4/0x379:3637x2425/432x243/filters:format(jpg)/2026/12/06/6b15334b72e83625817336.jpg"
+    },
+    {
+      "titre": "Un condamné à mort fusillé par des soldats au Texas",
+      "lien": "https://www.franceinfo.fr/monde/usa/un-condamne-a-mort-fusille-par-des-soldats-au-texas_8317050.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-06T12:18:10+01:00",
+      "resume": "Le condamné à mort Nidal Hasan a été fusillé par des soldats au Texas, marquant une première exécution de ce type aux États-Unis depuis 1945. L'homme avait été condamné pour sa responsabilité dans l'attentat commis contre une base militaire américaine en 2009.",
+      "contexte": "Le recours à la peine capitale aux États-Unis obéit à des règles strictes selon les juridictions civiles et militaires, les exécutions par fusillade restant extrêmement rares dans l'histoire judiciaire récente du pays. Ce mode d'exécution rappelle des dispositions historiques du code de justice militaire américain.",
+      "image": "https://www.franceinfo.fr/pictures/zv8gesq_lqV54nYLVyXJ5dEsBP4/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/06/6b15445687565051307519.jpg"
+    }
+  ],
   "depuis_hier": [],
   "aujourdhui": [
     {
-      "titre": "Présidentielle 2027 : \"La dynamique autour de Lisnard va rapidement toucher son plafond de verre\"",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-pr%C3%A9sidentielle-2027-la-dynamique-autour-de-lisnard-va-rapidement-toucher-son-plafond-de-verre",
-      "source": "France 24",
-      "date": "2026-12-07T00:21:00+01:00",
-      "resume": "L'actualité politique française en vue de l'élection présidentielle de 2027 est marquée par la progression de David Lisnard dans les sondages. Dans le même temps, Raphaël Glucksmann a organisé un meeting politique à Paris. Par ailleurs, le gouvernement Lecornu engage sa survie cette semaine à l'occasion des débats sur le budget.",
-      "contexte": "Dans un paysage politique divisé et sans majorité absolue stable, l'examen du budget représente une épreuve critique où le gouvernement risque d'être renversé par une motion de censure. Dans cette période d'incertitude institutionnelle, plusieurs personnalités de droite, de gauche ou du centre cherchent dès à présent à tester leur dynamique et à s'imposer en vue de l'élection présidentielle de 2027.",
-      "image": "https://s.france24.com/media/display/49e231c2-f1c8-11f1-af43-bb901a9e300d/w:1024/p:16x9/Francais-2026-12-06T20-09-59-548Z.jpg"
+      "titre": "\"Vous avez volé Michel Rocard\" : le milliardaire Vincent Bolloré giflé à son arrivée au tribunal de Paris pour son procès pour corruption au Togo",
+      "lien": "https://www.franceinfo.fr/economie/vincent-bollore/vous-avez-vole-michel-rocard-le-milliardaire-vincent-bollore-gifle-a-son-arrivee-au-tribunal-de-paris-pour-son-proces-pour-corruption-au-togo_8318328.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo · France 24",
+      "date": "2026-12-07T14:49:55+01:00",
+      "resume": "Le milliardaire français Vincent Bolloré a été giflé ce lundi à son arrivée au tribunal de Paris, où il doit comparaître pour un procès concernant des accusations de corruption au Togo. L'agresseur, qui a crié \"Vous avez volé Michel Rocard\", a été immédiatement interpellé par deux policiers sur place.",
+      "contexte": "Vincent Bolloré est à la tête d'un important groupe international et ses activités industrielles et médiatiques suscitent régulièrement de vives controverses politiques et judiciaires. Ce procès s'inscrit dans le cadre d'enquêtes menées sur les pratiques de son groupe en Afrique, un sujet qui polarise fortement le débat public en France.",
+      "image": "https://www.franceinfo.fr/pictures/3uBYrpGXSisaXUASXmUnupVw6Fc/0x0:1200x675/432x243/filters:format(jpg)/2026/12/07/6b16a709a3051383457172.jpg"
     },
     {
-      "titre": "Au Liban, des partisans du Hezbollah bloquent l’accès à l’aéroport international lors d’une nouvelle journée de mobilisation",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/07/au-liban-des-partisans-du-hezbollah-bloquent-l-acces-a-l-aeroport-international-lors-d-une-nouvelle-journee-de-mobilisation_6818926_3210.html",
-      "source": "Le Monde",
-      "date": "2026-12-07T00:19:19+01:00",
-      "resume": "Au Liban, des partisans du Hezbollah ont bloqué l'accès à l'aéroport international lors d'une nouvelle journée de mobilisation. D'après l'agence officielle ANI, les soutiens du mouvement chiite ont dressé des barrages sur l'autoroute menant aux installations en y déversant des gravats. Cette infrastructure représente à ce jour le seul aéroport commercial encore en activité dans le pays.",
-      "contexte": "Le blocage des axes de transport majeurs est une méthode fréquemment utilisée par les mouvements politiques libanais pour faire pression sur le pouvoir central ou contester des décisions institutionnelles. Le Liban fait face à une crise économique et politique prolongée, couplée à une situation sécuritaire très dégradée. Cibler l'unique aéroport commercial risque d'aggraver l'isolement du pays vis-à-vis de l'étranger.",
-      "image": "https://img.lemde.fr/2026/12/06/168/0/8307/4153/644/322/60/0/e8c915d_ftp-1-7io0hjflv26e-b9c0050b42cb49189d20b44f1ad5f170-0-6da3f898003e4bf89bf1c973ff0b3566.jpg"
+      "titre": "TEMOIGNAGE. \"La dernière fois que je l'ai vue, c'était en décembre 2021\" : Diana Fomenko veut être \"la voix\" de sa sœur détenue en secret en Russie",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/temoignage-la-derniere-fois-que-je-l-ai-vue-c-etait-en-decembre-2021-diana-fomenko-veut-etre-la-voix-de-sa-s-ur-detenue-en-secret-en-russie_8318388.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-07T14:48:18+01:00",
+      "resume": "Diana Fomenko, professeure d'histoire de l'art à Kiev, tente de mobiliser l'attention pour retrouver sa sœur Anastasia, détenue en secret en Russie depuis un coup de filet du FSB. Elle n'a plus aucune nouvelle de sa sœur depuis décembre 2021 à Melitopol, une ville du sud-est de l'Ukraine occupée par les forces russes depuis 2022.",
+      "contexte": "Depuis le début de l'invasion de l'Ukraine par la Russie, de nombreux civils ukrainiens vivant dans les zones occupées subissent des arrestations arbitraires et des disparitions forcées. Ces pratiques sont documentées par les organisations internationales comme des violations graves des droits humains dans le contexte du conflit.",
+      "image": "https://www.franceinfo.fr/pictures/Lcb3QpIm_LCLVeDe5-8mAWpn1RE/0x382:4080x2677/432x243/filters:format(jpg)/2026/12/07/6b16b54a97cf7905469064.jpg"
     },
     {
-      "titre": "BrixHub : trois mises en examen dans l'enquête sur le moteur de recherche de données piratées",
-      "lien": "https://www.france24.com/fr/france/20261206-france-brixhub-trois-hommes-mis-en-examen-enquete-moteur-de-recherche-donnees-piratees",
-      "source": "France 24",
-      "date": "2026-12-07T00:00:31+01:00",
-      "resume": "Le parquet de Paris a annoncé la mise en examen, fin novembre, de trois jeunes hommes dans le cadre de l'enquête sur BrixHub. L'un des mis en cause a été placé en détention provisoire. BrixHub est un moteur de recherche qui permettait d'accéder à près de 10 milliards de données personnelles issues de piratages et de fuites.",
-      "contexte": "La centralisation de données volées sur des plateformes accessibles facilite considérablement les usurpations d'identité, les arnaques en ligne et le piratage de comptes. Ce type de service constitue un maillon clé de l'économie cybercriminelle en monétisant ou en redistribuant des informations dérobées à grande échelle. Les services judiciaires cherchent de plus en plus à démanteler ces intermédiaires techniques pour perturber durablement les réseaux de fraude numérique.",
-      "image": "https://s.france24.com/media/display/b13d03d0-cd59-11f1-97bd-19980254bb31/w:1024/p:16x9/main-brixhub.png"
+      "titre": "Une détenue s'évade d'une prison belge en se faisant passer pour sa fille",
+      "lien": "https://www.franceinfo.fr/monde/europe/belgique/une-detenue-s-evade-d-une-prison-belge-en-se-faisant-passer-pour-sa-fille_8318412.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-07T14:46:08+01:00",
+      "resume": "Une détenue s'est évadée d'une prison belge en parvenant à se faire passer pour sa propre fille lors d'une visite. L'administration pénitentiaire a indiqué que le stratagème a été découvert trop tard, la porte de sortie étant déjà ouverte au moment où le changement de personne a été constaté.",
+      "contexte": "Les évasions par substitution d'identité lors de parloirs restent des événements rarissimes mais mettent en lumière les failles potentielles dans les protocoles de sécurité des établissements pénitentiaires. Ce type d'incident entraîne généralement des enquêtes internes pour revoir les contrôles d'accès et de sortie.",
+      "image": "https://www.franceinfo.fr/pictures/EnzWbHNtR-leISlFkEPMfEevQ6U/0x223:4300x2641/432x243/filters:format(jpg)/2026/12/07/6b16b86c57824999581499.jpg"
+    },
+    {
+      "titre": "Un sapeur-pompier de 16 ans meurt dans un accident de la circulation dans l'Oise, en route pour prendre sa garde",
+      "lien": "https://www.franceinfo.fr/faits-divers/un-sapeur-pompier-de-l-oise-age-de-16-ans-meurt-en-service-dans-un-accident-de-la-circulation_8318391.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-07T14:36:57+01:00",
+      "resume": "Un jeune sapeur-pompier volontaire de 16 ans est décédé ce lundi matin dans un accident de la circulation survenu dans l'Oise. L'adolescent se trouvait en route pour rejoindre son centre de secours et y prendre sa garde au moment de la collision.",
+      "contexte": "L'engagement des jeunes sapeurs-pompiers et des volontaires est essentiel pour le fonctionnement des services de secours en France, particulièrement dans les zones rurales et périurbaines. Les accidents sur la route du centre de secours rappellent les risques quotidiens encourus par ces agents dans l'exercice de leur mission.",
+      "image": "https://www.franceinfo.fr/pictures/wZrnovbehs1S6OYlQeTkpqqzGlo/0x266:5113x3142/432x243/filters:format(jpg)/2026/12/07/6b16b40552a07681793197.jpg"
+    },
+    {
+      "titre": "\"L'AfD va tenter d'exercer une influence sur les contenus qu'on présente\" : la culture se mobilise face au risque d'une majorité d'extrême droite en Saxe-Anhalt",
+      "lien": "https://www.franceinfo.fr/monde/europe/allemagne/l-afd-va-tenter-d-exercer-une-influence-sur-les-contenus-qu-on-presente-la-culture-se-mobilise-face-au-risque-d-une-majorite-d-extreme-droite-en-saxe-anhalt_8317878.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-07T14:29:18+01:00",
+      "resume": "Le milieu de la culture en Saxe-Anhalt se mobilise face au risque de voir le parti d'extrême droite AfD remporter une majorité au parlement régional de ce Land allemand. Les acteurs culturels craignent que cette éventuelle majorité n'entraîne des coupes budgétaires importantes et des tentatives d'influencer les contenus artistiques.",
+      "contexte": "L'Alternative pour l'Allemagne (AfD) progresse électoralement dans plusieurs régions de l'ancienne Allemagne de l'Est, provoquant des inquiétudes parmi les institutions démocratiques et culturelles. En Allemagne, les partis d'extrême droite prônent souvent une réorientation des subventions publiques vers des projets jugés plus traditionnels.",
+      "image": "https://www.franceinfo.fr/pictures/hhnYDbOwodfJUZrWlpdltyt_uwI/0x53:1024x629/432x243/filters:format(jpg)/2026/12/07/6b166f53d7317032972937.jpg"
+    },
+    {
+      "titre": "\"J'ai besoin de temps pour prendre une décision\", affirme Paul Seixas, en contact avec plusieurs équipes",
+      "lien": "https://www.franceinfo.fr/sports/cyclisme/paul-seixas/j-ai-besoin-de-temps-pour-prendre-une-decision-affirme-paul-seixas-en-contact-avec-plusieurs-equipes_8318400.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-07T14:27:08+01:00",
+      "resume": "Le coureur cycliste français Paul Seixas a confirmé qu'il étudiait plusieurs propositions de différentes équipes pour son avenir. Courtisé après une saison 2026 marquée par une 4e place sur le Tour de France et une victoire sur un Monument, il est actuellement sous contrat avec la formation française Decathlon-CMA CGM jusqu'à la fin de la saison 2027.",
+      "contexte": "Dans le cyclisme professionnel, les jeunes talents qui brillent rapidement sur les courses par étapes ou les classiques font l'objet d'une forte concurrence entre les équipes du World Tour. Les transferts se préparent souvent longtemps à l'avance, les formations cherchant à sécuriser les meilleurs grimpeurs et leaders pour les années à venir.",
+      "image": "https://www.franceinfo.fr/pictures/aG7aScdEOuI-zHXoylTdjXYdZSI/33x0:416x681/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/10/21/6ad8d8a6bbf4b816443580.jpg"
+    },
+    {
+      "titre": "Les négociations de fusion entre SpaceX et Tesla, les deux groupes phares d'Elon Musk, échouent",
+      "lien": "https://www.franceinfo.fr/internet/spacex/les-negociations-de-fusion-entre-les-deux-groupes-phares-d-elon-musk-spacex-et-tesla-echouent_8318376.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-07T14:10:37+01:00",
+      "resume": "Les négociations visant à fusionner les entreprises SpaceX et Tesla, deux groupes majeurs dirigés par Elon Musk, ont officiellement échoué. L'autorité américaine des marchés a précisé que les deux sociétés avaient mis un terme à leurs discussions.",
+      "contexte": "Un rapprochement entre le constructeur de véhicules électriques Tesla et l'entreprise spatiale SpaceX aurait constitué l'une des plus grandes concentrations industrielles du secteur technologique. Les discussions entre entreprises d'un même dirigeant font l'objet d'une surveillance étroite des régulateurs financiers pour éviter les conflits d'intérêts.",
+      "image": "https://www.franceinfo.fr/pictures/_CzxbtSEu95-O1t1jUne7qxFzQw/0x0:1200x675/432x243/filters:format(jpg)/2026/12/07/6b16af73ed69c562384004.jpg"
+    },
+    {
+      "titre": "Jean-Luc Mélenchon, s'il est élu à la présidentielle, veut \"briser\" les grands groupes et qualifie CNews de \"scandale public\"",
+      "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-jean-luc-melenchon-veut-briser-les-grands-groupes-s-il-est-elu-et-qualifie-cnews-de-scandale-public_8318349.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-07T14:05:40+01:00",
+      "resume": "Le dirigeant politique Jean-Luc Mélenchon a déclaré que s'il était élu président de la République, il souhaitait \"briser\" les grands groupes économiques et a qualifié la chaîne CNews de \"scandale public\". Il a nommément mis en cause le milliardaire Vincent Bolloré en affirmant qu'il ne lui permettrait pas de poursuivre ses actions actuelles.",
+      "contexte": "La concentration des médias entre les mains de quelques milliardaires est un sujet récurrent du débat politique français, soulevant des questions sur le pluralisme de l'information. Les propositions de la gauche radicale incluent régulièrement le démantèlement des grands conglomerats médiatiques et industriels.",
+      "image": "https://www.franceinfo.fr/pictures/M8EQhF3KQO0QPdenwTleP77IiJw/0x14:1200x689/432x243/filters:format(jpg)/2026/12/07/6b16aae491a0c204383141.jpg"
+    },
+    {
+      "titre": "Didier Deschamps, Alexis Michalik ou encore Gautier Capuçon décorés dans la dernière promotion de l'ordre national du Mérite",
+      "lien": "https://www.franceinfo.fr/france/didier-deschamps-alexis-michalik-ou-encore-gautier-capucon-decores-dans-la-derniere-promotion-de-l-ordre-national-du-merite_8318355.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-07T14:03:27+01:00",
+      "resume": "La dernière promotion de l'ordre national du Mérite, publiée dimanche au \"Journal officiel\", distingue 1 235 personnes, parmi lesquelles figurent le sélectionneur de l'équipe de France de football Didier Deschamps, le metteur en scène Alexis Michalik et le violoncelliste Gautier Capuçon.",
+      "contexte": "L'ordre national du Mérite, fondé en 1963, récompense les mérites distingués menés dans le secteur public ou privé en France. Il constitue, après la Légion d'honneur, l'une des plus hautes distinctions honorifiques de la République française.",
+      "image": "https://www.franceinfo.fr/pictures/hF8IlqIRLBVeO0FmEhOPS_aReWY/0x411:4000x2661/432x243/filters:format(jpg)/2026/12/07/6b16ae4389971468821181.jpg"
     }
   ],
-  "culture": [],
-  "quiz_jour": [
+  "culture": [
     {
-      "id": "bf1ca69b49",
-      "date": "2026-12-07",
-      "type": "actu",
-      "question": "En vue de l'élection présidentielle de 2027 en France, quelle personnalité politique connaît une progression dans les sondages ?",
-      "choix": [
-        "Édouard Philippe",
-        "David Lisnard",
-        "Raphaël Glucksmann",
-        "Sébastien Lecornu"
-      ],
-      "reponse": 1,
-      "explication": "L'actualité politique en vue de 2027 est marquée par la progression de David Lisnard dans les sondages.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-pr%C3%A9sidentielle-2027-la-dynamique-autour-de-lisnard-va-rapidement-toucher-son-plafond-de-verre",
-      "image": "https://s.france24.com/media/display/49e231c2-f1c8-11f1-af43-bb901a9e300d/w:1024/p:16x9/Francais-2026-12-06T20-09-59-548Z.jpg"
+      "theme": "technologie",
+      "titre": "Le GPS et la relativité",
+      "texte": "Le fonctionnement quotidien des systèmes de positionnement par satellites, comme le GPS, repose sur des horloges atomiques extrêmement précises. En raison de leur vitesse élevée en orbite et de la différence de gravité par rapport à la Terre, ces satellites subissent les effets de la théorie de la relativité d'Einstein. Si ces décalages temporels n'étaient pas constamment corrigés par les ingénieurs, les erreurs de localisation se compteraient en kilomètres dès le premier jour. C'est donc grâce à la physique fondamentale que nos smartphones parviennent à nous guider avec exactitude au coin de la rue.",
+      "a_retenir": "Le GPS nécessite des corrections issues de la relativité générale et restreinte pour fonctionner.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/Navstar.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
-      "id": "3f307a0d2f",
-      "date": "2026-12-07",
-      "type": "actu",
-      "question": "Quel gouvernement engage sa survie lors des débats sur le budget en France ?",
-      "choix": [
-        "Le gouvernement Borne",
-        "Le gouvernement Lecornu",
-        "Le gouvernement Barnier",
-        "Le gouvernement Attal"
-      ],
-      "reponse": 1,
-      "explication": "Le gouvernement Lecornu engage sa survie à l'occasion des débats sur le budget.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-pr%C3%A9sidentielle-2027-la-dynamique-autour-de-lisnard-va-rapidement-toucher-son-plafond-de-verre",
-      "image": "https://s.france24.com/media/display/49e231c2-f1c8-11f1-af43-bb901a9e300d/w:1024/p:16x9/Francais-2026-12-06T20-09-59-548Z.jpg"
+      "theme": "santé et corps humain",
+      "titre": "Le rôle du microbiote intestinal",
+      "texte": "Le tube digestif humain abrite des milliards de micro-organismes, bactéries et champignons, qui forment ce que l'on nomme le microbiote intestinal. Cet écosystème complexe participe activement à la digestion des aliments que notre propre organisme ne peut pas assimiler seul. Il joue également un rôle clé dans la maturation du système immunitaire et communique directement avec le cerveau via le système nerveux enteric. Des recherches récentes suggèrent ainsi qu'un microbiote équilibré influence durablement notre bien-être physique et mental.",
+      "a_retenir": "Le microbiote intestinal est un acteur majeur de la digestion, de l'immunité et de la santé mentale.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/E._coli_Bacteria_%287316101966%29.jpg/960px-E._coli_Bacteria_%287316101966%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
-      "id": "5c3a1dd4da",
-      "date": "2026-12-07",
-      "type": "actu",
-      "question": "Au Liban, quelle infrastructure stratégique a vu ses accès bloqués par des barrages de gravats érigés par des partisans du Hezbollah ?",
-      "choix": [
-        "L'aéroport international",
-        "La raffinerie de Tripoli",
-        "La gare centrale de Beyrouth",
-        "Le port de Beyrouth"
-      ],
-      "reponse": 0,
-      "explication": "Des partisans du mouvement chiite ont bloqué l'accès à l'aéroport international, le seul aéroport commercial encore en activité au Liban.",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/07/au-liban-des-partisans-du-hezbollah-bloquent-l-acces-a-l-aeroport-international-lors-d-une-nouvelle-journee-de-mobilisation_6818926_3210.html",
-      "image": "https://img.lemde.fr/2026/12/06/168/0/8307/4153/644/322/60/0/e8c915d_ftp-1-7io0hjflv26e-b9c0050b42cb49189d20b44f1ad5f170-0-6da3f898003e4bf89bf1c973ff0b3566.jpg"
-    },
-    {
-      "id": "fc36a3d789",
-      "date": "2026-12-07",
-      "type": "actu",
-      "question": "Qu'était la plateforme BrixHub, visée par une enquête du parquet de Paris ?",
-      "choix": [
-        "Un marché noir d'armes en ligne",
-        "Un moteur de recherche de données personnelles piratées",
-        "Un réseau de blanchiment d'argent par cryptomonnaies",
-        "Un service de streaming illégal"
-      ],
-      "reponse": 1,
-      "explication": "BrixHub était un moteur de recherche permettant d'accéder à près de 10 milliards de données personnelles issues de fuites et de piratages.",
-      "lien": "https://www.france24.com/fr/france/20261206-france-brixhub-trois-hommes-mis-en-examen-enquete-moteur-de-recherche-donnees-piratees",
-      "image": "https://s.france24.com/media/display/b13d03d0-cd59-11f1-97bd-19980254bb31/w:1024/p:16x9/main-brixhub.png"
-    },
-    {
-      "id": "f5f4523031",
-      "date": "2026-12-07",
-      "type": "actu",
-      "question": "Dans le cadre de l'enquête sur BrixHub, combien de personnes ont été mises en examen par le parquet de Paris fin novembre ?",
-      "choix": [
-        "Deux personnes",
-        "Une personne",
-        "Trois personnes",
-        "Cinq personnes"
-      ],
-      "reponse": 2,
-      "explication": "Le parquet de Paris a annoncé la mise en examen de trois jeunes hommes dans le cadre de l'enquête sur BrixHub.",
-      "lien": "https://www.france24.com/fr/france/20261206-france-brixhub-trois-hommes-mis-en-examen-enquete-moteur-de-recherche-donnees-piratees",
-      "image": "https://s.france24.com/media/display/b13d03d0-cd59-11f1-97bd-19980254bb31/w:1024/p:16x9/main-brixhub.png"
+      "theme": "sport",
+      "titre": "L'histoire du pentathlon moderne",
+      "texte": "Imaginé par Pierre de Coubertin pour les Jeux olympiques, le pentathlon moderne s'inspire des compétences du soldat idéal du XIXe siècle. Il regroupe cinq disciplines très variées : l'escrime, la natation, l'équitation, le tir au pistolet et la course à pied. Cette épreuve exige une polyvalence physique et mentale exceptionnelle de la part des athlètes qui y participent. Au fil des décennies, le format a évolué pour devenir plus spectaculaire, tout en conservant son esprit d'origine.",
+      "a_retenir": "Le pentathlon moderne combine cinq disciplines sportives pour tester la polyvalence des athlètes.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Modern_pentathlon_pictogram_%28post-2025%29.svg/960px-Modern_pentathlon_pictogram_%28post-2025%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     }
-  ]
+  ],
+  "quiz_jour": []
 }
