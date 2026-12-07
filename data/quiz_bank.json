@@ -1,81 +1,6 @@
 {
   "questions": [
     {
-      "id": "fdfd297002",
-      "date": "2026-10-26",
-      "type": "culture",
-      "question": "Dans la mythologie grecque, qu'est-ce qui reste prisonnier au fond de la boîte de Pandore après qu'elle l'a refermée ?",
-      "choix": [
-        "L'Espérance",
-        "La maladie",
-        "La souffrance",
-        "La curiosité"
-      ],
-      "reponse": 0,
-      "explication": "Prise de panique, Pandore referme le récipient n'y laissant prisonnière que l'Espérance.",
-      "lien": ""
-    },
-    {
-      "id": "278f5034eb",
-      "date": "2026-10-26",
-      "type": "culture",
-      "question": "Quel organe du corps humain possède un extraordinaire pouvoir de régénération lui permettant de reconstituer son volume d'origine ?",
-      "choix": [
-        "Les reins",
-        "Le foie",
-        "Les poumons",
-        "Le cœur"
-      ],
-      "reponse": 1,
-      "explication": "Le texte indique que le foie possède une capacité de régénération unique lui permettant de reconstituer son volume d'origine en quelques mois.",
-      "lien": ""
-    },
-    {
-      "id": "061f668712",
-      "date": "2026-10-26",
-      "type": "actu",
-      "question": "Qui le candidat de gauche Lula a-t-il affronté et battu lors de l'élection présidentielle brésilienne ?",
-      "choix": [
-        "Michel Temer",
-        "Jair Bolsonaro",
-        "Flavio Bolsonaro",
-        "Fernando Henrique Cardoso"
-      ],
-      "reponse": 2,
-      "explication": "Lula a remporté l'élection présidentielle face à son rival d'extrême droite Flavio Bolsonaro, obtenant ainsi un quatrième mandat.",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/on-va-plus-loin/20261026-lula-victoire-sans-pouvoir"
-    },
-    {
-      "id": "2e11d28dc9",
-      "date": "2026-10-26",
-      "type": "actu",
-      "question": "Dans quelle ville et salle de spectacle est organisée la 70e édition de la cérémonie du Ballon d'Or 2026 ?",
-      "choix": [
-        "À Londres, au London Palladium Theatre",
-        "À Paris, au Théâtre du Châtelet",
-        "À Madrid, au Teatro Real",
-        "À Zurich, au Kongresshaus"
-      ],
-      "reponse": 0,
-      "explication": "La 70e édition de la cérémonie du Ballon d'Or 2026 est accueillie dans la capitale britannique, au London Palladium Theatre.",
-      "lien": "https://www.france24.com/fr/sports/20261026-ballon-d-or-2026-d%C3%A9couvrez-palmar%C3%A8s-70e-%C3%A9dition-c%C3%A9r%C3%A9monie-football-mbappe-yamal-kane-putellas"
-    },
-    {
-      "id": "84077006a1",
-      "date": "2026-10-26",
-      "type": "actu",
-      "question": "Quel a été le score de la victoire du Paris Saint-Germain face à l'Olympique lyonnais lors de la 8e journée de Ligue 1 ?",
-      "choix": [
-        "3 à 1",
-        "2 à 1",
-        "1 à 0",
-        "2 à 0"
-      ],
-      "reponse": 3,
-      "explication": "Le Paris Saint-Germain l'a emporté 2 à 0 face à l'OL, s'emparant ainsi de la tête du championnat.",
-      "lien": "https://www.franceinfo.fr/sports/foot/psg/le-psg-s-offre-l-ol-dans-le-choc-decale-de-la-8e-journee-et-prend-les-commandes-de-la-ligue-1_8254879.html#xtor=RSS-3-[lestitres]"
-    },
-    {
       "id": "33deb3bcb7",
       "date": "2026-10-26",
       "type": "actu",
@@ -9326,6 +9251,86 @@
       "explication": "L'ingénieur Gustave Eiffel a imaginé la robuste structure métallique interne de la statue.",
       "lien": "",
       "image": ""
+    },
+    {
+      "id": "bf1ca69b49",
+      "date": "2026-12-07",
+      "type": "actu",
+      "question": "En vue de l'élection présidentielle de 2027 en France, quelle personnalité politique connaît une progression dans les sondages ?",
+      "choix": [
+        "Édouard Philippe",
+        "David Lisnard",
+        "Raphaël Glucksmann",
+        "Sébastien Lecornu"
+      ],
+      "reponse": 1,
+      "explication": "L'actualité politique en vue de 2027 est marquée par la progression de David Lisnard dans les sondages.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-pr%C3%A9sidentielle-2027-la-dynamique-autour-de-lisnard-va-rapidement-toucher-son-plafond-de-verre",
+      "image": "https://s.france24.com/media/display/49e231c2-f1c8-11f1-af43-bb901a9e300d/w:1024/p:16x9/Francais-2026-12-06T20-09-59-548Z.jpg"
+    },
+    {
+      "id": "3f307a0d2f",
+      "date": "2026-12-07",
+      "type": "actu",
+      "question": "Quel gouvernement engage sa survie lors des débats sur le budget en France ?",
+      "choix": [
+        "Le gouvernement Borne",
+        "Le gouvernement Lecornu",
+        "Le gouvernement Barnier",
+        "Le gouvernement Attal"
+      ],
+      "reponse": 1,
+      "explication": "Le gouvernement Lecornu engage sa survie à l'occasion des débats sur le budget.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-pr%C3%A9sidentielle-2027-la-dynamique-autour-de-lisnard-va-rapidement-toucher-son-plafond-de-verre",
+      "image": "https://s.france24.com/media/display/49e231c2-f1c8-11f1-af43-bb901a9e300d/w:1024/p:16x9/Francais-2026-12-06T20-09-59-548Z.jpg"
+    },
+    {
+      "id": "5c3a1dd4da",
+      "date": "2026-12-07",
+      "type": "actu",
+      "question": "Au Liban, quelle infrastructure stratégique a vu ses accès bloqués par des barrages de gravats érigés par des partisans du Hezbollah ?",
+      "choix": [
+        "L'aéroport international",
+        "La raffinerie de Tripoli",
+        "La gare centrale de Beyrouth",
+        "Le port de Beyrouth"
+      ],
+      "reponse": 0,
+      "explication": "Des partisans du mouvement chiite ont bloqué l'accès à l'aéroport international, le seul aéroport commercial encore en activité au Liban.",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/07/au-liban-des-partisans-du-hezbollah-bloquent-l-acces-a-l-aeroport-international-lors-d-une-nouvelle-journee-de-mobilisation_6818926_3210.html",
+      "image": "https://img.lemde.fr/2026/12/06/168/0/8307/4153/644/322/60/0/e8c915d_ftp-1-7io0hjflv26e-b9c0050b42cb49189d20b44f1ad5f170-0-6da3f898003e4bf89bf1c973ff0b3566.jpg"
+    },
+    {
+      "id": "fc36a3d789",
+      "date": "2026-12-07",
+      "type": "actu",
+      "question": "Qu'était la plateforme BrixHub, visée par une enquête du parquet de Paris ?",
+      "choix": [
+        "Un marché noir d'armes en ligne",
+        "Un moteur de recherche de données personnelles piratées",
+        "Un réseau de blanchiment d'argent par cryptomonnaies",
+        "Un service de streaming illégal"
+      ],
+      "reponse": 1,
+      "explication": "BrixHub était un moteur de recherche permettant d'accéder à près de 10 milliards de données personnelles issues de fuites et de piratages.",
+      "lien": "https://www.france24.com/fr/france/20261206-france-brixhub-trois-hommes-mis-en-examen-enquete-moteur-de-recherche-donnees-piratees",
+      "image": "https://s.france24.com/media/display/b13d03d0-cd59-11f1-97bd-19980254bb31/w:1024/p:16x9/main-brixhub.png"
+    },
+    {
+      "id": "f5f4523031",
+      "date": "2026-12-07",
+      "type": "actu",
+      "question": "Dans le cadre de l'enquête sur BrixHub, combien de personnes ont été mises en examen par le parquet de Paris fin novembre ?",
+      "choix": [
+        "Deux personnes",
+        "Une personne",
+        "Trois personnes",
+        "Cinq personnes"
+      ],
+      "reponse": 2,
+      "explication": "Le parquet de Paris a annoncé la mise en examen de trois jeunes hommes dans le cadre de l'enquête sur BrixHub.",
+      "lien": "https://www.france24.com/fr/france/20261206-france-brixhub-trois-hommes-mis-en-examen-enquete-moteur-de-recherche-donnees-piratees",
+      "image": "https://s.france24.com/media/display/b13d03d0-cd59-11f1-97bd-19980254bb31/w:1024/p:16x9/main-brixhub.png"
     }
   ]
 }

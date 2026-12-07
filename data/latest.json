@@ -1,384 +1,119 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "mode": "evening",
-  "updated": "2026-12-06T16:09:10.307426+01:00",
-  "deja_presente": [
-    {
-      "titre": "Le chef d’orchestre français Alain Lombard est mort à l’âge de 86 ans",
-      "lien": "https://www.lemonde.fr/disparitions/article/2026/12/05/le-chef-d-orchestre-francais-alain-lombard-est-mort-a-l-age-de-86-ans_6818552_3382.html",
-      "source": "Le Monde",
-      "date": "2026-12-05T12:42:51+01:00",
-      "resume": "Le chef d'orchestre français Alain Lombard s'est éteint à l'âge de 86 ans. Au cours de sa longue carrière, il a notamment été à la tête des orchestres et opéras de Paris, Strasbourg et Bordeaux. Le président de la République lui a rendu hommage en saluant sa direction musicale flamboyante.",
-      "contexte": "Alain Lombard a marqué le paysage musical classique de la seconde moitié du XXe siècle en France et sur la scène internationale. Directeur artistique exigeant, il a largement contribué au rayonnement symphonique en région, en hissant plusieurs formations françaises au rang des grands orchestres européens. Sa disparition clôt un pan important de l'histoire musicale et lyrique nationale.",
-      "image": "https://img.lemde.fr/2026/12/05/392/0/1648/824/644/322/60/0/3ef0a31_upload-1-5apodsq2ixlj-afp-20041116-par117221-v1002-highres-musiqueconcertsoutienlombard.jpg"
-    },
-    {
-      "titre": "Un tramway et une voiture entrent en collision près de Lyon, dix blessés dont un grave",
-      "lien": "https://www.franceinfo.fr/faits-divers/accident/un-tramway-et-une-voiture-entrent-en-collision-pres-de-lyon-dix-blesses-dont-un-grave_8315457.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-05T12:41:22+01:00",
-      "resume": "Une violente collision s'est produite entre un tramway et une voiture à Vénissieux, dans la banlieue de Lyon, provoquant le déraillement de la rame. L'accident a fait dix blessés, dont une personne dans un état grave. Trente-six sapeurs-pompiers ont été mobilisés sur place pour porter assistance aux victimes. Sept passagers du tramway ont été évacués vers l'hôpital en urgence relative en raison de blessures légères.",
-      "contexte": "Les accidents impliquant des tramways et des véhicules individuels aux intersections urbaines restent une source majeure de perturbations et de risques corporels dans les métropoles. Les collisions résultent le plus souvent d'un non-respect des règles de priorité ou de feux de signalisation sur les voies dédiées. Les autorités ouvrent généralement une enquête technique et policière pour déterminer les responsabilités précises des conducteurs.",
-      "image": "https://www.franceinfo.fr/pictures/g9kepFRQM495iOccZufGhMhe9m4/0x80:1024x656/432x243/filters:format(jpg)/2026/12/04/6b133df65204d649663876.jpg"
-    },
-    {
-      "titre": "Maxime Grousset sacré champion du monde du 100 m papillon en petit bassin",
-      "lien": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/maxime-grousset-sacre-champion-du-monde-en-petit-bassin-du-100-m-papillon_8315967.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-05T12:33:08+01:00",
-      "resume": "Le nageur français Maxime Grousset a été couronné champion du monde du 100 mètres papillon en petit bassin. L'athlète néo-calédonien a signé cette victoire au lendemain de l'obtention d'une médaille d'argent décrochée avec le relais tricolore du 4 x 200 mètres nage libre. Il s'agit de sa deuxième récompense lors de cette semaine de compétition.",
-      "contexte": "Les épreuves en bassin de 25 mètres constituent un rendez-vous hivernal exigeant qui valorise particulièrement la technique des virages et les coulées sous-marines. Déjà performant sur la scène internationale en grand bassin, Maxime Grousset confirme son statut de leader de la natation tricolore masculine. Ce titre valide son excellente forme et sa régularité au plus haut niveau mondial.",
-      "image": "https://www.franceinfo.fr/pictures/em0gfpzZAZWK1RF3REL5MY4iaOI/0x388:3732x2488/432x243/filters:format(jpg)/2026/12/05/6b13e4297c7ca357509400.jpg"
-    },
-    {
-      "titre": "Pour leur première participation à l'Eurovision, les Canadiens choisissent le chanteur TALK, un artiste qui revendique sa singularité et un côté théâtral",
-      "lien": "https://www.franceinfo.fr/culture/musique/pour-leur-premiere-participation-a-l-eurovision-les-canadiens-choisissent-le-chanteur-talk-un-artiste-qui-revendique-sa-singularite-et-un-cote-theatral_8316045.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-05T12:15:02+01:00",
-      "resume": "Le Canada a désigné le chanteur TALK pour être son représentant lors de sa première participation historique au concours de l'Eurovision. Cet artiste de 30 ans originaire de l'Ontario, qui revendique une forte singularité artistique et un penchant pour le théâtral, s'exprime aussi bien en français qu'en anglais. Il devient ainsi le premier chanteur à concourir pour un pays nord-américain dans cet événement musical.",
-      "contexte": "L'Eurovision élargit progressivement ses frontières en intégrant des pays situés en dehors du continent européen, à l'image de la participation de l'Australie depuis plusieurs années. La participation du Canada marque une nouvelle étape dans l'internationalisation et l'audience mondiale du show télévisé. Le choix d'un profil bilingue reflète également le double héritage linguistique du pays auprès du public international.",
-      "image": "https://www.franceinfo.fr/pictures/8anHZ-67rWTZQ1K75qoQGQ8ZlwE/0x138:5230x3080/432x243/filters:format(jpg)/2026/12/05/6b13ea1681cb7355694741.jpg"
-    },
-    {
-      "titre": "Derrière les banquets du Canon Français “il y a un projet politique, un projet d’extrême droite” dit le sénateur écologiste Yannick Jadot",
-      "lien": "https://www.franceinfo.fr/societe/le-canon-francais/derriere-les-banquets-du-canon-francais-il-y-a-un-projet-politique-un-projet-d-extreme-droite-dit-le-senateur-ecologiste-yannick-jadot_8316081.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-05T12:07:37+01:00",
-      "resume": "Le sénateur écologiste Yannick Jadot a publiquement dénoncé les banquets organisés par l'association du Canon Français, y voyant un projet politique affilié à l'extrême droite et soutenu par Pierre-Édouard Stérin. Ces déclarations interviennent alors qu'un nouveau rassemblement de cette nature se tient à Vannes. L'élu a plaidé pour des lieux de convivialité ouverts et a soutenu l'initiative des « couscous de la République » portée par Raphaël Glucksmann.",
-      "contexte": "La gastronomie et la convivialité rurale deviennent de plus en plus des terrains de bataille culturelle et de communication politique en France. L'entrepreneur conservateur Pierre-Édouard Stérin investit régulièrement dans des projets destinés à promouvoir des valeurs traditionnelles et patriotiques. L'opposition de gauche s'inquiète de l'usage de ces événements festifs comme vecteurs d'influence idéologique et tente de proposer des modèles alternatifs de sociabilité républicaine.",
-      "image": "https://www.franceinfo.fr/pictures/P3NOvMIy1yJUP5xV1BBjr1IlsH8/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/05/6b13f0710d0db460383651.jpg"
-    },
-    {
-      "titre": "Ouganda : inquiétude après la disparition d'une militante",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261205-ouganda-inqui%C3%A9tude-apr%C3%A8s-la-disparition-d-une-militante",
-      "source": "France 24",
-      "date": "2026-12-05T12:03:40+01:00",
-      "resume": "En Ouganda, les avocats de la militante Praise Alokin Opoloje ont officiellement saisi la justice à la suite de sa disparition inexpliquée survenue à l'aéroport d'Entebbe le 25 novembre. La jeune femme de 27 ans n'a donné aucune nouvelle depuis son arrivée sur le territoire national. Cet événement alimente les inquiétudes croissantes concernant des détentions secrètes et des enlèvements ciblant l'opposition politique dans le pays.",
-      "contexte": "Le pouvoir ougandais fait régulièrement l'objet de critiques de la part des organisations de défense des droits humains pour ses méthodes de répression contre la dissidence. Les déclarations publiques de figures militaires influentes, telles que le général Muhoozi Kainerugaba, revendiquant l'arrestation d'opposants hors du cadre légal, renforcent un climat de défiance. La saisine des tribunaux par les familles et avocats vise souvent à forcer les services de sécurité à reconnaître officiellement la garde à vue des détenus.",
-      "image": "https://s.france24.com/media/display/98f3f4ea-f096-11f1-9dec-7347ce762d59/w:1024/p:16x9/FR-20261204-215137-215323-CS.jpg"
-    },
-    {
-      "titre": "Téléthon 2026 : Jean-Jacques Goldman fait une apparition surprise et offre son Grammy Award à la tombola",
-      "lien": "https://www.lemonde.fr/sante/article/2026/12/05/telethon-2026-jean-jacques-goldman-fait-une-apparition-surprise-et-offre-son-grammy-award-a-la-tombola_6818549_1651302.html",
-      "source": "Le Monde",
-      "date": "2026-12-05T12:02:45+01:00",
-      "resume": "Le chanteur Jean-Jacques Goldman a créé la surprise en intervenant en visioconférence sur France 3 lors de la 40ᵉ édition du Téléthon. À cette occasion, il a salué le parrain de l'événement Patrick Fiori et a fait don de son propre trophée des Grammy Awards pour la tombola caritative. Cette récompense lui avait été décernée en 1997 pour son travail sur un album à succès de Céline Dion.",
-      "contexte": "Très discret dans les médias depuis son retrait de la scène musicale, chaque apparition de Jean-Jacques Goldman bénéficie d'une forte résonance auprès du grand public français. Le Téléthon repose chaque année sur la générosité populaire et l'implication de personnalités de premier plan pour financer la recherche sur les maladies génétiques rares. Le don d'un objet personnel de cette valeur symbolique constitue un levier médiatique important pour stimuler les dons des téléspectateurs.",
-      "image": "https://img.lemde.fr/2026/12/05/154/0/2880/1440/644/322/60/0/3ef52ae_upload-1-oyiuda9kosgd-capture-d-e-cran-2026-12-05-a-11-16-41.png"
-    },
-    {
-      "titre": "Tunisie : le débat sur la congélation des ovocytes",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261205-tunisie-le-d%C3%A9bat-sur-la-cong%C3%A9lation-des-ovocytes",
-      "source": "France 24",
-      "date": "2026-12-05T12:02:36+01:00",
-      "resume": "En Tunisie, un débat émerge quant à la révision du cadre légal encadrant la congélation des ovocytes, une pratique autorisée par la loi depuis 2001 mais sous des conditions très strictes. Des médecins, gynécologues, sociologues et féministes réclament un assouplissement de cette législation. Ils mettent en avant l'augmentation de l'âge au mariage, la baisse de la natalité et la hausse du nombre de divorces pour justifier cette demande.",
-      "contexte": "La Tunisie a longtemps fait figure de pionnière dans le monde arabe en matière de droits des femmes et de santé reproductive grâce au Code du statut personnel. Face aux mutations sociodémographiques actuelles, de nombreuses femmes reportent leur projet de maternité pour des raisons professionnelles ou personnelles. L'élargissement de l'accès à la préservation de la fertilité pour des raisons dites sociétales pose toutefois des questions d'éthique médicale et de consensus politique au sein du pays.",
-      "image": "https://s.france24.com/media/display/0171d100-f096-11f1-a8a1-bb901a9e300d/w:1024/p:16x9/FR-20261204-214955-215136-CS.jpg"
-    },
-    {
-      "titre": "Éthiopie : Abiy Ahmed pourrait rester au pouvoir jusqu'en 2039",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261205-%C3%A9thiopie-abiy-ahmed-pourrait-rester-au-pouvoir-jusqu-en-2039",
-      "source": "France 24",
-      "date": "2026-12-05T11:59:45+01:00",
-      "resume": "Le Parlement éthiopien a adopté une vaste réforme constitutionnelle qui réorganise le fonctionnement institutionnel du pays et abroge le droit des communautés ethniques à faire sécession. En vertu de ce nouveau cadre, le Premier ministre Abiy Ahmed devrait devenir président en avril prochain pour un mandat de six ans, avec une possibilité de réélection par les parlementaires. Ces modifications législatives pourraient permettre au dirigeant de rester à la tête de l'État jusqu'en 2039.",
-      "contexte": "L'Éthiopie repose historiquement sur un fédéralisme ethnique instauré dans les années 1990, qui a souvent alimenté de graves conflits territoriaux et des velléités indépendantistes, notamment dans la région du Tigré. En renforçant le pouvoir central et en limitant les droits des nationalités régionales, Abiy Ahmed entend consolider l'unité nationale du pays. Cependant, ses opposants dénoncent souvent une dérive autoritaire destinée à verrouiller l'appareil politique à son profit.",
-      "image": "https://s.france24.com/media/display/53afe520-f095-11f1-8729-3d6b480227b1/w:1024/p:16x9/FR-20261204-214809-214930-CS.jpg"
-    }
-  ],
-  "depuis_hier": [
-    {
-      "titre": "Sénégal : Diomaye Faye au chevet des familles après le drame de Bargny",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261205-s%C3%A9n%C3%A9gal-diomaye-faye-au-chevet-des-familles-apr%C3%A8s-le-drame-de-bargny",
-      "source": "France 24",
-      "date": "2026-12-05T23:48:04+01:00",
-      "resume": "Le président sénégalais Bassirou Diomaye Faye s'est rendu à Bargny pour présenter ses condoléances aux familles endeuillées. Ce déplacement intervient après un naufrage meurtrier de pirogue au large de la Mauritanie, qui a coûté la vie à environ 200 personnes tentant de rejoindre l'Europe.",
-      "contexte": "Ce drame met en lumière l'ampleur des migrations clandestines par la voie maritime de l'Atlantique, l'une des routes les plus périlleuses vers l'Europe. Les départs s'expliquent généralement par la pauvreté, le manque de perspectives économiques et le chômage des jeunes en Afrique de l'Ouest, poussant de nombreuses personnes à risquer leur vie.",
-      "image": "https://s.france24.com/media/display/d82926bc-f0fa-11f1-8ded-6f4f4903fd92/w:1024/p:16x9/DN00025196-VOD-00062261-1.jpg"
-    },
-    {
-      "titre": "Afrique : du marché au supermarché, comment évoluent nos habitudes de consommation ?",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261205-afrique-du-march%C3%A9-au-supermarch%C3%A9-comment-%C3%A9voluent-nos-habitudes-de-consommation",
-      "source": "France 24",
-      "date": "2026-12-05T23:17:41+01:00",
-      "resume": "Les habitudes de consommation en Afrique évoluent avec l'urbanisation, la mondialisation et l'émergence des classes moyennes. Les supermarchés s'implantent massivement dans les métropoles ouest-africaines, tandis que les marchés traditionnels continuent de jouer un rôle économique et social majeur.",
-      "contexte": "Cette transition modifie en profondeur le tissu commercial local et pose des questions sur l'avenir des petits commerçants traditionnels face à la grande distribution. L'expansion des supermarchés s'accompagne d'une modification des modes de vie urbains et des chaînes d'approvisionnement.",
-      "image": "https://s.france24.com/media/display/52044bf6-f0f1-11f1-8682-6f4f4903fd92/w:1024/p:16x9/FR-20261205-214728-215842-CS.jpg"
-    },
-    {
-      "titre": "Une frappe russe près d'un sapin de Noël",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-frappe-russe-pres-d-un-sapin-de-noel_8316579.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-05T22:25:38+01:00",
-      "resume": "Un drone russe a frappé la ville de Zaporijia, touchant des civils rassemblés près d'un sapin de Noël. L'attaque a fait cinq blessés, parmi lesquels deux enfants, et a été qualifiée par Volodymyr Zelensky d'acte délibéré contre la population.",
-      "contexte": "Les frappes visant des zones urbaines et des infrastructures civiles s'inscrivent dans le cadre de la guerre en Ukraine, où les bombardements russes touchent régulièrement des zones résidentielles. Ce type d'attaque vise généralement à maintenir une pression constante sur le moral de la population ukrainienne.",
-      "image": "https://www.franceinfo.fr/pictures/dXoWN9lPTJIbyihYHK0uK8X71h8/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/05/6b148136cd10b897653133.jpg"
-    },
-    {
-      "titre": "Nombreux blessés et voitures emportées au Portugal",
-      "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/nombreux-blesses-et-voitures-emportees-au-portugal_8316576.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-05T22:22:37+01:00",
-      "resume": "L'île de São Miguel, dans l'archipel portugais des Açores, a été frappée par des pluies torrentielles provoquant inondations et glissements de terrain. Le bilan fait état de cinq blessés ainsi que de nombreux véhicules et habitations endommagés.",
-      "contexte": "Les événements climatiques extrêmes de type précipitations intenses provoquent régulièrement des dégâts matériels importants dans les zones insulaires vulnérables. Ce type d'intempéries est souvent exacerbé par la topographie locale et les variations météorologiques saisonnières.",
-      "image": "https://www.franceinfo.fr/pictures/vOGyEC0KrbPBvGCVj32PSxbHyJI/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/05/6b148073e9db0908610027.jpg"
-    },
-    {
-      "titre": "Le mensonge de Moscou pour déstabiliser la France",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-mensonge-de-moscou-pour-destabiliser-la-france_8316564.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde · France 24",
-      "date": "2026-12-05T22:11:39+01:00",
-      "resume": "Paris et Londres ont dénoncé une tentative de manipulation de l'information imputée à Moscou, consistant à diffuser un faux document sur une conversation entre Emmanuel Macron et le Premier ministre britannique. Par ailleurs, les pressions russes se poursuivent sur la scène internationale, tandis que le pouvoir en place en Russie verrouille l'accès à l'information indépendante.",
-      "contexte": "Les opérations de désinformation et les cyberattaques font partie des stratégies hybrides couramment employées pour tenter de semer la division au sein des pays occidentaux et de fragiliser leur soutien à l'Ukraine. La fermeture des derniers médias libres en Russie s'inscrit dans une logique de contrôle total du narratif officiel par le Kremlin.",
-      "image": "https://www.franceinfo.fr/pictures/lDLgeyV5bloBORg41iDjV_olUs8/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/05/6b147dd601575696667802.jpg"
-    },
-    {
-      "titre": "\"Le prix des hôtels peut être multiplié par trois\" : au Japon, les couleurs de l'automne attirent des millions de touristes chaque année",
-      "lien": "https://www.franceinfo.fr/monde/japon/le-prix-des-hotels-peut-etre-multiplie-par-trois-au-japon-les-couleurs-de-l-automne-attirent-des-millions-de-touristes-chaque-annee_8316549.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-05T21:50:17+01:00",
-      "resume": "L'automne au Japon attire chaque année des millions de touristes venus admirer les feuilles rouges et dorées des érables. Cet afflux touristique stimule l'économie locale à travers la hausse des prix des hôtels, le développement des transports panoramiques et la fréquentation des temples illuminés.",
-      "contexte": "Le tourisme saisonnier est une source majeure de revenus pour l'économie japonaise, en particulier dans les zones culturelles et naturelles prisées. La forte affluence entraîne toutefois des défis logistiques et une hausse des coûts pour les voyageurs.",
-      "image": "https://www.franceinfo.fr/pictures/lLSj_RIp9k2Ua7qf56mVORgvqUI/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/05/6b1478ba430ef558003564.jpg"
-    },
-    {
-      "titre": "Drogues : quand les laveries de la métropole lilloise blanchissent l'argent des dealers",
-      "lien": "https://www.franceinfo.fr/societe/drogue/drogues-quand-les-laveries-de-la-metropole-lilloise-blanchissent-l-argent-des-dealers_8316531.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-05T21:27:31+01:00",
-      "resume": "Plusieurs laveries automatiques situées dans la métropole lilloise ont été utilisées pour blanchir l'argent issu d'un trafic de stupéfiants. Cette découverte s'inscrit dans le prolongement d'une enquête ayant conduit à la saisie de cocaïne dans un conteneur au port de Dunkerque et à l'interpellation de dockers complices.",
-      "contexte": "Le blanchiment d'argent via des commerces de proximité à forte rotation d'espèces est une technique classique des réseaux criminels pour réinjecter des fonds illégaux dans l'économie légale. Les enquêtes financières visent à démanteler ces structures de dissimulation pour frapper les organisations criminelles à la racine.",
-      "image": "https://www.franceinfo.fr/pictures/MnAxDJili33d7LFWErvdVGdV7ms/0x74:1198x747/432x243/filters:format(jpg)/2026/12/05/6b146b163daec675069456.png"
-    },
-    {
-      "titre": "Royaume-Uni : trois migrants sont morts en deux jours, lors de tentatives de traversées de la Manche",
-      "lien": "https://www.france24.com/fr/france/20261205-royaume-uni-trois-migrants-sont-morts-en-deux-jours-lors-de-tentatives-de-travers%C3%A9es-de-la-manche",
-      "source": "France 24",
-      "date": "2026-12-05T21:17:25+01:00",
-      "resume": "Trois migrants ont perdu la vie en l'espace de deux jours lors de tentatives de traversée de la Manche à bord de petites embarcations. La police britannique a confirmé la mort de deux hommes au lendemain du décès d'une fillette.",
-      "contexte": "La traversée de la Manche sur des embarcations de fortune reste l'une des routes migratoires les plus dangereuses d'Europe. Les candidats à l'exil fuient généralement la pauvreté ou les conflits, s'en remettant à des passeurs malgré les risques mortels encourus.",
-      "image": "https://s.france24.com/media/display/9085a3b6-f0e7-11f1-9ae5-39135063a4e7/w:1024/p:16x9/AFP-20261204-D9HK4ZT-v2-HighRes-FranceBritainEuMigrants.jpg"
-    },
-    {
-      "titre": "\"Le Mal-Aimé 2\" : le loup d'Intermarché fait son retour dans une nouvelle publicité de Noël",
-      "lien": "https://www.franceinfo.fr/economie/le-mal-aime-2-le-loup-d-intermarche-fait-son-retour-dans-une-nouvelle-publicite-de-noel_8316516.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-05T20:56:36+01:00",
-      "resume": "L'enseigne Intermarché lance un nouveau film publicitaire de Noël baptisé \"Le Mal-Aimé 2\", mettant en scène un louveteau après le succès mondial de son premier volet. Cette campagne cherche à capitaliser sur la popularité du personnage pour générer des retombées commerciales et vendre des produits dérivés.",
-      "contexte": "Les campagnes publicitaires de fin d'année représentent un enjeu stratégique et financier majeur pour la grande distribution, qui cherche à capter l'attention du public par l'émotion et le storytelling. Le recours à des univers narratifs récurrents permet de fidéliser les consommateurs.",
-      "image": "https://www.franceinfo.fr/pictures/-PzrN20vRAngCfIPc83h2RMdrZk/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/05/6b146aaa6f484244896491.jpg"
-    }
-  ],
+  "updated": "2026-12-07T00:58:26.293537+01:00",
+  "deja_presente": [],
+  "depuis_hier": [],
   "aujourdhui": [
     {
-      "titre": "Les biathlètes françaises remportent à Hochfilzen le premier relais de la saison de Coupe du monde",
-      "lien": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/les-biathletes-francaises-remportent-a-hochfilzen-le-premier-relais-de-la-saison-de-coupe-du-monde_8317026.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-06T15:50:41+01:00",
-      "resume": "L'équipe de France de biathlon a remporté le premier relais de la saison de Coupe du monde à Hochfilzen, en Autriche, dimanche. Le quartette composé de Camille Bened, Océane Michelon, Justine Braisaz-Bouchet et Julia Simon a réalisé une performance parfaite pour s'imposer face à la concurrence.",
-      "contexte": "Cette victoire inaugurale lance idéalement la saison pour le relais féminin français, une discipline stratégique où la régularité et la cohésion d'équipe sont primoministrielles. Ce succès confirme le statut de favoris des athlètes françaises sur la scène internationale dans le cadre de la Coupe du monde.",
-      "image": "https://www.franceinfo.fr/pictures/JYKRsF0s-vBA7cfQaII-5MXOUmA/0x0:3211x1806/432x243/filters:format(jpg)/2026/12/06/6b154473bc508547554603.jpg"
-    },
-    {
-      "titre": "Le chef de la branche armée du Hamas tué dans une frappe israélienne à Gaza",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-le-chef-de-la-branche-arm%C3%A9e-du-hamas-tu%C3%A9-dans-une-frappe-isra%C3%A9lienne-%C3%A0-gaza",
+      "titre": "Présidentielle 2027 : \"La dynamique autour de Lisnard va rapidement toucher son plafond de verre\"",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-pr%C3%A9sidentielle-2027-la-dynamique-autour-de-lisnard-va-rapidement-toucher-son-plafond-de-verre",
       "source": "France 24",
-      "date": "2026-12-06T15:37:22+01:00",
-      "resume": "L'armée israélienne a annoncé, dimanche 6 décembre, avoir abattu le chef de la branche armée du Hamas, Nafez Sbeih, lors d'une frappe menée à Gaza dans la nuit de samedi à dimanche. Selon des résidents locaux et des services de santé, cette attaque a causé la mort de six personnes au total, dont deux enfants.",
-      "contexte": "Cette frappe s'inscrit dans le cadre du conflit armé en cours entre Israël et le Hamas, marqué par des opérations ciblées visant l'élimination des cadres dirigeants du mouvement palestinien. Ces actions visent à affaiblir la structure militaire du Hamas, mais elles continuent de peser lourdement sur les populations civiles de la bande de Gaza.",
-      "image": "https://s.france24.com/media/display/30f75648-f181-11f1-8417-bb901a9e300d/w:1024/p:16x9/FR-20261206-150330-150442-CS.jpg"
+      "date": "2026-12-07T00:21:00+01:00",
+      "resume": "L'actualité politique française en vue de l'élection présidentielle de 2027 est marquée par la progression de David Lisnard dans les sondages. Dans le même temps, Raphaël Glucksmann a organisé un meeting politique à Paris. Par ailleurs, le gouvernement Lecornu engage sa survie cette semaine à l'occasion des débats sur le budget.",
+      "contexte": "Dans un paysage politique divisé et sans majorité absolue stable, l'examen du budget représente une épreuve critique où le gouvernement risque d'être renversé par une motion de censure. Dans cette période d'incertitude institutionnelle, plusieurs personnalités de droite, de gauche ou du centre cherchent dès à présent à tester leur dynamique et à s'imposer en vue de l'élection présidentielle de 2027.",
+      "image": "https://s.france24.com/media/display/49e231c2-f1c8-11f1-af43-bb901a9e300d/w:1024/p:16x9/Francais-2026-12-06T20-09-59-548Z.jpg"
     },
     {
-      "titre": "À Paris, Raphaël Glucksmann joue gros pour son premier meeting",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-%C3%A0-paris-rapha%C3%ABl-glucksmann-joue-gros-pour-son-premier-meeting",
-      "source": "France 24 · Le Monde",
-      "date": "2026-12-06T15:34:16+01:00",
-      "resume": "Raphaël Glucksmann a tenu son premier meeting de campagne à Paris ce dimanche 6 décembre, deux mois après sa victoire à la primaire de la gauche social-démocrate, cherchant à mobiliser les socialistes et à dynamiser son équipe. Au même moment, le candidat communiste Fabien Roussel a prononcé un discours dans le Pas-de-Calais pour sa propre campagne en vue de la présidentielle 2027, tandis que d'autres mouvements politiques s'organisent au centre et à droite.",
-      "contexte": "À mesure que l'échéance de l'élection présidentielle de 2027 approche, les différentes formations politiques structurent leurs stratégies et cherchent à marquer les esprits par des démonstrations de force militante. La gauche tente de trouver de nouvelles dynamiques malgré ses divisions, tandis que le centre et la droite préparent également leurs rassemblements.",
-      "image": "https://s.france24.com/media/display/c34ea67e-f17f-11f1-9a07-6f4f4903fd92/w:1024/p:16x9/FR-20261206-131932-132231-CS.jpg"
-    },
-    {
-      "titre": "Israël : l'heure du choix pour Eisenkot, il \"pourrait présenter une coalition\"",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-isra%C3%ABl-l-heure-du-choix-pour-eisenkot-il-pourrait-pr%C3%A9senter-une-coalition",
-      "source": "France 24",
-      "date": "2026-12-06T15:33:20+01:00",
-      "resume": "L'ancien général israélien Gadi Eisenkot doit faire part ce dimanche 6 décembre de sa décision quant à sa capacité à former un gouvernement ou à demander un délai supplémentaire pour poursuivre les tractations. Cette incertitude persiste alors que la réponse de potentiels partenaires de coalition, notamment les partis ultra-orthodoxes juifs, se fait toujours attendre.",
-      "contexte": "Dans le paysage politique israélien, la formation de gouvernements de coalition nécessite de complexes négociations entre des sensibilités politiques très variées. Obtenir le soutien des partis religieux ou nationalistes est souvent indispensable pour atteindre la majorité, ce qui allonge les délais et accentue les tensions politiques.",
-      "image": "https://s.france24.com/media/display/37c3861e-f171-11f1-8adb-7347ce762d59/w:1024/p:16x9/FR-20261206-130308-131932-CS.jpg"
-    },
-    {
-      "titre": "El Niño, le plus puissant jamais observé, attendu à son pic en décembre-janvier (ONU)",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-el-ni%C3%B1o-le-plus-puissant-jamais-observ%C3%A9-attendu-%C3%A0-son-pic-en-d%C3%A9cembre-janvier-onu",
-      "source": "France 24",
-      "date": "2026-12-06T15:30:21+01:00",
-      "resume": "L'Organisation météorologique mondiale a averti jeudi 3 décembre que le phénomène climatique El Niño en cours, qualifié de plus puissant jamais observé, devrait atteindre son pic entre décembre et janvier. L'ONU estime qu'il y a 80 % de probabilité que ce phénomène persiste jusqu'au mois de mai.",
-      "contexte": "El Niño est un cycle climatique naturel qui se traduit par un réchauffement des eaux de surface dans le Pacifique tropical, entraînant des perturbations météorologiques majeures à l'échelle mondiale. Sa forte intensité fait craindre des impacts accrus sur les températures globales, les régimes de précipitations et l'agriculture dans de nombreuses régions du monde.",
-      "image": "https://s.france24.com/media/display/f117193a-f16e-11f1-b2c5-7347ce762d59/w:1024/p:16x9/FR-20261206-121158-121303-CS.jpg"
-    },
-    {
-      "titre": "\"C'est beau, c'est féerique\" : la magie de la Fête des Lumières opère à Lyon",
-      "lien": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/rhone/lyon/c-est-beau-c-est-feerique-la-magie-de-la-fete-des-lumieres-opere-a-lyon_8317140.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-06T15:28:10+01:00",
-      "resume": "La traditionnelle Fête des Lumières a débuté samedi 5 décembre à Lyon pour une durée de quatre jours, jusqu'à mardi. Cet événement propose des projections monumentales, des trompe-l'œil et des hologrammes, et devrait attirer cette année environ 2 millions de visiteurs venus du monde entier.",
-      "contexte": "Née en 1852 en hommage à la Vierge Marie, la Fête des Lumières est devenue un événement culturel et touristique incontournable qui dynamise l'économie locale lyonnaise en période hivernale. Elle illustre la mise en valeur du patrimoine urbain par l'art contemporain et l'innovation lumineuse.",
-      "image": "https://www.franceinfo.fr/pictures/rZJDyxCkjkKbsndiZzlavJe2Gak/0x83:1166x738/432x243/filters:format(jpg)/2026/12/06/6b155e67ddeeb530411690.png"
-    },
-    {
-      "titre": "Présidentielle 2027 : \"Il nous faut une gauche qui sache rassembler\" plaide le communiste Fabien Roussel pour son premier grand meeting de campagne",
-      "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-06T15:27:02+01:00",
-      "resume": "Le député communiste Fabien Roussel a tenu son premier grand meeting de campagne dans le Pas-de-Calais, plaidant pour une gauche capable de rassembler autour du travail, du pouvoir d'achat, du climat et de la paix. Il a confirmé son intention de maintenir sa candidature du PCF pour la présidentielle 2027, en dépit du ralliement d'une majorité de ses députés à Jean-Luc Mélenchon.",
-      "contexte": "Cette initiative illustre les divisions stratégiques au sein de la gauche française entre la volonté d'une autonomie programmatique et syndicale portée par les communistes historiques et la dynamique d'union derrière la France insoumise. Les différentes forces tentent de capter l'électorat populaire dans des bassins industriels et ruraux.",
-      "image": "https://www.franceinfo.fr/pictures/WxIDE5IEivHss32iTs_UQeYx320/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/06/6b156cf15fab3499616816.jpg"
-    },
-    {
-      "titre": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky appelle les Etats-Unis à accentuer la pression sur Vladimir Poutine",
-      "lien": "https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-volodymyr-zelensky-appelle-les-etats-unis-a-accentuer-la-pression-sur-vladimir-poutine_6818765_3210.html",
+      "titre": "Au Liban, des partisans du Hezbollah bloquent l’accès à l’aéroport international lors d’une nouvelle journée de mobilisation",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/07/au-liban-des-partisans-du-hezbollah-bloquent-l-acces-a-l-aeroport-international-lors-d-une-nouvelle-journee-de-mobilisation_6818926_3210.html",
       "source": "Le Monde",
-      "date": "2026-12-06T15:25:12+01:00",
-      "resume": "Dans un entretien accordé au média américain Newsmax dans le cadre de la guerre en Ukraine, le président Volodymyr Zelensky a exhorté les États-Unis à accroître leur pression sur Vladimir Poutine. Selon lui, un tel soutien est indispensable pour briser le moral russe et détruire la tactique militaire de Moscou.",
-      "contexte": "Kiev cherche constamment à maintenir l'attention et le soutien indéfectible de ses alliés occidentaux, en particulier Washington, pour faire face à l'offensive russe. La pression diplomatique et économique internationale reste l'un des leviers majeurs espérés par l'Ukraine pour modifier le rapport de force sur le terrain.",
-      "image": "https://img.lemde.fr/2026/12/06/19/0/3000/1500/644/322/60/0/527c86e_ftp-1-4rmff40ecxm9-afp-d9mj7nr.jpg"
+      "date": "2026-12-07T00:19:19+01:00",
+      "resume": "Au Liban, des partisans du Hezbollah ont bloqué l'accès à l'aéroport international lors d'une nouvelle journée de mobilisation. D'après l'agence officielle ANI, les soutiens du mouvement chiite ont dressé des barrages sur l'autoroute menant aux installations en y déversant des gravats. Cette infrastructure représente à ce jour le seul aéroport commercial encore en activité dans le pays.",
+      "contexte": "Le blocage des axes de transport majeurs est une méthode fréquemment utilisée par les mouvements politiques libanais pour faire pression sur le pouvoir central ou contester des décisions institutionnelles. Le Liban fait face à une crise économique et politique prolongée, couplée à une situation sécuritaire très dégradée. Cibler l'unique aéroport commercial risque d'aggraver l'isolement du pays vis-à-vis de l'étranger.",
+      "image": "https://img.lemde.fr/2026/12/06/168/0/8307/4153/644/322/60/0/e8c915d_ftp-1-7io0hjflv26e-b9c0050b42cb49189d20b44f1ad5f170-0-6da3f898003e4bf89bf1c973ff0b3566.jpg"
     },
     {
-      "titre": "Mondiaux en petit bassin : Léon Marchand termine en beauté, le relais français en bronze",
-      "lien": "https://www.france24.com/fr/sports/20261206-mondiaux-natation-petit-bassin-l%C3%A9on-marchand-termine-beaut%C3%A9-relais-fran%C3%A7ais-bronze",
+      "titre": "BrixHub : trois mises en examen dans l'enquête sur le moteur de recherche de données piratées",
+      "lien": "https://www.france24.com/fr/france/20261206-france-brixhub-trois-hommes-mis-en-examen-enquete-moteur-de-recherche-donnees-piratees",
       "source": "France 24",
-      "date": "2026-12-06T15:18:27+01:00",
-      "resume": "Les nageurs français ont achevé les championnats du monde en petit bassin à Pékin, dimanche, en remportant une médaille de bronze lors du relais masculin 4x100 m quatre nages en 3 min 18 sec 37. Portés par Léon Marchand – auteur de quatre records du monde durant la compétition –, les Bleus se sont classés derrière les États-Unis et la Russie.",
-      "contexte": "Cette médaille vient couronner une compétition globalement réussie pour la natation française, portée par l'excellence de ses têtes d'affiche comme Léon Marchand. Les épreuves en petit bassin permettent aux athlètes de peaufiner leur technique de virage et d'explosivité dans des bassins de 25 mètres.",
-      "image": "https://s.france24.com/media/display/af9c371c-f17b-11f1-bd83-39135063a4e7/w:1024/p:16x9/AP26339694259288.jpg"
-    },
-    {
-      "titre": "\"Tout est construit autour de l'entraînement et du sport\" : les campus américains, l'eldorado des athlètes français",
-      "lien": "https://www.franceinfo.fr/sports/tout-est-construit-autour-de-l-entrainement-et-du-sport-les-campus-americains-l-eldorado-des-athletes-francais_8317134.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-06T15:16:30+01:00",
-      "resume": "De nombreux étudiants sportifs français choisissent chaque année de traverser l'Atlantique pour intégrer des campus universitaires américains. Ils y bénéficient de conditions d'entraînement exceptionnelles au sein d'infrastructures sportives de grande envergure.",
-      "contexte": "Le système universitaire américain (NCAA) offre un modèle unique où le sport de haut niveau et les études supérieures sont étroitement imbriqués, disposant de budgets considérables. Pour de jeunes athlètes européens, c'est souvent un tremplin attractif pour concilier double projet et visibilité professionnelle.",
-      "image": "https://www.franceinfo.fr/pictures/1XWMdTO761SmyLk9rkp-yuctgmA/0x104:1178x767/432x243/filters:format(jpg)/2026/12/06/6b155bd454198247744545.png"
+      "date": "2026-12-07T00:00:31+01:00",
+      "resume": "Le parquet de Paris a annoncé la mise en examen, fin novembre, de trois jeunes hommes dans le cadre de l'enquête sur BrixHub. L'un des mis en cause a été placé en détention provisoire. BrixHub est un moteur de recherche qui permettait d'accéder à près de 10 milliards de données personnelles issues de piratages et de fuites.",
+      "contexte": "La centralisation de données volées sur des plateformes accessibles facilite considérablement les usurpations d'identité, les arnaques en ligne et le piratage de comptes. Ce type de service constitue un maillon clé de l'économie cybercriminelle en monétisant ou en redistribuant des informations dérobées à grande échelle. Les services judiciaires cherchent de plus en plus à démanteler ces intermédiaires techniques pour perturber durablement les réseaux de fraude numérique.",
+      "image": "https://s.france24.com/media/display/b13d03d0-cd59-11f1-97bd-19980254bb31/w:1024/p:16x9/main-brixhub.png"
     }
   ],
-  "culture": [
-    {
-      "theme": "nature et animaux",
-      "titre": "Les migrations des papillons monarques",
-      "texte": "Chaque automne, des millions de papillons monarques quittent l'Amérique du Nord pour entamer un périple migratoire exceptionnel de plusieurs milliers de kilomètres vers les forêts de sapins du Mexique. Ce voyage dure plusieurs générations successives de papillons, ce qui rend l'orientation de ces insectes encore plus fascinante pour les scientifiques. Ils parviennent à retrouver les exacts mêmes sites d'hivernage que leurs ancêtres, souvent les mêmes arbres d'une année sur l'autre. Arrivés à destination, ils se rassemblent par millions, formant un poids si lourd qu'il fait parfois plier les branches. Au printemps suivant, une nouvelle génération reprend la route en sens inverse vers le nord.",
-      "a_retenir": "Le papillon monarque accomplit une migration multigénérationnelle sur des milliers de kilomètres pour hiberner au Mexique.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Danaus_plexippus_MHNT.jpg/960px-Danaus_plexippus_MHNT.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "theme": "sport",
-      "titre": "L'histoire du premier Tour de France",
-      "texte": "Le Tour de France a vu le jour en 1903 grâce à l'initiative du journal L'Auto, dirigé par Henri Desgrange, dans le but d'augmenter ses ventes face à la concurrence. Cette première édition comptait seulement six étapes extrêmement longues qui traversaient la France entière, obligeant les coureurs à rouler de nuit sur des routes en terre. Maurice Garin s'est imposé comme le tout premier vainqueur de cette épreuve légendaire après des efforts surhumains. Le succès populaire a été immédiat, transformant rapidement la course cycliste en un rendez-vous estival incontournable. Depuis lors, l'épreuve n'a cessé de grandir pour devenir l'un des événements sportifs les plus suivis au monde.",
-      "a_retenir": "Le Tour de France a été créé en 1903 par un journal sportif pour stimuler ses ventes.",
-      "image": "https://thumb.wikimedia.org/wikipedia/fr/thumb/f/f2/Tour_de_France_logo_2019.svg/960px-Tour_de_France_logo_2019.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "theme": "histoire",
-      "titre": "La construction de la statue de la Liberté",
-      "texte": "Offerte par la France aux États-Unis à la fin du XIXe siècle, la statue de la Liberté symbolise l'amitié entre les deux nations et la célébration du centenaire de l'indépendance américaine. Le sculpteur Frédéric-Auguste Bartholdi a conçu l'œuvre monumentale, tandis que l'ingénieur Gustave Eiffel a imaginé la robuste structure métallique interne pour soutenir le tout. Les pièces en cuivre ont été fabriquées à Paris avant d'être démontées, transportées par bateau à travers l'océan Atlantique, puis réassemblées sur l'île de Bedloe dans le port de New York. Inaugurée en 1886, elle est devenue un phare universel d'accueil pour des millions d'immigrants arrivant en Amérique.",
-      "a_retenir": "La statue de la Liberté a été conçue par Bartholdi avec une structure d'Eiffel avant d'être offerte par la France aux États-Unis.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Statue_of_Liberty%2C_statue%2C_Liberty_Island%2C_New_York.jpg/960px-Statue_of_Liberty%2C_statue%2C_Liberty_Island%2C_New_York.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    }
-  ],
+  "culture": [],
   "quiz_jour": [
     {
-      "id": "1187abd090",
-      "date": "2026-12-06",
+      "id": "bf1ca69b49",
+      "date": "2026-12-07",
       "type": "actu",
-      "question": "Dans quel pays s'est déroulé le premier relais de la saison de Coupe du monde de biathlon remporté par les Françaises ?",
+      "question": "En vue de l'élection présidentielle de 2027 en France, quelle personnalité politique connaît une progression dans les sondages ?",
       "choix": [
-        "La France",
-        "La Norvège",
-        "L'Italie",
-        "L'Autriche"
-      ],
-      "reponse": 3,
-      "explication": "L'équipe de France a remporté le relais à Hochfilzen, en Autriche.",
-      "lien": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/les-biathletes-francaises-remportent-a-hochfilzen-le-premier-relais-de-la-saison-de-coupe-du-monde_8317026.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/JYKRsF0s-vBA7cfQaII-5MXOUmA/0x0:3211x1806/432x243/filters:format(jpg)/2026/12/06/6b154473bc508547554603.jpg"
-    },
-    {
-      "id": "55693760ba",
-      "date": "2026-12-06",
-      "type": "actu",
-      "question": "Selon l'Organisation météorologique mondiale, quand le phénomène climatique El Niño doit-il atteindre son pic ?",
-      "choix": [
-        "Entre décembre et janvier",
-        "En mars et avril",
-        "En septembre et octobre",
-        "Pendant l'été"
-      ],
-      "reponse": 0,
-      "explication": "L'ONU a indiqué que le phénomène El Niño atteindrait son pic entre décembre et janvier.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-el-ni%C3%B1o-le-plus-puissant-jamais-observ%C3%A9-attendu-%C3%A0-son-pic-en-d%C3%A9cembre-janvier-onu",
-      "image": "https://s.france24.com/media/display/f117193a-f16e-11f1-b2c5-7347ce762d59/w:1024/p:16x9/FR-20261206-121158-121303-CS.jpg"
-    },
-    {
-      "id": "7051e40ce1",
-      "date": "2026-12-06",
-      "type": "actu",
-      "question": "Dans quelle ville française se déroule la traditionnelle Fête des Lumières évoquée dans l'actualité ?",
-      "choix": [
-        "Strasbourg",
-        "Lyon",
-        "Paris",
-        "Marseille"
+        "Édouard Philippe",
+        "David Lisnard",
+        "Raphaël Glucksmann",
+        "Sébastien Lecornu"
       ],
       "reponse": 1,
-      "explication": "La Fête des Lumières est un événement traditionnel qui se tient à Lyon.",
-      "lien": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/rhone/lyon/c-est-beau-c-est-feerique-la-magie-de-la-fete-des-lumieres-opere-a-lyon_8317140.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/rZJDyxCkjkKbsndiZzlavJe2Gak/0x83:1166x738/432x243/filters:format(jpg)/2026/12/06/6b155e67ddeeb530411690.png"
+      "explication": "L'actualité politique en vue de 2027 est marquée par la progression de David Lisnard dans les sondages.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-pr%C3%A9sidentielle-2027-la-dynamique-autour-de-lisnard-va-rapidement-toucher-son-plafond-de-verre",
+      "image": "https://s.france24.com/media/display/49e231c2-f1c8-11f1-af43-bb901a9e300d/w:1024/p:16x9/Francais-2026-12-06T20-09-59-548Z.jpg"
     },
     {
-      "id": "71be2161ec",
-      "date": "2026-12-06",
+      "id": "3f307a0d2f",
+      "date": "2026-12-07",
       "type": "actu",
-      "question": "Quel nageur français a brillé en décrochant quatre records du monde lors des Mondiaux en petit bassin à Pékin ?",
+      "question": "Quel gouvernement engage sa survie lors des débats sur le budget en France ?",
       "choix": [
-        "Camille Lacourt",
-        "Florent Manaudou",
-        "Maxime Grousset",
-        "Léon Marchand"
+        "Le gouvernement Borne",
+        "Le gouvernement Lecornu",
+        "Le gouvernement Barnier",
+        "Le gouvernement Attal"
       ],
-      "reponse": 3,
-      "explication": "L'article mentionne Léon Marchand comme étant l'auteur de quatre records du monde durant la compétition.",
-      "lien": "https://www.france24.com/fr/sports/20261206-mondiaux-natation-petit-bassin-l%C3%A9on-marchand-termine-beaut%C3%A9-relais-fran%C3%A7ais-bronze",
-      "image": "https://s.france24.com/media/display/af9c371c-f17b-11f1-bd83-39135063a4e7/w:1024/p:16x9/AP26339694259288.jpg"
+      "reponse": 1,
+      "explication": "Le gouvernement Lecornu engage sa survie à l'occasion des débats sur le budget.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-pr%C3%A9sidentielle-2027-la-dynamique-autour-de-lisnard-va-rapidement-toucher-son-plafond-de-verre",
+      "image": "https://s.france24.com/media/display/49e231c2-f1c8-11f1-af43-bb901a9e300d/w:1024/p:16x9/Francais-2026-12-06T20-09-59-548Z.jpg"
     },
     {
-      "id": "c40d74d77e",
-      "date": "2026-12-06",
-      "type": "culture",
-      "question": "Quel journal a pris l'initiative de créer le Tour de France en 1903 pour augmenter ses ventes ?",
+      "id": "5c3a1dd4da",
+      "date": "2026-12-07",
+      "type": "actu",
+      "question": "Au Liban, quelle infrastructure stratégique a vu ses accès bloqués par des barrages de gravats érigés par des partisans du Hezbollah ?",
       "choix": [
-        "L'Auto",
-        "Le Petit Journal",
-        "Le Figaro",
-        "L'Équipe"
+        "L'aéroport international",
+        "La raffinerie de Tripoli",
+        "La gare centrale de Beyrouth",
+        "Le port de Beyrouth"
       ],
       "reponse": 0,
-      "explication": "Le Tour de France a vu le jour en 1903 grâce à l'initiative du journal L'Auto, dirigé par Henri Desgrange.",
-      "lien": "",
-      "image": ""
+      "explication": "Des partisans du mouvement chiite ont bloqué l'accès à l'aéroport international, le seul aéroport commercial encore en activité au Liban.",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/07/au-liban-des-partisans-du-hezbollah-bloquent-l-acces-a-l-aeroport-international-lors-d-une-nouvelle-journee-de-mobilisation_6818926_3210.html",
+      "image": "https://img.lemde.fr/2026/12/06/168/0/8307/4153/644/322/60/0/e8c915d_ftp-1-7io0hjflv26e-b9c0050b42cb49189d20b44f1ad5f170-0-6da3f898003e4bf89bf1c973ff0b3566.jpg"
     },
     {
-      "id": "0662195124",
-      "date": "2026-12-06",
-      "type": "culture",
-      "question": "Quel célèbre ingénieur a imaginé la structure métallique interne de la statue de la Liberté ?",
+      "id": "fc36a3d789",
+      "date": "2026-12-07",
+      "type": "actu",
+      "question": "Qu'était la plateforme BrixHub, visée par une enquête du parquet de Paris ?",
       "choix": [
-        "Alexandre Gustave Eiffel",
-        "Victor Baltard",
-        "Eugène Viollet-le-Duc",
-        "Frédéric-Auguste Bartholdi"
+        "Un marché noir d'armes en ligne",
+        "Un moteur de recherche de données personnelles piratées",
+        "Un réseau de blanchiment d'argent par cryptomonnaies",
+        "Un service de streaming illégal"
       ],
-      "reponse": 0,
-      "explication": "L'ingénieur Gustave Eiffel a imaginé la robuste structure métallique interne de la statue.",
-      "lien": "",
-      "image": ""
+      "reponse": 1,
+      "explication": "BrixHub était un moteur de recherche permettant d'accéder à près de 10 milliards de données personnelles issues de fuites et de piratages.",
+      "lien": "https://www.france24.com/fr/france/20261206-france-brixhub-trois-hommes-mis-en-examen-enquete-moteur-de-recherche-donnees-piratees",
+      "image": "https://s.france24.com/media/display/b13d03d0-cd59-11f1-97bd-19980254bb31/w:1024/p:16x9/main-brixhub.png"
+    },
+    {
+      "id": "f5f4523031",
+      "date": "2026-12-07",
+      "type": "actu",
+      "question": "Dans le cadre de l'enquête sur BrixHub, combien de personnes ont été mises en examen par le parquet de Paris fin novembre ?",
+      "choix": [
+        "Deux personnes",
+        "Une personne",
+        "Trois personnes",
+        "Cinq personnes"
+      ],
+      "reponse": 2,
+      "explication": "Le parquet de Paris a annoncé la mise en examen de trois jeunes hommes dans le cadre de l'enquête sur BrixHub.",
+      "lien": "https://www.france24.com/fr/france/20261206-france-brixhub-trois-hommes-mis-en-examen-enquete-moteur-de-recherche-donnees-piratees",
+      "image": "https://s.france24.com/media/display/b13d03d0-cd59-11f1-97bd-19980254bb31/w:1024/p:16x9/main-brixhub.png"
     }
   ]
 }
