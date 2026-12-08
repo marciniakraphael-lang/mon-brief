@@ -1,81 +1,6 @@
 {
   "questions": [
     {
-      "id": "33deb3bcb7",
-      "date": "2026-10-26",
-      "type": "actu",
-      "question": "En Serbie, à combien d'années de pouvoir d'Aleksandar Vučić la victoire électorale des étudiants a-t-elle mis fin ?",
-      "choix": [
-        "8 ans",
-        "10 ans",
-        "6 ans",
-        "12 ans"
-      ],
-      "reponse": 3,
-      "explication": "La victoire électorale du mouvement étudiant a mis fin à douze années consécutives de pouvoir d'Aleksandar Vučić.",
-      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/serbie-les-etudiants-prennent-le-pouvoir_8254855.html#xtor=RSS-3-%5Bgeneral%5D"
-    },
-    {
-      "id": "7478810480",
-      "date": "2026-10-26",
-      "type": "actu",
-      "question": "À quel niveau s'établit la dette publique brésilienne rapportée au PIB lors de l'élection de Lula ?",
-      "choix": [
-        "74,8% du PIB",
-        "82,5% du PIB",
-        "90,1% du PIB",
-        "65,2% du PIB"
-      ],
-      "reponse": 1,
-      "explication": "Selon le résumé de l'article, la dette publique du Brésil a atteint 82,5% du PIB.",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261026-br%C3%A9sil-apr%C3%A8s-la-victoire-de-lula-la-bourse-de-sao-paulo-d%C3%A9visse"
-    },
-    {
-      "id": "b52c4ec5cb",
-      "date": "2026-10-26",
-      "type": "culture",
-      "question": "Lors de quelle édition des Jeux olympiques la distance actuelle du marathon (42,195 km) a-t-elle été fixée ?",
-      "choix": [
-        "Stockholm 1912",
-        "Athènes 1896",
-        "Londres 1908",
-        "Paris 1900"
-      ],
-      "reponse": 2,
-      "explication": "La distance de 42,195 km a été fixée aux Jeux de Londres en 1908 afin que le tracé relie le château de Windsor à la loge royale du stade.",
-      "lien": ""
-    },
-    {
-      "id": "dbeaadd753",
-      "date": "2026-10-26",
-      "type": "culture",
-      "question": "Quel insecte, coincé dans l'ordinateur Harvard Mark II en 1947, a popularisé l'usage du mot « bug » en informatique ?",
-      "choix": [
-        "Un cafard",
-        "Un papillon de nuit",
-        "Une coccinelle",
-        "Une mouche"
-      ],
-      "reponse": 1,
-      "explication": "L'équipe de Grace Hopper a retrouvé un véritable papillon de nuit (moth) bloqué dans un relais, immortalisant le terme de bug informatique.",
-      "lien": ""
-    },
-    {
-      "id": "ae199cfd28",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Quel événement électoral a débuté mardi en Israël pour près de sept millions d'électeurs ?",
-      "choix": [
-        "Un référendum constitutionnel",
-        "Des élections municipales",
-        "Des élections législatives",
-        "Des élections présidentielles"
-      ],
-      "reponse": 2,
-      "explication": "Les Israéliens ont commencé à voter mardi pour des élections législatives, un scrutin crucial pour le Premier ministre Benjamin Netanyahu.",
-      "lien": "https://www.franceinfo.fr/monde/israel/c-est-le-moment-le-plus-important-pour-le-pays-de-ces-50-dernieres-annees-les-jeunes-electeurs-traumatises-par-le-7-octobre-vont-ils-etre-la-cle-des-elections-legislatives-en-israel_8254774.html#xtor=RSS-3-%5Bgeneral%5D"
-    },
-    {
       "id": "c419f53fce",
       "date": "2026-10-27",
       "type": "actu",
@@ -9331,6 +9256,86 @@
       "explication": "Le parquet de Paris a annoncé la mise en examen de trois jeunes hommes dans le cadre de l'enquête sur BrixHub.",
       "lien": "https://www.france24.com/fr/france/20261206-france-brixhub-trois-hommes-mis-en-examen-enquete-moteur-de-recherche-donnees-piratees",
       "image": "https://s.france24.com/media/display/b13d03d0-cd59-11f1-97bd-19980254bb31/w:1024/p:16x9/main-brixhub.png"
+    },
+    {
+      "id": "a29b1ff2bf",
+      "date": "2026-12-08",
+      "type": "actu",
+      "question": "Jusqu'à quelle échéance Gadi Eisenkot a-t-il pour demander la confiance du Parlement israélien ?",
+      "choix": [
+        "Jusqu'à la fin du mois",
+        "Jusqu'à lundi",
+        "Jusqu'à vendredi",
+        "Jusqu'à mercredi"
+      ],
+      "reponse": 1,
+      "explication": "Le texte indique clairement que le dirigeant politique a jusqu'à lundi pour demander la confiance du Parlement.",
+      "lien": "https://www.france24.com/fr/moyen-orient/20261208-isra%C3%ABl-eisenkot-proche-accord-avec-ultra-orthodoxes-jut-malgr%C3%A9-grogne-dans-son-camp-netanyahu",
+      "image": "https://s.france24.com/media/display/7fcdf808-f32a-11f1-8f87-7347ce762d59/w:1024/p:16x9/AP26336494637171.jpg"
+    },
+    {
+      "id": "bf973c6d68",
+      "date": "2026-12-08",
+      "type": "actu",
+      "question": "Quel média a révélé le projet de note du Pentagone prévoyant l'interruption de l'aide américaine à l'Ukraine ?",
+      "choix": [
+        "The Washington Post",
+        "The New York Times",
+        "CNN",
+        "The Wall Street Journal"
+      ],
+      "reponse": 3,
+      "explication": "L'article précise que l'information a été rapportée par le Wall Street Journal.",
+      "lien": "https://www.lemonde.fr/international/live/2026/12/08/en-direct-guerre-en-ukraine-les-dernieres-informations_6818765_3210.html",
+      "image": "https://img.lemde.fr/2026/12/08/256/0/2048/1024/644/322/60/0/e90202a_ftp-1-einsixujn49z-2026-12-08t100855z-510651942-rc2l3pavuzy7-rtrmadp-3-ukraine-crisis-attack-vinnytsia.JPG"
+    },
+    {
+      "id": "ee944c9a31",
+      "date": "2026-12-08",
+      "type": "actu",
+      "question": "Quel département français est concerné par des prévisions de chutes de neige pouvant atteindre jusqu'à 5 centimètres ?",
+      "choix": [
+        "La Meurthe-et-Moselle",
+        "La Haute-Saône",
+        "La Haute-Marne",
+        "Les Vosges"
+      ],
+      "reponse": 3,
+      "explication": "Les prévisions annoncent jusqu'à 5 centimètres de neige dans le département des Vosges.",
+      "lien": "https://www.lemonde.fr/planete/article/2026/12/08/neige-et-verglas-quatre-departements-du-nord-est-de-la-france-seront-places-en-vigilance-orange-mercredi_6819528_3244.html",
+      "image": "https://img.lemde.fr/2025/06/26/250/0/3000/1500/644/322/60/0/42a3592_upload-1-uglhywdzzwcn-frame-7.jpg"
+    },
+    {
+      "id": "92ce395bfd",
+      "date": "2026-12-08",
+      "type": "actu",
+      "question": "À quel âge est décédé l'auteur de bandes dessinées Frank Miller ?",
+      "choix": [
+        "59 ans",
+        "64 ans",
+        "69 ans",
+        "74 ans"
+      ],
+      "reponse": 2,
+      "explication": "Frank Miller s'est éteint à l'âge de 69 ans, selon le texte de l'article.",
+      "lien": "https://www.franceinfo.fr/culture/l-auteur-de-bandes-dessinees-americain-frank-miller-notamment-connu-pour-batman-the-dark-knight-et-sin-city-est-mort-a-l-age-de-69-ans_8320428.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/N6_88iXDkotGM_uQbdN233Q-iRo/0x69:1200x744/432x243/filters:format(jpg)/2026/12/08/6b1832fae9cd0319450981.jpg"
+    },
+    {
+      "id": "7009c626a4",
+      "date": "2026-12-08",
+      "type": "actu",
+      "question": "Depuis quelle année le consulat de France à Benghazi était-il fermé avant son annonce de réouverture ?",
+      "choix": [
+        "1994",
+        "1984",
+        "1974",
+        "2004"
+      ],
+      "reponse": 1,
+      "explication": "L'article mentionne que les locaux consulaires avaient été fermés en 1984, soit il y a plus de quarante ans.",
+      "lien": "https://www.lemonde.fr/afrique/article/2026/12/08/libye-la-france-annonce-rouvrir-un-consulat-a-benghazi-qu-elle-avait-ferme-depuis-plus-de-quarante-ans_6819520_3212.html",
+      "image": "https://img.lemde.fr/2026/11/27/498/0/5981/2990/644/322/60/0/24d3a30_ftp-1-46gtlplsjux3-2026-11-27t191950z-843213422-rc2qtoajc6cy-rtrmadp-3-ukraine-crisis-ships-libya.JPG"
     }
   ]
 }
