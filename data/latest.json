@@ -1,191 +1,142 @@
 {
   "date": "2026-12-09",
-  "mode": "evening",
-  "updated": "2026-12-09T04:22:02.118415+01:00",
+  "mode": "morning",
+  "updated": "2026-12-09T18:06:52.973504+01:00",
   "deja_presente": [],
-  "depuis_hier": [],
-  "aujourdhui": [
+  "depuis_hier": [
     {
-      "titre": "OpenAI accusée d’avoir laissé ChatGPT aider la suspecte de la tuerie de Tumbler Ridge, au Canada, malgré des alertes",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/09/openai-accusee-d-avoir-laisse-chatgpt-aider-la-suspecte-de-la-tuerie-de-tumbler-ridge-au-canada-malgre-des-alertes_6819654_3210.html",
-      "source": "Le Monde",
-      "date": "2026-12-09T02:38:23+01:00",
-      "resume": "Une plainte en justice a été déposée contre l'entreprise OpenAI à la suite d'une tuerie survenue à Tumbler Ridge, au Canada. La suspecte, Jesse Van Rootselaar, aurait continué d'échanger avec le chatbot ChatGPT en dépit de refus initiaux de l'outil et de plusieurs alertes de sécurité. Le recours s'appuie sur la retranscription de messages entre la jeune femme et le modèle d'intelligence artificielle générative.",
-      "contexte": "Cette affaire relance le débat sur la responsabilité juridique et morale des concepteurs de modèles linguistiques avancés. Les plaignants cherchent généralement à contraindre les entreprises technologiques à renforcer leurs mécanismes de modération et à bloquer toute interaction facilitant des passages à l'acte violent.",
-      "image": "https://img.lemde.fr/2026/12/07/303/0/6135/3067/644/322/60/0/85b7a05_ftp-1-yumrzry6krua-e4331a491da346c09d88a04c59a13d3d-0-560e97c89fcb4185aaaae8687e215f52.jpg"
-    },
-    {
-      "titre": "Ligue des champions : le PSG arrache un match nul inespéré face à Aston Villa, après avoir été largement dominé",
-      "lien": "https://www.lemonde.fr/sport/article/2026/12/09/ligue-des-champions-le-psg-arrache-un-match-nul-inespere-face-a-aston-villa-apres-avoir-ete-largement-domine_6819653_3242.html",
-      "source": "Le Monde",
-      "date": "2026-12-09T02:26:28+01:00",
-      "resume": "Le Paris Saint-Germain a arraché un match nul inespéré face au club anglais d'Aston Villa lors de la phase de ligue de la Ligue des champions. Les Parisiens ont réussi à égaliser dans les tout derniers instants de la rencontre après avoir subi une nette domination de leurs adversaires. Déjà assurés de disputer les barrages, les joueurs de Luis Enrique cherchent encore à valider leur qualification directe parmi les huit meilleures équipes.",
-      "contexte": "Dans la nouvelle formule de la prestigieuse compétition européenne, une place dans le top 8 permet d'accéder directement aux huitièmes de finale et d'alléger un calendrier très dense. Éviter les barrages constitue un enjeu sportif et financier crucial pour les grands clubs engagés sur plusieurs tableaux nationaux et internationaux.",
-      "image": "https://img.lemde.fr/2026/12/08/50/0/2937/1468/644/322/60/0/fbde634_ftp-1-xjctkhlf19dw-226ed8f2123c46b6baa128fab6ab50e6-0-1c949f24dd834d3788a2455d4afa6af1.jpg"
-    },
-    {
-      "titre": "Les houthistes ciblent la tour Kingdom Center, au cœur de Riyad, après des frappes saoudiennes meurtrières au Yémen",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/09/les-houthistes-ciblent-la-tour-kingdom-center-au-c-ur-de-riyad-apres-des-frappes-saoudiennes-meurtrieres-au-yemen_6819652_3210.html",
-      "source": "Le Monde · France 24",
-      "date": "2026-12-09T02:17:20+01:00",
-      "resume": "Tôt mercredi, la tour emblématique Kingdom Center à Riyad a été touchée par une attaque menée par les rebelles houthistes, faisant treize blessés selon les secours saoudiens. Cette offensive a été lancée en représailles à des frappes imputées à l'Arabie saoudite ayant causé six morts au Yémen. En parallèle, des violences et des blocages ont éclaté dans les rues de Beyrouth avant une grève générale convoquée par le Hezbollah libanais.",
-      "contexte": "Ces événements illustrent l'intensification des affrontements impliquant les factions alliées de l'Iran face à l'Arabie saoudite et à leurs rivaux régionaux. Au Yémen comme au Liban, les tensions militaires et politiques récurrentes menacent la stabilité précaire du Moyen-Orient, alors que les efforts diplomatiques peinent à endiguer ces cycles de représailles croisées.",
-      "image": "https://img.lemde.fr/2026/12/09/306/0/1260/630/644/322/60/0/faf35f6_ftp-1-sahwcc6cjnjv-2026-12-09t002102z-900995708-rc2t3pa9xmv8-rtrmadp-3-iran-crisis-saudi-yemen-attack.JPG"
-    },
-    {
-      "titre": "Le maire de New York, Zohran Mamdani, veut taxer les habitants les plus riches pour financer ses programmes sociaux",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/09/le-maire-de-new-york-zohran-mamdani-veut-taxer-les-habitants-les-plus-riches-pour-financer-ses-programmes-sociaux_6819619_3210.html",
-      "source": "Le Monde",
-      "date": "2026-12-09T01:13:28+01:00",
-      "resume": "Le maire démocrate de New York, Zohran Mamdani, a présenté un projet visant à taxer les contribuables les plus fortunés de la métropole. Cette mesure a pour objectif de lever environ 8 milliards de dollars de recettes publiques. Ces fonds doivent financer un ensemble de programmes sociaux, comprenant la gratuité des bus, un système universel de garde d'enfants et la construction de logements abordables.",
-      "contexte": "Face à la flambée du coût de la vie et à la crise du logement dans les métropoles américaines, les élus progressistes tentent d'instaurer des mécanismes accrus de redistribution. Ce type d'initiative fiscale suscite souvent une vive opposition de la part des milieux d'affaires, qui craignent des départs de contribuables aisés vers des États moins imposés.",
-      "image": "https://img.lemde.fr/2026/11/11/170/0/2046/1023/644/322/60/0/9d65bd8_ftp-1-gjdcxn4mjwcd-2026-11-11t175507z-2140213670-rc2tloavvywe-rtrmadp-3-usa-veteransday-new-york.JPG"
-    },
-    {
-      "titre": "Affaire Nvidia : l’inculpation aux Etats-Unis d’un Chinois lié à Megaspeed précise les contours du trafic de puces vers la Chine",
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/09/affaire-nvidia-l-inculpation-aux-etats-unis-d-un-chinois-lie-a-megaspeed-precise-les-contours-du-trafic-de-puces-vers-la-chine_6819586_3234.html",
-      "source": "Le Monde",
-      "date": "2026-12-09T00:44:30+01:00",
-      "resume": "Le ministère de la Justice des États-Unis a annoncé l'inculpation d'un entrepreneur chinois soupçonné de contrebande de microprocesseurs à destination de la Chine. D'après l'enquête, le réseau clandestin exploitait la structure singapourienne Megaspeed. Cette dernière est également associée à une controverse impliquant le PDG de Nvidia, Jensen Huang, visé par des accusations d'espionnage et d'adultère.",
-      "contexte": "Washington impose de sévères restrictions sur les ventes de composants technologiques de pointe à Pékin afin de ralentir ses progrès dans le secteur de l'intelligence artificielle et de la défense. Ces dossiers judiciaires mettent en lumière les circuits de contournement transnationaux employés pour esquiver l'embargo technologique américain.",
-      "image": "https://img.lemde.fr/2026/12/04/0/0/4507/2253/644/322/60/0/87642b4_ftp-1-6ea8anq2j1k8-2026-12-04t142754z-320372625-rc211pa0az9t-rtrmadp-3-business-ai.JPG"
-    },
-    {
-      "titre": "L'Afghanistan annonce avoir lancé des frappes aériennes sur le Pakistan en représailles à une attaque menée la veille sur son sol",
-      "lien": "https://www.franceinfo.fr/monde/afghanistan/l-afghanistan-annonce-avoir-lance-des-frappes-aeriennes-sur-le-pakistan-en-represailles-a-une-attaque-menee-la-veille-sur-son-sol_8320863.html#xtor=RSS-3-[lestitres]",
+      "titre": "\"On a l'impression de voir le ciel avec des yeux superpuissants\" : que montrent les premières images du nouveau télescope spatial de la Nasa ?",
+      "lien": "https://www.franceinfo.fr/sciences/astronomie/on-a-l-impression-de-voir-le-ciel-avec-des-yeux-superpuissants-que-montrent-les-premieres-images-du-nouveau-telescope-spatial-de-la-nasa_8319798.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-09T00:40:08+01:00",
-      "resume": "L'Afghanistan a conduit des frappes aériennes sur le territoire pakistanais en représailles à des bombardements menés la veille sur son sol. Cette riposte s'inscrit dans un contexte d'affrontements transfrontaliers persistants entre les forces des deux pays. Selon un décompte de l'ONU, ces heurts armés ont causé la mort de plus de 500 civils entre le 1er octobre 2025 et le 30 septembre.",
-      "contexte": "Les relations diplomatiques et sécuritaires entre Kaboul et Islamabad sont empoisonnées par des litiges frontaliers et des accusations mutuelles de soutien à des groupes armés rebelles. La dégradation continue de la sécurité aux frontières complique l'aide humanitaire et fragilise une région déjà marquée par une grande instabilité politique.",
-      "image": "https://www.franceinfo.fr/pictures/OsQHLWwN5GC2FhYvGwsuqCDO3vY/0x155:3000x1843/432x243/filters:format(jpg)/2026/12/09/6b1894f63153c064572381.jpg"
+      "date": "2026-12-08T18:00:03+01:00",
+      "resume": "La Nasa a dévoilé, lundi soir, les premières images capturées par son nouveau télescope spatial. Ce projet, dont le coût dépasse les 4 milliards de dollars, a été qualifié de magique par le patron de l'agence spatiale américaine. Ces clichés offrent une vision inédite et extrêmement détaillée du ciel.",
+      "contexte": "Le déploiement de télescopes spatiaux de nouvelle génération vise à repousser les limites de l'observation astronomique pour mieux comprendre la formation de l'univers. Ces outils permettent aux scientifiques d'analyser des phénomènes lointains avec une précision inaccessible depuis le sol terrestre.",
+      "image": "https://www.franceinfo.fr/pictures/m45Y-53Zdz4H7_Bd1WCDrqf3aEY/0x352:2000x1477/432x243/filters:format(jpg)/2026/12/08/6b1802ce1aaaf961065819.jpg"
     },
     {
-      "titre": "\"Chine Lives Matter\" : le meurtre d'un cuisinier chinois choque les États-Unis",
-      "lien": "https://www.franceinfo.fr/monde/usa/chine-lives-matter-le-meurtre-d-un-cuisinier-chinois-choque-les-etats-unis_8320866.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-09T00:38:15+01:00",
-      "resume": "Aux États-Unis, trois adolescents âgés de 13 à 17 ans sont attendus devant la justice à partir de jeudi pour le meurtre d'un chef cuisinier chinois. La victime, Jie Cai Liang, a succombé à un violent passage à tabac survenu dans le métro de New York à la fin du mois de novembre. Ce crime suscite une vive émotion parmi la communauté asiatique, qui réclame la reconnaissance formelle d'un mobile raciste.",
-      "contexte": "Ce drame réveille les inquiétudes relatives aux violences visant les minorités asiatiques sur le territoire américain, un phénomène dénoncé avec insistance ces dernières années. La qualification de crime motivé par la haine permet généralement d'appliquer des sanctions pénales plus lourdes et de reconnaître publiquement la dimension discriminatoire de l'agression.",
-      "image": "https://www.franceinfo.fr/pictures/GATAicc_m97dCWfDpWuJpyB4twU/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/09/6b1894a8e42e0020037395.jpg"
+      "titre": "« Mariage au goût d’orange » : les noces douces et amères de Christophe Honoré",
+      "lien": "https://www.lemonde.fr/culture/article/2026/12/08/mariage-au-gout-d-orange-les-noces-douces-et-ameres-de-christophe-honore_6819526_3246.html",
+      "source": "Le Monde",
+      "date": "2026-12-08T18:00:00+01:00",
+      "resume": "Le réalisateur Christophe Honoré présente son nouveau film, « Mariage au goût d’orange ». Ce récit choral se déroule à la fin des années 1970 et dépeint les difficultés d'une famille marquée par la violence.",
+      "contexte": "Le cinéma français utilise souvent les drames familiaux pour explorer les traumatismes collectifs ou les évolutions sociales d'une époque donnée. Ce film s'inscrit dans une volonté de proposer une lecture réaliste du passé, sans chercher à l'idéaliser.",
+      "image": "https://img.lemde.fr/2026/12/03/649/0/5116/2558/644/322/60/0/63735f6_upload-1-4zmy1s4c7yxq-mariage-au-gou-t-d-orange-photo-2-le-olo-victor-pujebet.jpg"
     },
     {
-      "titre": "Mariage : la fin du devoir conjugal ?",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261208-mariage-la-fin-du-devoir-conjugal",
-      "source": "France 24",
-      "date": "2026-12-09T00:24:27+01:00",
-      "resume": "Députés et sénateurs français sont parvenus à un texte de compromis en commission mixte paritaire afin de supprimer la notion de devoir conjugal. L'Assemblée nationale doit procéder au vote définitif de cette réforme ce mercredi 9 décembre. La mesure va modifier l'article 215 du code civil pour préciser que la communauté de vie entre époux n'implique aucune obligation de nature sexuelle.",
-      "contexte": "Par le passé, l'absence prolongée de relations intimes sans motif légitime pouvait être retenue par les juges comme une faute justifiant le prononcé d'un divorce aux torts exclusifs d'un conjoint. Cette clarification législative vise à harmoniser le droit civil avec la législation pénale sur le viol conjugal, réaffirmant le principe absolu du consentement individuel.",
-      "image": "https://s.france24.com/media/display/d96892a6-f35c-11f1-bfaa-dbc46eed09f8/w:1024/p:16x9/DL00026444-VOD-00064245-CS2340.jpg"
-    },
-    {
-      "titre": "\"Rentrez vos couteaux, prenez les mots\" : l'appel du père de Valentin, mort poignardé à 22 ans dans les rues de Nîmes",
-      "lien": "https://www.franceinfo.fr/faits-divers/rentrez-vos-couteaux-prenez-les-mots-l-appel-du-pere-de-valentin-mort-poignarde-a-22-ans-dans-les-rues-de-nimes_8320860.html#xtor=RSS-3-[lestitres]",
+      "titre": "Mercure, la planète mystère : un voyage compliqué (1/2)",
+      "lien": "https://www.franceinfo.fr/replay-radio/mars-la-nouvelle-odyssee/podcast-mercure-la-planete-mystere-un-voyage-complique-1-2_8297649.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-09T00:20:50+01:00",
-      "resume": "Plusieurs centaines de personnes se sont rassemblées mardi 8 décembre devant la mairie de Nîmes pour rendre hommage à Valentin, un jeune employé municipal de 22 ans. Ce dernier a été tué de deux coups de couteau à la suite d'une altercation survenue samedi soir en plein centre-ville. Deux suspects, formant un couple, ont été mis en examen et placés en détention par les autorités judiciaires.",
-      "contexte": "La mort de ce jeune homme a suscité une vive consternation locale et remis en avant le débat récurrent sur les violences urbaines et l'usage d'armes blanches. Les appels au calme de la famille visent généralement à prévenir tout cycle de représailles et à favoriser l'apaisement dans l'espace public.",
-      "image": "https://www.franceinfo.fr/pictures/KbEGS7dP1FpdmqUbCmMQ57l1-Zk/0x112:909x623/432x243/filters:format(jpg)/2026/12/09/6b1890b5952c0593872144.jpg"
-    },
-    {
-      "titre": "Présidentielle 2027 : \"On a perdu du temps\", déplore Edouard Philippe, qui fustige \"l'instabilité ministérielle\" et \"l'immobilisme\" du second mandat d'Emmanuel Macron",
-      "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-09T00:10:04+01:00",
-      "resume": "Invité sur l'antenne de France 5, le candidat du parti Horizons pour la présidentielle de 2027, Édouard Philippe, a vivement critiqué l'action d'Emmanuel Macron. L'ancien chef du gouvernement a dénoncé l'immobilisme et l'instabilité ministérielle qui caractérisent selon lui le second mandat présidentiel. Il a également regretté que la France demeure le seul pays de l'Union européenne incapable de ramener son déficit public en deçà de 5 % du PIB.",
-      "contexte": "À l'approche de la prochaine échéance présidentielle, les personnalités de la majorité sortante prennent leurs distances pour affirmer leur propre positionnement politique. L'assainissement des finances publiques et la gestion budgétaire s'imposent comme des sujets majeurs de division face aux exigences européennes de réduction des déficits.",
-      "image": "https://www.franceinfo.fr/pictures/vMzT7P7AZq7qEz1ARqxjGKoJAsE/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/08/6b184ed0b512f207744220.jpg"
-    },
-    {
-      "titre": "Budget 2027 : Marine Le Pen annonce que le RN déposera \"deux amendements\", dont un pour \"rétablir totalement\" l'abattement fiscal des retraités",
-      "lien": "https://www.franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-09T00:07:19+01:00",
-      "resume": "Marine Le Pen a annoncé le dépôt par le Rassemblement national de deux amendements budgétaires, dont l'un exige le rétablissement total de l'abattement fiscal des retraités. La responsable d'opposition a fustigé un racket fiscal après l'annonce par le ministre du Travail d'un plafonnement de cet avantage à 1 000 euros en cas de recours à l'article 49.3. Le gouvernement a dans le même temps prévu une indexation à 100 % de l'ensemble des retraites sur l'inflation.",
-      "contexte": "Le pouvoir d'achat des seniors constitue un enjeu politique de premier plan en France, cette tranche de la population représentant une part déterminante du corps électoral. L'opposition utilise le débat parlementaire sur le budget pour contester les choix de l'exécutif, contraint de chercher des économies pour freiner l'endettement de l'État.",
-      "image": "https://www.franceinfo.fr/pictures/GuNd0nuv2qmFfd84ufFy0xbCh6E/0x0:4300x2418/432x243/filters:format(jpg)/2026/12/08/6b18210a1382f527247528.jpg"
+      "date": "2026-12-08T15:38:00+01:00",
+      "resume": "Franceinfo consacre une série de podcasts à la planète Mercure, la plus proche du Soleil. Ce programme en deux parties propose d'explorer cette planète méconnue après avoir étudié Mars.",
+      "contexte": "L'exploration planétaire est un enjeu majeur pour comprendre l'histoire du système solaire. Mercure reste un sujet d'étude complexe en raison de sa proximité immédiate avec l'étoile centrale, ce qui complique les missions d'observation directe.",
+      "image": "https://www.franceinfo.fr/pictures/kiJG3DWaHBzkLpUU5gxOkpmzqjk/0x432:4515x2972/432x243/filters:format(jpg)/2026/12/07/6b16c17da30a9674051738.jpg"
     }
   ],
-  "culture": [],
-  "quiz_jour": [
+  "aujourdhui": [
     {
-      "id": "afb866f051",
-      "date": "2026-12-09",
-      "type": "actu",
-      "question": "Pourquoi l'entreprise OpenAI est-elle visée par une plainte en justice liée à une tuerie survenue à Tumbler Ridge, au Canada ?",
-      "choix": [
-        "Son chatbot aurait piraté le système de surveillance des lieux de l'attaque",
-        "Elle aurait laissé ChatGPT continuer à échanger avec la suspecte malgré des alertes de sécurité",
-        "Elle a refusé de transmettre les données de connexion aux enquêteurs",
-        "Elle aurait fourni des plans d'armes à feu à la suspecte"
-      ],
-      "reponse": 1,
-      "explication": "La plainte accuse OpenAI d'avoir laissé son chatbot ChatGPT poursuivre ses échanges avec la suspecte malgré des refus initiaux et plusieurs alertes de sécurité.",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/09/openai-accusee-d-avoir-laisse-chatgpt-aider-la-suspecte-de-la-tuerie-de-tumbler-ridge-au-canada-malgre-des-alertes_6819654_3210.html",
-      "image": "https://img.lemde.fr/2026/12/07/303/0/6135/3067/644/322/60/0/85b7a05_ftp-1-yumrzry6krua-e4331a491da346c09d88a04c59a13d3d-0-560e97c89fcb4185aaaae8687e215f52.jpg"
+      "titre": "Après la prise d’otages meurtrière au Baloutchistan, les accusations du Pakistan contre l’Afghanistan et l’Inde",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/09/apres-la-prise-d-otages-meurtriere-au-baloutchistan-les-accusations-du-pakistan-contre-l-afghanistan-et-l-inde_6819820_3210.html",
+      "source": "Le Monde",
+      "date": "2026-12-09T17:47:56+01:00",
+      "resume": "Le Pakistan a mené des frappes dans le sud de l'Afghanistan à la suite d'une attaque meurtrière contre un site minier le 5 décembre. Islamabad accuse également l'Inde d'être complice de groupes terroristes actifs dans la région. La situation ravive les craintes d'une escalade militaire entre ces puissances régionales.",
+      "contexte": "Les tensions entre le Pakistan, l'Afghanistan et l'Inde sont alimentées par des accusations croisées de soutien à des mouvements séparatistes ou terroristes. Cette instabilité chronique est un enjeu géopolitique majeur en Asie du Sud, où les conflits frontaliers et religieux s'entremêlent régulièrement.",
+      "image": "https://img.lemde.fr/2026/12/09/294/0/3529/1764/644/322/60/0/1dc059c_ftp-1-uua7zdduog86-2026-12-09t150245z-2019199695-rc244pa9dgwc-rtrmadp-3-pakistan-security-mine.JPG"
     },
     {
-      "id": "e635da69d5",
-      "date": "2026-12-09",
-      "type": "actu",
-      "question": "Quel bâtiment emblématique de la capitale saoudienne, Riyad, a été touché par une attaque des rebelles houthistes ?",
-      "choix": [
-        "La tour Burj Khalifa",
-        "La tour Al Faisaliah",
-        "L'Abraj Al Bait",
-        "La tour Kingdom Center"
-      ],
-      "reponse": 3,
-      "explication": "La tour Kingdom Center, située au cœur de Riyad, a été la cible d'une frappe menée par les rebelles houthistes en représailles à des frappes saoudiennes au Yémen.",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/09/les-houthistes-ciblent-la-tour-kingdom-center-au-c-ur-de-riyad-apres-des-frappes-saoudiennes-meurtrieres-au-yemen_6819652_3210.html",
-      "image": "https://img.lemde.fr/2026/12/09/306/0/1260/630/644/322/60/0/faf35f6_ftp-1-sahwcc6cjnjv-2026-12-09t002102z-900995708-rc2t3pa9xmv8-rtrmadp-3-iran-crisis-saudi-yemen-attack.JPG"
+      "titre": "Washington pour un Irak centralisé ? \"Un message erroné\", dit le président du Kurdistan irakien",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/en-t%C3%AAte-%C3%A0-t%C3%AAte/20261209-washington-pour-un-irak-centralis%C3%A9-un-message-erron%C3%A9-dit-le-pr%C3%A9sident-du-kurdistan-irakien",
+      "source": "France 24",
+      "date": "2026-12-09T17:43:41+01:00",
+      "resume": "Netchirvan Barzani, président de la région autonome du Kurdistan irakien, a critiqué le soutien de Washington à un pouvoir central irakien renforcé. Il juge ce message erroné et estime que la Constitution irakienne n'est pas pleinement appliquée, tout en niant toute menace justifiant l'envoi de troupes fédérales dans sa région.",
+      "contexte": "Les relations entre Bagdad et Erbil sont marquées par des désaccords persistants sur la répartition des richesses pétrolières et le degré d'autonomie de la région kurde. Le soutien des puissances étrangères à l'unité de l'Irak est souvent perçu par les autorités kurdes comme une remise en cause de leurs droits constitutionnels.",
+      "image": "https://s.france24.com/media/display/ac446408-f31b-11f1-b5f7-bb901a9e300d/w:1024/p:16x9/BARZANI-FULL-AUDIO.jpg"
     },
     {
-      "id": "e671f9da24",
-      "date": "2026-12-09",
-      "type": "actu",
-      "question": "Quel projet a été présenté par Zohran Mamdani, le maire de New York, pour financer plusieurs programmes sociaux de la ville ?",
-      "choix": [
-        "La création d'un péage urbain généralisé pour les automobilistes",
-        "Une taxe ciblée sur les habitants les plus fortunés de la métropole",
-        "Une surtaxe sur les transactions boursières de Wall Street",
-        "La privatisation de plusieurs lignes de transport public"
-      ],
-      "reponse": 1,
-      "explication": "Le maire démocrate souhaite taxer les contribuables les plus riches pour lever environ 8 milliards de dollars destinés à financer la gratuité des bus, la garde d'enfants et des logements abordables.",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/09/le-maire-de-new-york-zohran-mamdani-veut-taxer-les-habitants-les-plus-riches-pour-financer-ses-programmes-sociaux_6819619_3210.html",
-      "image": "https://img.lemde.fr/2026/11/11/170/0/2046/1023/644/322/60/0/9d65bd8_ftp-1-gjdcxn4mjwcd-2026-11-11t175507z-2140213670-rc2tloavvywe-rtrmadp-3-usa-veteransday-new-york.JPG"
+      "titre": "Un faux pilote condamné à 6 mois de prison pour avoir pris 245 vols gratuits",
+      "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/un-faux-pilote-condamne-a-6-mois-de-prison-pour-avoir-pris-245-vols-gratuits_8321853.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-09T17:41:02+01:00",
+      "resume": "Un ancien steward a été condamné à 6 mois de prison pour avoir fraudé 245 vols gratuits. L'homme a usurpé l'identité d'un pilote de ligne pendant quatre ans pour voyager sans payer avant d'être interpellé par la justice.",
+      "contexte": "Ce type d'escroquerie repose sur l'exploitation des failles dans les procédures d'identification des compagnies aériennes. Ce genre d'affaire soulève des questions sur la sécurité et les protocoles de vérification des identités au sein du transport aérien international.",
+      "image": "https://www.franceinfo.fr/pictures/OWfxQmkSC700RJA5dbPsKZ7Ts-s/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/09/6b198285eccea619995590.jpg"
     },
     {
-      "id": "8e2a000667",
-      "date": "2026-12-09",
-      "type": "actu",
-      "question": "Quelle modification du code civil français les parlementaires ont-ils convenu d'adopter en commission mixte paritaire ?",
-      "choix": [
-        "L'obligation d'un passage devant un conseiller conjugal avant tout divorce",
-        "La suppression du droit de succession automatique entre conjoints",
-        "L'interdiction formelle du mariage sous contrat de séparation de biens",
-        "La suppression de la notion de devoir conjugal"
-      ],
-      "reponse": 3,
-      "explication": "Le texte modifie l'article 215 du code civil pour supprimer la notion de devoir conjugal en précisant que la communauté de vie n'entraîne aucune obligation d'ordre sexuel.",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261208-mariage-la-fin-du-devoir-conjugal",
-      "image": "https://s.france24.com/media/display/d96892a6-f35c-11f1-bfaa-dbc46eed09f8/w:1024/p:16x9/DL00026444-VOD-00064245-CS2340.jpg"
+      "titre": "\"On est en train de mettre des pansements sur des plaies béantes\", réagit l'Unef après les annonces du gouvernement",
+      "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/video-on-est-en-train-de-mettre-des-pansements-sur-des-plaies-beantes-reagit-l-unef-apres-les-annonces-du-gouvernement_8319495.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-09T17:37:57+01:00",
+      "resume": "Le climat social reste tendu dans les établissements scolaires français, avec plus de 1 000 élèves exclus définitivement pour violences depuis le début de la mobilisation lycéenne. Parallèlement, le syndicat Unef a appelé à poursuivre la mobilisation, jugeant les mesures gouvernementales insuffisantes. Dans un autre établissement à Niort, un lycéen fait l'objet d'une enquête pour apologie du terrorisme après des propos jugés menaçants et antisémites.",
+      "contexte": "Ces événements illustrent une période de forte agitation dans le milieu scolaire français, mêlant revendications sociales et dérives comportementales graves. La multiplication des procédures disciplinaires et judiciaires souligne la difficulté des autorités à maintenir l'ordre et la sécurité au sein des établissements face à ces tensions.",
+      "image": "https://www.franceinfo.fr/pictures/7pcZ4XvUKOx6Hwe5InCH34ca2As/0x0:1280x720/432x243/filters:format(jpg)/2026/12/08/6b17a5f298740406553238.jpg"
     },
     {
-      "id": "21e97ec045",
-      "date": "2026-12-09",
-      "type": "actu",
-      "question": "Face à quel club anglais le Paris Saint-Germain a-t-il arraché un match nul inespéré en Ligue des champions ?",
-      "choix": [
-        "Liverpool",
-        "Aston Villa",
-        "Manchester City",
-        "Arsenal"
-      ],
-      "reponse": 1,
-      "explication": "Largement dominé durant la rencontre, le PSG est parvenu à égaliser dans les tout derniers instants du match face à Aston Villa.",
-      "lien": "https://www.lemonde.fr/sport/article/2026/12/09/ligue-des-champions-le-psg-arrache-un-match-nul-inespere-face-a-aston-villa-apres-avoir-ete-largement-domine_6819653_3242.html",
-      "image": "https://img.lemde.fr/2026/12/08/50/0/2937/1468/644/322/60/0/fbde634_ftp-1-xjctkhlf19dw-226ed8f2123c46b6baa128fab6ab50e6-0-1c949f24dd834d3788a2455d4afa6af1.jpg"
+      "titre": "EN DIRECT, budget 2027 : le Sénat débute le vote solennel sur le projet de loi de finances",
+      "lien": "https://www.lemonde.fr/politique/live/2026/12/09/en-direct-budget-2027-le-senat-debute-le-vote-solennel-sur-le-projet-de-loi-de-finances_6819389_823448.html",
+      "source": "Le Monde",
+      "date": "2026-12-09T17:32:42+01:00",
+      "resume": "Le Sénat a entamé le vote solennel sur le projet de loi de finances pour 2027. Simultanément, le gouvernement a engagé sa responsabilité sur le budget de la Sécurité sociale, provoquant le dépôt de deux motions de censure par l'opposition de gauche qui seront examinées vendredi.",
+      "contexte": "L'utilisation de mécanismes constitutionnels pour faire passer des textes budgétaires sans vote direct est fréquente en France lorsque le gouvernement ne dispose pas d'une majorité absolue. Cela déclenche mécaniquement des motions de censure, marquant une période de forte confrontation parlementaire.",
+      "image": "https://img.lemde.fr/2026/12/09/917/0/8000/4000/644/322/60/0/468a6c7_upload-1-xjy3e3v2ngph-jmug261208052.jpg"
+    },
+    {
+      "titre": "« Sur les traces des castors de nos rivières », sur Arte.tv : tout savoir sur le rongeur à queue plate",
+      "lien": "https://www.lemonde.fr/culture/article/2026/12/09/sur-les-traces-des-castors-de-nos-rivieres-sur-arte-tv-tout-savoir-sur-le-rongeur-a-queue-plate_6819817_3246.html",
+      "source": "Le Monde",
+      "date": "2026-12-09T17:30:05+01:00",
+      "resume": "Un documentaire diffusé sur Arte.tv retrace l'histoire du retour des castors dans une prairie de la Drôme. Le film suit le périple d'un agriculteur accompagné d'experts pour comprendre l'impact écologique de ce rongeur sur son environnement.",
+      "contexte": "La réintroduction ou la protection d'espèces sauvages est un levier utilisé pour restaurer la biodiversité locale. Ces initiatives soulignent l'importance de la faune sauvage dans la gestion des écosystèmes et la résilience des paysages face aux changements environnementaux.",
+      "image": "https://img.lemde.fr/2026/12/03/0/0/3505/1752/644/322/60/0/e849906_upload-1-ycmppzjeoqwy-castorronge2-cicada.jpg"
+    },
+    {
+      "titre": "Dans les coulisses de l’Opéra de Kiev, le 2 décembre, à 15 h 52, au moment de l’attaque d’un drone russe",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/09/dans-les-coulisses-de-l-opera-de-kiev-le-2-decembre-a-15-h-52-au-moment-de-l-attaque-d-un-drone-russe_6819816_3210.html",
+      "source": "Le Monde",
+      "date": "2026-12-09T17:29:04+01:00",
+      "resume": "Le 2 décembre, un drone russe a frappé le centre historique de Kiev, tuant un musicien à proximité de l'Opéra où se déroulaient des répétitions. Le journal « Le Monde » a reconstitué le déroulement de cette journée à travers les témoignages des artistes présents sur place.",
+      "contexte": "La capitale ukrainienne est régulièrement visée par des attaques aériennes russes, qui touchent indistinctement des infrastructures militaires et des lieux de culture ou d'habitation. Ces attaques visent à maintenir une pression constante sur la population civile et à perturber le fonctionnement normal des institutions du pays.",
+      "image": "https://img.lemde.fr/2026/12/08/703/0/2953/1476/644/322/60/0/e991719_upload-1-umrwcusgzbh5-2026-12-02-heg-ukraine-0100.JPG"
+    },
+    {
+      "titre": "Cameroun : des élections pour relancer le pays ?",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/le-rendez-vous-afrique/20261209-cameroun-des-%C3%A9lections-pour-relancer-le-pays",
+      "source": "France 24",
+      "date": "2026-12-09T17:18:13+01:00",
+      "resume": "Le Cameroun s'apprête à organiser des élections municipales et législatives le 7 février. La liste officielle des candidats a été publiée, incluant les principaux partis politiques, afin de stabiliser le pays après la période tendue liée à la dernière élection présidentielle.",
+      "contexte": "L'organisation d'élections est présentée comme un moyen de pacifier le climat politique national. Toutefois, ces scrutins se déroulent dans un contexte où la légitimité démocratique et la gestion des tensions internes restent des enjeux cruciaux pour la stabilité du Cameroun.",
+      "image": "https://s.france24.com/media/display/ec25643c-f3e8-11f1-a22a-f7e012e49acf/w:1024/p:16x9/capture-82776e41.jpg"
+    },
+    {
+      "titre": "Publicités pour des produits « minceur » : la justice lituanienne ouvre une enquête sur l’entreprise Kilo",
+      "lien": "https://www.lemonde.fr/pixels/article/2026/12/09/publicites-pour-des-produits-minceur-la-justice-lituanienne-ouvre-une-enquete-sur-l-entreprise-kilo_6819813_4408996.html",
+      "source": "Le Monde",
+      "date": "2026-12-09T17:15:08+01:00",
+      "resume": "La justice lituanienne a ouvert une enquête sur l'entreprise Kilo, soupçonnée de diffuser des publicités trompeuses pour des produits minceur. Cette enquête fait suite à une investigation menée par un consortium de médias internationaux, dont « Le Monde ».",
+      "contexte": "La régulation de la publicité en ligne est un défi croissant pour les autorités judiciaires face à des réseaux transfrontaliers. Les entreprises utilisant des techniques de marketing agressives pour vendre des produits de santé non prouvés font l'objet d'une surveillance accrue pour protéger les consommateurs européens.",
+      "image": "https://img.lemde.fr/2025/02/06/250/0/3000/1500/644/322/60/0/bd806b9_sirius-fs-upload-1-w1qijvqai2nd-1738848152453-papier-355.jpg"
     }
-  ]
+  ],
+  "culture": [
+    {
+      "theme": "histoire",
+      "titre": "Le déchiffrement de la pierre de Rosette",
+      "texte": "Découverte en 1799 par des soldats français lors de la campagne d'Égypte menée par Bonaparte, la pierre de Rosette est un fragment de stèle en granodiorite. Elle présente un même décret royal promulgué en 196 avant notre ère, gravé en trois écritures distinctes : les hiéroglyphes égyptiens, l'écriture démotique et le grec ancien. Cette triple inscription a offert aux savants un point de comparaison providentiel pour percer le mystère des textes antiques. C'est le linguiste français Jean-François Champollion qui parvient en 1822 à comprendre le fonctionnement de ce système d'écriture mêlant idéogrammes et phonogrammes. Conservée au British Museum à Londres, cette stèle reste l'un des artefacts archéologiques les plus célèbres de l'histoire.",
+      "a_retenir": "Grâce à son décret gravé en trois écritures, la pierre de Rosette a permis à Champollion de déchiffrer les hiéroglyphes égyptiens.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Rosetta_Stone.JPG/960px-Rosetta_Stone.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "theme": "arts et littérature",
+      "titre": "La révolution du Bauhaus",
+      "texte": "Fondée en 1919 à Weimar par l'architecte Walter Gropius, l'école du Bauhaus a profondément marqué l'histoire de l'art et du design moderne. Son projet visait à abolir la frontière traditionnelle entre l'artiste et l'artisan pour concevoir des objets utilitaires adaptés à la production en série. L'établissement a réuni des enseignants illustres comme les peintres Vassily Kandinsky et Paul Klee, qui y développaient une réflexion neuve sur la forme et la couleur. Le style issu de cette école privilégie les structures géométriques épurées, l'usage de matériaux modernes comme le tube d'acier et le refus du décor superflu. Bien que contrainte de fermer ses portes sous la pression nazie en 1933, cette institution a durablement façonné l'architecture et le mobilier contemporains.",
+      "a_retenir": "Le Bauhaus a redéfini le design moderne en mariant exigence esthétique, fonctionnalité et méthodes de fabrication industrielle.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Bauhaus-Signet.svg/960px-Bauhaus-Signet.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "theme": "technologie",
+      "titre": "Le principe de la fibre optique",
+      "texte": "La fibre optique est un conducteur extrêmement fin, composé de verre de silice ou de plastique, conçu pour transmettre des informations sous forme d'impulsions lumineuses. Son fonctionnement repose sur le phénomène physique de réflexion totale interne, qui piège les rayons lumineux au cœur du fil et leur permet de parcourir de longues distances. Contrairement aux anciens câbles en cuivre, ce support offre des débits de transmission bien plus élevés et demeure insensible aux interférences électromagnétiques. Déroulée sur des centaines de milliers de kilomètres sous les océans, elle forme l'infrastructure invisible essentielle au fonctionnement d'Internet. Cette technologie a permis le développement des réseaux de télécommunication modernes en reliant les continents à la vitesse de la lumière.",
+      "a_retenir": "En guidant la lumière par réflexion interne, la fibre optique permet d'acheminer des flux massifs de données à très grande vitesse.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Fibreoptic.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    }
+  ],
+  "quiz_jour": []
 }
