@@ -1,111 +1,6 @@
 {
   "questions": [
     {
-      "id": "ee09f1114e",
-      "date": "2026-10-27",
-      "type": "culture",
-      "question": "À quoi servait initialement la rose des vents développée par les marins au Moyen Âge en Méditerranée ?",
-      "choix": [
-        "À mesurer la profondeur de l'eau",
-        "À cartographier précisément les vents dominants",
-        "À estimer la vitesse des navires à voile",
-        "À calculer la position des étoiles la nuit"
-      ],
-      "reponse": 1,
-      "explication": "Les marins ont ressenti le besoin de cartographier les vents dominants pour naviguer en toute sécurité, créant ainsi la rose des vents.",
-      "lien": ""
-    },
-    {
-      "id": "f07892bf2a",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Quel événement marquant a caractérisé le début des élections législatives en Israël ?",
-      "choix": [
-        "Des cyberattaques contre la Commission électorale",
-        "Un boycott massif de l'opposition",
-        "Une participation record depuis 1981",
-        "Le report du scrutin en raison des intempéries"
-      ],
-      "reponse": 2,
-      "explication": "Le scrutin a connu une participation de 16,68 % dès le mardi matin, soit le taux le plus élevé enregistré depuis 1981.",
-      "lien": "https://www.franceinfo.fr/monde/israel/direct-elections-legislatives-en-israel-tres-critique-le-premier-ministre-benyamin-netanyahou-joue-sa-survie-politique-dans-les-urnes_8254444.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "0f243c2c9a",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Pourquoi le patron de Coopérative U évoque-t-il un effondrement de la consommation de carburant en octobre ?",
-      "choix": [
-        "Suite à l'interdiction de rouler certains jours de la semaine",
-        "À cause d'une taxe exceptionnelle votée par le gouvernement",
-        "À cause de pénuries massives dans les raffineries",
-        "En raison de l'attente des consommateurs face à une baisse des prix promise au 1er novembre"
-      ],
-      "reponse": 3,
-      "explication": "L'attente de la baisse promise du carburant au 1er novembre a entraîné un report des achats et une chute brutale des volumes en octobre.",
-      "lien": "https://www.franceinfo.fr/economie/automobile/essence/jusqu-a-40-de-volume-de-consommation-le-patron-de-cooperative-u-evoque-un-veritable-effondrement-de-la-consommation-de-carburant-en-octobre_8255380.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "e72467c6bc",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Suite à quel événement de nombreuses personnalités, dont Omar Sy et Gilles Lellouche, ont-elles dénoncé le racisme ?",
-      "choix": [
-        "L'attentat de Trappes",
-        "La profanation d'un lieu de culte à Toulouse",
-        "Les incidents lors d'un match de football",
-        "Une agression dans le métro parisien"
-      ],
-      "reponse": 0,
-      "explication": "Les personnalités ont dénoncé le racisme à la suite de l'attentat de Trappes et de la mort de Pengo Bossio Wangi.",
-      "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/nous-savions-tous-qu-un-jour-les-mots-de-la-haine-tueraient-omar-sy-jul-theodora-gilles-lellouche-des-personnalites-denoncent-le-racisme-apres-l-attentat-de-trappes_8255149.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "ef87469d5e",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Quelle a été la cause de la riposte militaire de la Jordanie contre la Syrie ?",
-      "choix": [
-        "Une attaque contre une église touchant sa communauté chrétienne",
-        "Un accrochage frontalier entre gardes-frontières",
-        "Le non-respect d'un accord commercial",
-        "Un différend sur le partage des eaux"
-      ],
-      "reponse": 0,
-      "explication": "La Jordanie a frappé la Syrie en réponse à un attentat rarissime ayant touché sa communauté chrétienne.",
-      "lien": "https://www.franceinfo.fr/monde/revolte-en-syrie/la-jordanie-frappe-la-syrie-apres-l-attaque-contre-une-eglise-provoquant-la-mort-de-huit-personnes-dont-trois-enfants_8255299.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "b30d2e65f6",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Pourquoi deux grandes compagnies chinoises ont-elles rompu leurs contrats avec Kylian Mbappé ?",
-      "choix": [
-        "Il a signé un contrat exclusif avec une marque concurrente",
-        "Elles l'accusaient d'avoir heurté les sentiments nationaux",
-        "Il a refusé de participer à une tournée en Asie",
-        "Il a demandé une revalorisation salariale trop importante"
-      ],
-      "reponse": 1,
-      "explication": "Les compagnies l'ont accusé d'avoir 'heurté les sentiments nationaux', illustrant la sensibilité des marchés asiatiques.",
-      "lien": "https://www.franceinfo.fr/sports/foot/kylian-mbappe/deux-grandes-compagnies-chinoises-rompent-avec-kylian-mbappe-l-accusant-d-avoir-heurte-les-sentiments-nationaux_8255212.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "a0bee108a8",
-      "date": "2026-10-27",
-      "type": "culture",
-      "question": "Selon la légende populaire, quel personnage est à l'origine de l'invention du rugby moderne en Angleterre ?",
-      "choix": [
-        "Thomas Arnold",
-        "Arthur Wellesley de Wellington",
-        "William Webb Ellis",
-        "Henry Newbolt"
-      ],
-      "reponse": 2,
-      "explication": "La légende veut que William Webb Ellis ait attrapé le ballon à pleines mains lors d'un match de football pour courir vers le but.",
-      "lien": ""
-    },
-    {
       "id": "bb44b29c41",
       "date": "2026-10-27",
       "type": "culture",
@@ -9341,6 +9236,118 @@
       "explication": "Largement dominé durant la rencontre, le PSG est parvenu à égaliser dans les tout derniers instants du match face à Aston Villa.",
       "lien": "https://www.lemonde.fr/sport/article/2026/12/09/ligue-des-champions-le-psg-arrache-un-match-nul-inespere-face-a-aston-villa-apres-avoir-ete-largement-domine_6819653_3242.html",
       "image": "https://img.lemde.fr/2026/12/08/50/0/2937/1468/644/322/60/0/fbde634_ftp-1-xjctkhlf19dw-226ed8f2123c46b6baa128fab6ab50e6-0-1c949f24dd834d3788a2455d4afa6af1.jpg"
+    },
+    {
+      "id": "0df33c1c6e",
+      "date": "2026-12-09",
+      "type": "actu",
+      "question": "À quel âge est décédée Ginette Kolinka, survivante d'Auschwitz ?",
+      "choix": [
+        "101 ans",
+        "98 ans",
+        "105 ans",
+        "92 ans"
+      ],
+      "reponse": 0,
+      "explication": "L'article précise que Ginette Kolinka est décédée à l'âge de 101 ans.",
+      "lien": "https://www.france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans",
+      "image": "https://img.lemde.fr/2026/04/28/886/0/5328/2664/644/322/60/0/6d4e37b_upload-1-ibtulnb7bxwm-ginette-001l1160871-modifier.jpg"
+    },
+    {
+      "id": "df229cd747",
+      "date": "2026-12-09",
+      "type": "actu",
+      "question": "Quelle est la position du Rassemblement National concernant les motions de censure déposées par la gauche ?",
+      "choix": [
+        "Il soutient les motions de censure",
+        "Il dépose une motion de censure commune",
+        "Il ne votera pas les motions de censure",
+        "Il s'abstient de voter"
+      ],
+      "reponse": 2,
+      "explication": "Le groupe Rassemblement National a officiellement confirmé qu'il ne voterait pas les motions de censure déposées par la gauche.",
+      "lien": "https://www.lemonde.fr/politique/live/2026/12/09/en-direct-budget-2027-le-groupe-rn-ne-votera-pas-les-motions-de-censure-deposees-par-la-gauche_6819389_823448.html",
+      "image": "https://img.lemde.fr/2026/12/08/910/0/8000/4000/644/322/60/0/fe7362e_upload-1-q9cjf4fs2uem-jmug261208030.jpg"
+    },
+    {
+      "id": "d822f6575b",
+      "date": "2026-12-09",
+      "type": "actu",
+      "question": "Quelle mesure phare a été adoptée par l'Assemblée nationale concernant les crimes sexuels sur mineurs ?",
+      "choix": [
+        "L'imprescriptibilité des crimes",
+        "L'interdiction de contact à vie",
+        "La création d'un registre national",
+        "L'augmentation des peines de prison"
+      ],
+      "reponse": 0,
+      "explication": "L'article mentionne l'adoption de l'imprescriptibilité des crimes sexuels commis sur mineurs.",
+      "lien": "https://www.franceinfo.fr/societe/enfance-et-adolescence/un-jour-historique-salue-le-mouvement-be-brave-france-apres-le-vote-de-l-imprescriptibilite-des-crimes-sexuels-sur-mineurs_8322147.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/inDUjJ6n7n0-GJILZjleJa6x19s/0x0:9504x5346/432x243/filters:format(jpg)/2026/12/09/6b199772165ab349962758.jpg"
+    },
+    {
+      "id": "0a6f6a0a03",
+      "date": "2026-12-09",
+      "type": "actu",
+      "question": "Quelle chaîne a obtenu les droits de diffusion de la Ligue 1 à partir de la saison 2027-2028 ?",
+      "choix": [
+        "TF1",
+        "Canal+",
+        "beIN Sports",
+        "Amazon Prime"
+      ],
+      "reponse": 2,
+      "explication": "La LFP a attribué les droits de diffusion de la Ligue 1 à la chaîne beIN Sports pour la période 2027-2028.",
+      "lien": "https://www.franceinfo.fr/sports/foot/ligue-1/le-ligue-1-de-retour-sur-bein-sports-est-ce-vraiment-une-aubaine-pour-le-foot-francais_8322060.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/is9BqKInW8DeBU_BdapLHaFy3oA/0x0:7238x4071/432x243/filters:format(jpg)/2026/12/09/6b19871cac3b2703098993.jpg"
+    },
+    {
+      "id": "3129763f96",
+      "date": "2026-12-09",
+      "type": "actu",
+      "question": "Quel est le motif du décès de l'athlète éthiopienne Firehiwot Gesese ?",
+      "choix": [
+        "Un accident de la route",
+        "Une maladie soudaine",
+        "Un féminicide commis par son mari",
+        "Un accident lors d'un entraînement"
+      ],
+      "reponse": 2,
+      "explication": "L'article indique que l'athlète a été assassinée par son mari, un féminicide qui s'inscrit dans une série de meurtres touchant des sportives.",
+      "lien": "https://www.lemonde.fr/afrique/article/2026/12/09/en-ethiopie-le-feminicide-de-l-athlete-firehiwot-gesese-dernier-en-date-d-une-serie-de-meurtres-touchant-des-sportives-de-haut-niveau_6819835_3212.html",
+      "image": "https://img.lemde.fr/2026/12/09/42/0/4328/2164/644/322/60/0/251fa26_upload-1-vwiwfjfv7q6t-epalivenine076480.jpg"
+    },
+    {
+      "id": "59d73ea5f9",
+      "date": "2026-12-09",
+      "type": "culture",
+      "question": "Quel linguiste français a réussi à déchiffrer la pierre de Rosette en 1822 ?",
+      "choix": [
+        "Napoléon Bonaparte",
+        "Victor Hugo",
+        "Louis Pasteur",
+        "Jean-François Champollion"
+      ],
+      "reponse": 3,
+      "explication": "C'est Jean-François Champollion qui a percé le secret des écritures de la pierre de Rosette en 1822.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "0df57ac113",
+      "date": "2026-12-09",
+      "type": "culture",
+      "question": "Quel phénomène physique permet à la fibre optique de transmettre des informations ?",
+      "choix": [
+        "La diffraction de la lumière",
+        "La réflexion totale interne",
+        "L'induction magnétique",
+        "La réfraction simple"
+      ],
+      "reponse": 1,
+      "explication": "La fibre optique repose sur le phénomène de réflexion totale interne pour piéger la lumière au cœur du fil.",
+      "lien": "",
+      "image": ""
     }
   ]
 }
