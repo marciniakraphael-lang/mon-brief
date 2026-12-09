@@ -1,81 +1,6 @@
 {
   "questions": [
     {
-      "id": "c419f53fce",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Quel ancien ministre a défendu la plateforme Parcoursup en affirmant qu'elle constituait un 'progrès énorme' ?",
-      "choix": [
-        "Gabriel Attal",
-        "Bruno Le Maire",
-        "Jean-Michel Blanquer",
-        "Pap Ndiaye"
-      ],
-      "reponse": 2,
-      "explication": "Jean-Michel Blanquer, l'ancien ministre de l'Éducation nationale qui a fondé la plateforme, a défendu son bilan sur franceinfo.",
-      "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/parcoursup-a-ete-un-progres-enorme-sous-le-feu-des-critiques-l-ancien-ministre-de-l-education-nationale-jean-michel-blanquer-defend-son-bilan_8255266.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "e0dc3e1d1c",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Dans quelle ville la cérémonie du Ballon d'or a-t-elle été délimitée et délocalisée pour la première fois ?",
-      "choix": [
-        "Rome",
-        "Paris",
-        "Londres",
-        "Madrid"
-      ],
-      "reponse": 2,
-      "explication": "La cérémonie a été délocalisée à Londres pour la première fois à l'occasion de sa 70e édition, marquée par le sacre d'Harry Kane.",
-      "lien": "https://www.franceinfo.fr/sports/foot/ballon-d-or/reportage-avec-le-couronnement-a-domicile-d-harry-kane-la-folie-du-ballon-d-or-a-enflamme-londres_8254720.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "a1d73de09c",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Quel carburant est qualifié de 'carburant de la colère' dans le contexte des élections de mi-mandat aux États-Unis ?",
-      "choix": [
-        "Le gazole",
-        "L'essence sans plomb",
-        "Le kérosène",
-        "L'éthanol"
-      ],
-      "reponse": 0,
-      "explication": "Dans le Maine, les pêcheurs expriment leurs doutes et le gazole s'impose comme le carburant de la colère à l'approche du scrutin.",
-      "lien": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/elections-de-mi-mandat-aux-etats-unis-le-gazole-carburant-de-la-colere_8255296.html#xtor=RSS-3-%5Bgeneral%5D"
-    },
-    {
-      "id": "ccbdc6e81e",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Quel membre du gouvernement a enjoint la reprise du travail face à la mobilisation des lycéens ?",
-      "choix": [
-        "Le ministre de l'Intérieur",
-        "Le ministre de l'Enseignement supérieur",
-        "Le porte-parole du gouvernement",
-        "Le ministre de l'Économie"
-      ],
-      "reponse": 1,
-      "explication": "C'est le ministre de l'Enseignement supérieur qui a demandé la reprise du travail dès lundi tout en promettant de poursuivre les discussions.",
-      "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mobilisation-des-lyceens-les-annonces-du-gouvernement-ne-desamorcent-pas-les-appels-a-la-mobilisation_8255224.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "510fb01683",
-      "date": "2026-10-27",
-      "type": "culture",
-      "question": "Quel peuple a été artificiellement coupé en deux par la ligne Durand tracée à la fin du XIXe siècle ?",
-      "choix": [
-        "Le peuple pachtoun",
-        "Le peuple baloutche",
-        "Le peuple kurde",
-        "Le peuple hazara"
-      ],
-      "reponse": 0,
-      "explication": "La ligne Durand, tracée par les Britanniques, a coupé en deux le peuple pachtoun à la frontière afghane.",
-      "lien": ""
-    },
-    {
       "id": "ee09f1114e",
       "date": "2026-10-27",
       "type": "culture",
@@ -9336,6 +9261,86 @@
       "explication": "L'article mentionne que les locaux consulaires avaient été fermés en 1984, soit il y a plus de quarante ans.",
       "lien": "https://www.lemonde.fr/afrique/article/2026/12/08/libye-la-france-annonce-rouvrir-un-consulat-a-benghazi-qu-elle-avait-ferme-depuis-plus-de-quarante-ans_6819520_3212.html",
       "image": "https://img.lemde.fr/2026/11/27/498/0/5981/2990/644/322/60/0/24d3a30_ftp-1-46gtlplsjux3-2026-11-27t191950z-843213422-rc2qtoajc6cy-rtrmadp-3-ukraine-crisis-ships-libya.JPG"
+    },
+    {
+      "id": "afb866f051",
+      "date": "2026-12-09",
+      "type": "actu",
+      "question": "Pourquoi l'entreprise OpenAI est-elle visée par une plainte en justice liée à une tuerie survenue à Tumbler Ridge, au Canada ?",
+      "choix": [
+        "Son chatbot aurait piraté le système de surveillance des lieux de l'attaque",
+        "Elle aurait laissé ChatGPT continuer à échanger avec la suspecte malgré des alertes de sécurité",
+        "Elle a refusé de transmettre les données de connexion aux enquêteurs",
+        "Elle aurait fourni des plans d'armes à feu à la suspecte"
+      ],
+      "reponse": 1,
+      "explication": "La plainte accuse OpenAI d'avoir laissé son chatbot ChatGPT poursuivre ses échanges avec la suspecte malgré des refus initiaux et plusieurs alertes de sécurité.",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/09/openai-accusee-d-avoir-laisse-chatgpt-aider-la-suspecte-de-la-tuerie-de-tumbler-ridge-au-canada-malgre-des-alertes_6819654_3210.html",
+      "image": "https://img.lemde.fr/2026/12/07/303/0/6135/3067/644/322/60/0/85b7a05_ftp-1-yumrzry6krua-e4331a491da346c09d88a04c59a13d3d-0-560e97c89fcb4185aaaae8687e215f52.jpg"
+    },
+    {
+      "id": "e635da69d5",
+      "date": "2026-12-09",
+      "type": "actu",
+      "question": "Quel bâtiment emblématique de la capitale saoudienne, Riyad, a été touché par une attaque des rebelles houthistes ?",
+      "choix": [
+        "La tour Burj Khalifa",
+        "La tour Al Faisaliah",
+        "L'Abraj Al Bait",
+        "La tour Kingdom Center"
+      ],
+      "reponse": 3,
+      "explication": "La tour Kingdom Center, située au cœur de Riyad, a été la cible d'une frappe menée par les rebelles houthistes en représailles à des frappes saoudiennes au Yémen.",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/09/les-houthistes-ciblent-la-tour-kingdom-center-au-c-ur-de-riyad-apres-des-frappes-saoudiennes-meurtrieres-au-yemen_6819652_3210.html",
+      "image": "https://img.lemde.fr/2026/12/09/306/0/1260/630/644/322/60/0/faf35f6_ftp-1-sahwcc6cjnjv-2026-12-09t002102z-900995708-rc2t3pa9xmv8-rtrmadp-3-iran-crisis-saudi-yemen-attack.JPG"
+    },
+    {
+      "id": "e671f9da24",
+      "date": "2026-12-09",
+      "type": "actu",
+      "question": "Quel projet a été présenté par Zohran Mamdani, le maire de New York, pour financer plusieurs programmes sociaux de la ville ?",
+      "choix": [
+        "La création d'un péage urbain généralisé pour les automobilistes",
+        "Une taxe ciblée sur les habitants les plus fortunés de la métropole",
+        "Une surtaxe sur les transactions boursières de Wall Street",
+        "La privatisation de plusieurs lignes de transport public"
+      ],
+      "reponse": 1,
+      "explication": "Le maire démocrate souhaite taxer les contribuables les plus riches pour lever environ 8 milliards de dollars destinés à financer la gratuité des bus, la garde d'enfants et des logements abordables.",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/09/le-maire-de-new-york-zohran-mamdani-veut-taxer-les-habitants-les-plus-riches-pour-financer-ses-programmes-sociaux_6819619_3210.html",
+      "image": "https://img.lemde.fr/2026/11/11/170/0/2046/1023/644/322/60/0/9d65bd8_ftp-1-gjdcxn4mjwcd-2026-11-11t175507z-2140213670-rc2tloavvywe-rtrmadp-3-usa-veteransday-new-york.JPG"
+    },
+    {
+      "id": "8e2a000667",
+      "date": "2026-12-09",
+      "type": "actu",
+      "question": "Quelle modification du code civil français les parlementaires ont-ils convenu d'adopter en commission mixte paritaire ?",
+      "choix": [
+        "L'obligation d'un passage devant un conseiller conjugal avant tout divorce",
+        "La suppression du droit de succession automatique entre conjoints",
+        "L'interdiction formelle du mariage sous contrat de séparation de biens",
+        "La suppression de la notion de devoir conjugal"
+      ],
+      "reponse": 3,
+      "explication": "Le texte modifie l'article 215 du code civil pour supprimer la notion de devoir conjugal en précisant que la communauté de vie n'entraîne aucune obligation d'ordre sexuel.",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261208-mariage-la-fin-du-devoir-conjugal",
+      "image": "https://s.france24.com/media/display/d96892a6-f35c-11f1-bfaa-dbc46eed09f8/w:1024/p:16x9/DL00026444-VOD-00064245-CS2340.jpg"
+    },
+    {
+      "id": "21e97ec045",
+      "date": "2026-12-09",
+      "type": "actu",
+      "question": "Face à quel club anglais le Paris Saint-Germain a-t-il arraché un match nul inespéré en Ligue des champions ?",
+      "choix": [
+        "Liverpool",
+        "Aston Villa",
+        "Manchester City",
+        "Arsenal"
+      ],
+      "reponse": 1,
+      "explication": "Largement dominé durant la rencontre, le PSG est parvenu à égaliser dans les tout derniers instants du match face à Aston Villa.",
+      "lien": "https://www.lemonde.fr/sport/article/2026/12/09/ligue-des-champions-le-psg-arrache-un-match-nul-inespere-face-a-aston-villa-apres-avoir-ete-largement-domine_6819653_3242.html",
+      "image": "https://img.lemde.fr/2026/12/08/50/0/2937/1468/644/322/60/0/fbde634_ftp-1-xjctkhlf19dw-226ed8f2123c46b6baa128fab6ab50e6-0-1c949f24dd834d3788a2455d4afa6af1.jpg"
     }
   ]
 }
