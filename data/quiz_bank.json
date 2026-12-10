@@ -1,111 +1,6 @@
 {
   "questions": [
     {
-      "id": "5b6391a7a7",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Quel président a réuni à Moscou les principaux pays exportateurs de gaz en pleine flambée des prix ?",
-      "choix": [
-        "Narendra Modi",
-        "Xi Jinping",
-        "Vladimir Poutine",
-        "Recep Tayyip Erdogan"
-      ],
-      "reponse": 2,
-      "explication": "Le président russe Vladimir Poutine a réuni les grands producteurs de gaz à Moscou malgré les sanctions occidentales.",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261027-gaz-poutine-r%C3%A9unit-les-grands-producteurs-%C3%A0-moscou-sur-fond-de-flamb%C3%A9e-des-prix"
-    },
-    {
-      "id": "2564ac53d7",
-      "date": "2026-10-27",
-      "type": "culture",
-      "question": "Selon la légende populaire, quel élève aurait inventé le rugby en attrapant le ballon à pleines mains lors d'un match de football ?",
-      "choix": [
-        "Henry Charles",
-        "Richardivus Rugby",
-        "Thomas Arnold",
-        "William Webb Ellis"
-      ],
-      "reponse": 3,
-      "explication": "La légende attribue l'invention du rugby à William Webb Ellis dans la ville de Rugby en Angleterre.",
-      "lien": ""
-    },
-    {
-      "id": "8b5d6d9b3a",
-      "date": "2026-10-27",
-      "type": "culture",
-      "question": "Sur quelle île s'est épanouie la civilisation minoenne, marquée par le palais de Cnossos ?",
-      "choix": [
-        "La Sicile",
-        "Chypre",
-        "Sardaigne",
-        "La Crète"
-      ],
-      "reponse": 3,
-      "explication": "La civilisation minoenne s'est développée sur l'île de Crète autour du somptueux palais de Cnossos.",
-      "lien": ""
-    },
-    {
-      "id": "a11c13a86d",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Combien de ressortissants français ont été condamnés à la réclusion criminelle à perpétuité en Irak pour appartenance à l'organisation État islamique ?",
-      "choix": [
-        "Quatre",
-        "Dix",
-        "Sept",
-        "Six"
-      ],
-      "reponse": 3,
-      "explication": "Un tribunal irakien a condamné six ressortissants français à la perpétuité, tandis qu'un septième a écopé de 15 ans d'emprisonnement.",
-      "lien": "https://www.france24.com/fr/moyen-orient/20261027-irak-condamne-six-fran%C3%A7ais-%C3%A0-la-perpetuite-pour-appartenance-a-organisation-terroriste-etat-islamique-ei"
-    },
-    {
-      "id": "6852914f24",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Quel club de football américain a fait l'objet d'une polémique en raison de son nouveau logo jugé proche de l'esthétique nazie ?",
-      "choix": [
-        "Les New England Patriots",
-        "Les Atlanta Falcons",
-        "Les Green Bay Packers",
-        "Les Dallas Cowboys"
-      ],
-      "reponse": 1,
-      "explication": "Le club des Atlanta Falcons a présenté un nouveau logo inspiré de 1966 qui a provoqué des réactions sur les réseaux sociaux en raison de sa ressemblance perçue avec l'Allemagne nazie.",
-      "lien": "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/polemique-autour-du-nouveau-logo-des-atlanta-falcons_8234662.html#xtor=RSS-3-%5Bgeneral%5D"
-    },
-    {
-      "id": "1b50f5de6b",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Qui a remporté le Ballon d'Or masculin lors de la cérémonie organisée à Londres en 2026 ?",
-      "choix": [
-        "Harry Kane",
-        "Lionel Messi",
-        "Erling Haaland",
-        "Kylian Mbappé"
-      ],
-      "reponse": 0,
-      "explication": "L'attaquant anglais Harry Kane a remporté le trophée masculin en devançant Kylian Mbappé.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261027-ballon-d-or-2026-harry-kane-et-alexia-putellas-sacr%C3%A9s-%C3%A0-londres"
-    },
-    {
-      "id": "7ad1d86145",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Selon l'Insee, à quelle date remonte le précédent niveau aussi bas de la confiance des ménages français mesurée en octobre ?",
-      "choix": [
-        "Novembre 2018",
-        "Janvier 2015",
-        "Juin 2013",
-        "Juin 2010"
-      ],
-      "reponse": 2,
-      "explication": "La confiance des ménages mesurée en octobre a atteint son niveau le plus bas depuis juin 2013 en raison de la hausse des prix et des inquiétudes liées au chômage.",
-      "lien": "https://www.franceinfo.fr/economie/menages/situation-financiere-inquietante-hausse-des-prix-inquietudes-liees-au-chomage-et-a-l-inflation-la-confiance-des-menages-en-octobre-au-plus-bas-depuis-juin-2013-selon-l-insee_8255350.html#xtor=RSS-3-[lestitres]"
-    },
-    {
       "id": "b5b290070e",
       "date": "2026-10-27",
       "type": "actu",
@@ -9353,6 +9248,118 @@
       "explication": "OpenAI a indiqué dans une étude que l'exécution d'environ 40 à 75 requêtes sur son modèle ChatGPT consomme approximativement un demi-litre d'eau.",
       "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-demi-litre-d-eau-est-utilise-pour-environ-40-a-75-requetes-sur-chatgpt-selon-une-etude-d-openai_8322777.html#xtor=RSS-3-[lestitres]",
       "image": "https://www.franceinfo.fr/pictures/cM8TOvFJB6JJGGuVNHumIRPV4DQ/0x0:1024x576/432x243/filters:format(jpg)/2026/12/10/6b1a35dccce7b956678849.jpg"
+    },
+    {
+      "id": "a83dce9ef9",
+      "date": "2026-12-10",
+      "type": "actu",
+      "question": "Quel ancien général a récemment été investi comme Premier ministre d'Israël après avoir obtenu la confiance de la Knesset ?",
+      "choix": [
+        "Gadi Eisenkot",
+        "Yoav Gallant",
+        "Yair Lapid",
+        "Benny Gantz"
+      ],
+      "reponse": 0,
+      "explication": "Gadi Eisenkot a été investi Premier ministre d'Israël avec 58 voix pour contre 50 à la Knesset, mettant un terme au mandat de Benjamin Netanyahu.",
+      "lien": "https://www.franceinfo.fr/monde/israel/beaucoup-ont-decouvert-le-personnage-comment-le-novice-gadi-eisenkot-a-reussi-a-negocier-pour-former-un-gouvernement-en-israel_8318502.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/Oab4kW2zOjM46onmod0udO2MxIg/0x366:7049x4332/432x243/filters:format(jpg)/2026/12/07/6b16ca27a8870903429611.jpg"
+    },
+    {
+      "id": "2b9292d7df",
+      "date": "2026-12-10",
+      "type": "actu",
+      "question": "Au Sénégal, pour quelle raison deux députés du Pastef ont-ils été exclus du parti puis de l'Assemblée nationale ?",
+      "choix": [
+        "Un refus de voter le budget de l'État",
+        "Un rapprochement public avec le président Bassirou Diomaye Faye",
+        "Une alliance déclarée avec l'ancien président Macky Sall",
+        "Un scandale financier de détournement de fonds"
+      ],
+      "reponse": 1,
+      "explication": "Les deux députés ont été exclus du mouvement d'Ousmane Sonko après leur rapprochement public avec le président Bassirou Diomaye Faye, avant d'être destitués du Parlement.",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261210-au-s%C3%A9n%C3%A9gal-deux-d%C3%A9put%C3%A9s-du-pastef-ont-%C3%A9t%C3%A9-exclus-de-l-assembl%C3%A9e-nationale",
+      "image": "https://s.france24.com/media/display/664cdeba-f4df-11f1-ade1-79671445f994/w:1024/p:16x9/capture-65b0a268-1.png"
+    },
+    {
+      "id": "d14fd046db",
+      "date": "2026-12-10",
+      "type": "actu",
+      "question": "Quel mandat local exerce actuellement l'homme politique David Lisnard ?",
+      "choix": [
+        "Maire de Toulon",
+        "Maire de Marseille",
+        "Maire de Nice",
+        "Maire de Cannes"
+      ],
+      "reponse": 3,
+      "explication": "David Lisnard est le maire de Cannes et candidat libéral à l'élection présidentielle.",
+      "lien": "https://www.franceinfo.fr/elections/percee-de-david-lisnard-fureur-et-polemique-a-gauche-une-nouvelle-semaine-de-bataille-pour-l-elysee_8324229.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/TA4P630NiZFOk1h62roFwFIPhII/0x1:1306x735/432x243/filters:format(jpg)/2026/12/10/6b1b15c656dea524906051.jpg"
+    },
+    {
+      "id": "c03c228be2",
+      "date": "2026-12-10",
+      "type": "actu",
+      "question": "À Rome, quel montant maximal d'amende risquent les propriétaires de chiens qui ne nettoient pas l'urine de leur animal sur les trottoirs ?",
+      "choix": [
+        "500 euros",
+        "300 euros",
+        "1 000 euros",
+        "150 euros"
+      ],
+      "reponse": 0,
+      "explication": "Pour préserver la propreté des rues, la ville de Rome prévoit une amende pouvant aller jusqu'à 500 euros pour les maîtres qui ne nettoient pas l'urine de leur chien sur les trottoirs.",
+      "lien": "https://www.franceinfo.fr/environnement/biodiversite/animaux/a-rome-stop-au-pipi-de-chien-sur-les-trottoirs_8323968.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/v0YuSFfNWJSO7il5DjB8bWMh2Lo/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/10/6b1ad75e1c994017086582.png"
+    },
+    {
+      "id": "dea1b0452c",
+      "date": "2026-12-10",
+      "type": "actu",
+      "question": "Quelle quantité record de cocaïne saisie dans l'Atlantique a été annoncée par Emmanuel Macron début décembre ?",
+      "choix": [
+        "Vingt tonnes",
+        "Douze tonnes",
+        "Trois tonnes",
+        "Sept tonnes"
+      ],
+      "reponse": 3,
+      "explication": "Emmanuel Macron a annoncé une saisie record de sept tonnes de cocaïne réalisée dans l'océan Atlantique le 3 décembre.",
+      "lien": "https://www.lemonde.fr/outre-mer/article/2026/12/10/emmanuel-macron-annonce-une-saisie-record-de-sept-tonnes-de-cocaine-dans-l-atlantique-a-la-veille-de-sa-tournee-aux-antilles_6820390_1840826.html",
+      "image": "https://img.lemde.fr/2026/12/10/60/0/1920/960/644/322/60/0/9710bc6_ftp-1-xtkrvb6kyzzc-afp-e26r69e.jpg"
+    },
+    {
+      "id": "4f4aa0c95b",
+      "date": "2026-12-10",
+      "type": "culture",
+      "question": "Quel phoque d'eau douce endémique vit dans les eaux du lac Baïkal en Sibérie ?",
+      "choix": [
+        "Le nerpa",
+        "Le narval",
+        "Le béluga",
+        "L'otarie de Steller"
+      ],
+      "reponse": 0,
+      "explication": "Le nerpa est une espèce de phoque d'eau douce endémique vivant dans le lac Baïkal.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "d7a5855cac",
+      "date": "2026-12-10",
+      "type": "culture",
+      "question": "En cuisine, la réaction de Maillard, responsable du brunissement des aliments, implique principalement une réaction entre les sucres et quel autre composant ?",
+      "choix": [
+        "Les vitamines",
+        "Les sels minéraux",
+        "Les lipides",
+        "Les acides aminés"
+      ],
+      "reponse": 3,
+      "explication": "La réaction de Maillard se produit lors de la cuisson entre des acides aminés et des sucres, principalement à partir de 140 °C.",
+      "lien": "",
+      "image": ""
     }
   ]
 }
