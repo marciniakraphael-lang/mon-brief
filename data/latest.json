@@ -1,191 +1,196 @@
 {
   "date": "2026-12-10",
-  "mode": "evening",
-  "updated": "2026-12-10T08:24:27.906131+01:00",
-  "deja_presente": [],
+  "mode": "morning",
+  "updated": "2026-12-10T19:39:34.604549+01:00",
+  "deja_presente": [
+    {
+      "titre": "Après la prise d’otages meurtrière au Baloutchistan, les accusations du Pakistan contre l’Afghanistan et l’Inde",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/09/apres-la-prise-d-otages-meurtriere-au-baloutchistan-les-accusations-du-pakistan-contre-l-afghanistan-et-l-inde_6819820_3210.html",
+      "source": "Le Monde",
+      "date": "2026-12-09T17:47:56+01:00",
+      "resume": "Le Pakistan a mené des frappes dans le sud de l'Afghanistan à la suite d'une attaque meurtrière contre un site minier le 5 décembre. Islamabad accuse également l'Inde d'être complice de groupes terroristes actifs dans la région. La situation ravive les craintes d'une escalade militaire entre ces puissances régionales.",
+      "contexte": "Les tensions entre le Pakistan, l'Afghanistan et l'Inde sont alimentées par des accusations croisées de soutien à des mouvements séparatistes ou terroristes. Cette instabilité chronique est un enjeu géopolitique majeur en Asie du Sud, où les conflits frontaliers et religieux s'entremêlent régulièrement.",
+      "image": "https://img.lemde.fr/2026/12/09/294/0/3529/1764/644/322/60/0/1dc059c_ftp-1-uua7zdduog86-2026-12-09t150245z-2019199695-rc244pa9dgwc-rtrmadp-3-pakistan-security-mine.JPG"
+    },
+    {
+      "titre": "Washington pour un Irak centralisé ? \"Un message erroné\", dit le président du Kurdistan irakien",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/en-t%C3%AAte-%C3%A0-t%C3%AAte/20261209-washington-pour-un-irak-centralis%C3%A9-un-message-erron%C3%A9-dit-le-pr%C3%A9sident-du-kurdistan-irakien",
+      "source": "France 24",
+      "date": "2026-12-09T17:43:41+01:00",
+      "resume": "Netchirvan Barzani, président de la région autonome du Kurdistan irakien, a critiqué le soutien de Washington à un pouvoir central irakien renforcé. Il juge ce message erroné et estime que la Constitution irakienne n'est pas pleinement appliquée, tout en niant toute menace justifiant l'envoi de troupes fédérales dans sa région.",
+      "contexte": "Les relations entre Bagdad et Erbil sont marquées par des désaccords persistants sur la répartition des richesses pétrolières et le degré d'autonomie de la région kurde. Le soutien des puissances étrangères à l'unité de l'Irak est souvent perçu par les autorités kurdes comme une remise en cause de leurs droits constitutionnels.",
+      "image": "https://s.france24.com/media/display/ac446408-f31b-11f1-b5f7-bb901a9e300d/w:1024/p:16x9/BARZANI-FULL-AUDIO.jpg"
+    },
+    {
+      "titre": "Un faux pilote condamné à 6 mois de prison pour avoir pris 245 vols gratuits",
+      "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/un-faux-pilote-condamne-a-6-mois-de-prison-pour-avoir-pris-245-vols-gratuits_8321853.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-09T17:41:02+01:00",
+      "resume": "Un ancien steward a été condamné à 6 mois de prison pour avoir fraudé 245 vols gratuits. L'homme a usurpé l'identité d'un pilote de ligne pendant quatre ans pour voyager sans payer avant d'être interpellé par la justice.",
+      "contexte": "Ce type d'escroquerie repose sur l'exploitation des failles dans les procédures d'identification des compagnies aériennes. Ce genre d'affaire soulève des questions sur la sécurité et les protocoles de vérification des identités au sein du transport aérien international.",
+      "image": "https://www.franceinfo.fr/pictures/OWfxQmkSC700RJA5dbPsKZ7Ts-s/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/09/6b198285eccea619995590.jpg"
+    },
+    {
+      "titre": "\"On est en train de mettre des pansements sur des plaies béantes\", réagit l'Unef après les annonces du gouvernement",
+      "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/video-on-est-en-train-de-mettre-des-pansements-sur-des-plaies-beantes-reagit-l-unef-apres-les-annonces-du-gouvernement_8319495.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-09T17:37:57+01:00",
+      "resume": "Le climat social reste tendu dans les établissements scolaires français, avec plus de 1 000 élèves exclus définitivement pour violences depuis le début de la mobilisation lycéenne. Parallèlement, le syndicat Unef a appelé à poursuivre la mobilisation, jugeant les mesures gouvernementales insuffisantes. Dans un autre établissement à Niort, un lycéen fait l'objet d'une enquête pour apologie du terrorisme après des propos jugés menaçants et antisémites.",
+      "contexte": "Ces événements illustrent une période de forte agitation dans le milieu scolaire français, mêlant revendications sociales et dérives comportementales graves. La multiplication des procédures disciplinaires et judiciaires souligne la difficulté des autorités à maintenir l'ordre et la sécurité au sein des établissements face à ces tensions.",
+      "image": "https://www.franceinfo.fr/pictures/7pcZ4XvUKOx6Hwe5InCH34ca2As/0x0:1280x720/432x243/filters:format(jpg)/2026/12/08/6b17a5f298740406553238.jpg"
+    },
+    {
+      "titre": "EN DIRECT, budget 2027 : le Sénat débute le vote solennel sur le projet de loi de finances",
+      "lien": "https://www.lemonde.fr/politique/live/2026/12/09/en-direct-budget-2027-le-senat-debute-le-vote-solennel-sur-le-projet-de-loi-de-finances_6819389_823448.html",
+      "source": "Le Monde",
+      "date": "2026-12-09T17:32:42+01:00",
+      "resume": "Le Sénat a entamé le vote solennel sur le projet de loi de finances pour 2027. Simultanément, le gouvernement a engagé sa responsabilité sur le budget de la Sécurité sociale, provoquant le dépôt de deux motions de censure par l'opposition de gauche qui seront examinées vendredi.",
+      "contexte": "L'utilisation de mécanismes constitutionnels pour faire passer des textes budgétaires sans vote direct est fréquente en France lorsque le gouvernement ne dispose pas d'une majorité absolue. Cela déclenche mécaniquement des motions de censure, marquant une période de forte confrontation parlementaire.",
+      "image": "https://img.lemde.fr/2026/12/09/917/0/8000/4000/644/322/60/0/468a6c7_upload-1-xjy3e3v2ngph-jmug261208052.jpg"
+    },
+    {
+      "titre": "« Sur les traces des castors de nos rivières », sur Arte.tv : tout savoir sur le rongeur à queue plate",
+      "lien": "https://www.lemonde.fr/culture/article/2026/12/09/sur-les-traces-des-castors-de-nos-rivieres-sur-arte-tv-tout-savoir-sur-le-rongeur-a-queue-plate_6819817_3246.html",
+      "source": "Le Monde",
+      "date": "2026-12-09T17:30:05+01:00",
+      "resume": "Un documentaire diffusé sur Arte.tv retrace l'histoire du retour des castors dans une prairie de la Drôme. Le film suit le périple d'un agriculteur accompagné d'experts pour comprendre l'impact écologique de ce rongeur sur son environnement.",
+      "contexte": "La réintroduction ou la protection d'espèces sauvages est un levier utilisé pour restaurer la biodiversité locale. Ces initiatives soulignent l'importance de la faune sauvage dans la gestion des écosystèmes et la résilience des paysages face aux changements environnementaux.",
+      "image": "https://img.lemde.fr/2026/12/03/0/0/3505/1752/644/322/60/0/e849906_upload-1-ycmppzjeoqwy-castorronge2-cicada.jpg"
+    },
+    {
+      "titre": "Dans les coulisses de l’Opéra de Kiev, le 2 décembre, à 15 h 52, au moment de l’attaque d’un drone russe",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/09/dans-les-coulisses-de-l-opera-de-kiev-le-2-decembre-a-15-h-52-au-moment-de-l-attaque-d-un-drone-russe_6819816_3210.html",
+      "source": "Le Monde",
+      "date": "2026-12-09T17:29:04+01:00",
+      "resume": "Le 2 décembre, un drone russe a frappé le centre historique de Kiev, tuant un musicien à proximité de l'Opéra où se déroulaient des répétitions. Le journal « Le Monde » a reconstitué le déroulement de cette journée à travers les témoignages des artistes présents sur place.",
+      "contexte": "La capitale ukrainienne est régulièrement visée par des attaques aériennes russes, qui touchent indistinctement des infrastructures militaires et des lieux de culture ou d'habitation. Ces attaques visent à maintenir une pression constante sur la population civile et à perturber le fonctionnement normal des institutions du pays.",
+      "image": "https://img.lemde.fr/2026/12/08/703/0/2953/1476/644/322/60/0/e991719_upload-1-umrwcusgzbh5-2026-12-02-heg-ukraine-0100.JPG"
+    },
+    {
+      "titre": "Cameroun : des élections pour relancer le pays ?",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/le-rendez-vous-afrique/20261209-cameroun-des-%C3%A9lections-pour-relancer-le-pays",
+      "source": "France 24",
+      "date": "2026-12-09T17:18:13+01:00",
+      "resume": "Le Cameroun s'apprête à organiser des élections municipales et législatives le 7 février. La liste officielle des candidats a été publiée, incluant les principaux partis politiques, afin de stabiliser le pays après la période tendue liée à la dernière élection présidentielle.",
+      "contexte": "L'organisation d'élections est présentée comme un moyen de pacifier le climat politique national. Toutefois, ces scrutins se déroulent dans un contexte où la légitimité démocratique et la gestion des tensions internes restent des enjeux cruciaux pour la stabilité du Cameroun.",
+      "image": "https://s.france24.com/media/display/ec25643c-f3e8-11f1-a22a-f7e012e49acf/w:1024/p:16x9/capture-82776e41.jpg"
+    },
+    {
+      "titre": "Publicités pour des produits « minceur » : la justice lituanienne ouvre une enquête sur l’entreprise Kilo",
+      "lien": "https://www.lemonde.fr/pixels/article/2026/12/09/publicites-pour-des-produits-minceur-la-justice-lituanienne-ouvre-une-enquete-sur-l-entreprise-kilo_6819813_4408996.html",
+      "source": "Le Monde",
+      "date": "2026-12-09T17:15:08+01:00",
+      "resume": "La justice lituanienne a ouvert une enquête sur l'entreprise Kilo, soupçonnée de diffuser des publicités trompeuses pour des produits minceur. Cette enquête fait suite à une investigation menée par un consortium de médias internationaux, dont « Le Monde ».",
+      "contexte": "La régulation de la publicité en ligne est un défi croissant pour les autorités judiciaires face à des réseaux transfrontaliers. Les entreprises utilisant des techniques de marketing agressives pour vendre des produits de santé non prouvés font l'objet d'une surveillance accrue pour protéger les consommateurs européens.",
+      "image": "https://img.lemde.fr/2025/02/06/250/0/3000/1500/644/322/60/0/bd806b9_sirius-fs-upload-1-w1qijvqai2nd-1738848152453-papier-355.jpg"
+    }
+  ],
   "depuis_hier": [],
   "aujourdhui": [
     {
-      "titre": "Budget : la commission mixte paritaire n'a pas été conclusive, le texte va être examiné en seconde lecture à l'Assemblée nationale",
-      "lien": "https://www.franceinfo.fr/economie/budget/direct-budget-la-commission-mixte-paritaire-n-a-pas-ete-conclusive-le-texte-va-etre-examine-en-seconde-lecture-a-l-assemblee-nationale_8323035.html#xtor=RSS-3-[lestitres]",
+      "titre": "L'Union Européenne va légiférer pour mettre fin à l'élevage des poules en cage",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261210-l-union-europ%C3%A9enne-va-l%C3%A9gif%C3%A9rer-pour-mettre-fin-%C3%A0-l-%C3%A9levage-des-poules-en-cage",
+      "source": "France 24",
+      "date": "2026-12-10T19:32:32+01:00",
+      "resume": "La Commission européenne a annoncé son intention d'interdire l'élevage de poules pondeuses en cage d'ici 12 ans. Cette décision fait suite à une injonction de la Cour de justice de l'Union européenne, saisie après une pétition ayant recueilli 1,5 million de signatures. Actuellement, un tiers des poules pondeuses dans l'UE sont encore élevées en cage, avec des disparités importantes selon les États membres.",
+      "contexte": "Cette mesure s'inscrit dans un mouvement croissant en faveur du bien-être animal au sein de l'Union européenne. Elle répond à une pression citoyenne forte et à une évolution des standards éthiques, visant à harmoniser les conditions d'élevage à travers le bloc communautaire tout en répondant aux attentes des consommateurs.",
+      "image": "https://s.france24.com/media/display/b8858108-f4c3-11f1-8ec9-af8654021c81/w:1024/p:16x9/capture-9853d7db.jpg"
+    },
+    {
+      "titre": "Rima Hassan fait appel de sa condamnation pour apologie du terrorisme, et saisit la CEDH après le classement de sa plainte contre Laurent Nuñez",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/10/rima-hassan-fait-appel-de-sa-condamnation-pour-apologie-du-terrorisme-et-saisit-la-cedh-apres-le-classement-de-sa-plainte-contre-laurent-nunez_6820368_3225.html",
+      "source": "Le Monde · franceinfo",
+      "date": "2026-12-10T19:24:39+01:00",
+      "resume": "L'eurodéputée LFI Rima Hassan a fait appel de sa condamnation du 30 novembre pour apologie du terrorisme, liée à un tweet citant un auteur japonais impliqué dans un attentat. Parallèlement, elle a annoncé saisir la Cour européenne des droits de l'homme (CEDH) après le classement sans suite de sa plainte contre le préfet Laurent Nuñez. Ces procédures interviennent dans un contexte de polémiques médiatiques entourant l'élue, notamment sur des rumeurs concernant sa garde à vue en avril.",
+      "contexte": "Ces actions judiciaires illustrent les tensions politiques et juridiques fortes entourant les prises de position de l'élue sur le conflit au Proche-Orient. Le recours à la CEDH est une étape ultime pour contester des décisions judiciaires nationales lorsque les plaignants estiment que leurs droits fondamentaux ou la procédure ont été bafoués.",
+      "image": "https://img.lemde.fr/2026/12/10/71/0/2945/1472/644/322/60/0/34a831c_ftp-1-1khhnegvvbs7-afp-e24y4t8.jpg"
+    },
+    {
+      "titre": "\"Prête\" à la reprise des négociations de paix en Ukraine, la France \"regrette que la Russie continue de se dérober\", selon Emmanuel Macron",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/prete-a-la-reprise-des-negociations-de-paix-en-ukraine-la-france-regrette-que-la-russie-continue-de-se-derober-selon-emmanuel-macron_8324031.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-10T08:15:02+01:00",
-      "resume": "La commission mixte paritaire chargée de trouver un compromis sur le budget de l'État n'a pas été conclusive. En conséquence, le texte budgétaire doit être examiné en seconde lecture par les députés à l'Assemblée nationale. Face à l'absence de majorité claire, le gouvernement, par la voix de Sébastien Lecornu, pourrait de nouveau recourir à l'article 49.3 de la Constitution pour faire adopter la loi sans vote.",
-      "contexte": "Le parcours des textes budgétaires est devenu particulièrement complexe depuis la recomposition de l'Assemblée nationale sans majorité absolue pour l'exécutif. L'échec d'une commission mixte paritaire, qui réunit députés et sénateurs, renvoie traditionnellement le dernier mot à la chambre basse. Le recours répété à l'article 49.3 expose toutefois le gouvernement à des motions de censure susceptibles de faire chuter le cabinet.",
-      "image": "https://www.franceinfo.fr/pictures/Eyv7T6k88s7pOVFR1U0eoZu-odQ/0x0:1024x576/432x243/filters:format(jpg)/2026/12/10/6b1a514fc9ca5256326978.jpg"
+      "date": "2026-12-10T19:19:53+01:00",
+      "resume": "Emmanuel Macron a exprimé sa volonté de reprendre les négociations de paix en Ukraine, tout en regrettant que la Russie évite le dialogue. De son côté, Vladimir Poutine a déclaré espérer qu'après l'élection présidentielle française, la rhétorique française à l'égard de la Russie évoluerait vers une volonté de coopération accrue.",
+      "contexte": "Cette déclaration souligne le gel diplomatique persistant entre les puissances occidentales et Moscou depuis l'invasion de l'Ukraine. Les dirigeants russes cherchent régulièrement à influencer le débat politique intérieur des pays européens en misant sur l'alternance électorale pour infléchir les politiques de sanctions et de soutien militaire.",
+      "image": "https://www.franceinfo.fr/pictures/n_apwJergkoydpWwfLlyEpIxWts/0x156:3000x1843/432x243/filters:format(jpg)/2026/12/10/6b1ae62532c17522982995.jpg"
     },
     {
-      "titre": "Pour l'élection présidentielle, 42% des Français envisagent de consulter un outil d’intelligence artificielle pour les aider à faire leur choix",
-      "lien": "https://www.franceinfo.fr/elections/pour-l-election-presidentielle-42-des-francais-envisagent-de-consulter-un-outil-d-intelligence-artificielle-pour-les-aider-a-faire-leur-choix_8322942.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-10T08:08:12+01:00",
-      "resume": "Selon une étude récente, 42 % des Français déclarent envisager de recourir à des outils d'intelligence artificielle pour les aiguiller dans leur choix lors de la prochaine élection présidentielle. L'enquête précise toutefois que ces technologies ne supplantent pas les canaux d'information traditionnels. L'intelligence artificielle n'arrive en effet qu'au 13e rang sur 14 parmi les sources utilisées par les citoyens pour suivre la campagne.",
-      "contexte": "La montée en puissance des agents conversationnels génératifs modifie progressivement les modes d'accès à l'information et à l'actualité politique. Les observateurs surveillent de près ces usages en raison des risques d'hallucinations, de biais algorithmiques ou de désinformation susceptibles d'altérer le débat démocratique. Malgré une curiosité croissante, les électeurs continuent pour l'instant de privilégier massivement les médias établis pour former leur opinion.",
-      "image": "https://www.franceinfo.fr/pictures/lu0nuKm6vRDgl23rQPD0qhlptco/0x0:4327x2433/432x243/filters:format(jpg)/2026/12/10/6b1a3da6c6e7f980030175.jpg"
+      "titre": "En Espagne, les tensions autour de la passation de pouvoir bousculent l’agenda européen",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/10/en-espagne-les-tensions-autour-de-la-passation-de-pouvoir-bousculent-l-agenda-europeen_6820380_3210.html",
+      "source": "Le Monde",
+      "date": "2026-12-10T19:17:59+01:00",
+      "resume": "L'Espagne traverse une période de forte instabilité politique alors que le conservateur Alberto Nuñez Feijoo tente de former une coalition incluant l'extrême droite. Ces négociations tendues avec le gouvernement socialiste sortant ralentissent le fonctionnement institutionnel et perturbent l'agenda européen de Madrid.",
+      "contexte": "La montée des partis populistes ou d'extrême droite en Europe complique souvent la formation de gouvernements stables dans les systèmes parlementaires. Cette situation met en péril la continuité de la politique nationale et peut affaiblir la position du pays au sein des institutions de l'Union européenne.",
+      "image": "https://img.lemde.fr/2026/12/10/500/0/6000/3000/644/322/60/0/d269e32_upload-1-w4luty1wp5zf-afp-20261129-d8xv8vl-v1-highres-spainelectionpoliticsvote.jpg"
     },
     {
-      "titre": "L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an",
-      "lien": "https://www.franceinfo.fr/sante/hopital/info-radio-france-l-ia-de-google-suspecte-de-surcharger-les-centres-de-regulation-du-samu-les-appels-en-forte-hausse-sur-un-an_8323029.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-10T07:56:04+01:00",
-      "resume": "Les centres de régulation du Samu constatent une augmentation anormale de leurs appels sur un an, et des urgentistes mettent en cause l'intelligence artificielle déployée par Google il y a quelques mois. Selon les soignants interrogés, l'outil inciterait fréquemment les internautes à contacter directement les services d'urgence pour des symptômes bénins. Cette situation provoque des tensions opérationnelles dans plusieurs services d'aide médicale urgente à travers le territoire.",
-      "contexte": "Le recours aux moteurs de recherche et aux outils d'intelligence artificielle pour s'auto-diagnostiquer est une pratique courante, mais qui tend à susciter de l'anxiété chez les patients. Les algorithmes de santé appliquent souvent des principes de précaution maximaux pour limiter leur responsabilité juridique, ce qui peut conduire à préconiser un appel d'urgence au moindre doute. Cet afflux de consultations non urgentes risque d'engorger des plateformes de régulation déjà sous tension structurelle en raison du manque de personnel.",
-      "image": "https://www.franceinfo.fr/pictures/h7X3mhRzwbjoTVytENn6ilzElBE/0x0:8192x4608/432x243/filters:format(jpg)/2026/12/07/6b1722c6bf8a1404789215.jpg"
+      "titre": "\"Sale juif, sale Arabe\" : Sabyl Ghoussoub dénonce la montée du racisme en France",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261210-sale-juif-sale-arabe-sabyl-ghoussoub-d%C3%A9nonce-la-mont%C3%A9e-du-racisme-en-france",
+      "source": "France 24",
+      "date": "2026-12-10T19:04:35+01:00",
+      "resume": "L'écrivain franco-libanais Sabyl Ghoussoub a dénoncé lors d'un entretien la montée du racisme en France. Il revient sur son parcours personnel, marqué par son héritage familial lié à la guerre civile au Liban, et sur la place prépondérante de l'écriture dans son analyse de la société actuelle.",
+      "contexte": "Le témoignage d'auteurs issus de l'immigration permet de mettre en lumière les enjeux de cohésion sociale et de discrimination en France. Ces récits personnels sont souvent utilisés pour illustrer les fractures persistantes au sein de la société et la difficulté d'intégration des mémoires familiales liées aux conflits mondiaux.",
+      "image": "https://s.france24.com/media/display/66f9a014-f4c1-11f1-b9a9-f7e012e49acf/w:1024/p:16x9/Vignette-verticale-Avec-Judith-12-100.png"
     },
     {
-      "titre": "Allemagne : l'extrême droite au pouvoir en Saxe-Anhalt, coup dur pour le chancelier Merz",
-      "lien": "https://www.franceinfo.fr/monde/europe/allemagne/allemagne-l-extreme-droite-au-pouvoir-en-saxe-anhalt-coup-dur-pour-le-chancelier-merz_8323023.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-10T07:54:23+01:00",
-      "resume": "Le parti d'extrême droite AfD est parvenu au pouvoir dans le land de Saxe-Anhalt, marquant un revers politique d'ampleur pour le chancelier allemand Friedrich Merz. Cette progression traduit l'échec de la coalition fédérale à endiguer l'influence croissante des mouvements radicaux dans l'est du pays. La position du chef du gouvernement est d'autant plus fragilisée que des rumeurs de collusion avec l'extrême droite visent certains cadres de son propre parti.",
-      "contexte": "La vie politique allemande repose historiquement sur le principe du « cordon sanitaire », une règle tacite par laquelle les partis traditionnels refusent toute alliance ou coopération avec l'extrême droite. Une brèche dans cette stratégie au niveau régional représente un séisme politique qui fragilise la stabilité du pouvoir central. Cette situation illustre également les fractures persistantes entre les Länder de l'ancienne Allemagne de l'Est et le reste du pays, sur fond de mécontentement économique et migratoire.",
-      "image": "https://www.franceinfo.fr/pictures/opQh_4Rs8rT9a6D_OnlZnVBI0lA/203x0:1696x840/432x243/filters:format(jpg)/2026/12/10/6b1a4b6a8c949192127137.jpg"
+      "titre": "La Chine découvre les nouveaux dilemmes de la décarbonation",
+      "lien": "https://www.lemonde.fr/planete/article/2026/12/10/la-chine-decouvre-les-nouveaux-dilemmes-de-la-decarbonation_6820375_3244.html",
+      "source": "Le Monde",
+      "date": "2026-12-10T19:00:14+01:00",
+      "resume": "La Chine parvient à limiter ses émissions de gaz à effet de serre grâce au développement massif des énergies renouvelables et au ralentissement de son économie. Toutefois, le pays reste le premier émetteur mondial de CO₂ en raison de la persistance du charbon dans son mix énergétique.",
+      "contexte": "Le dilemme chinois illustre la difficulté pour les grandes économies industrielles de concilier croissance économique et objectifs climatiques. La transition énergétique est un enjeu majeur pour la Chine, dont la dépendance historique aux énergies fossiles freine ses ambitions de décarbonation totale.",
+      "image": "https://img.lemde.fr/2026/11/05/286/0/3418/1709/644/322/60/0/aadcb51_upload-1-hxcoopao92uo-000-c9lz2zf.jpg"
     },
     {
-      "titre": "Pour lutter contre la soumission chimique, les laboratoires pharmaceutiques incités à rendre certains médicaments plus détectables",
-      "lien": "https://www.franceinfo.fr/societe/harcelement-sexuel/pour-lutter-contre-la-soumission-chimique-les-laboratoires-pharmaceutiques-incites-a-rendre-certains-medicaments-plus-detectables_8055179.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo · Le Monde",
-      "date": "2026-12-10T07:53:35+01:00",
-      "resume": "L'Agence nationale de sécurité du médicament (ANSM) a émis des recommandations à destination des laboratoires pharmaceutiques pour lutter contre la soumission chimique. L'agence préconise de fabriquer certains médicaments avec des couleurs, des textures ou des odeurs spécifiques et identifiables. L'objectif est de permettre aux victimes potentielles de repérer immédiatement si une substance anormale a été introduite dans leur verre ou leur boisson.",
-      "contexte": "La soumission chimique consiste à administrer à l'insu d'une personne des substances psychoactives ou sédatives dans le but de commettre des agressions, souvent de nature sexuelle. Le sujet a pris une place centrale dans le débat public ces derniers mois, notamment lors de procès retentissants mettant en lumière l'ampleur du phénomène. En modifiant les propriétés physiques des molécules les plus détournées, les autorités de santé espèrent dissuader les agresseurs et faciliter la détection précoce des tentatives d'intoxication.",
-      "image": "https://www.franceinfo.fr/pictures/CeyIMu4C_83TIzOwbhQAWHgMO7I/0x0:3543x1992/432x243/filters:format(jpg)/2026/12/10/6b1a4bdce42bd996492223.jpg"
+      "titre": "Affaire Saint-Genès : l’enseignant, jugé pour une série de viols et d’agressions sexuelles sur mineurs, condamné à 20 ans de réclusion",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/10/affaire-saint-genes-l-enseignant-juge-pour-une-serie-de-viols-et-d-agressions-sexuelles-sur-mineurs-condamne-a-20-ans-de-reclusion_6820373_3224.html",
+      "source": "Le Monde",
+      "date": "2026-12-10T18:53:45+01:00",
+      "resume": "Gilles Delignac, ancien enseignant en CM1 à l'institution Saint-Genès La Salle de Bordeaux, a été condamné à 20 ans de réclusion criminelle. Il était jugé pour 18 viols et 6 agressions sexuelles sur mineurs commis entre 2008 et 2023.",
+      "contexte": "Ce procès souligne les enjeux de protection des mineurs au sein des institutions scolaires. La condamnation sévère reflète la gravité des faits commis sur une période prolongée et la responsabilité des autorités dans la prévention des violences sexuelles en milieu éducatif.",
+      "image": "https://img.lemde.fr/2026/12/10/666/0/7998/3999/644/322/60/0/178aba1_ftp-1-fbmzmp7ecb1p-afp-e2363mh.jpg"
     },
     {
-      "titre": "Sept policiers municipaux de Villeneuve-Saint-Georges jugés pour violences aggravées",
-      "lien": "https://www.franceinfo.fr/faits-divers/justice-proces/sept-policiers-municipaux-de-villeneuve-saint-georges-juges-pour-violences-aggravees_8322999.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-10T07:50:43+01:00",
-      "resume": "Sept agents de la police municipale de Villeneuve-Saint-Georges comparaissent devant la justice pour des faits de violences aggravées. Six victimes ont dénoncé des coups ainsi que des insultes commis par les prévenus lors de différentes interventions. La défense des parties civiles pointe notamment une dérive des méthodes de travail constatée depuis l'entrée en fonction de la nouvelle maire de la commune.",
-      "contexte": "Le rôle et les prérogatives des polices municipales se sont considérablement accrus ces dernières années en France, souvent pour pallier le manque d'effectifs de la police nationale. Cette montée en puissance s'accompagne régulièrement de débats sur le niveau de formation, l'encadrement hiérarchique et le contrôle déontologique de ces agents. Les procédures pour violences au sein des forces de sécurité locale soulèvent également la question de la responsabilité des élus municipaux dans la doctrine de maintien de l'ordre adoptée sur leur territoire.",
-      "image": "https://www.franceinfo.fr/pictures/RcDkPiRPIRzRCCo8m4xnwmbYANI/0x311:6048x3713/432x243/filters:format(jpg)/2026/12/10/6b1a4b7bc7ea8607307016.jpg"
+      "titre": "La Nobel de la paix Navanethem Pillay rappelle aux chefs d’Etat qu’il n’y a pas d’immunité pour les crimes de guerre et les génocides",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/10/la-nobel-de-la-paix-navanethem-pillay-rappelle-aux-chefs-d-etats-qu-il-n-y-a-pas-d-immunite-pour-les-crimes-de-guerre-et-les-genocides_6820371_3210.html",
+      "source": "Le Monde",
+      "date": "2026-12-10T18:47:56+01:00",
+      "resume": "La lauréate du prix Nobel de la paix, Navanethem Pillay, a rappelé à Oslo l'importance de l'absence d'immunité pour les auteurs de crimes de guerre et de génocides. Elle a vivement critiqué les attaques actuelles contre la justice internationale.",
+      "contexte": "Ce discours intervient alors que le système de justice pénale internationale est contesté par plusieurs puissances mondiales. L'enjeu est de maintenir l'autorité des instances juridiques internationales face à l'impunité dont bénéficient parfois les dirigeants impliqués dans des violations massives des droits humains.",
+      "image": "https://img.lemde.fr/2026/12/10/720/0/8640/4320/644/322/60/0/7c4a377_ftp-1-4kqskk5kisqp-869dd4ee09b3418bbcbeed2d5a86cdc6-1-730ddd57ee34488389f5c4b88f3fa3f2.jpg"
     },
     {
-      "titre": "Le patron du FBI s'est rendu à Moscou, une première depuis 2013",
-      "lien": "https://www.franceinfo.fr/monde/russie/le-patron-du-fbi-s-est-rendu-a-moscou-une-premiere-depuis-2013_8323014.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-10T07:48:05+01:00",
-      "resume": "Le directeur du FBI, Kash Patel, a effectué un déplacement officiel à Moscou, ce qui constitue une première pour un titulaire de ce poste depuis 2013. Selon le ministre de la Justice américain, ce voyage visait à assurer des tâches de coordination, du travail technique et des discussions directes avec ses homologues russes. Aucun autre détail sur le calendrier exact ou le contenu exhaustif des pourparlers n'a été divulgué.",
-      "contexte": "Les canaux de communication diplomatiques et sécuritaires de haut niveau entre Washington et Moscou étaient réduits au strict minimum depuis le début du conflit à grande échelle en Ukraine en 2022. Une visite publique du chef de la police fédérale américaine en Russie traduit une volonté de maintenir un canal technique opérationnel, généralement centré sur la lutte contre la grande cybercriminalité, le terrorisme ou les échanges de prisonniers. Cette initiative intervient dans un climat de recomposition stratégique globale sous la nouvelle administration américaine.",
-      "image": "https://www.franceinfo.fr/pictures/UldNVv3kmQYU4RDRgkXWC2GFnNE/0x0:1200x675/432x243/filters:format(jpg)/2026/12/10/6b1a4adf597af986729812.jpg"
-    },
-    {
-      "titre": "L’industrie de défense en Europe connaît une croissance record mais s'inquiète des freins liés à des divisions qui perdurent sur le Vieux continent",
-      "lien": "https://www.franceinfo.fr/replay-radio/le-brief-eco/l-industrie-de-defense-en-europe-connait-une-croissance-record-mais-s-inquiete-des-freins-lies-a-des-divisions-qui-perdurent-sur-le-vieux-continent_8300511.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-10T07:37:20+01:00",
-      "resume": "L'industrie de défense européenne enregistre actuellement une croissance sans précédent, tirée par le réarmement face à la multiplication des crises internationales. Malgré cette dynamique économique, les dirigeants du secteur expriment des inquiétudes face aux persistantes divisions politiques sur le Vieux Continent. Les entreprises signalent également d'importants freins opérationnels liés à des défis techniques, aux capacités industrielles de production et au manque de main-d'œuvre qualifiée.",
-      "contexte": "Le retour de conflits majeurs aux frontières de l'Europe a poussé les États membres à accroître significativement leurs budgets militaires pour reconstituer leurs stocks et moderniser leurs arsenaux. Néanmoins, l'Union européenne peine à coordonner ses achats d'armes, de nombreux pays préférant acheter du matériel américain plutôt que de soutenir une filière industrielle commune. Les industriels doivent ainsi composer avec des cycles de commande parfois incertains tout en tentant d'accélérer leurs cadences de fabrication.",
-      "image": "https://www.franceinfo.fr/pictures/CS-PXnfNFpMSMDjUzXb35zENiQI/0x110:2121x1304/432x243/filters:format(jpg)/2021/12/25/phpouoMZi.jpg"
-    },
-    {
-      "titre": "Arabie saoudite : les Houthis du Yémen attaquent la capitale, 13 blessés recensés",
-      "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/arabie-saoudite-les-houthis-du-yemen-attaquent-la-capitale-13-blesses-recenses_8323008.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-10T07:36:53+01:00",
-      "resume": "Les rebelles yéménites houthis ont mené une nouvelle offensive d'envergure contre l'Arabie saoudite, ciblant des infrastructures énergétiques ainsi que la capitale, Riyad. Cette attaque transfrontalière a fait au moins 13 blessés, selon les bilans répertoriés. Ces tirs marquent un nouvel épisode d'affrontements armés directs entre la milice pro-iranienne et le royaume saoudien.",
-      "contexte": "La guerre au Yémen oppose depuis des années le pouvoir soutenu par une coalition menée par Riyad aux rebelles houthis, appuyés par Téhéran. Bien qu'une trêve fragile ait réduit l'intensité des combats ces derniers temps, les tensions régionales liées à la situation au Proche-Orient ravivent régulièrement les attaques contre les intérêts stratégiques saoudiens. En frappant la capitale et les installations pétrolières, les insurgés cherchent à démontrer leur force de frappe et à faire pression sur l'économie saoudienne.",
-      "image": "https://www.franceinfo.fr/pictures/maVhPBAJ7AXaFWkwTVd5-933YGU/199x0:1709x849/432x243/filters:format(jpg)/2026/12/10/6b1a486d3b1b9339432083.jpg"
-    },
-    {
-      "titre": "\"Elle était la conscience d'un siècle\" : après la mort de Ginette Kolinka, le monde politique et associatif salue une \"infatigable passeuse de mémoire\"",
-      "lien": "https://www.franceinfo.fr/societe/antisemitisme/elle-etait-la-conscience-d-un-siecle-apres-la-mort-de-ginette-kolinka-le-monde-politique-et-associatif-salue-une-infatigable-passeuse-de-memoire_8322405.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-10T07:25:45+01:00",
-      "resume": "L'ancienne déportée Ginette Kolinka est décédée, suscitant de nombreux hommages au sein du monde politique et associatif qui a salué une infatigable passeuse de mémoire. Rescapée des camps de la mort nazis, elle consacrait sa vie à témoigner auprès des jeunes générations et à combattre l'antisémitisme. Plusieurs personnalités ont souligné son rôle majeur, la qualifiant de « conscience d'un siècle ».",
-      "contexte": "La disparition progressive des derniers survivants de la Shoah pose avec urgence la question de la perpétuation du devoir de mémoire dans les sociétés contemporaines. Ginette Kolinka parcourait inlassablement les collèges et lycées pour raconter son vécu à Auschwitz-Birkenau et alerter sur les dérives du racisme et de la haine. Son décès intervient à une période marquée par une résurgence des actes antisémites en Europe, rendant d'autant plus crucial le passage de relais mémoriel vers les supports pédagogiques et historiques.",
-      "image": "https://www.franceinfo.fr/pictures/FkO_C3s_edTKM8IkYyRfndGVgHk/0x0:5184x2916/432x243/filters:format(jpg)/2026/12/10/6b19de34d07f5406224756.jpg"
-    },
-    {
-      "titre": "Un demi-litre d'eau est utilisé pour \"environ 40 à 75 requêtes\" sur ChatGPT, selon une étude d'OpenAI",
-      "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-demi-litre-d-eau-est-utilise-pour-environ-40-a-75-requetes-sur-chatgpt-selon-une-etude-d-openai_8322777.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-10T07:22:19+01:00",
-      "resume": "Selon une étude publiée par OpenAI, l'utilisation de son modèle ChatGPT consommerait environ un demi-litre d'eau pour traiter entre 40 et 75 requêtes d'utilisateurs. Les spécialistes du domaine ont salué ce rapport comme l'un des plus détaillés jamais diffusés par un géant technologique sur l'impact de ses outils. L'entreprise californienne s'est néanmoins abstenue de divulguer le volume total d'eau absorbé par l'ensemble de ses activités.",
-      "contexte": "Le fonctionnement des modèles d'intelligence artificielle requiert de gigantesques centres de données dont les serveurs informatiques chauffent intensément et nécessitent d'importantes quantités d'eau pour leur refroidissement. Alors que les épisodes de sécheresse et le stress hydrique se multiplient à l'échelle planétaire, l'empreinte environnementale des entreprises de la « tech » fait l'objet d'une surveillance accrue. Cette publication répond aux demandes de transparence formulées par les régulateurs, même si les données globales demeurent souvent confidentielles pour des raisons de concurrence.",
-      "image": "https://www.franceinfo.fr/pictures/cM8TOvFJB6JJGGuVNHumIRPV4DQ/0x0:1024x576/432x243/filters:format(jpg)/2026/12/10/6b1a35dccce7b956678849.jpg"
+      "titre": "EN DIRECT, Israël : le président palestinien prêt à coopérer avec le nouveau gouvernement israélien s’il endigue les violences des colons",
+      "lien": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-israel-le-president-palestinien-pret-a-cooperer-avec-le-nouveau-gouvernement-israelien-s-il-endigue-les-violences-des-colons_6820328_3210.html",
+      "source": "Le Monde",
+      "date": "2026-12-10T18:46:27+01:00",
+      "resume": "En Israël, le président palestinien s'est dit prêt à coopérer avec un éventuel nouveau gouvernement israélien, sous réserve que celui-ci limite les violences des colons. Parallèlement, Gadi Eisenkot propose la formation d'un gouvernement d'urgence minoritaire pour remplacer celui de Benyamin Nétanyahou.",
+      "contexte": "Le paysage politique israélien est actuellement fragmenté, exacerbé par le conflit et les tensions sécuritaires. La proposition d'un gouvernement d'urgence illustre la recherche de solutions politiques internes pour faire face à la crise, tandis que la question des colonies reste un obstacle majeur à tout dialogue de paix.",
+      "image": "https://img.lemde.fr/2026/12/10/702/0/6000/3000/644/322/60/0/205d24d_ftp-1-bsyhe0vzqoti-2026-12-10t163456z-1978151384-rc235pajdwku-rtrmadp-3-israel-politics.JPG"
     }
   ],
-  "culture": [],
-  "quiz_jour": [
+  "culture": [
     {
-      "id": "cbe59ff8a9",
-      "date": "2026-12-10",
-      "type": "actu",
-      "question": "D'après une étude récente, quelle proportion de Français déclare envisager de recourir à l'intelligence artificielle pour orienter son choix lors de la prochaine élection présidentielle ?",
-      "choix": [
-        "55 %",
-        "29 %",
-        "42 %",
-        "18 %"
-      ],
-      "reponse": 2,
-      "explication": "Selon une étude récente, 42 % des Français interrogés envisagent de consulter un outil d'intelligence artificielle pour les aiguiller dans leur vote lors de la prochaine élection présidentielle.",
-      "lien": "https://www.franceinfo.fr/elections/pour-l-election-presidentielle-42-des-francais-envisagent-de-consulter-un-outil-d-intelligence-artificielle-pour-les-aider-a-faire-leur-choix_8322942.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/lu0nuKm6vRDgl23rQPD0qhlptco/0x0:4327x2433/432x243/filters:format(jpg)/2026/12/10/6b1a3da6c6e7f980030175.jpg"
+      "theme": "arts et littérature",
+      "titre": "Le clair-obscur en peinture",
+      "texte": "Le clair-obscur est une technique picturale qui repose sur l'utilisation de contrastes marqués entre la lumière et l'ombre. Développée dès la Renaissance, cette approche permet de créer une sensation saisissante de volume et de profondeur sur une toile plane. Le peintre italien Le Caravage a poussé cette méthode à l'extrême au début du XVIIe siècle en plongeant ses scènes dans des ténèbres percées d'un faisceau lumineux ciblé. D'autres grands maîtres, comme Rembrandt ou Georges de La Tour, ont également utilisé ce procédé pour intensifier l'émotion et la dramaturgie de leurs sujets. Aujourd'hui encore, cette maîtrise des ombres inspire largement le cadrage photographique et le cinéma.",
+      "a_retenir": "Le clair-obscur sculpte les volumes et accentue l'intensité dramatique des tableaux en opposant vivement zones d'ombre et éclats de lumière.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Georges_de_La_Tour_007.jpg/960px-Georges_de_La_Tour_007.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
-      "id": "e504c40880",
-      "date": "2026-12-10",
-      "type": "actu",
-      "question": "Quelle mesure l'Agence nationale de sécurité du médicament (ANSM) préconise-t-elle auprès des laboratoires pour contrer la soumission chimique ?",
-      "choix": [
-        "L'obligation de vendre les somnifères uniquement sous forme d'ampoules injectables",
-        "Le remplacement des principes actifs sédatifs par des molécules non solubles dans l'alcool",
-        "La fabrication de certains médicaments avec des couleurs, textures ou odeurs identifiables",
-        "L'ajout d'une substance amère universelle dans l'ensemble des psychotropes"
-      ],
-      "reponse": 2,
-      "explication": "L'ANSM recommande de concevoir certains médicaments avec des couleurs, des textures ou des odeurs spécifiques afin d'aider les victimes potentielles à déceler leur présence anormale dans une boisson.",
-      "lien": "https://www.franceinfo.fr/societe/harcelement-sexuel/pour-lutter-contre-la-soumission-chimique-les-laboratoires-pharmaceutiques-incites-a-rendre-certains-medicaments-plus-detectables_8055179.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/CeyIMu4C_83TIzOwbhQAWHgMO7I/0x0:3543x1992/432x243/filters:format(jpg)/2026/12/10/6b1a4bdce42bd996492223.jpg"
+      "theme": "géographie et pays du monde",
+      "titre": "Le lac Baïkal, géant d'eau douce",
+      "texte": "Situé en Sibérie orientale, en Russie, le lac Baïkal est reconnu comme le plus ancien et le plus profond réservoir d'eau douce de la planète. Sa fosse plonge à plus de 1 600 mètres de profondeur, renfermant à elle seule près d'un cinquième de l'eau douce de surface non gelée terrestre. Son eau est d'une transparence remarquable, entretenue en grande partie par de minuscules crustacés qui filtrent naturellement le milieu. Le lac abrite un écosystème remarquable composé d'une majorité d'espèces endémiques, à l'image du néomysis ou du phoque d'eau douce appelé nerpa. En hiver, le lac se transforme en une immense plaque de glace sillonnée de failles spectaculaires sur laquelle circulent les véhicules locaux.",
+      "a_retenir": "Le lac Baïkal concentre une part colossale de l'eau douce mondiale et constitue un sanctuaire écologique unique au cœur de la Sibérie.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Baikal.A2001296.0420.250m-NASA_%281%29.jpg/960px-Baikal.A2001296.0420.250m-NASA_%281%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
-      "id": "72a094d5aa",
-      "date": "2026-12-10",
-      "type": "actu",
-      "question": "Quel événement diplomatique survenu récemment constitue une première depuis 2013 entre les États-Unis et la Russie ?",
-      "choix": [
-        "Le rétablissement d'une ligne de communication d'urgence militaire directe",
-        "La visite officielle du directeur du FBI à Moscou",
-        "La réouverture complète des consulats américains sur le sol russe",
-        "La signature conjointe d'un accord bilatéral sur la cybersécurité"
-      ],
-      "reponse": 1,
-      "explication": "Le directeur du FBI, Kash Patel, a effectué un déplacement officiel à Moscou pour des échanges techniques avec ses homologues russes, marquant une première à ce niveau depuis 2013.",
-      "lien": "https://www.franceinfo.fr/monde/russie/le-patron-du-fbi-s-est-rendu-a-moscou-une-premiere-depuis-2013_8323014.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/UldNVv3kmQYU4RDRgkXWC2GFnNE/0x0:1200x675/432x243/filters:format(jpg)/2026/12/10/6b1a4adf597af986729812.jpg"
-    },
-    {
-      "id": "e28b4ee0aa",
-      "date": "2026-12-10",
-      "type": "actu",
-      "question": "Quelle ancienne déportée et figure emblématique de la transmission de la mémoire de la Shoah est récemment décédée ?",
-      "choix": [
-        "Ginette Kolinka",
-        "Marceline Loridan-Ivens",
-        "Simone Veil",
-        "Yvette Lévy"
-      ],
-      "reponse": 0,
-      "explication": "Ginette Kolinka, rescapée des camps de la mort nazis et infatigable passeuse de mémoire auprès des jeunes générations, s'est éteinte, suscitant une vague d'hommages saluant « la conscience d'un siècle ».",
-      "lien": "https://www.franceinfo.fr/societe/antisemitisme/elle-etait-la-conscience-d-un-siecle-apres-la-mort-de-ginette-kolinka-le-monde-politique-et-associatif-salue-une-infatigable-passeuse-de-memoire_8322405.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/FkO_C3s_edTKM8IkYyRfndGVgHk/0x0:5184x2916/432x243/filters:format(jpg)/2026/12/10/6b19de34d07f5406224756.jpg"
-    },
-    {
-      "id": "d88d5211c3",
-      "date": "2026-12-10",
-      "type": "actu",
-      "question": "Selon un rapport publié par OpenAI, quelle quantité d'eau est nécessaire pour traiter environ 40 à 75 requêtes sur ChatGPT ?",
-      "choix": [
-        "Cinq litres",
-        "Un demi-litre",
-        "Deux litres",
-        "Dix litres"
-      ],
-      "reponse": 1,
-      "explication": "OpenAI a indiqué dans une étude que l'exécution d'environ 40 à 75 requêtes sur son modèle ChatGPT consomme approximativement un demi-litre d'eau.",
-      "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-demi-litre-d-eau-est-utilise-pour-environ-40-a-75-requetes-sur-chatgpt-selon-une-etude-d-openai_8322777.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/cM8TOvFJB6JJGGuVNHumIRPV4DQ/0x0:1024x576/432x243/filters:format(jpg)/2026/12/10/6b1a35dccce7b956678849.jpg"
+      "theme": "vie courante (argent, droit, logement, cuisine, consommation)",
+      "titre": "La réaction de Maillard en cuisine",
+      "texte": "La réaction de Maillard désigne une chaîne de transformations chimiques qui se produit lors de la cuisson entre des acides aminés et des sucres. Mise en évidence par le chimiste français Louis-Camille Maillard au début du XXe siècle, elle s'active principalement lorsque la température dépasse les 140 degrés Celsius. Ce phénomène est à l'origine du brunissement caractéristique de la viande saisie, de la croûte du pain chaud ou des grains de café torréfiés. En plus de colorer les aliments, elle libère des centaines de molécules aromatiques qui donnent à la nourriture ses saveurs grillées et gourmandes. Maîtriser cette cuisson permet aux cuisiniers d'obtenir des textures croustillantes tout en préservant le moelleux à cœur.",
+      "a_retenir": "La réaction de Maillard transforme les protéines et les sucres sous l'effet d'une chaleur vive pour créer le croustillant et les arômes des aliments dorés.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Maillard.svg/960px-Maillard.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     }
-  ]
+  ],
+  "quiz_jour": []
 }
