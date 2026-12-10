@@ -1,81 +1,6 @@
 {
   "questions": [
     {
-      "id": "bb44b29c41",
-      "date": "2026-10-27",
-      "type": "culture",
-      "question": "Quel événement majeur est considéré par la majorité des scientifiques comme la cause de la fin de la civilisation minoenne ?",
-      "choix": [
-        "Une épidémie de peste noire",
-        "Un réchauffement climatique soudain",
-        "Une invasion de l'Empire romain",
-        "Une gigantesque éruption volcanique sur l'île de Théra"
-      ],
-      "reponse": 3,
-      "explication": "Une éruption volcanique sur l'île voisine de Théra (Santorin) a déclenché des tsunamis et des pluies de cendre destructeurs pour l'économie minoenne.",
-      "lien": ""
-    },
-    {
-      "id": "f486360289",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Quel pays a annoncé son retrait de l'Eurovision 2027 en raison de la participation d'Israël ?",
-      "choix": [
-        "L'Islande",
-        "Les Pays-Bas",
-        "La Slovénie",
-        "L'Espagne"
-      ],
-      "reponse": 1,
-      "explication": "Les Pays-Bas ont annoncé leur retrait du concours de l'Eurovision 2027 à cause de cette question sensible.",
-      "lien": "https://www.franceinfo.fr/culture/tv/les-pays-bas-se-retirent-de-l-eurovision-2027-en-raison-de-la-question-sensible-d-israel_8255473.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "77470402a1",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Quel est le domaine de prédilection de Tetsuya Chiba, auteur de la série \"Ashita no Joe\" décédé à 87 ans ?",
-      "choix": [
-        "Le manga",
-        "Le cinéma d'animation",
-        "Le roman policier",
-        "L'architecture"
-      ],
-      "reponse": 0,
-      "explication": "Tetsuya Chiba était une figure majeure du manga japonais et l'auteur de la célèbre série de boxe \"Ashita no Joe\".",
-      "lien": "https://www.franceinfo.fr/culture/bd/mangas/le-japonais-tetsuya-chiba-figure-majeure-du-manga-et-auteur-de-la-serie-de-boxe-ashita-no-joe-est-mort-a-87-ans_8255443.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "ec80da835f",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Quel footballeur a reçu le Ballon d'Or 2026 à Londres ?",
-      "choix": [
-        "Kylian Mbappé",
-        "Harry Kane",
-        "Lamine Yamal",
-        "Erling Haaland"
-      ],
-      "reponse": 1,
-      "explication": "L'international anglais Harry Kane a reçu le Ballon d'Or 2026 en devançant Kylian Mbappé et Lamine Yamal.",
-      "lien": "https://www.franceinfo.fr/sports/foot/ballon-d-or/yes-he-kan-une-distinction-meritee-pour-l-ancien-loser-patente-la-presse-europeenne-salue-le-couronnement-du-roi-harry-kane-ballon-d-or-2026_8255347.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "5b48cc1cc7",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Quel artiste succède à Bad Bunny en tête d'affiche du concert de la mi-temps du Super Bowl ?",
-      "choix": [
-        "Eminem",
-        "Drake",
-        "Kendrick Lamar",
-        "Jay-Z"
-      ],
-      "reponse": 3,
-      "explication": "Le rappeur Jay-Z succèdera à Bad Bunny pour assurer le \"halftime show\" du Super Bowl.",
-      "lien": "https://www.franceinfo.fr/culture/musique/jay-z/le-rappeur-jay-z-succede-a-bad-bunny-en-tete-d-affiche-du-halftime-show-du-super-bowl_8255368.html#xtor=RSS-3-[lestitres]"
-    },
-    {
       "id": "5b6391a7a7",
       "date": "2026-10-27",
       "type": "actu",
@@ -9348,6 +9273,86 @@
       "explication": "La fibre optique repose sur le phénomène de réflexion totale interne pour piéger la lumière au cœur du fil.",
       "lien": "",
       "image": ""
+    },
+    {
+      "id": "cbe59ff8a9",
+      "date": "2026-12-10",
+      "type": "actu",
+      "question": "D'après une étude récente, quelle proportion de Français déclare envisager de recourir à l'intelligence artificielle pour orienter son choix lors de la prochaine élection présidentielle ?",
+      "choix": [
+        "55 %",
+        "29 %",
+        "42 %",
+        "18 %"
+      ],
+      "reponse": 2,
+      "explication": "Selon une étude récente, 42 % des Français interrogés envisagent de consulter un outil d'intelligence artificielle pour les aiguiller dans leur vote lors de la prochaine élection présidentielle.",
+      "lien": "https://www.franceinfo.fr/elections/pour-l-election-presidentielle-42-des-francais-envisagent-de-consulter-un-outil-d-intelligence-artificielle-pour-les-aider-a-faire-leur-choix_8322942.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/lu0nuKm6vRDgl23rQPD0qhlptco/0x0:4327x2433/432x243/filters:format(jpg)/2026/12/10/6b1a3da6c6e7f980030175.jpg"
+    },
+    {
+      "id": "e504c40880",
+      "date": "2026-12-10",
+      "type": "actu",
+      "question": "Quelle mesure l'Agence nationale de sécurité du médicament (ANSM) préconise-t-elle auprès des laboratoires pour contrer la soumission chimique ?",
+      "choix": [
+        "L'obligation de vendre les somnifères uniquement sous forme d'ampoules injectables",
+        "Le remplacement des principes actifs sédatifs par des molécules non solubles dans l'alcool",
+        "La fabrication de certains médicaments avec des couleurs, textures ou odeurs identifiables",
+        "L'ajout d'une substance amère universelle dans l'ensemble des psychotropes"
+      ],
+      "reponse": 2,
+      "explication": "L'ANSM recommande de concevoir certains médicaments avec des couleurs, des textures ou des odeurs spécifiques afin d'aider les victimes potentielles à déceler leur présence anormale dans une boisson.",
+      "lien": "https://www.franceinfo.fr/societe/harcelement-sexuel/pour-lutter-contre-la-soumission-chimique-les-laboratoires-pharmaceutiques-incites-a-rendre-certains-medicaments-plus-detectables_8055179.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/CeyIMu4C_83TIzOwbhQAWHgMO7I/0x0:3543x1992/432x243/filters:format(jpg)/2026/12/10/6b1a4bdce42bd996492223.jpg"
+    },
+    {
+      "id": "72a094d5aa",
+      "date": "2026-12-10",
+      "type": "actu",
+      "question": "Quel événement diplomatique survenu récemment constitue une première depuis 2013 entre les États-Unis et la Russie ?",
+      "choix": [
+        "Le rétablissement d'une ligne de communication d'urgence militaire directe",
+        "La visite officielle du directeur du FBI à Moscou",
+        "La réouverture complète des consulats américains sur le sol russe",
+        "La signature conjointe d'un accord bilatéral sur la cybersécurité"
+      ],
+      "reponse": 1,
+      "explication": "Le directeur du FBI, Kash Patel, a effectué un déplacement officiel à Moscou pour des échanges techniques avec ses homologues russes, marquant une première à ce niveau depuis 2013.",
+      "lien": "https://www.franceinfo.fr/monde/russie/le-patron-du-fbi-s-est-rendu-a-moscou-une-premiere-depuis-2013_8323014.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/UldNVv3kmQYU4RDRgkXWC2GFnNE/0x0:1200x675/432x243/filters:format(jpg)/2026/12/10/6b1a4adf597af986729812.jpg"
+    },
+    {
+      "id": "e28b4ee0aa",
+      "date": "2026-12-10",
+      "type": "actu",
+      "question": "Quelle ancienne déportée et figure emblématique de la transmission de la mémoire de la Shoah est récemment décédée ?",
+      "choix": [
+        "Ginette Kolinka",
+        "Marceline Loridan-Ivens",
+        "Simone Veil",
+        "Yvette Lévy"
+      ],
+      "reponse": 0,
+      "explication": "Ginette Kolinka, rescapée des camps de la mort nazis et infatigable passeuse de mémoire auprès des jeunes générations, s'est éteinte, suscitant une vague d'hommages saluant « la conscience d'un siècle ».",
+      "lien": "https://www.franceinfo.fr/societe/antisemitisme/elle-etait-la-conscience-d-un-siecle-apres-la-mort-de-ginette-kolinka-le-monde-politique-et-associatif-salue-une-infatigable-passeuse-de-memoire_8322405.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/FkO_C3s_edTKM8IkYyRfndGVgHk/0x0:5184x2916/432x243/filters:format(jpg)/2026/12/10/6b19de34d07f5406224756.jpg"
+    },
+    {
+      "id": "d88d5211c3",
+      "date": "2026-12-10",
+      "type": "actu",
+      "question": "Selon un rapport publié par OpenAI, quelle quantité d'eau est nécessaire pour traiter environ 40 à 75 requêtes sur ChatGPT ?",
+      "choix": [
+        "Cinq litres",
+        "Un demi-litre",
+        "Deux litres",
+        "Dix litres"
+      ],
+      "reponse": 1,
+      "explication": "OpenAI a indiqué dans une étude que l'exécution d'environ 40 à 75 requêtes sur son modèle ChatGPT consomme approximativement un demi-litre d'eau.",
+      "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-demi-litre-d-eau-est-utilise-pour-environ-40-a-75-requetes-sur-chatgpt-selon-une-etude-d-openai_8322777.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/cM8TOvFJB6JJGGuVNHumIRPV4DQ/0x0:1024x576/432x243/filters:format(jpg)/2026/12/10/6b1a35dccce7b956678849.jpg"
     }
   ]
 }

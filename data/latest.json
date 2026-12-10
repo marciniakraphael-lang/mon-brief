@@ -1,246 +1,191 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "mode": "evening",
-  "updated": "2026-12-09T20:53:52.431494+01:00",
+  "updated": "2026-12-10T08:24:27.906131+01:00",
   "deja_presente": [],
-  "depuis_hier": [
-    {
-      "titre": "\"On a l'impression de voir le ciel avec des yeux superpuissants\" : que montrent les premières images du nouveau télescope spatial de la Nasa ?",
-      "lien": "https://www.franceinfo.fr/sciences/astronomie/on-a-l-impression-de-voir-le-ciel-avec-des-yeux-superpuissants-que-montrent-les-premieres-images-du-nouveau-telescope-spatial-de-la-nasa_8319798.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-08T18:00:03+01:00",
-      "resume": "La Nasa a dévoilé, lundi soir, les premières images capturées par son nouveau télescope spatial. Ce projet, dont le coût dépasse les 4 milliards de dollars, a été qualifié de magique par le patron de l'agence spatiale américaine. Ces clichés offrent une vision inédite et extrêmement détaillée du ciel.",
-      "contexte": "Le déploiement de télescopes spatiaux de nouvelle génération vise à repousser les limites de l'observation astronomique pour mieux comprendre la formation de l'univers. Ces outils permettent aux scientifiques d'analyser des phénomènes lointains avec une précision inaccessible depuis le sol terrestre.",
-      "image": "https://www.franceinfo.fr/pictures/m45Y-53Zdz4H7_Bd1WCDrqf3aEY/0x352:2000x1477/432x243/filters:format(jpg)/2026/12/08/6b1802ce1aaaf961065819.jpg"
-    },
-    {
-      "titre": "« Mariage au goût d’orange » : les noces douces et amères de Christophe Honoré",
-      "lien": "https://www.lemonde.fr/culture/article/2026/12/08/mariage-au-gout-d-orange-les-noces-douces-et-ameres-de-christophe-honore_6819526_3246.html",
-      "source": "Le Monde",
-      "date": "2026-12-08T18:00:00+01:00",
-      "resume": "Le réalisateur Christophe Honoré présente son nouveau film, « Mariage au goût d’orange ». Ce récit choral se déroule à la fin des années 1970 et dépeint les difficultés d'une famille marquée par la violence.",
-      "contexte": "Le cinéma français utilise souvent les drames familiaux pour explorer les traumatismes collectifs ou les évolutions sociales d'une époque donnée. Ce film s'inscrit dans une volonté de proposer une lecture réaliste du passé, sans chercher à l'idéaliser.",
-      "image": "https://img.lemde.fr/2026/12/03/649/0/5116/2558/644/322/60/0/63735f6_upload-1-4zmy1s4c7yxq-mariage-au-gou-t-d-orange-photo-2-le-olo-victor-pujebet.jpg"
-    },
-    {
-      "titre": "Mercure, la planète mystère : un voyage compliqué (1/2)",
-      "lien": "https://www.franceinfo.fr/replay-radio/mars-la-nouvelle-odyssee/podcast-mercure-la-planete-mystere-un-voyage-complique-1-2_8297649.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-08T15:38:00+01:00",
-      "resume": "Franceinfo consacre une série de podcasts à la planète Mercure, la plus proche du Soleil. Ce programme en deux parties propose d'explorer cette planète méconnue après avoir étudié Mars.",
-      "contexte": "L'exploration planétaire est un enjeu majeur pour comprendre l'histoire du système solaire. Mercure reste un sujet d'étude complexe en raison de sa proximité immédiate avec l'étoile centrale, ce qui complique les missions d'observation directe.",
-      "image": "https://www.franceinfo.fr/pictures/kiJG3DWaHBzkLpUU5gxOkpmzqjk/0x432:4515x2972/432x243/filters:format(jpg)/2026/12/07/6b16c17da30a9674051738.jpg"
-    }
-  ],
+  "depuis_hier": [],
   "aujourdhui": [
     {
-      "titre": "🔴 La passeuse de mémoire Ginette Kolinka, l'une des dernières survivantes d'Auschwitz, est morte",
-      "lien": "https://www.france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans",
-      "source": "France 24 · Le Monde",
-      "date": "2026-12-09T20:48:29+01:00",
-      "resume": "Ginette Kolinka, l'une des dernières survivantes du camp d'extermination d'Auschwitz-Birkenau, est décédée à l'âge de 101 ans. Déportée en 1944, elle avait longtemps gardé le silence avant de devenir une figure majeure de la transmission de la mémoire de la Shoah. Elle a consacré les dernières décennies de sa vie à témoigner auprès des jeunes générations sur la barbarie nazie.",
-      "contexte": "Son décès marque la disparition d'une voix essentielle qui incarnait le devoir de mémoire en France. Ce travail de transmission est considéré comme crucial pour prévenir la montée de l'antisémitisme et sensibiliser aux dangers des idéologies extrémistes.",
-      "image": "https://img.lemde.fr/2026/04/28/886/0/5328/2664/644/322/60/0/6d4e37b_upload-1-ibtulnb7bxwm-ginette-001l1160871-modifier.jpg"
-    },
-    {
-      "titre": "Liban : l'État peut-il tenir tête au Hezbollah ?",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261209-liban-l-%C3%A9tat-peut-il-tenir-t%C3%AAte-au-hezbollah",
-      "source": "France 24",
-      "date": "2026-12-09T20:39:23+01:00",
-      "resume": "Le Liban traverse une période de fortes tensions marquées par des blocages routiers, notamment à Beyrouth, orchestrés par des partisans du Hezbollah. Ces troubles font suite à la décision du gouvernement de traduire en justice 13 personnes accusées de trafic d'explosifs pour le compte du mouvement chiite. Des affrontements ont causé plus d'une centaine de blessés parmi les forces de l'ordre.",
-      "contexte": "Cet événement illustre la fragilité de l'autorité de l'État libanais face au Hezbollah, qui dispose de sa propre puissance militaire et politique. Ce bras de fer pose un enjeu majeur de souveraineté pour le pays, alors que le gouvernement tente d'imposer le respect des lois nationales sur l'ensemble du territoire.",
-      "image": "https://s.france24.com/media/display/1ea77c0e-f3fa-11f1-80ae-efe0e62d6892/w:1024/p:16x9/AP26343290123531.jpg"
-    },
-    {
-      "titre": "EN DIRECT, budget 2027 : le groupe RN ne votera pas les motions de censure déposées par la gauche",
-      "lien": "https://www.lemonde.fr/politique/live/2026/12/09/en-direct-budget-2027-le-groupe-rn-ne-votera-pas-les-motions-de-censure-deposees-par-la-gauche_6819389_823448.html",
-      "source": "Le Monde · franceinfo",
-      "date": "2026-12-09T20:19:45+01:00",
-      "resume": "Le gouvernement français, dirigé par Sébastien Lecornu, s'apprête à faire face à deux motions de censure déposées par la gauche, qui seront examinées vendredi à 9 heures. Parallèlement, le Premier ministre devrait recourir à l'article 49.3 de la Constitution pour faire adopter le projet de budget de l'État après l'adoption du budget de la Sécurité sociale par le Sénat. Le groupe Rassemblement National a confirmé qu'il ne voterait pas les motions de censure déposées par la gauche.",
-      "contexte": "L'utilisation du 49.3 est une procédure constitutionnelle permettant de faire adopter un texte sans vote, sauf si une motion de censure renverse le gouvernement. Le refus du RN de soutenir les motions de la gauche est un élément déterminant pour la survie du gouvernement dans un contexte parlementaire sans majorité absolue.",
-      "image": "https://img.lemde.fr/2026/12/08/910/0/8000/4000/644/322/60/0/fe7362e_upload-1-q9cjf4fs2uem-jmug261208030.jpg"
-    },
-    {
-      "titre": "Négociations commerciales : les industriels de l’agroalimentaire inquiets face aux premières offres des distributeurs",
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/09/negociations-commerciales-les-industriels-de-l-agroalimentaire-inquiets-face-aux-premieres-offres-des-distributeurs_6819838_3234.html",
-      "source": "Le Monde",
-      "date": "2026-12-09T20:02:58+01:00",
-      "resume": "Les industriels de l'agroalimentaire ont exprimé, mercredi 9 décembre, leur vive inquiétude concernant les premières offres de prix proposées par la grande distribution lors des négociations commerciales. Le lobby du secteur a dénoncé des exigences jugées déraisonnables, soulignant la fragilité économique actuelle de la filière.",
-      "contexte": "Ces négociations annuelles sont un moment critique pour la fixation des prix alimentaires en France. Les tensions entre distributeurs et fournisseurs reflètent les difficultés à équilibrer les marges des entreprises face à l'inflation tout en préservant le pouvoir d'achat des consommateurs.",
-      "image": "https://img.lemde.fr/2026/12/09/500/0/6000/3000/644/322/60/0/694ca3b_upload-1-oam2fcb66pif-afp-20250905-73hk2zq-v2-highres-francefoodindustryeconomie.jpg"
-    },
-    {
-      "titre": "\"Un jour historique\", salue le mouvement Be Brave France après le vote de l'imprescriptibilité des crimes sexuels sur mineurs",
-      "lien": "https://www.franceinfo.fr/societe/enfance-et-adolescence/un-jour-historique-salue-le-mouvement-be-brave-france-apres-le-vote-de-l-imprescriptibilite-des-crimes-sexuels-sur-mineurs_8322147.html#xtor=RSS-3-[lestitres]",
+      "titre": "Budget : la commission mixte paritaire n'a pas été conclusive, le texte va être examiné en seconde lecture à l'Assemblée nationale",
+      "lien": "https://www.franceinfo.fr/economie/budget/direct-budget-la-commission-mixte-paritaire-n-a-pas-ete-conclusive-le-texte-va-etre-examine-en-seconde-lecture-a-l-assemblee-nationale_8323035.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-09T19:39:24+01:00",
-      "resume": "L'Assemblée nationale a adopté mercredi un projet de loi visant à renforcer la protection des enfants, incluant une mesure phare : l'imprescriptibilité des crimes sexuels commis sur mineurs. Ce texte doit désormais faire l'objet d'un ultime vote au Sénat, prévu le 17 décembre prochain.",
-      "contexte": "L'imprescriptibilité permet aux victimes de poursuivre leurs agresseurs sans limite de temps, même longtemps après les faits. Cette évolution législative répond à une demande croissante de la société civile pour mieux reconnaître les traumatismes des victimes et faciliter l'accès à la justice.",
-      "image": "https://www.franceinfo.fr/pictures/inDUjJ6n7n0-GJILZjleJa6x19s/0x0:9504x5346/432x243/filters:format(jpg)/2026/12/09/6b199772165ab349962758.jpg"
+      "date": "2026-12-10T08:15:02+01:00",
+      "resume": "La commission mixte paritaire chargée de trouver un compromis sur le budget de l'État n'a pas été conclusive. En conséquence, le texte budgétaire doit être examiné en seconde lecture par les députés à l'Assemblée nationale. Face à l'absence de majorité claire, le gouvernement, par la voix de Sébastien Lecornu, pourrait de nouveau recourir à l'article 49.3 de la Constitution pour faire adopter la loi sans vote.",
+      "contexte": "Le parcours des textes budgétaires est devenu particulièrement complexe depuis la recomposition de l'Assemblée nationale sans majorité absolue pour l'exécutif. L'échec d'une commission mixte paritaire, qui réunit députés et sénateurs, renvoie traditionnellement le dernier mot à la chambre basse. Le recours répété à l'article 49.3 expose toutefois le gouvernement à des motions de censure susceptibles de faire chuter le cabinet.",
+      "image": "https://www.franceinfo.fr/pictures/Eyv7T6k88s7pOVFR1U0eoZu-odQ/0x0:1024x576/432x243/filters:format(jpg)/2026/12/10/6b1a514fc9ca5256326978.jpg"
     },
     {
-      "titre": "La Ligue 1 de retour sur beIN Sports, est-ce vraiment une aubaine pour le foot français ?",
-      "lien": "https://www.franceinfo.fr/sports/foot/ligue-1/le-ligue-1-de-retour-sur-bein-sports-est-ce-vraiment-une-aubaine-pour-le-foot-francais_8322060.html#xtor=RSS-3-[lestitres]",
+      "titre": "Pour l'élection présidentielle, 42% des Français envisagent de consulter un outil d’intelligence artificielle pour les aider à faire leur choix",
+      "lien": "https://www.franceinfo.fr/elections/pour-l-election-presidentielle-42-des-francais-envisagent-de-consulter-un-outil-d-intelligence-artificielle-pour-les-aider-a-faire-leur-choix_8322942.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-09T19:34:35+01:00",
-      "resume": "La Ligue de Football Professionnel (LFP) a officiellement attribué les droits de diffusion de la Ligue 1 à la chaîne beIN Sports à partir de la saison 2027-2028. Cette décision clôt un long feuilleton concernant le modèle économique de la diffusion télévisée du championnat de France.",
-      "contexte": "Le choix des diffuseurs est un enjeu financier vital pour les clubs français, dont le budget dépend largement des revenus des droits TV. Ce secteur est en pleine mutation face à la multiplication des plateformes et aux attentes des supporters.",
-      "image": "https://www.franceinfo.fr/pictures/is9BqKInW8DeBU_BdapLHaFy3oA/0x0:7238x4071/432x243/filters:format(jpg)/2026/12/09/6b19871cac3b2703098993.jpg"
+      "date": "2026-12-10T08:08:12+01:00",
+      "resume": "Selon une étude récente, 42 % des Français déclarent envisager de recourir à des outils d'intelligence artificielle pour les aiguiller dans leur choix lors de la prochaine élection présidentielle. L'enquête précise toutefois que ces technologies ne supplantent pas les canaux d'information traditionnels. L'intelligence artificielle n'arrive en effet qu'au 13e rang sur 14 parmi les sources utilisées par les citoyens pour suivre la campagne.",
+      "contexte": "La montée en puissance des agents conversationnels génératifs modifie progressivement les modes d'accès à l'information et à l'actualité politique. Les observateurs surveillent de près ces usages en raison des risques d'hallucinations, de biais algorithmiques ou de désinformation susceptibles d'altérer le débat démocratique. Malgré une curiosité croissante, les électeurs continuent pour l'instant de privilégier massivement les médias établis pour former leur opinion.",
+      "image": "https://www.franceinfo.fr/pictures/lu0nuKm6vRDgl23rQPD0qhlptco/0x0:4327x2433/432x243/filters:format(jpg)/2026/12/10/6b1a3da6c6e7f980030175.jpg"
     },
     {
-      "titre": "« Tout ce qu’on pouvait craindre s’est matérialisé » : avis de tempête sur la cybersécurité, confrontée aux progrès de l’IA",
-      "lien": "https://www.lemonde.fr/pixels/article/2026/12/09/tout-ce-qu-on-pouvait-craindre-s-est-materialise-avis-de-tempete-sur-la-cybersecurite-confrontee-aux-progres-de-l-ia_6819834_4408996.html",
-      "source": "Le Monde",
-      "date": "2026-12-09T19:30:04+01:00",
-      "resume": "Les experts en cybersécurité alertent sur une recrudescence des menaces numériques, exacerbées par les progrès rapides de l'intelligence artificielle. Les cyberattaques deviennent plus automatisées et sophistiquées, fragilisant les systèmes de défense et le chiffrement des données.",
-      "contexte": "L'intelligence artificielle est une arme à double tranchant : si elle permet de mieux détecter les intrusions, elle offre aussi aux pirates des outils puissants pour exploiter les vulnérabilités. Cela force les entreprises et les États à repenser en permanence leur stratégie de sécurité informatique.",
-      "image": "https://img.lemde.fr/2026/12/09/204/0/3000/1500/644/322/60/0/3d0adb5_upload-1-rjip8jrbnyrr-ia-evaluation-cybersecurite.jpg"
+      "titre": "L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an",
+      "lien": "https://www.franceinfo.fr/sante/hopital/info-radio-france-l-ia-de-google-suspecte-de-surcharger-les-centres-de-regulation-du-samu-les-appels-en-forte-hausse-sur-un-an_8323029.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-10T07:56:04+01:00",
+      "resume": "Les centres de régulation du Samu constatent une augmentation anormale de leurs appels sur un an, et des urgentistes mettent en cause l'intelligence artificielle déployée par Google il y a quelques mois. Selon les soignants interrogés, l'outil inciterait fréquemment les internautes à contacter directement les services d'urgence pour des symptômes bénins. Cette situation provoque des tensions opérationnelles dans plusieurs services d'aide médicale urgente à travers le territoire.",
+      "contexte": "Le recours aux moteurs de recherche et aux outils d'intelligence artificielle pour s'auto-diagnostiquer est une pratique courante, mais qui tend à susciter de l'anxiété chez les patients. Les algorithmes de santé appliquent souvent des principes de précaution maximaux pour limiter leur responsabilité juridique, ce qui peut conduire à préconiser un appel d'urgence au moindre doute. Cet afflux de consultations non urgentes risque d'engorger des plateformes de régulation déjà sous tension structurelle en raison du manque de personnel.",
+      "image": "https://www.franceinfo.fr/pictures/h7X3mhRzwbjoTVytENn6ilzElBE/0x0:8192x4608/432x243/filters:format(jpg)/2026/12/07/6b1722c6bf8a1404789215.jpg"
     },
     {
-      "titre": "En Ethiopie, le féminicide de l’athlète Firehiwot Gesese, dernier en date d’une série de meurtres touchant des sportives de haut niveau",
-      "lien": "https://www.lemonde.fr/afrique/article/2026/12/09/en-ethiopie-le-feminicide-de-l-athlete-firehiwot-gesese-dernier-en-date-d-une-serie-de-meurtres-touchant-des-sportives-de-haut-niveau_6819835_3212.html",
-      "source": "Le Monde",
-      "date": "2026-12-09T19:30:00+01:00",
-      "resume": "L'athlète éthiopienne Firehiwot Gesese, âgée de 20 ans, a été assassinée par son mari à son domicile. Ce féminicide s'inscrit dans une série de meurtres visant des sportives de haut niveau dans le pays.",
-      "contexte": "Ce drame met en exergue la persistance des violences conjugales en Éthiopie et le manque de dispositifs de protection efficaces. La vulnérabilité des femmes dans ce contexte soulève des questions sur l'efficacité des politiques publiques de prévention et de soutien.",
-      "image": "https://img.lemde.fr/2026/12/09/42/0/4328/2164/644/322/60/0/251fa26_upload-1-vwiwfjfv7q6t-epalivenine076480.jpg"
+      "titre": "Allemagne : l'extrême droite au pouvoir en Saxe-Anhalt, coup dur pour le chancelier Merz",
+      "lien": "https://www.franceinfo.fr/monde/europe/allemagne/allemagne-l-extreme-droite-au-pouvoir-en-saxe-anhalt-coup-dur-pour-le-chancelier-merz_8323023.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-10T07:54:23+01:00",
+      "resume": "Le parti d'extrême droite AfD est parvenu au pouvoir dans le land de Saxe-Anhalt, marquant un revers politique d'ampleur pour le chancelier allemand Friedrich Merz. Cette progression traduit l'échec de la coalition fédérale à endiguer l'influence croissante des mouvements radicaux dans l'est du pays. La position du chef du gouvernement est d'autant plus fragilisée que des rumeurs de collusion avec l'extrême droite visent certains cadres de son propre parti.",
+      "contexte": "La vie politique allemande repose historiquement sur le principe du « cordon sanitaire », une règle tacite par laquelle les partis traditionnels refusent toute alliance ou coopération avec l'extrême droite. Une brèche dans cette stratégie au niveau régional représente un séisme politique qui fragilise la stabilité du pouvoir central. Cette situation illustre également les fractures persistantes entre les Länder de l'ancienne Allemagne de l'Est et le reste du pays, sur fond de mécontentement économique et migratoire.",
+      "image": "https://www.franceinfo.fr/pictures/opQh_4Rs8rT9a6D_OnlZnVBI0lA/203x0:1696x840/432x243/filters:format(jpg)/2026/12/10/6b1a4b6a8c949192127137.jpg"
+    },
+    {
+      "titre": "Pour lutter contre la soumission chimique, les laboratoires pharmaceutiques incités à rendre certains médicaments plus détectables",
+      "lien": "https://www.franceinfo.fr/societe/harcelement-sexuel/pour-lutter-contre-la-soumission-chimique-les-laboratoires-pharmaceutiques-incites-a-rendre-certains-medicaments-plus-detectables_8055179.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo · Le Monde",
+      "date": "2026-12-10T07:53:35+01:00",
+      "resume": "L'Agence nationale de sécurité du médicament (ANSM) a émis des recommandations à destination des laboratoires pharmaceutiques pour lutter contre la soumission chimique. L'agence préconise de fabriquer certains médicaments avec des couleurs, des textures ou des odeurs spécifiques et identifiables. L'objectif est de permettre aux victimes potentielles de repérer immédiatement si une substance anormale a été introduite dans leur verre ou leur boisson.",
+      "contexte": "La soumission chimique consiste à administrer à l'insu d'une personne des substances psychoactives ou sédatives dans le but de commettre des agressions, souvent de nature sexuelle. Le sujet a pris une place centrale dans le débat public ces derniers mois, notamment lors de procès retentissants mettant en lumière l'ampleur du phénomène. En modifiant les propriétés physiques des molécules les plus détournées, les autorités de santé espèrent dissuader les agresseurs et faciliter la détection précoce des tentatives d'intoxication.",
+      "image": "https://www.franceinfo.fr/pictures/CeyIMu4C_83TIzOwbhQAWHgMO7I/0x0:3543x1992/432x243/filters:format(jpg)/2026/12/10/6b1a4bdce42bd996492223.jpg"
+    },
+    {
+      "titre": "Sept policiers municipaux de Villeneuve-Saint-Georges jugés pour violences aggravées",
+      "lien": "https://www.franceinfo.fr/faits-divers/justice-proces/sept-policiers-municipaux-de-villeneuve-saint-georges-juges-pour-violences-aggravees_8322999.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-10T07:50:43+01:00",
+      "resume": "Sept agents de la police municipale de Villeneuve-Saint-Georges comparaissent devant la justice pour des faits de violences aggravées. Six victimes ont dénoncé des coups ainsi que des insultes commis par les prévenus lors de différentes interventions. La défense des parties civiles pointe notamment une dérive des méthodes de travail constatée depuis l'entrée en fonction de la nouvelle maire de la commune.",
+      "contexte": "Le rôle et les prérogatives des polices municipales se sont considérablement accrus ces dernières années en France, souvent pour pallier le manque d'effectifs de la police nationale. Cette montée en puissance s'accompagne régulièrement de débats sur le niveau de formation, l'encadrement hiérarchique et le contrôle déontologique de ces agents. Les procédures pour violences au sein des forces de sécurité locale soulèvent également la question de la responsabilité des élus municipaux dans la doctrine de maintien de l'ordre adoptée sur leur territoire.",
+      "image": "https://www.franceinfo.fr/pictures/RcDkPiRPIRzRCCo8m4xnwmbYANI/0x311:6048x3713/432x243/filters:format(jpg)/2026/12/10/6b1a4b7bc7ea8607307016.jpg"
+    },
+    {
+      "titre": "Le patron du FBI s'est rendu à Moscou, une première depuis 2013",
+      "lien": "https://www.franceinfo.fr/monde/russie/le-patron-du-fbi-s-est-rendu-a-moscou-une-premiere-depuis-2013_8323014.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-10T07:48:05+01:00",
+      "resume": "Le directeur du FBI, Kash Patel, a effectué un déplacement officiel à Moscou, ce qui constitue une première pour un titulaire de ce poste depuis 2013. Selon le ministre de la Justice américain, ce voyage visait à assurer des tâches de coordination, du travail technique et des discussions directes avec ses homologues russes. Aucun autre détail sur le calendrier exact ou le contenu exhaustif des pourparlers n'a été divulgué.",
+      "contexte": "Les canaux de communication diplomatiques et sécuritaires de haut niveau entre Washington et Moscou étaient réduits au strict minimum depuis le début du conflit à grande échelle en Ukraine en 2022. Une visite publique du chef de la police fédérale américaine en Russie traduit une volonté de maintenir un canal technique opérationnel, généralement centré sur la lutte contre la grande cybercriminalité, le terrorisme ou les échanges de prisonniers. Cette initiative intervient dans un climat de recomposition stratégique globale sous la nouvelle administration américaine.",
+      "image": "https://www.franceinfo.fr/pictures/UldNVv3kmQYU4RDRgkXWC2GFnNE/0x0:1200x675/432x243/filters:format(jpg)/2026/12/10/6b1a4adf597af986729812.jpg"
+    },
+    {
+      "titre": "L’industrie de défense en Europe connaît une croissance record mais s'inquiète des freins liés à des divisions qui perdurent sur le Vieux continent",
+      "lien": "https://www.franceinfo.fr/replay-radio/le-brief-eco/l-industrie-de-defense-en-europe-connait-une-croissance-record-mais-s-inquiete-des-freins-lies-a-des-divisions-qui-perdurent-sur-le-vieux-continent_8300511.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-10T07:37:20+01:00",
+      "resume": "L'industrie de défense européenne enregistre actuellement une croissance sans précédent, tirée par le réarmement face à la multiplication des crises internationales. Malgré cette dynamique économique, les dirigeants du secteur expriment des inquiétudes face aux persistantes divisions politiques sur le Vieux Continent. Les entreprises signalent également d'importants freins opérationnels liés à des défis techniques, aux capacités industrielles de production et au manque de main-d'œuvre qualifiée.",
+      "contexte": "Le retour de conflits majeurs aux frontières de l'Europe a poussé les États membres à accroître significativement leurs budgets militaires pour reconstituer leurs stocks et moderniser leurs arsenaux. Néanmoins, l'Union européenne peine à coordonner ses achats d'armes, de nombreux pays préférant acheter du matériel américain plutôt que de soutenir une filière industrielle commune. Les industriels doivent ainsi composer avec des cycles de commande parfois incertains tout en tentant d'accélérer leurs cadences de fabrication.",
+      "image": "https://www.franceinfo.fr/pictures/CS-PXnfNFpMSMDjUzXb35zENiQI/0x110:2121x1304/432x243/filters:format(jpg)/2021/12/25/phpouoMZi.jpg"
+    },
+    {
+      "titre": "Arabie saoudite : les Houthis du Yémen attaquent la capitale, 13 blessés recensés",
+      "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/arabie-saoudite-les-houthis-du-yemen-attaquent-la-capitale-13-blesses-recenses_8323008.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-10T07:36:53+01:00",
+      "resume": "Les rebelles yéménites houthis ont mené une nouvelle offensive d'envergure contre l'Arabie saoudite, ciblant des infrastructures énergétiques ainsi que la capitale, Riyad. Cette attaque transfrontalière a fait au moins 13 blessés, selon les bilans répertoriés. Ces tirs marquent un nouvel épisode d'affrontements armés directs entre la milice pro-iranienne et le royaume saoudien.",
+      "contexte": "La guerre au Yémen oppose depuis des années le pouvoir soutenu par une coalition menée par Riyad aux rebelles houthis, appuyés par Téhéran. Bien qu'une trêve fragile ait réduit l'intensité des combats ces derniers temps, les tensions régionales liées à la situation au Proche-Orient ravivent régulièrement les attaques contre les intérêts stratégiques saoudiens. En frappant la capitale et les installations pétrolières, les insurgés cherchent à démontrer leur force de frappe et à faire pression sur l'économie saoudienne.",
+      "image": "https://www.franceinfo.fr/pictures/maVhPBAJ7AXaFWkwTVd5-933YGU/199x0:1709x849/432x243/filters:format(jpg)/2026/12/10/6b1a486d3b1b9339432083.jpg"
+    },
+    {
+      "titre": "\"Elle était la conscience d'un siècle\" : après la mort de Ginette Kolinka, le monde politique et associatif salue une \"infatigable passeuse de mémoire\"",
+      "lien": "https://www.franceinfo.fr/societe/antisemitisme/elle-etait-la-conscience-d-un-siecle-apres-la-mort-de-ginette-kolinka-le-monde-politique-et-associatif-salue-une-infatigable-passeuse-de-memoire_8322405.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-10T07:25:45+01:00",
+      "resume": "L'ancienne déportée Ginette Kolinka est décédée, suscitant de nombreux hommages au sein du monde politique et associatif qui a salué une infatigable passeuse de mémoire. Rescapée des camps de la mort nazis, elle consacrait sa vie à témoigner auprès des jeunes générations et à combattre l'antisémitisme. Plusieurs personnalités ont souligné son rôle majeur, la qualifiant de « conscience d'un siècle ».",
+      "contexte": "La disparition progressive des derniers survivants de la Shoah pose avec urgence la question de la perpétuation du devoir de mémoire dans les sociétés contemporaines. Ginette Kolinka parcourait inlassablement les collèges et lycées pour raconter son vécu à Auschwitz-Birkenau et alerter sur les dérives du racisme et de la haine. Son décès intervient à une période marquée par une résurgence des actes antisémites en Europe, rendant d'autant plus crucial le passage de relais mémoriel vers les supports pédagogiques et historiques.",
+      "image": "https://www.franceinfo.fr/pictures/FkO_C3s_edTKM8IkYyRfndGVgHk/0x0:5184x2916/432x243/filters:format(jpg)/2026/12/10/6b19de34d07f5406224756.jpg"
+    },
+    {
+      "titre": "Un demi-litre d'eau est utilisé pour \"environ 40 à 75 requêtes\" sur ChatGPT, selon une étude d'OpenAI",
+      "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-demi-litre-d-eau-est-utilise-pour-environ-40-a-75-requetes-sur-chatgpt-selon-une-etude-d-openai_8322777.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-10T07:22:19+01:00",
+      "resume": "Selon une étude publiée par OpenAI, l'utilisation de son modèle ChatGPT consommerait environ un demi-litre d'eau pour traiter entre 40 et 75 requêtes d'utilisateurs. Les spécialistes du domaine ont salué ce rapport comme l'un des plus détaillés jamais diffusés par un géant technologique sur l'impact de ses outils. L'entreprise californienne s'est néanmoins abstenue de divulguer le volume total d'eau absorbé par l'ensemble de ses activités.",
+      "contexte": "Le fonctionnement des modèles d'intelligence artificielle requiert de gigantesques centres de données dont les serveurs informatiques chauffent intensément et nécessitent d'importantes quantités d'eau pour leur refroidissement. Alors que les épisodes de sécheresse et le stress hydrique se multiplient à l'échelle planétaire, l'empreinte environnementale des entreprises de la « tech » fait l'objet d'une surveillance accrue. Cette publication répond aux demandes de transparence formulées par les régulateurs, même si les données globales demeurent souvent confidentielles pour des raisons de concurrence.",
+      "image": "https://www.franceinfo.fr/pictures/cM8TOvFJB6JJGGuVNHumIRPV4DQ/0x0:1024x576/432x243/filters:format(jpg)/2026/12/10/6b1a35dccce7b956678849.jpg"
     }
   ],
-  "culture": [
-    {
-      "theme": "histoire",
-      "titre": "Le déchiffrement de la pierre de Rosette",
-      "texte": "Découverte en 1799 par des soldats français lors de la campagne d'Égypte menée par Bonaparte, la pierre de Rosette est un fragment de stèle en granodiorite. Elle présente un même décret royal promulgué en 196 avant notre ère, gravé en trois écritures distinctes : les hiéroglyphes égyptiens, l'écriture démotique et le grec ancien. Cette triple inscription a offert aux savants un point de comparaison providentiel pour percer le mystère des textes antiques. C'est le linguiste français Jean-François Champollion qui parvient en 1822 à comprendre le fonctionnement de ce système d'écriture mêlant idéogrammes et phonogrammes. Conservée au British Museum à Londres, cette stèle reste l'un des artefacts archéologiques les plus célèbres de l'histoire.",
-      "a_retenir": "Grâce à son décret gravé en trois écritures, la pierre de Rosette a permis à Champollion de déchiffrer les hiéroglyphes égyptiens.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Rosetta_Stone.JPG/960px-Rosetta_Stone.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "theme": "arts et littérature",
-      "titre": "La révolution du Bauhaus",
-      "texte": "Fondée en 1919 à Weimar par l'architecte Walter Gropius, l'école du Bauhaus a profondément marqué l'histoire de l'art et du design moderne. Son projet visait à abolir la frontière traditionnelle entre l'artiste et l'artisan pour concevoir des objets utilitaires adaptés à la production en série. L'établissement a réuni des enseignants illustres comme les peintres Vassily Kandinsky et Paul Klee, qui y développaient une réflexion neuve sur la forme et la couleur. Le style issu de cette école privilégie les structures géométriques épurées, l'usage de matériaux modernes comme le tube d'acier et le refus du décor superflu. Bien que contrainte de fermer ses portes sous la pression nazie en 1933, cette institution a durablement façonné l'architecture et le mobilier contemporains.",
-      "a_retenir": "Le Bauhaus a redéfini le design moderne en mariant exigence esthétique, fonctionnalité et méthodes de fabrication industrielle.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Bauhaus-Signet.svg/960px-Bauhaus-Signet.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "theme": "technologie",
-      "titre": "Le principe de la fibre optique",
-      "texte": "La fibre optique est un conducteur extrêmement fin, composé de verre de silice ou de plastique, conçu pour transmettre des informations sous forme d'impulsions lumineuses. Son fonctionnement repose sur le phénomène physique de réflexion totale interne, qui piège les rayons lumineux au cœur du fil et leur permet de parcourir de longues distances. Contrairement aux anciens câbles en cuivre, ce support offre des débits de transmission bien plus élevés et demeure insensible aux interférences électromagnétiques. Déroulée sur des centaines de milliers de kilomètres sous les océans, elle forme l'infrastructure invisible essentielle au fonctionnement d'Internet. Cette technologie a permis le développement des réseaux de télécommunication modernes en reliant les continents à la vitesse de la lumière.",
-      "a_retenir": "En guidant la lumière par réflexion interne, la fibre optique permet d'acheminer des flux massifs de données à très grande vitesse.",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Fibreoptic.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    }
-  ],
+  "culture": [],
   "quiz_jour": [
     {
-      "id": "0df33c1c6e",
-      "date": "2026-12-09",
+      "id": "cbe59ff8a9",
+      "date": "2026-12-10",
       "type": "actu",
-      "question": "À quel âge est décédée Ginette Kolinka, survivante d'Auschwitz ?",
+      "question": "D'après une étude récente, quelle proportion de Français déclare envisager de recourir à l'intelligence artificielle pour orienter son choix lors de la prochaine élection présidentielle ?",
       "choix": [
-        "101 ans",
-        "98 ans",
-        "105 ans",
-        "92 ans"
-      ],
-      "reponse": 0,
-      "explication": "L'article précise que Ginette Kolinka est décédée à l'âge de 101 ans.",
-      "lien": "https://www.france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans",
-      "image": "https://img.lemde.fr/2026/04/28/886/0/5328/2664/644/322/60/0/6d4e37b_upload-1-ibtulnb7bxwm-ginette-001l1160871-modifier.jpg"
-    },
-    {
-      "id": "df229cd747",
-      "date": "2026-12-09",
-      "type": "actu",
-      "question": "Quelle est la position du Rassemblement National concernant les motions de censure déposées par la gauche ?",
-      "choix": [
-        "Il soutient les motions de censure",
-        "Il dépose une motion de censure commune",
-        "Il ne votera pas les motions de censure",
-        "Il s'abstient de voter"
+        "55 %",
+        "29 %",
+        "42 %",
+        "18 %"
       ],
       "reponse": 2,
-      "explication": "Le groupe Rassemblement National a officiellement confirmé qu'il ne voterait pas les motions de censure déposées par la gauche.",
-      "lien": "https://www.lemonde.fr/politique/live/2026/12/09/en-direct-budget-2027-le-groupe-rn-ne-votera-pas-les-motions-de-censure-deposees-par-la-gauche_6819389_823448.html",
-      "image": "https://img.lemde.fr/2026/12/08/910/0/8000/4000/644/322/60/0/fe7362e_upload-1-q9cjf4fs2uem-jmug261208030.jpg"
+      "explication": "Selon une étude récente, 42 % des Français interrogés envisagent de consulter un outil d'intelligence artificielle pour les aiguiller dans leur vote lors de la prochaine élection présidentielle.",
+      "lien": "https://www.franceinfo.fr/elections/pour-l-election-presidentielle-42-des-francais-envisagent-de-consulter-un-outil-d-intelligence-artificielle-pour-les-aider-a-faire-leur-choix_8322942.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/lu0nuKm6vRDgl23rQPD0qhlptco/0x0:4327x2433/432x243/filters:format(jpg)/2026/12/10/6b1a3da6c6e7f980030175.jpg"
     },
     {
-      "id": "d822f6575b",
-      "date": "2026-12-09",
+      "id": "e504c40880",
+      "date": "2026-12-10",
       "type": "actu",
-      "question": "Quelle mesure phare a été adoptée par l'Assemblée nationale concernant les crimes sexuels sur mineurs ?",
+      "question": "Quelle mesure l'Agence nationale de sécurité du médicament (ANSM) préconise-t-elle auprès des laboratoires pour contrer la soumission chimique ?",
       "choix": [
-        "L'imprescriptibilité des crimes",
-        "L'interdiction de contact à vie",
-        "La création d'un registre national",
-        "L'augmentation des peines de prison"
-      ],
-      "reponse": 0,
-      "explication": "L'article mentionne l'adoption de l'imprescriptibilité des crimes sexuels commis sur mineurs.",
-      "lien": "https://www.franceinfo.fr/societe/enfance-et-adolescence/un-jour-historique-salue-le-mouvement-be-brave-france-apres-le-vote-de-l-imprescriptibilite-des-crimes-sexuels-sur-mineurs_8322147.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/inDUjJ6n7n0-GJILZjleJa6x19s/0x0:9504x5346/432x243/filters:format(jpg)/2026/12/09/6b199772165ab349962758.jpg"
-    },
-    {
-      "id": "0a6f6a0a03",
-      "date": "2026-12-09",
-      "type": "actu",
-      "question": "Quelle chaîne a obtenu les droits de diffusion de la Ligue 1 à partir de la saison 2027-2028 ?",
-      "choix": [
-        "TF1",
-        "Canal+",
-        "beIN Sports",
-        "Amazon Prime"
+        "L'obligation de vendre les somnifères uniquement sous forme d'ampoules injectables",
+        "Le remplacement des principes actifs sédatifs par des molécules non solubles dans l'alcool",
+        "La fabrication de certains médicaments avec des couleurs, textures ou odeurs identifiables",
+        "L'ajout d'une substance amère universelle dans l'ensemble des psychotropes"
       ],
       "reponse": 2,
-      "explication": "La LFP a attribué les droits de diffusion de la Ligue 1 à la chaîne beIN Sports pour la période 2027-2028.",
-      "lien": "https://www.franceinfo.fr/sports/foot/ligue-1/le-ligue-1-de-retour-sur-bein-sports-est-ce-vraiment-une-aubaine-pour-le-foot-francais_8322060.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/is9BqKInW8DeBU_BdapLHaFy3oA/0x0:7238x4071/432x243/filters:format(jpg)/2026/12/09/6b19871cac3b2703098993.jpg"
+      "explication": "L'ANSM recommande de concevoir certains médicaments avec des couleurs, des textures ou des odeurs spécifiques afin d'aider les victimes potentielles à déceler leur présence anormale dans une boisson.",
+      "lien": "https://www.franceinfo.fr/societe/harcelement-sexuel/pour-lutter-contre-la-soumission-chimique-les-laboratoires-pharmaceutiques-incites-a-rendre-certains-medicaments-plus-detectables_8055179.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/CeyIMu4C_83TIzOwbhQAWHgMO7I/0x0:3543x1992/432x243/filters:format(jpg)/2026/12/10/6b1a4bdce42bd996492223.jpg"
     },
     {
-      "id": "3129763f96",
-      "date": "2026-12-09",
+      "id": "72a094d5aa",
+      "date": "2026-12-10",
       "type": "actu",
-      "question": "Quel est le motif du décès de l'athlète éthiopienne Firehiwot Gesese ?",
+      "question": "Quel événement diplomatique survenu récemment constitue une première depuis 2013 entre les États-Unis et la Russie ?",
       "choix": [
-        "Un accident de la route",
-        "Une maladie soudaine",
-        "Un féminicide commis par son mari",
-        "Un accident lors d'un entraînement"
-      ],
-      "reponse": 2,
-      "explication": "L'article indique que l'athlète a été assassinée par son mari, un féminicide qui s'inscrit dans une série de meurtres touchant des sportives.",
-      "lien": "https://www.lemonde.fr/afrique/article/2026/12/09/en-ethiopie-le-feminicide-de-l-athlete-firehiwot-gesese-dernier-en-date-d-une-serie-de-meurtres-touchant-des-sportives-de-haut-niveau_6819835_3212.html",
-      "image": "https://img.lemde.fr/2026/12/09/42/0/4328/2164/644/322/60/0/251fa26_upload-1-vwiwfjfv7q6t-epalivenine076480.jpg"
-    },
-    {
-      "id": "59d73ea5f9",
-      "date": "2026-12-09",
-      "type": "culture",
-      "question": "Quel linguiste français a réussi à déchiffrer la pierre de Rosette en 1822 ?",
-      "choix": [
-        "Napoléon Bonaparte",
-        "Victor Hugo",
-        "Louis Pasteur",
-        "Jean-François Champollion"
-      ],
-      "reponse": 3,
-      "explication": "C'est Jean-François Champollion qui a percé le secret des écritures de la pierre de Rosette en 1822.",
-      "lien": "",
-      "image": ""
-    },
-    {
-      "id": "0df57ac113",
-      "date": "2026-12-09",
-      "type": "culture",
-      "question": "Quel phénomène physique permet à la fibre optique de transmettre des informations ?",
-      "choix": [
-        "La diffraction de la lumière",
-        "La réflexion totale interne",
-        "L'induction magnétique",
-        "La réfraction simple"
+        "Le rétablissement d'une ligne de communication d'urgence militaire directe",
+        "La visite officielle du directeur du FBI à Moscou",
+        "La réouverture complète des consulats américains sur le sol russe",
+        "La signature conjointe d'un accord bilatéral sur la cybersécurité"
       ],
       "reponse": 1,
-      "explication": "La fibre optique repose sur le phénomène de réflexion totale interne pour piéger la lumière au cœur du fil.",
-      "lien": "",
-      "image": ""
+      "explication": "Le directeur du FBI, Kash Patel, a effectué un déplacement officiel à Moscou pour des échanges techniques avec ses homologues russes, marquant une première à ce niveau depuis 2013.",
+      "lien": "https://www.franceinfo.fr/monde/russie/le-patron-du-fbi-s-est-rendu-a-moscou-une-premiere-depuis-2013_8323014.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/UldNVv3kmQYU4RDRgkXWC2GFnNE/0x0:1200x675/432x243/filters:format(jpg)/2026/12/10/6b1a4adf597af986729812.jpg"
+    },
+    {
+      "id": "e28b4ee0aa",
+      "date": "2026-12-10",
+      "type": "actu",
+      "question": "Quelle ancienne déportée et figure emblématique de la transmission de la mémoire de la Shoah est récemment décédée ?",
+      "choix": [
+        "Ginette Kolinka",
+        "Marceline Loridan-Ivens",
+        "Simone Veil",
+        "Yvette Lévy"
+      ],
+      "reponse": 0,
+      "explication": "Ginette Kolinka, rescapée des camps de la mort nazis et infatigable passeuse de mémoire auprès des jeunes générations, s'est éteinte, suscitant une vague d'hommages saluant « la conscience d'un siècle ».",
+      "lien": "https://www.franceinfo.fr/societe/antisemitisme/elle-etait-la-conscience-d-un-siecle-apres-la-mort-de-ginette-kolinka-le-monde-politique-et-associatif-salue-une-infatigable-passeuse-de-memoire_8322405.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/FkO_C3s_edTKM8IkYyRfndGVgHk/0x0:5184x2916/432x243/filters:format(jpg)/2026/12/10/6b19de34d07f5406224756.jpg"
+    },
+    {
+      "id": "d88d5211c3",
+      "date": "2026-12-10",
+      "type": "actu",
+      "question": "Selon un rapport publié par OpenAI, quelle quantité d'eau est nécessaire pour traiter environ 40 à 75 requêtes sur ChatGPT ?",
+      "choix": [
+        "Cinq litres",
+        "Un demi-litre",
+        "Deux litres",
+        "Dix litres"
+      ],
+      "reponse": 1,
+      "explication": "OpenAI a indiqué dans une étude que l'exécution d'environ 40 à 75 requêtes sur son modèle ChatGPT consomme approximativement un demi-litre d'eau.",
+      "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-demi-litre-d-eau-est-utilise-pour-environ-40-a-75-requetes-sur-chatgpt-selon-une-etude-d-openai_8322777.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/cM8TOvFJB6JJGGuVNHumIRPV4DQ/0x0:1024x576/432x243/filters:format(jpg)/2026/12/10/6b1a35dccce7b956678849.jpg"
     }
   ]
 }
