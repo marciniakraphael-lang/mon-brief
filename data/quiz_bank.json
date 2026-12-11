@@ -1,81 +1,6 @@
 {
   "questions": [
     {
-      "id": "b5b290070e",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Pour quelle raison Kylian Mbappé fait-il l'objet de critiques et de l'annulation de contrats publicitaires en Chine ?",
-      "choix": [
-        "Il a critiqué le régime économique chinois",
-        "Il a refusé de disputer un match amical",
-        "Il semble plaisanter au sujet de l'ancien dirigeant Mao Zedong dans une vidéo",
-        "Il a porté un maillot d'une équipe rivale"
-      ],
-      "reponse": 2,
-      "explication": "Une vague de critiques a suivi la diffusion en ligne d'une vidéo où le joueur français semble plaisanter au sujet de l'ancien dirigeant historique Mao Zedong.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261027-chine-kylian-mbapp%C3%A9-accus%C3%A9-d-offense-aux-sentiments-nationaux"
-    },
-    {
-      "id": "24e2c20266",
-      "date": "2026-10-27",
-      "type": "culture",
-      "question": "Quel personnage de légende est traditionnellement associé à l'invention du rugby en Angleterre ?",
-      "choix": [
-        "Arthur Wellesley de Wellington",
-        "Thomas Arnold",
-        "William Webb Ellis",
-        "Charles Dickens"
-      ],
-      "reponse": 2,
-      "explication": "Selon la légende populaire, le rugby est né lorsqu'un élève nommé William Webb Ellis a attrapé le ballon à pleines mains lors d'un match de football.",
-      "lien": ""
-    },
-    {
-      "id": "272c01f7dd",
-      "date": "2026-10-27",
-      "type": "culture",
-      "question": "Quelle civilisation de l'âge du bronze s'est épanouie sur l'île de Crète autour du palais de Cnossos ?",
-      "choix": [
-        "La civilisation minoenne",
-        "La civilisation troyenne",
-        "La civilisation mycénienne",
-        "La civilisation cycladique"
-      ],
-      "reponse": 0,
-      "explication": "La civilisation minoenne s'est développée sur l'île de Crète autour du palais de Cnossos avant sa fin marquée par l'éruption volcanique de l'île de Théra.",
-      "lien": ""
-    },
-    {
-      "id": "8b354bb366",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Quel footballeur a présenté ses excuses à la Chine après une polémique liée à une plaisanterie sur Mao Zedong ?",
-      "choix": [
-        "Paul Pogba",
-        "Kylian Mbappé",
-        "Antoine Griezmann",
-        "Karim Benzema"
-      ],
-      "reponse": 1,
-      "explication": "Kylian Mbappé a présenté ses excuses dans un communiqué après une plaisanterie maladroite sur Mao Zedong qui lui a fait perdre des partenariats.",
-      "lien": "https://www.franceinfo.fr/sports/foot/kylian-mbappe/jce-propos-etait-maladroit-kylian-mbappe-presente-ses-excuses-a-la-chine-apres-avoir-declenche-une-polemique-a-cause-d-une-plaisanterie-sur-mao-zedong_8255830.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "9ca508cc9d",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Quel taux de \"taxe émeutes\" pourrait prochainement s'appliquer aux contrats d'assurance auto et habitation ?",
-      "choix": [
-        "0,2 %",
-        "0,8 %",
-        "1,2 %",
-        "0,5 %"
-      ],
-      "reponse": 1,
-      "explication": "Une taxe émeutes de 0,8 % pourrait toucher les assurances automobile et habitation, pesant directement sur les assurés.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261027-une-taxe-%C3%A9meutes-de-0-8-pourrait-toucher-les-assurances-auto-et-habitation"
-    },
-    {
       "id": "1c1f003542",
       "date": "2026-10-27",
       "type": "actu",
@@ -9360,6 +9285,86 @@
       "explication": "La réaction de Maillard se produit lors de la cuisson entre des acides aminés et des sucres, principalement à partir de 140 °C.",
       "lien": "",
       "image": ""
+    },
+    {
+      "id": "61a74cb9ec",
+      "date": "2026-12-11",
+      "type": "actu",
+      "question": "Quel est le statut actuel de Didier Deschamps concernant sa carrière d'entraîneur ?",
+      "choix": [
+        "Il devient consultant pour la télévision",
+        "Il est en pause après son départ de l'équipe de France",
+        "Il a signé avec un nouveau club étranger",
+        "Il a officiellement annoncé sa retraite sportive"
+      ],
+      "reponse": 1,
+      "explication": "Didier Deschamps a déclaré dans une interview au média Kampo qu'il était simplement en pause.",
+      "lien": "https://www.franceinfo.fr/sports/foot/didier-deschamps/didier-deschamps-bientot-de-retour-sur-un-banc-de-touche-il-assure-qu-il-est-seulement-en-pause-apres-son-depart-de-l-equipe-de-france_8324760.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/BcSFhbt3wO7xdeegxkB_On5aSbI/0x0:5416x3046/432x243/filters:format(jpg)/2026/12/11/6b1bb2b764819059744108.jpg"
+    },
+    {
+      "id": "9fe9acce22",
+      "date": "2026-12-11",
+      "type": "actu",
+      "question": "Pourquoi le Rassemblement national a-t-il décidé de ne pas voter les motions de censure contre le gouvernement ?",
+      "choix": [
+        "Ils ont obtenu gain de cause sur l'indexation des pensions de retraite",
+        "Ils souhaitent éviter des élections législatives anticipées",
+        "Ils soutiennent officiellement la politique économique du gouvernement",
+        "Ils n'ont pas assez de députés pour faire tomber le gouvernement"
+      ],
+      "reponse": 0,
+      "explication": "Le Rassemblement national a annoncé qu'il ne voterait pas les motions après avoir obtenu satisfaction sur l'indexation des retraites.",
+      "lien": "https://www.franceinfo.fr/politique/direct-budget-les-deux-motions-de-censure-contre-le-gouvernement-lecornu-examinees-a-9-heures-a-l-assemblee-nationale_8324550.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/Liozz4iMllRRvQgeVUiNjv_yRZM/0x290:5583x3431/432x243/filters:format(jpg)/2026/12/11/6b1bb810c6bc9229343977.jpg"
+    },
+    {
+      "id": "7bb399fb08",
+      "date": "2026-12-11",
+      "type": "actu",
+      "question": "Quelle a été l'issue de l'enquête concernant le décès d'un homme de 99 ans dans un Ehpad à Elbeuf ?",
+      "choix": [
+        "L'enquête est toujours en cours d'instruction",
+        "Le directeur de l'Ehpad a été mis en examen",
+        "L'affaire a été classée sans suite",
+        "Le fils a été condamné à perpétuité"
+      ],
+      "reponse": 2,
+      "explication": "L'enquête pour assassinat a été classée sans suite car l'infraction a été jugée insuffisamment caractérisée.",
+      "lien": "https://www.franceinfo.fr/faits-divers/en-seine-maritime-l-enquete-pour-assassinat-classe-sans-suite-apres-la-mort-d-un-homme-de-99-ans-dans-un-ehpad-a-elbeuf_8324787.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/cBTrmqAWl2w4Koy5tGGezQAsM-s/0x0:4000x2250/432x243/filters:format(jpg)/2026/06/04/6a2164e372eee754008743.jpg"
+    },
+    {
+      "id": "2580a89611",
+      "date": "2026-12-11",
+      "type": "actu",
+      "question": "Quel est le montant total de l'effort budgétaire annoncé par Sébastien Lecornu pour 2027 ?",
+      "choix": [
+        "58 milliards d'euros",
+        "50 milliards d'euros",
+        "54 milliards d'euros",
+        "4 milliards d'euros"
+      ],
+      "reponse": 0,
+      "explication": "L'effort budgétaire a été porté à 58 milliards d'euros, suite à un ajout supplémentaire de 4 milliards.",
+      "lien": "https://www.franceinfo.fr/economie/budget/budget-2027-sebastien-lecornu-annonce-un-effort-supplementaire-de-4-milliards-d-euros_8324154.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/uvdiCg83OpZ7WROZvfILgLZq0ZA/0x193:5000x3006/432x243/filters:format(jpg)/2026/12/10/6b1b03e72e8d8217560859.jpg"
+    },
+    {
+      "id": "ae1442635c",
+      "date": "2026-12-11",
+      "type": "actu",
+      "question": "Combien de temps Sofiane Sehili a-t-il passé en prison en Russie ?",
+      "choix": [
+        "30 jours",
+        "51 jours",
+        "100 jours",
+        "60 jours"
+      ],
+      "reponse": 1,
+      "explication": "Sofiane Sehili raconte avoir passé 51 jours en prison en Russie lors de son aventure en ultra-cyclisme.",
+      "lien": "https://www.franceinfo.fr/sports/cyclisme/ce-qui-m-angoisse-c-est-de-potentiellement-passer-un-mois-avec-des-criminels-russes-il-a-passe-51-jours-en-prison-en-russie_8324793.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/o7lUJmLkm56Z3SB8ZE8yXscJFeE/327x0:682x628/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2025/09/08/sehili-68bf00159406d497650445.png"
     }
   ]
 }
