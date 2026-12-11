@@ -1,111 +1,6 @@
 {
   "questions": [
     {
-      "id": "1c1f003542",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Combien de ressortissants français ont été condamnés à la réclusion criminelle à perpétuité par un tribunal irakien pour appartenance à l'EI ?",
-      "choix": [
-        "Quatre",
-        "Dix",
-        "Deux",
-        "Six"
-      ],
-      "reponse": 3,
-      "explication": "Six Français ont été condamnés à la perpétuité (et un septième à 15 ans de prison) pour appartenance au groupe État islamique.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261027-irak-six-fran%C3%A7ais-condamn%C3%A9s-%C3%A0-la-perp%C3%A9tuit%C3%A9-pour-appartenance-%C3%A0-l-ei"
-    },
-    {
-      "id": "f58b0bba56",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Selon une enquête de l'Éducation nationale, quelle proportion d'élèves de CE2 déclare avoir subi des violences sexuelles à l'école ?",
-      "choix": [
-        "Un sur dix",
-        "Deux sur dix",
-        "La moitié",
-        "Quatre sur dix"
-      ],
-      "reponse": 3,
-      "explication": "L'enquête indique que quatre élèves de CE2 sur dix déclarent avoir subi des violences sexuelles au sein de leur établissement.",
-      "lien": "https://www.franceinfo.fr/societe/harcelement-sexuel/quatre-eleves-de-ce2-sur-dix-declarent-avoir-subi-des-violences-sexuelles-a-l-ecole-selon-une-enquete-de-l-education-nationale_8255653.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "51607accd7",
-      "date": "2026-10-27",
-      "type": "culture",
-      "question": "Selon la légende populaire, quel sport serait né grâce à William Webb Ellis qui aurait attrapé un ballon à pleines mains lors d'un match de football ?",
-      "choix": [
-        "Le rugby",
-        "Le handball",
-        "Le basketball",
-        "Le football américain"
-      ],
-      "reponse": 0,
-      "explication": "La légende attribue l'invention du rugby à William Webb Ellis dans la ville de Rugby en Angleterre.",
-      "lien": ""
-    },
-    {
-      "id": "4d69b28f68",
-      "date": "2026-10-27",
-      "type": "culture",
-      "question": "Sur quelle île s'est épanouie la civilisation minoenne autour du palais de Cnossos ?",
-      "choix": [
-        "La Sicile",
-        "Chypre",
-        "La Crète",
-        "La Corse"
-      ],
-      "reponse": 2,
-      "explication": "La civilisation minoenne s'est développée sur l'île de Crète et s'est illustrée notamment autour du palais de Cnossos.",
-      "lien": ""
-    },
-    {
-      "id": "ac3fafc46c",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Quel pays fait face à des inquiétudes concernant le retrait tchadien en 2027 qui pourrait compliquer les enquêtes de la CPI sur des crimes de guerre ?",
-      "choix": [
-        "La République centrafricaine",
-        "Le Mali",
-        "Le Soudan",
-        "Le Niger"
-      ],
-      "reponse": 2,
-      "explication": "L'article concerne le massacre d'El-Fasher et les criminels de guerre réfugiés au Tchad en lien avec la situation au Soudan.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261027-soudan-les-survivants-racontent-l-horreur-un-an-apr%C3%A8s-le-massacre-d-el-fasher"
-    },
-    {
-      "id": "28b78e6e02",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Quel dirigeant politique israélien fait face à des élections législatives cruciales qui font office de référendum sur son bilan après l'attaque du Hamas du 7 octobre 2023 ?",
-      "choix": [
-        "Benyamin Netanyahou",
-        "Yair Lapid",
-        "Benny Gantz",
-        "Gadi Eisenkot"
-      ],
-      "reponse": 0,
-      "explication": "Le Premier ministre Benyamin Netanyahou joue sa survie politique lors de ces élections face à son rival Gadi Eisenkot.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261027-elections-l%C3%A9gislatives-isra%C3%A9liennes-qui-est-gadi-eisenkot"
-    },
-    {
-      "id": "7286316689",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Quel est l'objet principal du projet de loi 'casseurs-payeurs' examiné par le Sénat ?",
-      "choix": [
-        "Taxer les bénéfices des entreprises du numérique",
-        "Engager la responsabilité solidaire des fauteurs de trouble et faciliter le retrait de contenus",
-        "Interdire totalement les réseaux sociaux",
-        "Créer un service civique obligatoire pour les jeunes"
-      ],
-      "reponse": 1,
-      "explication": "Le projet de loi aborde la responsabilité solidaire des fauteurs de trouble, la saisie de leurs prestations sociales et le retrait rapide de contenus en ligne.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261027-projet-de-loi-casseurs-payeurs-le-gouvernement-face-aux-r%C3%A9seaux-sociaux"
-    },
-    {
       "id": "6b672ce0fa",
       "date": "2026-10-27",
       "type": "actu",
@@ -9365,6 +9260,118 @@
       "explication": "Sofiane Sehili raconte avoir passé 51 jours en prison en Russie lors de son aventure en ultra-cyclisme.",
       "lien": "https://www.franceinfo.fr/sports/cyclisme/ce-qui-m-angoisse-c-est-de-potentiellement-passer-un-mois-avec-des-criminels-russes-il-a-passe-51-jours-en-prison-en-russie_8324793.html#xtor=RSS-3-[lestitres]",
       "image": "https://www.franceinfo.fr/pictures/o7lUJmLkm56Z3SB8ZE8yXscJFeE/327x0:682x628/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2025/09/08/sehili-68bf00159406d497650445.png"
+    },
+    {
+      "id": "fc3cf41f2b",
+      "date": "2026-12-11",
+      "type": "actu",
+      "question": "Quel âge avait la doyenne de l'humanité, la Britannique Ethel Caterham, dont le décès a été récemment annoncé ?",
+      "choix": [
+        "117 ans",
+        "122 ans",
+        "114 ans",
+        "120 ans"
+      ],
+      "reponse": 0,
+      "explication": "Ethel Caterham est décédée paisiblement dans son sommeil à l'âge de 117 ans et 111 jours en Angleterre.",
+      "lien": "https://www.franceinfo.fr/monde/royaume-uni/la-doyenne-de-l-humanite-la-britannique-ethel-caterham-est-morte-a-l-age-de-117-ans-et-111-jours_8325963.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/IQmXHuFgVoBchaEJN6H3yyX-rCE/0x329:961x870/432x243/filters:format(jpg)/2026/12/11/6b1c6eda9a7bd819050134.jpg"
+    },
+    {
+      "id": "e3ff485464",
+      "date": "2026-12-11",
+      "type": "actu",
+      "question": "Quel montant exceptionnel a été remporté par un joueur en France lors d'un récent tirage de l'EuroMillions ?",
+      "choix": [
+        "112 millions d'euros",
+        "75 millions d'euros",
+        "210 millions d'euros",
+        "157 millions d'euros"
+      ],
+      "reponse": 3,
+      "explication": "Un joueur a remporté le jackpot de 157 millions d'euros en France avec les numéros 22, 25, 32, 37, 39 et les étoiles 3 et 4.",
+      "lien": "https://www.franceinfo.fr/culture/euromillions-le-jackpot-de-157-millions-d-euros-remporte-en-france_8325975.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/pu8t4L5kIGpby1YLZNb7IgwbcSA/0x428:8192x5036/432x243/filters:format(jpg)/2026/12/11/6b1c7608af8b7080657131.jpg"
+    },
+    {
+      "id": "b4d6e8daba",
+      "date": "2026-12-11",
+      "type": "actu",
+      "question": "Dans quel territoire ultramarin Emmanuel Macron s'est-il rendu pour annoncer de nouveaux moyens contre le narcotrafic ?",
+      "choix": [
+        "En Guyane",
+        "En Martinique",
+        "En Guadeloupe",
+        "À La Réunion"
+      ],
+      "reponse": 1,
+      "explication": "Emmanuel Macron s'est déplacé en Martinique pour promettre un renforcement de la lutte contre le narcotrafic dans la région des Antilles.",
+      "lien": "https://la1ere.franceinfo.fr/guadeloupe/nous-l-emporterons-macron-annonce-de-nouveaux-moyens-contre-le-narcotrafic-aux-antilles-1766603.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/iCsxJWIfbrkwFPThqQZ9Yd_GfnA/432x243/filters:format(jpg)/2026/12/11/6b1c6ef6605a8886929461.jpg"
+    },
+    {
+      "id": "c2ca688c51",
+      "date": "2026-12-11",
+      "type": "actu",
+      "question": "Quel ancien président fait l'objet d'un vote de mise en accusation devant la Haute Cour de justice à Madagascar ?",
+      "choix": [
+        "Andry Rajoelina",
+        "Hery Rajaonarimampianina",
+        "Marc Ravalomanana",
+        "Didier Ratsiraka"
+      ],
+      "reponse": 0,
+      "explication": "L'Assemblée nationale malgache a voté la mise en accusation d'Andry Rajoelina pour des soupçons de mauvaise gestion de fonds et de contrats miniers.",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261211-madagascar-l-assembl%C3%A9e-nationale-vote-la-mise-en-accusation-de-l-ancien-pr%C3%A9sident-andry-rajoelina",
+      "image": "https://s.france24.com/media/display/5a9fb256-f5aa-11f1-8742-f11af202405b/w:1024/p:16x9/capture-93b69ed7-1.png"
+    },
+    {
+      "id": "5ad5fd6edb",
+      "date": "2026-12-11",
+      "type": "actu",
+      "question": "Quelle nation l'équipe de France féminine de handball a-t-elle battue pour son entrée dans le tour principal de l'Euro ?",
+      "choix": [
+        "Les Pays-Bas",
+        "La Norvège",
+        "Le Danemark",
+        "L'Espagne"
+      ],
+      "reponse": 0,
+      "explication": "Les handballeuses françaises ont dominé les Pays-Bas dès les premières minutes pour remporter leur premier match du tour principal.",
+      "lien": "https://www.franceinfo.fr/sports/handball/l-equipe-de-france-debute-tambour-battant-le-tour-principal-de-l-euro-de-handball-en-dominant-les-pays-bas_8325915.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/o84xrzgsXQ4SqYxIzbFHu46gulo/0x0:4053x2279/432x243/filters:format(jpg)/2026/12/11/6b1c65743cd70704293295.jpg"
+    },
+    {
+      "id": "919ca3f585",
+      "date": "2026-12-11",
+      "type": "culture",
+      "question": "Quel sport contemporain est considéré comme le descendant direct du jeu de paume ?",
+      "choix": [
+        "Le tennis de table",
+        "Le badminton",
+        "Le squash",
+        "Le tennis"
+      ],
+      "reponse": 3,
+      "explication": "Pratiqué dès le Moyen Âge en France, le jeu de paume est considéré comme l'ancêtre direct de la plupart des sports de raquette, en premier lieu le tennis.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "890542c9a0",
+      "date": "2026-12-11",
+      "type": "culture",
+      "question": "En physiologie, qu'est-ce que la proprioception ?",
+      "choix": [
+        "La capacité à percevoir la position du corps sans utiliser la vue",
+        "La sensibilité des papilles gustatives aux différentes saveurs",
+        "Le mécanisme d'adaptation de la vision dans l'obscurité",
+        "La faculté du cerveau à réguler la température interne du corps"
+      ],
+      "reponse": 0,
+      "explication": "La proprioception repose sur des récepteurs situés dans les muscles, tendons et articulations qui informent le cerveau de la position du corps sans l'aide des yeux.",
+      "lien": "",
+      "image": ""
     }
   ]
 }
