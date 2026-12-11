@@ -1,182 +1,178 @@
 {
   "date": "2026-12-11",
-  "mode": "evening",
-  "updated": "2026-12-11T09:58:15.611794+01:00",
-  "deja_presente": [],
+  "mode": "morning",
+  "updated": "2026-12-11T20:54:51.408442+01:00",
+  "deja_presente": [
+    {
+      "titre": "L'Union Européenne va légiférer pour mettre fin à l'élevage des poules en cage",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261210-l-union-europ%C3%A9enne-va-l%C3%A9gif%C3%A9rer-pour-mettre-fin-%C3%A0-l-%C3%A9levage-des-poules-en-cage",
+      "source": "France 24",
+      "date": "2026-12-10T19:32:32+01:00",
+      "resume": "La Commission européenne a annoncé son intention d'interdire l'élevage de poules pondeuses en cage d'ici 12 ans. Cette décision fait suite à une injonction de la Cour de justice de l'Union européenne, saisie après une pétition ayant recueilli 1,5 million de signatures. Actuellement, un tiers des poules pondeuses dans l'UE sont encore élevées en cage, avec des disparités importantes selon les États membres.",
+      "contexte": "Cette mesure s'inscrit dans un mouvement croissant en faveur du bien-être animal au sein de l'Union européenne. Elle répond à une pression citoyenne forte et à une évolution des standards éthiques, visant à harmoniser les conditions d'élevage à travers le bloc communautaire tout en répondant aux attentes des consommateurs.",
+      "image": "https://s.france24.com/media/display/b8858108-f4c3-11f1-8ec9-af8654021c81/w:1024/p:16x9/capture-9853d7db.jpg"
+    },
+    {
+      "titre": "Rima Hassan fait appel de sa condamnation pour apologie du terrorisme, et saisit la CEDH après le classement de sa plainte contre Laurent Nuñez",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/10/rima-hassan-fait-appel-de-sa-condamnation-pour-apologie-du-terrorisme-et-saisit-la-cedh-apres-le-classement-de-sa-plainte-contre-laurent-nunez_6820368_3225.html",
+      "source": "Le Monde · franceinfo",
+      "date": "2026-12-10T19:24:39+01:00",
+      "resume": "L'eurodéputée LFI Rima Hassan a fait appel de sa condamnation du 30 novembre pour apologie du terrorisme, liée à un tweet citant un auteur japonais impliqué dans un attentat. Parallèlement, elle a annoncé saisir la Cour européenne des droits de l'homme (CEDH) après le classement sans suite de sa plainte contre le préfet Laurent Nuñez. Ces procédures interviennent dans un contexte de polémiques médiatiques entourant l'élue, notamment sur des rumeurs concernant sa garde à vue en avril.",
+      "contexte": "Ces actions judiciaires illustrent les tensions politiques et juridiques fortes entourant les prises de position de l'élue sur le conflit au Proche-Orient. Le recours à la CEDH est une étape ultime pour contester des décisions judiciaires nationales lorsque les plaignants estiment que leurs droits fondamentaux ou la procédure ont été bafoués.",
+      "image": "https://img.lemde.fr/2026/12/10/71/0/2945/1472/644/322/60/0/34a831c_ftp-1-1khhnegvvbs7-afp-e24y4t8.jpg"
+    },
+    {
+      "titre": "\"Prête\" à la reprise des négociations de paix en Ukraine, la France \"regrette que la Russie continue de se dérober\", selon Emmanuel Macron",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/prete-a-la-reprise-des-negociations-de-paix-en-ukraine-la-france-regrette-que-la-russie-continue-de-se-derober-selon-emmanuel-macron_8324031.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-10T19:19:53+01:00",
+      "resume": "Emmanuel Macron a exprimé sa volonté de reprendre les négociations de paix en Ukraine, tout en regrettant que la Russie évite le dialogue. De son côté, Vladimir Poutine a déclaré espérer qu'après l'élection présidentielle française, la rhétorique française à l'égard de la Russie évoluerait vers une volonté de coopération accrue.",
+      "contexte": "Cette déclaration souligne le gel diplomatique persistant entre les puissances occidentales et Moscou depuis l'invasion de l'Ukraine. Les dirigeants russes cherchent régulièrement à influencer le débat politique intérieur des pays européens en misant sur l'alternance électorale pour infléchir les politiques de sanctions et de soutien militaire.",
+      "image": "https://www.franceinfo.fr/pictures/n_apwJergkoydpWwfLlyEpIxWts/0x156:3000x1843/432x243/filters:format(jpg)/2026/12/10/6b1ae62532c17522982995.jpg"
+    },
+    {
+      "titre": "En Espagne, les tensions autour de la passation de pouvoir bousculent l’agenda européen",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/10/en-espagne-les-tensions-autour-de-la-passation-de-pouvoir-bousculent-l-agenda-europeen_6820380_3210.html",
+      "source": "Le Monde",
+      "date": "2026-12-10T19:17:59+01:00",
+      "resume": "L'Espagne traverse une période de forte instabilité politique alors que le conservateur Alberto Nuñez Feijoo tente de former une coalition incluant l'extrême droite. Ces négociations tendues avec le gouvernement socialiste sortant ralentissent le fonctionnement institutionnel et perturbent l'agenda européen de Madrid.",
+      "contexte": "La montée des partis populistes ou d'extrême droite en Europe complique souvent la formation de gouvernements stables dans les systèmes parlementaires. Cette situation met en péril la continuité de la politique nationale et peut affaiblir la position du pays au sein des institutions de l'Union européenne.",
+      "image": "https://img.lemde.fr/2026/12/10/500/0/6000/3000/644/322/60/0/d269e32_upload-1-w4luty1wp5zf-afp-20261129-d8xv8vl-v1-highres-spainelectionpoliticsvote.jpg"
+    },
+    {
+      "titre": "\"Sale juif, sale Arabe\" : Sabyl Ghoussoub dénonce la montée du racisme en France",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261210-sale-juif-sale-arabe-sabyl-ghoussoub-d%C3%A9nonce-la-mont%C3%A9e-du-racisme-en-france",
+      "source": "France 24",
+      "date": "2026-12-10T19:04:35+01:00",
+      "resume": "L'écrivain franco-libanais Sabyl Ghoussoub a dénoncé lors d'un entretien la montée du racisme en France. Il revient sur son parcours personnel, marqué par son héritage familial lié à la guerre civile au Liban, et sur la place prépondérante de l'écriture dans son analyse de la société actuelle.",
+      "contexte": "Le témoignage d'auteurs issus de l'immigration permet de mettre en lumière les enjeux de cohésion sociale et de discrimination en France. Ces récits personnels sont souvent utilisés pour illustrer les fractures persistantes au sein de la société et la difficulté d'intégration des mémoires familiales liées aux conflits mondiaux.",
+      "image": "https://s.france24.com/media/display/66f9a014-f4c1-11f1-b9a9-f7e012e49acf/w:1024/p:16x9/Vignette-verticale-Avec-Judith-12-100.png"
+    },
+    {
+      "titre": "La Chine découvre les nouveaux dilemmes de la décarbonation",
+      "lien": "https://www.lemonde.fr/planete/article/2026/12/10/la-chine-decouvre-les-nouveaux-dilemmes-de-la-decarbonation_6820375_3244.html",
+      "source": "Le Monde",
+      "date": "2026-12-10T19:00:14+01:00",
+      "resume": "La Chine parvient à limiter ses émissions de gaz à effet de serre grâce au développement massif des énergies renouvelables et au ralentissement de son économie. Toutefois, le pays reste le premier émetteur mondial de CO₂ en raison de la persistance du charbon dans son mix énergétique.",
+      "contexte": "Le dilemme chinois illustre la difficulté pour les grandes économies industrielles de concilier croissance économique et objectifs climatiques. La transition énergétique est un enjeu majeur pour la Chine, dont la dépendance historique aux énergies fossiles freine ses ambitions de décarbonation totale.",
+      "image": "https://img.lemde.fr/2026/11/05/286/0/3418/1709/644/322/60/0/aadcb51_upload-1-hxcoopao92uo-000-c9lz2zf.jpg"
+    },
+    {
+      "titre": "Affaire Saint-Genès : l’enseignant, jugé pour une série de viols et d’agressions sexuelles sur mineurs, condamné à 20 ans de réclusion",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/10/affaire-saint-genes-l-enseignant-juge-pour-une-serie-de-viols-et-d-agressions-sexuelles-sur-mineurs-condamne-a-20-ans-de-reclusion_6820373_3224.html",
+      "source": "Le Monde",
+      "date": "2026-12-10T18:53:45+01:00",
+      "resume": "Gilles Delignac, ancien enseignant en CM1 à l'institution Saint-Genès La Salle de Bordeaux, a été condamné à 20 ans de réclusion criminelle. Il était jugé pour 18 viols et 6 agressions sexuelles sur mineurs commis entre 2008 et 2023.",
+      "contexte": "Ce procès souligne les enjeux de protection des mineurs au sein des institutions scolaires. La condamnation sévère reflète la gravité des faits commis sur une période prolongée et la responsabilité des autorités dans la prévention des violences sexuelles en milieu éducatif.",
+      "image": "https://img.lemde.fr/2026/12/10/666/0/7998/3999/644/322/60/0/178aba1_ftp-1-fbmzmp7ecb1p-afp-e2363mh.jpg"
+    },
+    {
+      "titre": "La Nobel de la paix Navanethem Pillay rappelle aux chefs d’Etat qu’il n’y a pas d’immunité pour les crimes de guerre et les génocides",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/10/la-nobel-de-la-paix-navanethem-pillay-rappelle-aux-chefs-d-etats-qu-il-n-y-a-pas-d-immunite-pour-les-crimes-de-guerre-et-les-genocides_6820371_3210.html",
+      "source": "Le Monde",
+      "date": "2026-12-10T18:47:56+01:00",
+      "resume": "La lauréate du prix Nobel de la paix, Navanethem Pillay, a rappelé à Oslo l'importance de l'absence d'immunité pour les auteurs de crimes de guerre et de génocides. Elle a vivement critiqué les attaques actuelles contre la justice internationale.",
+      "contexte": "Ce discours intervient alors que le système de justice pénale internationale est contesté par plusieurs puissances mondiales. L'enjeu est de maintenir l'autorité des instances juridiques internationales face à l'impunité dont bénéficient parfois les dirigeants impliqués dans des violations massives des droits humains.",
+      "image": "https://img.lemde.fr/2026/12/10/720/0/8640/4320/644/322/60/0/7c4a377_ftp-1-4kqskk5kisqp-869dd4ee09b3418bbcbeed2d5a86cdc6-1-730ddd57ee34488389f5c4b88f3fa3f2.jpg"
+    },
+    {
+      "titre": "EN DIRECT, Israël : le président palestinien prêt à coopérer avec le nouveau gouvernement israélien s’il endigue les violences des colons",
+      "lien": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-israel-le-president-palestinien-pret-a-cooperer-avec-le-nouveau-gouvernement-israelien-s-il-endigue-les-violences-des-colons_6820328_3210.html",
+      "source": "Le Monde",
+      "date": "2026-12-10T18:46:27+01:00",
+      "resume": "En Israël, le président palestinien s'est dit prêt à coopérer avec un éventuel nouveau gouvernement israélien, sous réserve que celui-ci limite les violences des colons. Parallèlement, Gadi Eisenkot propose la formation d'un gouvernement d'urgence minoritaire pour remplacer celui de Benyamin Nétanyahou.",
+      "contexte": "Le paysage politique israélien est actuellement fragmenté, exacerbé par le conflit et les tensions sécuritaires. La proposition d'un gouvernement d'urgence illustre la recherche de solutions politiques internes pour faire face à la crise, tandis que la question des colonies reste un obstacle majeur à tout dialogue de paix.",
+      "image": "https://img.lemde.fr/2026/12/10/702/0/6000/3000/644/322/60/0/205d24d_ftp-1-bsyhe0vzqoti-2026-12-10t163456z-1978151384-rc235pajdwku-rtrmadp-3-israel-politics.JPG"
+    }
+  ],
   "depuis_hier": [],
   "aujourdhui": [
     {
-      "titre": "Didier Deschamps bientôt de retour sur un banc de touche ? Il assure qu'il est seulement \"en pause\" après son départ de l'équipe de France",
-      "lien": "https://www.franceinfo.fr/sports/foot/didier-deschamps/didier-deschamps-bientot-de-retour-sur-un-banc-de-touche-il-assure-qu-il-est-seulement-en-pause-apres-son-depart-de-l-equipe-de-france_8324760.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-11T09:51:17+01:00",
-      "resume": "L'ancien sélectionneur de l'équipe de France de football, Didier Deschamps, s'est confié pour la première fois jeudi dans une interview au média Kampo. Il a assuré qu'il était simplement en pause après son départ de la sélection nationale.",
-      "contexte": "Après de longues années passées à la tête des Bleus, le départ d'un entraîneur emblématique suscite toujours de nombreuses interrogations sur sa reconversion. Cette période de pause est courante dans le milieu sportif haut niveau avant d'éventuels nouveaux défis en club ou dans une autre sélection.",
-      "image": "https://www.franceinfo.fr/pictures/BcSFhbt3wO7xdeegxkB_On5aSbI/0x0:5416x3046/432x243/filters:format(jpg)/2026/12/11/6b1bb2b764819059744108.jpg"
-    },
-    {
-      "titre": "Emmanuel Macron reconnaît que les résultats de ses mandats ne sont \"pas à la hauteur\" aux Antilles",
-      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron-reconnait-que-les-resultats-de-ses-mandats-ne-sont-pas-a-la-hauteur-aux-antilles_8324559.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-11T09:48:28+01:00",
-      "resume": "Le président de la République Emmanuel Macron entame vendredi une visite de trois jours en Martinique, en Guadeloupe et à Saint-Martin, tout en reconnaissant que les résultats de ses mandats ne sont pas à la hauteur aux Antilles. Au même moment, Jean-Luc Mélenchon arrive également dans la soirée en Martinique dans le cadre de déplacements liés à l'approche de la présidentielle de 2027.",
-      "contexte": "Les déplacements présidentiels dans les territoires d'outre-mer visent traditionnellement à répondre aux problématiques économiques, sociales et institutionnelles spécifiques de ces régions, souvent marquées par le sentiment d'éloignement. La coïncidence avec les visites de figures de l'opposition illustre le début des manœuvres politiques en vue de l'élection présidentielle de 2027.",
-      "image": "https://www.franceinfo.fr/pictures/A2EvTNt6_X7HZMWpk3-zew_pTTc/0x92:5598x3241/432x243/filters:format(jpg)/2026/12/11/6b1b93ce6bbfb016927244.jpg"
-    },
-    {
-      "titre": "Budget : les deux motions de censure examinées à l'Assemblée nationale, Mathilde Panot estime que le gouvernement doit sa \"survie à la complicité du Rassemblement national\"",
-      "lien": "https://www.franceinfo.fr/politique/direct-budget-les-deux-motions-de-censure-contre-le-gouvernement-lecornu-examinees-a-9-heures-a-l-assemblee-nationale_8324550.html#xtor=RSS-3-[lestitres]",
+      "titre": "Emmanuel Macron en Martinique : \"Nous voulons agir encore plus vite, agir encore plus fort\", le président de la République annonce un renforcement des moyens contre le narcotrafic aux Antilles",
+      "lien": "https://la1ere.franceinfo.fr/martinique/direct-video-emmanuel-macron-arrive-en-martinique-pour-lancer-sa-tournee-aux-antilles-suivez-ses-deplacements-et-ses-annonces-1766321.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo · Le Monde",
-      "date": "2026-12-11T09:46:51+01:00",
-      "resume": "Deux motions de censure déposées par la gauche contre le gouvernement Lecornu ont été examinées vendredi matin à l'Assemblée nationale concernant le budget 2027. Mathilde Panot a estimé que le gouvernement doit sa survie à la complicité du Rassemblement national, ce dernier ayant annoncé qu'il ne voterait pas les motions après avoir obtenu satisfaction sur l'indexation des pensions de retraite sur l'inflation.",
-      "contexte": "Dans un contexte parlementaire fragmenté où le gouvernement ne dispose pas de majorité absolue, le sort des textes et des motions dépend des équilibres et des compromis entre les différents groupes d'opposition. L'obtention de mesures ciblées, comme ici sur les retraites, est une stratégie classique des partis pivots pour peser sur la politique budgétaire.",
-      "image": "https://www.franceinfo.fr/pictures/Liozz4iMllRRvQgeVUiNjv_yRZM/0x290:5583x3431/432x243/filters:format(jpg)/2026/12/11/6b1bb810c6bc9229343977.jpg"
+      "date": "2026-12-11T20:49:47+01:00",
+      "resume": "Emmanuel Macron a débuté une visite de trois jours aux Antilles en se rendant en Martinique, avec des étapes prévues à Fort-de-France et à la Trinité, avant la Guadeloupe et Saint-Martin. Le chef de l'État a annoncé un renforcement des moyens pour intensifier la lutte contre le narcotrafic dans les territoires ultramarins. Il a souligné la volonté des autorités d'agir « encore plus vite » et « encore plus fort » face à ces réseaux criminels.",
+      "contexte": "Les Antilles françaises constituent une plaque tournante majeure pour le trafic de cocaïne et d'autres stupéfiants entre l'Amérique latine et l'Europe. Cette situation alimente une insécurité croissante et des violences locales, incitant régulièrement l'exécutif à promettre des effectifs et des dispositifs de surveillance accrus.",
+      "image": "https://www.franceinfo.fr/pictures/PyPYbZdS0o4VzY7nEU9v-r7v4uw/432x243/filters:format(jpg)/2026/12/11/6b1c0b75b392d002682735.jpg"
     },
     {
-      "titre": "En Seine-Maritime, l'enquête pour assassinat classée sans suite après la mort d'un homme de 99 ans dans un Ehpad à Elbeuf",
-      "lien": "https://www.franceinfo.fr/faits-divers/en-seine-maritime-l-enquete-pour-assassinat-classe-sans-suite-apres-la-mort-d-un-homme-de-99-ans-dans-un-ehpad-a-elbeuf_8324787.html#xtor=RSS-3-[lestitres]",
+      "titre": "Des frappes israéliennes font 10 morts dans la bande de Gaza, au lendemain de l'investiture du successeur de Benyamin Nétanyahou, Gadi Eisenkot",
+      "lien": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/des-frappes-israeliennes-font-huit-morts-dans-la-bande-de-gaza-au-lendemain-de-l-investiture-du-successeur-de-benyamin-netanyahou-gadi-eisenkot_8325834.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo · France 24",
+      "date": "2026-12-11T20:45:49+01:00",
+      "resume": "Des frappes israéliennes ont causé la mort de dix personnes dans la bande de Gaza, dont une fillette de six ans selon les services de la défense civile palestinienne. L'armée israélienne a indiqué ne pas avoir connaissance de cet événement précis. Ces opérations surviennent au lendemain de l'investiture du nouveau gouvernement dirigé par Gadi Eisenkot, successeur de Benyamin Nétanyahou.",
+      "contexte": "La transition politique en Israël s'opère au milieu de vives tensions régionales, notamment à Gaza et à la frontière libanaise. La poursuite des opérations militaires dès les premières heures du nouveau mandat montre la difficulté de faire évoluer rapidement la situation sécuritaire et diplomatique au Proche-Orient.",
+      "image": "https://www.franceinfo.fr/pictures/3kOMe8y8diUQx0xSZ_ufG9b_SLc/0x14:1200x689/432x243/filters:format(jpg)/2026/12/11/6b1c4a58ec735803547553.jpg"
+    },
+    {
+      "titre": "\"Toute la chaîne de protection est défaillante\" : anatomie du scandale du périscolaire",
+      "lien": "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/toute-la-chaine-de-protection-est-defaillante-anatomie-du-scandale-du-periscolaire_8325852.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-11T09:30:51+01:00",
-      "resume": "Une enquête pour assassinat a été classée sans suite en Seine-Maritime après la mort d'un homme de 99 ans dans un Ehpad à Elbeuf. Selon une source proche de l'enquête, son fils était soupçonné d'avoir débranché son père, mais l'infraction a été jugée insuffisamment caractérisée.",
-      "contexte": "Le classement sans suite intervient lorsque les investigations ne permettent pas de réunir des charges suffisantes pour renvoyer une affaire devant un tribunal. Ce type de dossier met souvent en lumière la complexité humaine et juridique des fins de vie en institution.",
-      "image": "https://www.franceinfo.fr/pictures/cBTrmqAWl2w4Koy5tGGezQAsM-s/0x0:4000x2250/432x243/filters:format(jpg)/2026/06/04/6a2164e372eee754008743.jpg"
+      "date": "2026-12-11T20:45:47+01:00",
+      "resume": "Plus de 280 animateurs sont désormais mis en cause dans un scandale touchant le secteur périscolaire, dont 108 sont soupçonnés de violences sexuelles sur des enfants. À Paris, deux nouveaux agents viennent d'être suspendus de leurs fonctions. Des collectifs de parents et des associations dénoncent des défaillances globales dans la chaîne de protection ainsi que la lenteur des procédures administratives et judiciaires.",
+      "contexte": "Cette crise met en lumière les failles potentielles dans le recrutement, la vérification des antécédents et le suivi des personnels encadrant les mineurs. Elle suscite de fortes demandes de réforme pour accélérer les signalements et durcir les contrôles d'accès aux métiers de l'enfance.",
+      "image": "https://www.franceinfo.fr/pictures/wUpZS2eSUvzivk5rsaugU-pwWGM/12x0:1484x828/432x243/filters:format(jpg)/2026/12/11/6b1c515938f00606396853.png"
     },
     {
-      "titre": "Donald Trump a été nommé \"agent spécial du FBI\"",
-      "lien": "https://www.franceinfo.fr/monde/usa/donald-trump-a-ete-nomme-agent-special-du-fbi_8324805.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-11T09:30:42+01:00",
-      "resume": "Donald Trump a été nommé agent spécial du FBI lors d'une cérémonie qui s'est déroulée jeudi 10 décembre au siège de l'institution, près de Washington.",
-      "contexte": "Ce type de nomination honorifique ou symbolique intervient parfois dans le cadre de relations protocolaires ou d'hommages rendus par des agences fédérales à des personnalités politiques de premier plan.",
-      "image": "https://www.franceinfo.fr/pictures/Rl2-HLrAaTq8j1eINs-XpdOUxdE/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/11/6b1bb4824ab1b252449215.png"
-    },
-    {
-      "titre": "Sébastien Lecornu annonce un effort supplémentaire de 4 milliards d'euros sur le budget 2027, mais un coup de pouce sur le logement et les donations",
-      "lien": "https://www.franceinfo.fr/economie/budget/budget-2027-sebastien-lecornu-annonce-un-effort-supplementaire-de-4-milliards-d-euros_8324154.html#xtor=RSS-3-[lestitres]",
+      "titre": "\"À 22 ans, perdre la vie pour une chose pareille... \" : un millier de personnes ont rendu hommage à Valentin Rey, tué à Nîmes à l'arme blanche",
+      "lien": "https://www.franceinfo.fr/faits-divers/a-22-ans-perdre-la-vie-pour-une-chose-pareille-un-millier-de-personnes-ont-rendu-hommage-a-valentin-rey-tue-a-nimes-a-l-arme-blanche_8325840.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-11T09:30:25+01:00",
-      "resume": "Sébastien Lecornu a annoncé un effort supplémentaire de 4 milliards d'euros sur le budget 2027, portant l'effort budgétaire total à 58 milliards d'euros contre 54 milliards initialement prévus. Cette révision s'accompagne d'un coup de pouce en faveur du logement et des donations.",
-      "contexte": "Les arbitrages budgétaires de fin de parcours ou de révision répondent à la nécessité de redresser les comptes publics tout en désamorçant les contestations sociales par des mesures sectorielles ciblées. Les ajustements sur le logement et les donations sont des leviers traditionnels pour soutenir des secteurs en difficulté ou répondre à des attentes fiscales.",
-      "image": "https://www.franceinfo.fr/pictures/uvdiCg83OpZ7WROZvfILgLZq0ZA/0x193:5000x3006/432x243/filters:format(jpg)/2026/12/10/6b1b03e72e8d8217560859.jpg"
+      "date": "2026-12-11T20:21:59+01:00",
+      "resume": "Un millier de personnes se sont rassemblées à Langlade, dans le Gard, pour rendre hommage à Valentin Rey avant ses obsèques. Le jeune homme de 22 ans est décédé après avoir été agressé à l'arme blanche dans le centre-ville de Nîmes. Lors de ce rassemblement public, son père a dénoncé la montée des violences en France.",
+      "contexte": "Ce type de drame suscite régulièrement une vive émotion locale et alimente le débat public sur l'insécurité urbaine et la prolifération des armes blanches. Les hommages publics permettent aux proches et aux riverains d'exprimer leur deuil tout en interpellant les pouvoirs publics sur la réponse pénale.",
+      "image": "https://www.franceinfo.fr/pictures/Z4KFlbe1SoSZRVwWcvvqFyC6Tzs/0x132:1196x805/432x243/filters:format(jpg)/2026/12/11/6b1c4d3112ac8038402131.png"
     },
     {
-      "titre": "La Région Ile-de-France épinglée pour sa gestion de la billetterie des JO de Paris 2024",
-      "lien": "https://www.franceinfo.fr/les-jeux-olympiques/paris-2024/la-region-ile-de-france-epinglee-pour-sa-gestion-de-la-billetterie-des-jo-de-paris-2024_8324715.html#xtor=RSS-3-[lestitres]",
+      "titre": "Des frappes russes sur des transports publics font 25 morts en Ukraine",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-sur-des-transports-publics-font-25-morts-en-ukraine_8325831.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde · franceinfo",
+      "date": "2026-12-11T20:11:36+01:00",
+      "resume": "Des frappes russes ont visé des transports publics et des infrastructures en Ukraine, touchant notamment Kiev et Zaporijia et faisant au moins 25 morts civils et militaires. En parallèle, Moscou a proposé deux périodes de cessez-le-feu pour les fêtes de fin d'année, les 31 décembre-1er janvier et 6-7 janvier, ainsi qu'un important échange de prisonniers. Ces annonces de trêve temporaire ont été relayées par le président américain Donald Trump.",
+      "contexte": "Ces frappes meurtrières et ces propositions de trêve s'inscrivent dans un contexte d'intensification des pressions diplomatiques pour parvenir à des négociations. Les trêves pour les fêtes religieuses ou de fin d'année sont couramment avancées pour offrir un répit humanitaire, bien que leur respect et leur pérennité restent très incertains sur le terrain.",
+      "image": "https://www.franceinfo.fr/pictures/1LfRMt2pFaJMV_9ZSOMCYRzQgXw/0x65:1304x798/432x243/filters:format(jpg)/2026/12/11/6b1c4acf17ba5770910279.png"
+    },
+    {
+      "titre": "L'ancien capitaine de l'équipe de France de football Hugo Lloris annonce sa retraite, à 39 ans",
+      "lien": "https://www.franceinfo.fr/sports/foot/l-ancien-capitaine-de-l-equipe-de-france-de-football-hugo-lloris-annonce-sa-retraite-a-39-ans_8325819.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-11T09:28:09+01:00",
-      "resume": "La région Île-de-France a été épinglée par un rapport concernant sa gestion de la billetterie des Jeux olympiques de Paris 2024. Le document pointe une distribution marquée par une opacité qui a été la source de dérives.",
-      "contexte": "L'évaluation de la gestion des grands événements internationaux par des cours des comptes ou des organismes de contrôle permet d'identifier les dysfonctionnements logistiques et financiers. Cela sert généralement à améliorer les procédures pour les manifestations futures.",
-      "image": "https://www.franceinfo.fr/pictures/Z0cHF48kIEpBttUTg2kE9qMbi1Y/0x0:7721x4343/432x243/filters:format(jpg)/2026/12/11/6b1bb3f4544bd347150599.jpg"
+      "date": "2026-12-11T20:06:36+01:00",
+      "resume": "Hugo Lloris a officialisé la fin de sa carrière professionnelle à l'âge de 39 ans. L'ancien gardien de but et capitaine emblématique de l'équipe de France évoluait depuis trois saisons au Los Angeles FC, aux États-Unis. Il met ainsi un terme à un parcours riche de plusieurs décennies au plus haut niveau.",
+      "contexte": "Champion du monde en 2018 et joueur le plus capé de l'histoire des Bleus, Hugo Lloris a marqué l'histoire du football français. Sa retraite intervient après une dernière expérience en MLS nord-américaine, une destination souvent choisie par les joueurs d'expérience pour clore leur carrière.",
+      "image": "https://www.franceinfo.fr/pictures/TuMoD_Ol7w6VYERMjpMEOadAOkQ/0x0:4542x2553/432x243/filters:format(jpg)/2022/11/27/63839282afa46_066-dppi-40522022-076.jpg"
     },
     {
-      "titre": "\"Ce qui m'angoisse, c'est de potentiellement passer un mois avec des criminels russes\" : il a passé 51 jours en prison en Russie",
-      "lien": "https://www.franceinfo.fr/sports/cyclisme/ce-qui-m-angoisse-c-est-de-potentiellement-passer-un-mois-avec-des-criminels-russes-il-a-passe-51-jours-en-prison-en-russie_8324793.html#xtor=RSS-3-[lestitres]",
+      "titre": "Le maire de Biarritz, Serge Blanco, risque d'être déclaré inéligible pour ne pas avoir déposé à temps ses comptes de campagne",
+      "lien": "https://www.franceinfo.fr/elections/municipales/le-maire-de-biarritz-serge-blanco-risque-d-etre-declare-ineligible-pour-ne-pas-avoir-depose-a-temps-ses-comptes-de-campagne_8325813.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-11T09:26:13+01:00",
-      "resume": "Sofiane Sehili raconte dans l'émission En Immersion son incarcération de 51 jours en Russie lors d'une tentative de record en ultra-cyclisme. Il exprime notamment son angoisse d'avoir potentiellement passé un mois avec des criminels russes.",
-      "contexte": "Les sportifs de l'extrême s'exposent parfois à des risques géopolitiques ou administratifs en traversant des zones aux réglementations strictes ou en situation de tension diplomatique. Les contrôles frontaliers rigoureux dans certains pays peuvent rapidement transformer une épreuve sportive en incident diplomatique ou judiciaire.",
-      "image": "https://www.franceinfo.fr/pictures/o7lUJmLkm56Z3SB8ZE8yXscJFeE/327x0:682x628/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2025/09/08/sehili-68bf00159406d497650445.png"
-    },
-    {
-      "titre": "Affaires judiciaires, commission d'enquête sur le 7-Octobre… Quel avenir pour Benyamin Nétanyahou, désormais retourné dans l'opposition en Israël ?",
-      "lien": "https://www.franceinfo.fr/monde/israel/affaires-judiciaires-commission-d-enquete-sur-le-7-octobre-quel-avenir-pour-benyamin-netanyahou-desormais-retourne-dans-l-opposition-en-israel_8321925.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-11T09:21:51+01:00",
-      "resume": "Benyamin Nétanyahou est retourné dans l'opposition en Israël après avoir perdu plus que son poste de Premier ministre jeudi. Cette situation ouvre une période d'incertitude marquée par des affaires judiciaires et une commission d'enquête sur les événements du 7-Octobre.",
-      "contexte": "La perte du pouvoir pour un dirigeant de longue date entraîne généralement la fin d'une immunité politique de fait et l'accélération des procédures judiciaires le concernant. C'est un tournant majeur pour la vie politique israélienne et la trajectoire de son principal parti, le Likoud.",
-      "image": "https://www.franceinfo.fr/pictures/RXj-RH_iNOHzhYaR_tmCrifJXbY/0x691:6632x4422/432x243/filters:format(jpg)/2026/12/09/6b197a49495cd495587032.jpg"
-    },
-    {
-      "titre": "\"La Bola Negra\" est \"un film queer mais qui doit parler à tous les publics\", témoignent ses deux réalisateurs espagnols",
-      "lien": "https://www.franceinfo.fr/culture/cinema/la-bola-negra-est-un-film-queer-mais-qui-doit-parler-a-tous-les-publics-temoignent-ses-deux-realisateurs-espagnols_8324766.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-11T09:14:31+01:00",
-      "resume": "Le film espagnol La Bola Negra, réalisé par Javier Ambrossi et Javier Calvo, est sorti mercredi en France. Ses deux réalisateurs le décrivent comme un film queer mais destiné à parler à tous les publics.",
-      "contexte": "Le cinéma queer contemporain cherche de plus en plus à dépasser les seuls cercles communautaires pour toucher un public universel grâce à des récits axés sur des émotions et des thématiques partagées par tous.",
-      "image": "https://www.franceinfo.fr/pictures/vk0ZBNwj8rl64NRw4aD6Ct8ZcFw/29x0:1004x548/432x243/filters:format(jpg)/2026/12/11/6b1bb0b61f482354527352.jpg"
+      "date": "2026-12-11T19:45:57+01:00",
+      "resume": "Le maire de Biarritz, Serge Blanco, fait face à une menace d'inéligibilité après avoir omis de déposer ses comptes de campagne dans le délai légal imparti. L'ancien joueur international de rugby a publié un communiqué dans lequel il a reconnu une erreur relative aux dates d'échéance. La situation doit désormais être examinée par les instances compétentes.",
+      "contexte": "La législation française impose aux candidats des règles strictes sur le financement électoral afin de garantir la transparence des scrutins. Tout manquement, même involontaire ou lié à un retard administratif, expose les élus à l'annulation de leur mandat ou à des sanctions d'inéligibilité prononcées par le juge électoral.",
+      "image": "https://www.franceinfo.fr/pictures/aw-_kg4T6-0jwqVREdY9ojDqBV8/0x472:4541x3027/432x243/filters:format(jpg)/2026/12/11/6b1c44c310671191926889.jpg"
     }
   ],
-  "culture": [],
-  "quiz_jour": [
+  "culture": [
     {
-      "id": "61a74cb9ec",
-      "date": "2026-12-11",
-      "type": "actu",
-      "question": "Quel est le statut actuel de Didier Deschamps concernant sa carrière d'entraîneur ?",
-      "choix": [
-        "Il devient consultant pour la télévision",
-        "Il est en pause après son départ de l'équipe de France",
-        "Il a signé avec un nouveau club étranger",
-        "Il a officiellement annoncé sa retraite sportive"
-      ],
-      "reponse": 1,
-      "explication": "Didier Deschamps a déclaré dans une interview au média Kampo qu'il était simplement en pause.",
-      "lien": "https://www.franceinfo.fr/sports/foot/didier-deschamps/didier-deschamps-bientot-de-retour-sur-un-banc-de-touche-il-assure-qu-il-est-seulement-en-pause-apres-son-depart-de-l-equipe-de-france_8324760.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/BcSFhbt3wO7xdeegxkB_On5aSbI/0x0:5416x3046/432x243/filters:format(jpg)/2026/12/11/6b1bb2b764819059744108.jpg"
+      "theme": "sport",
+      "titre": "Le jeu de paume, ancêtre de nos raquettes",
+      "texte": "Le jeu de paume est considéré comme l'ancêtre direct de la plupart des sports de raquette modernes, en premier lieu le tennis. Pratiqué dès le Moyen Âge en France, il se jouait initialement avec la paume de la main avant l'apparition de gants protecteurs, puis de battoirs en bois et de raquettes cordées. Très populaire auprès des cours royales européennes, ce sport a laissé une empreinte durable dans la langue française à travers des expressions comme « épater la galerie » ou « qui va à la chasse perd sa place ». Il a également marqué l'histoire politique en 1789 avec le serment du Jeu de paume prononcé à Versailles par les députés du tiers état. Même s'il a été largement supplanté par le tennis à la fin du XIXe siècle, il continue d'être pratiqué par quelques centaines de passionnés.",
+      "a_retenir": "Ancêtre direct du tennis, le jeu de paume a façonné l'histoire sportive, politique et linguistique de la France pendant plusieurs siècles.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Jeu_de_paume_court%2C_1772.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
-      "id": "9fe9acce22",
-      "date": "2026-12-11",
-      "type": "actu",
-      "question": "Pourquoi le Rassemblement national a-t-il décidé de ne pas voter les motions de censure contre le gouvernement ?",
-      "choix": [
-        "Ils ont obtenu gain de cause sur l'indexation des pensions de retraite",
-        "Ils souhaitent éviter des élections législatives anticipées",
-        "Ils soutiennent officiellement la politique économique du gouvernement",
-        "Ils n'ont pas assez de députés pour faire tomber le gouvernement"
-      ],
-      "reponse": 0,
-      "explication": "Le Rassemblement national a annoncé qu'il ne voterait pas les motions après avoir obtenu satisfaction sur l'indexation des retraites.",
-      "lien": "https://www.franceinfo.fr/politique/direct-budget-les-deux-motions-de-censure-contre-le-gouvernement-lecornu-examinees-a-9-heures-a-l-assemblee-nationale_8324550.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/Liozz4iMllRRvQgeVUiNjv_yRZM/0x290:5583x3431/432x243/filters:format(jpg)/2026/12/11/6b1bb810c6bc9229343977.jpg"
+      "theme": "santé et corps humain",
+      "titre": "La proprioception, notre sixième sens",
+      "texte": "Souvent méconnue du grand public, la proprioception désigne la capacité du système nerveux à percevoir la position et les mouvements du corps sans recourir à la vue. Ce mécanisme repose sur des milliers de récepteurs sensoriels nichés au cœur de nos muscles, de nos tendons et de nos articulations. Ces capteurs envoient continuellement des signaux au cerveau pour lui indiquer l'orientation exacte de chaque membre dans l'espace. C'est grâce à elle que nous pouvons fermer les yeux et toucher le bout de notre nez avec précision, ou descendre un escalier sans regarder constamment nos pieds. Une bonne proprioception est indispensable pour ajuster la posture, maintenir l'équilibre et éviter les chutes.",
+      "a_retenir": "Véritable boussole interne, la proprioception nous permet de coordonner nos mouvements et de maintenir notre équilibre de manière totalement inconsciente.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Futur_en_Seine_2012_25.jpg/960px-Futur_en_Seine_2012_25.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
-      "id": "7bb399fb08",
-      "date": "2026-12-11",
-      "type": "actu",
-      "question": "Quelle a été l'issue de l'enquête concernant le décès d'un homme de 99 ans dans un Ehpad à Elbeuf ?",
-      "choix": [
-        "L'enquête est toujours en cours d'instruction",
-        "Le directeur de l'Ehpad a été mis en examen",
-        "L'affaire a été classée sans suite",
-        "Le fils a été condamné à perpétuité"
-      ],
-      "reponse": 2,
-      "explication": "L'enquête pour assassinat a été classée sans suite car l'infraction a été jugée insuffisamment caractérisée.",
-      "lien": "https://www.franceinfo.fr/faits-divers/en-seine-maritime-l-enquete-pour-assassinat-classe-sans-suite-apres-la-mort-d-un-homme-de-99-ans-dans-un-ehpad-a-elbeuf_8324787.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/cBTrmqAWl2w4Koy5tGGezQAsM-s/0x0:4000x2250/432x243/filters:format(jpg)/2026/06/04/6a2164e372eee754008743.jpg"
-    },
-    {
-      "id": "2580a89611",
-      "date": "2026-12-11",
-      "type": "actu",
-      "question": "Quel est le montant total de l'effort budgétaire annoncé par Sébastien Lecornu pour 2027 ?",
-      "choix": [
-        "58 milliards d'euros",
-        "50 milliards d'euros",
-        "54 milliards d'euros",
-        "4 milliards d'euros"
-      ],
-      "reponse": 0,
-      "explication": "L'effort budgétaire a été porté à 58 milliards d'euros, suite à un ajout supplémentaire de 4 milliards.",
-      "lien": "https://www.franceinfo.fr/economie/budget/budget-2027-sebastien-lecornu-annonce-un-effort-supplementaire-de-4-milliards-d-euros_8324154.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/uvdiCg83OpZ7WROZvfILgLZq0ZA/0x193:5000x3006/432x243/filters:format(jpg)/2026/12/10/6b1b03e72e8d8217560859.jpg"
-    },
-    {
-      "id": "ae1442635c",
-      "date": "2026-12-11",
-      "type": "actu",
-      "question": "Combien de temps Sofiane Sehili a-t-il passé en prison en Russie ?",
-      "choix": [
-        "30 jours",
-        "51 jours",
-        "100 jours",
-        "60 jours"
-      ],
-      "reponse": 1,
-      "explication": "Sofiane Sehili raconte avoir passé 51 jours en prison en Russie lors de son aventure en ultra-cyclisme.",
-      "lien": "https://www.franceinfo.fr/sports/cyclisme/ce-qui-m-angoisse-c-est-de-potentiellement-passer-un-mois-avec-des-criminels-russes-il-a-passe-51-jours-en-prison-en-russie_8324793.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/o7lUJmLkm56Z3SB8ZE8yXscJFeE/327x0:682x628/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2025/09/08/sehili-68bf00159406d497650445.png"
+      "theme": "technologie",
+      "titre": "Le transistor, cœur de l'ère numérique",
+      "texte": "Mis au point à la fin des années 1940 au sein des laboratoires Bell, le transistor est l'une des inventions les plus déterminantes de l'histoire moderne. Ce composant électronique à base de semi-conducteurs a été conçu pour remplacer les tubes à vide, qui étaient très volumineux, fragiles et gourmands en électricité. Capable d'amplifier un signal ou de bloquer le passage d'un courant à grande vitesse, il agit comme un interrupteur miniature. Sa conception a rendu possible la miniaturisation spectaculaire des circuits imprimés et l'essor des ordinateurs personnels. De nos jours, les puces électroniques de nos smartphones abritent plusieurs milliards de transistors gravés à l'échelle nanométrique.",
+      "a_retenir": "En remplaçant les tubes à vide par des composants minuscules et fiables, le transistor a rendu possible la révolution informatique et toute l'électronique moderne.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Transistors.agr.jpg/960px-Transistors.agr.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     }
-  ]
+  ],
+  "quiz_jour": []
 }
