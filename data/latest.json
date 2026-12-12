@@ -1,191 +1,178 @@
 {
   "date": "2026-12-12",
-  "mode": "evening",
-  "updated": "2026-12-12T10:13:26.658483+01:00",
-  "deja_presente": [],
+  "mode": "morning",
+  "updated": "2026-12-12T19:39:33.972480+01:00",
+  "deja_presente": [
+    {
+      "titre": "Emmanuel Macron en Martinique : \"Nous voulons agir encore plus vite, agir encore plus fort\", le président de la République annonce un renforcement des moyens contre le narcotrafic aux Antilles",
+      "lien": "https://la1ere.franceinfo.fr/martinique/direct-video-emmanuel-macron-arrive-en-martinique-pour-lancer-sa-tournee-aux-antilles-suivez-ses-deplacements-et-ses-annonces-1766321.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo · Le Monde",
+      "date": "2026-12-11T20:49:47+01:00",
+      "resume": "Emmanuel Macron a débuté une visite de trois jours aux Antilles en se rendant en Martinique, avec des étapes prévues à Fort-de-France et à la Trinité, avant la Guadeloupe et Saint-Martin. Le chef de l'État a annoncé un renforcement des moyens pour intensifier la lutte contre le narcotrafic dans les territoires ultramarins. Il a souligné la volonté des autorités d'agir « encore plus vite » et « encore plus fort » face à ces réseaux criminels.",
+      "contexte": "Les Antilles françaises constituent une plaque tournante majeure pour le trafic de cocaïne et d'autres stupéfiants entre l'Amérique latine et l'Europe. Cette situation alimente une insécurité croissante et des violences locales, incitant régulièrement l'exécutif à promettre des effectifs et des dispositifs de surveillance accrus.",
+      "image": "https://www.franceinfo.fr/pictures/PyPYbZdS0o4VzY7nEU9v-r7v4uw/432x243/filters:format(jpg)/2026/12/11/6b1c0b75b392d002682735.jpg"
+    },
+    {
+      "titre": "Des frappes israéliennes font 10 morts dans la bande de Gaza, au lendemain de l'investiture du successeur de Benyamin Nétanyahou, Gadi Eisenkot",
+      "lien": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/des-frappes-israeliennes-font-huit-morts-dans-la-bande-de-gaza-au-lendemain-de-l-investiture-du-successeur-de-benyamin-netanyahou-gadi-eisenkot_8325834.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo · France 24",
+      "date": "2026-12-11T20:45:49+01:00",
+      "resume": "Des frappes israéliennes ont causé la mort de dix personnes dans la bande de Gaza, dont une fillette de six ans selon les services de la défense civile palestinienne. L'armée israélienne a indiqué ne pas avoir connaissance de cet événement précis. Ces opérations surviennent au lendemain de l'investiture du nouveau gouvernement dirigé par Gadi Eisenkot, successeur de Benyamin Nétanyahou.",
+      "contexte": "La transition politique en Israël s'opère au milieu de vives tensions régionales, notamment à Gaza et à la frontière libanaise. La poursuite des opérations militaires dès les premières heures du nouveau mandat montre la difficulté de faire évoluer rapidement la situation sécuritaire et diplomatique au Proche-Orient.",
+      "image": "https://www.franceinfo.fr/pictures/3kOMe8y8diUQx0xSZ_ufG9b_SLc/0x14:1200x689/432x243/filters:format(jpg)/2026/12/11/6b1c4a58ec735803547553.jpg"
+    },
+    {
+      "titre": "\"Toute la chaîne de protection est défaillante\" : anatomie du scandale du périscolaire",
+      "lien": "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/toute-la-chaine-de-protection-est-defaillante-anatomie-du-scandale-du-periscolaire_8325852.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-11T20:45:47+01:00",
+      "resume": "Plus de 280 animateurs sont désormais mis en cause dans un scandale touchant le secteur périscolaire, dont 108 sont soupçonnés de violences sexuelles sur des enfants. À Paris, deux nouveaux agents viennent d'être suspendus de leurs fonctions. Des collectifs de parents et des associations dénoncent des défaillances globales dans la chaîne de protection ainsi que la lenteur des procédures administratives et judiciaires.",
+      "contexte": "Cette crise met en lumière les failles potentielles dans le recrutement, la vérification des antécédents et le suivi des personnels encadrant les mineurs. Elle suscite de fortes demandes de réforme pour accélérer les signalements et durcir les contrôles d'accès aux métiers de l'enfance.",
+      "image": "https://www.franceinfo.fr/pictures/wUpZS2eSUvzivk5rsaugU-pwWGM/12x0:1484x828/432x243/filters:format(jpg)/2026/12/11/6b1c515938f00606396853.png"
+    },
+    {
+      "titre": "\"À 22 ans, perdre la vie pour une chose pareille... \" : un millier de personnes ont rendu hommage à Valentin Rey, tué à Nîmes à l'arme blanche",
+      "lien": "https://www.franceinfo.fr/faits-divers/a-22-ans-perdre-la-vie-pour-une-chose-pareille-un-millier-de-personnes-ont-rendu-hommage-a-valentin-rey-tue-a-nimes-a-l-arme-blanche_8325840.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-11T20:21:59+01:00",
+      "resume": "Un millier de personnes se sont rassemblées à Langlade, dans le Gard, pour rendre hommage à Valentin Rey avant ses obsèques. Le jeune homme de 22 ans est décédé après avoir été agressé à l'arme blanche dans le centre-ville de Nîmes. Lors de ce rassemblement public, son père a dénoncé la montée des violences en France.",
+      "contexte": "Ce type de drame suscite régulièrement une vive émotion locale et alimente le débat public sur l'insécurité urbaine et la prolifération des armes blanches. Les hommages publics permettent aux proches et aux riverains d'exprimer leur deuil tout en interpellant les pouvoirs publics sur la réponse pénale.",
+      "image": "https://www.franceinfo.fr/pictures/Z4KFlbe1SoSZRVwWcvvqFyC6Tzs/0x132:1196x805/432x243/filters:format(jpg)/2026/12/11/6b1c4d3112ac8038402131.png"
+    },
+    {
+      "titre": "Des frappes russes sur des transports publics font 25 morts en Ukraine",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-sur-des-transports-publics-font-25-morts-en-ukraine_8325831.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde · franceinfo",
+      "date": "2026-12-11T20:11:36+01:00",
+      "resume": "Des frappes russes ont visé des transports publics et des infrastructures en Ukraine, touchant notamment Kiev et Zaporijia et faisant au moins 25 morts civils et militaires. En parallèle, Moscou a proposé deux périodes de cessez-le-feu pour les fêtes de fin d'année, les 31 décembre-1er janvier et 6-7 janvier, ainsi qu'un important échange de prisonniers. Ces annonces de trêve temporaire ont été relayées par le président américain Donald Trump.",
+      "contexte": "Ces frappes meurtrières et ces propositions de trêve s'inscrivent dans un contexte d'intensification des pressions diplomatiques pour parvenir à des négociations. Les trêves pour les fêtes religieuses ou de fin d'année sont couramment avancées pour offrir un répit humanitaire, bien que leur respect et leur pérennité restent très incertains sur le terrain.",
+      "image": "https://www.franceinfo.fr/pictures/1LfRMt2pFaJMV_9ZSOMCYRzQgXw/0x65:1304x798/432x243/filters:format(jpg)/2026/12/11/6b1c4acf17ba5770910279.png"
+    },
+    {
+      "titre": "L'ancien capitaine de l'équipe de France de football Hugo Lloris annonce sa retraite, à 39 ans",
+      "lien": "https://www.franceinfo.fr/sports/foot/l-ancien-capitaine-de-l-equipe-de-france-de-football-hugo-lloris-annonce-sa-retraite-a-39-ans_8325819.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-11T20:06:36+01:00",
+      "resume": "Hugo Lloris a officialisé la fin de sa carrière professionnelle à l'âge de 39 ans. L'ancien gardien de but et capitaine emblématique de l'équipe de France évoluait depuis trois saisons au Los Angeles FC, aux États-Unis. Il met ainsi un terme à un parcours riche de plusieurs décennies au plus haut niveau.",
+      "contexte": "Champion du monde en 2018 et joueur le plus capé de l'histoire des Bleus, Hugo Lloris a marqué l'histoire du football français. Sa retraite intervient après une dernière expérience en MLS nord-américaine, une destination souvent choisie par les joueurs d'expérience pour clore leur carrière.",
+      "image": "https://www.franceinfo.fr/pictures/TuMoD_Ol7w6VYERMjpMEOadAOkQ/0x0:4542x2553/432x243/filters:format(jpg)/2022/11/27/63839282afa46_066-dppi-40522022-076.jpg"
+    },
+    {
+      "titre": "Le maire de Biarritz, Serge Blanco, risque d'être déclaré inéligible pour ne pas avoir déposé à temps ses comptes de campagne",
+      "lien": "https://www.franceinfo.fr/elections/municipales/le-maire-de-biarritz-serge-blanco-risque-d-etre-declare-ineligible-pour-ne-pas-avoir-depose-a-temps-ses-comptes-de-campagne_8325813.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-11T19:45:57+01:00",
+      "resume": "Le maire de Biarritz, Serge Blanco, fait face à une menace d'inéligibilité après avoir omis de déposer ses comptes de campagne dans le délai légal imparti. L'ancien joueur international de rugby a publié un communiqué dans lequel il a reconnu une erreur relative aux dates d'échéance. La situation doit désormais être examinée par les instances compétentes.",
+      "contexte": "La législation française impose aux candidats des règles strictes sur le financement électoral afin de garantir la transparence des scrutins. Tout manquement, même involontaire ou lié à un retard administratif, expose les élus à l'annulation de leur mandat ou à des sanctions d'inéligibilité prononcées par le juge électoral.",
+      "image": "https://www.franceinfo.fr/pictures/aw-_kg4T6-0jwqVREdY9ojDqBV8/0x472:4541x3027/432x243/filters:format(jpg)/2026/12/11/6b1c44c310671191926889.jpg"
+    }
+  ],
   "depuis_hier": [],
   "aujourdhui": [
     {
-      "titre": "Présidentielle 2027 : Marine Le Pen est arrivée à Mayotte, où elle compte notamment aborder la question de l'immigration irrégulière",
-      "lien": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-12T10:09:25+01:00",
-      "resume": "Marine Le Pen s'est rendue à Mayotte dans le cadre de la préparation de l'élection présidentielle de 2027. Durant ce déplacement, la responsable politique compte principalement aborder la question de l'immigration irrégulière. Le maire de Mamoudzou, Ambdilwahedou Soumaïla, a souligné que cette thématique conditionnait l'ensemble des autres défis auxquels l'archipel fait face.",
-      "contexte": "Mayotte subit depuis de nombreuses années une forte pression migratoire en provenance des Comores, ce qui fragilise les services publics locaux et alimente les tensions sociales. Le département constitue un symbole central dans le discours du Rassemblement national en matière de contrôle des frontières et de sécurité. L'objectif d'une telle visite est généralement de mobiliser les électeurs locaux et de réaffirmer ses priorités programmatiques sur le plan national.",
-      "image": "https://www.franceinfo.fr/pictures/-li17IwfM40d8Ex5BlauszDOeTk/0x0:1800x1012/432x243/filters:format(jpg)/2026/12/12/6b1d0f154ba66222869183.jpg"
-    },
-    {
-      "titre": "Le fiasco de la tentative de réintroduction des aras de Spix au Brésil",
-      "lien": "https://www.franceinfo.fr/environnement/le-fiasco-de-la-tentative-de-reintroduction-des-aras-de-spix-au-bresil_8325402.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-12T10:00:06+01:00",
-      "resume": "Au Brésil, le programme destiné à réintroduire dans la nature l'ara de Spix, un perroquet bleu très rare, s'est soldé par un échec. Cette opération visait initialement à sauver de l'extinction cette espèce menacée. L'apparition d'un virus mortel a décimé les oiseaux et mis un terme aux espoirs des biologistes de rétablir une population sauvage.",
-      "contexte": "L'ara de Spix avait disparu de son habitat naturel et ne subsistait plus que grâce à des spécimens élevés en captivité à travers le monde. Les opérations de réintroduction en milieu sauvage demeurent extrêmement délicates et restent dépendantes d'aléas sanitaires et environnementaux. Cet épisode souligne la grande vulnérabilité des animaux réintroduits face à des agents pathogènes contre lesquels ils ne possèdent souvent aucune défense immunitaire.",
-      "image": "https://www.franceinfo.fr/pictures/Flg7CQT192Wm23wZFDzx2zT70oo/0x0:900x1600/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/11/6b1c0f6444b74787454159.jpg"
-    },
-    {
-      "titre": "\"Mariage au goût d'orange\" : les souvenirs émouvants de Christophe Honoré",
-      "lien": "https://www.franceinfo.fr/replay-radio/les-experts-cinema/mariage-au-gout-d-orange-les-souvenirs-emouvants-de-christophe-honore_8303973.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-12T10:00:04+01:00",
-      "resume": "Le journaliste Matteu Maestracci a consacré une chronique culturelle aux souvenirs intimes de Christophe Honoré à travers son œuvre \"Mariage au goût d'orange\". Il a également présenté le travail de l'artiste iranienne Pegah Ahangarani intitulé \"Viendra la révolution\". Ces deux créations mettent en avant des trajectoires personnelles et des regards artistiques singuliers.",
-      "contexte": "Christophe Honoré est un auteur et cinéaste reconnu pour son exploration des thèmes du deuil, de la mémoire et de l'intime dans la création contemporaine. De son côté, Pegah Ahangarani s'inscrit dans le paysage des artistes qui témoignent des tensions et des aspirations de liberté dans le contexte iranien. La mise en lumière de ces œuvres permet d'éclairer le public sur la manière dont les parcours individuels résonnent avec des enjeux sociétaux ou politiques.",
-      "image": "https://www.franceinfo.fr/pictures/KGAJxYk-EbA050vfu_GKXSDEM8g/0x84:1620x995/432x243/filters:format(jpg)/2026/12/11/6b1ba95b4a1c2829417148.jpg"
-    },
-    {
-      "titre": "REPORTAGE. À Gaza, peu d'espoir que les choses s'améliorent malgré le remplacement de Benyamin Nétanyahou par Gadi Eisenkot en Israël",
-      "lien": "https://www.franceinfo.fr/monde/palestine/gaza/reportage-a-gaza-peu-d-espoir-que-les-choses-s-ameliorent-malgre-le-remplacement-de-benyamin-netanyahou-par-gadi-eisenkot-en-israel_8326356.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-12T09:58:28+01:00",
-      "resume": "Dans la bande de Gaza, les bombardements se poursuivent malgré l'existence d'un cessez-le-feu, laissant peu d'espoir d'accalmie à la population. Cette situation perdure alors que Gadi Eisenkot a remplacé Benyamin Nétanyahou à la tête du gouvernement israélien. Sur le terrain, les habitants s'apprêtent à affronter leur quatrième hiver dans des conditions matérielles particulièrement difficiles.",
-      "contexte": "Les changements au sein de la direction politique en Israël suscitent souvent des attentes concernant de possibles évolutions tactiques ou diplomatiques. Toutefois, la population de Gaza reste sceptique face à la continuité des opérations militaires sur le terrain. La poursuite des destructions aggrave l'urgence humanitaire et complique durablement l'acheminement des secours et toute perspective de reconstruction.",
-      "image": "https://www.franceinfo.fr/pictures/Iz8A5co4DT89uT_BmxkkJu69DZI/0x53:1024x629/432x243/filters:format(jpg)/2026/12/12/6b1d06a589c72289537443.jpg"
-    },
-    {
-      "titre": "Plusieurs fortes explosions dans une usine d'explosifs en Serbie font au moins 700 blessés",
-      "lien": "https://www.franceinfo.fr/monde/de-fortes-explosions-dans-une-usine-d-explosifs-en-serbie-font-un-tres-grand-nombre-de-blesses_8326308.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo · France 24",
-      "date": "2026-12-12T09:58:01+01:00",
-      "resume": "Dans la nuit de vendredi à samedi, plusieurs fortes explosions sont survenues dans une usine d'explosifs située à Baric, près de Belgrade en Serbie. La déflagration a provoqué la mort de plusieurs personnes et fait au moins 700 blessés. Face à l'ampleur du sinistre, les autorités serbes ont ordonné l'évacuation préventive de la population locale.",
-      "contexte": "Les accidents au sein des sites de production d'armements et d'explosifs présentent des risques majeurs pour les zones résidentielles environnantes. De tels événements entraînent généralement l'ouverture d'enquêtes pour déterminer s'il s'agit d'une défaillance technique, d'une négligence des protocoles de sécurité ou d'un acte extérieur. Cette catastrophe impose une mobilisation d'urgence des services hospitaliers et pose la question de la sécurité des installations industrielles à proximité des agglomérations.",
-      "image": "https://www.franceinfo.fr/pictures/0sjp9JHvwd5Rw4wrvBQCrDs12mQ/0x125:1200x800/432x243/filters:format(jpg)/2026/12/12/6b1ce7b858e91409227288.jpg"
-    },
-    {
-      "titre": "Le Congrès américain adopte un budget et évite la paralysie de l'Etat fédéral avant Noël",
-      "lien": "https://www.franceinfo.fr/monde/usa/le-congres-americain-adopte-un-budget-et-evite-la-paralysie-de-l-etat-federal-avant-noel_8326407.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-12T09:53:03+01:00",
-      "resume": "Le Congrès des États-Unis a approuvé un budget fédéral, permettant d'éviter une paralysie des services publics juste avant les fêtes de Noël. Le président Donald Trump avait fait part de son optimisme quant à une issue favorable en affirmant que ni les démocrates ni les républicains ne souhaitaient un blocage. Cet accord assure le maintien du financement de l'État fédéral sans interruption.",
-      "contexte": "Le risque de \"shutdown\" réapparaît régulièrement à Washington lorsque les deux grands partis peinent à s'accorder sur les niveaux de dépenses publiques avant l'expiration des crédits. Une fermeture de l'administration fédérale entraîne la mise en congé sans solde de nombreux fonctionnaires et perturbe fortement le fonctionnement économique du pays. L'adoption d'un compromis vise généralement à préserver la stabilité institutionnelle et à éviter un coût politique élevé auprès de l'opinion publique.",
-      "image": "https://www.franceinfo.fr/pictures/XTeCcQBljCLv5pwUnrNggkRKkc8/0x0:1024x576/432x243/filters:format(jpg)/2026/12/12/6b1d0b0b971a8779305188.jpg"
-    },
-    {
-      "titre": "Percée de David Lisnard, discussion budgétaire, réforme nécessaire de la gouvernance... Le \"8h30 franceinfo\" d'Hervé Novelli",
-      "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/percee-de-david-lisnard-discussion-budgetaire-reforme-necessaire-de-la-gouvernance-le-8h30-franceinfo-d-herve-novelli_8303940.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-12T09:49:17+01:00",
-      "resume": "Hervé Novelli, ancien ministre de Nicolas Sarkozy et coordinateur du projet présidentiel de David Lisnard, était l'invité de l'émission \"8h30 franceinfo\" samedi matin. Il s'est exprimé sur la progression politique de David Lisnard ainsi que sur les discussions budgétaires actuelles. L'ancien député a également insisté sur la nécessité de réformer la gouvernance publique.",
-      "contexte": "David Lisnard, maire de Cannes et président de l'Association des maires de France, s'efforce d'incarner une sensibilité libérale et décentralisatrice au sein de la droite. La structuration d'une équipe autour de figures expérimentées comme Hervé Novelli permet de préparer le terrain en vue des échéances électorales nationales. Ces interventions médiatiques servent généralement à tester des propositions programmatiques et à mesurer l'écho de leur démarche auprès des citoyens.",
-      "image": "https://www.franceinfo.fr/pictures/2jh2kafWDT8UG_gpzaCWP-i8b-M/0x0:1600x900/432x243/filters:format(jpg)/2026/12/12/6b1d083741502769997197.jpg"
-    },
-    {
-      "titre": "Pour le budget de la Sécu, \"le gouvernement fait le choix de ponctionner le pouvoir d'achat des Français\", regrette le président de la Mutualité française",
-      "lien": "https://www.franceinfo.fr/economie/budget/pour-le-budget-de-la-secu-le-gouvernement-fait-le-choix-de-ponctionner-le-pouvoir-d-achat-des-francais-regrette-le-president-de-la-mutualite-francaise_8110718.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-12T09:30:33+01:00",
-      "resume": "Eric Chenut, président de la Mutualité française, a vivement critiqué les orientations du projet de loi de financement de la Sécurité sociale pour 2027. Il s'est dit extrêmement en colère contre la surtaxe visant les complémentaires santé, accusant le gouvernement d'amputer le pouvoir d'achat des Français. Selon lui, cette décision financière pèsera directement sur le budget des assurés.",
-      "contexte": "Pour combler le déficit persistant des comptes de la santé, l'exécutif cherche couramment de nouvelles sources de recettes fiscales et sociales. L'augmentation des taxes imposées aux mutuelles et assureurs entraîne généralement une répercussion mécanique sur le montant des cotisations payées par les ménages. Ce désaccord illustre la difficulté récurrente de redresser les finances de la Sécurité sociale sans renchérir le coût de la couverture santé individuelle.",
-      "image": "https://www.franceinfo.fr/pictures/pvBygW4gmVJBxImhwmBYy0kKVqA/0x339:5184x3255/432x243/filters:format(jpg)/2026/12/12/6b1d061f88bca684907335.jpg"
-    },
-    {
-      "titre": "Nouvelles frappes meurtrières en Ukraine: un bus visé",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/nouvelles-frappes-meurtrieres-en-ukraine-un-bus-vise_8326383.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-12T09:21:38+01:00",
-      "resume": "En Ukraine, une frappe russe visant un bus a causé la mort d'au moins 20 personnes vendredi 11 décembre dans la ville de Zaporijia. Au même moment à Kiev, l'explosion d'une voiture a fait quatre morts, dont trois militaires de haut rang. Ces deux attaques meurtrières témoignent de la violence continue des affrontements à travers le territoire ukrainien.",
-      "contexte": "Les villes situées à proximité relative de la ligne de front comme Zaporijia subissent régulièrement des tirs de missiles et d'artillerie touchant des infrastructures civiles. Parallèlement, les opérations ciblées contre des gradés à l'intérieur de la capitale reflètent une guerre de l'ombre et de renseignement menée en profondeur. Ces événements s'inscrivent dans une logique d'usure visant à la fois le moral des populations et les capacités de commandement des forces armées.",
-      "image": "https://www.franceinfo.fr/pictures/hNM7DOmIFpvrld07qIyh0yDNuw4/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/12/6b1d0069ec310115250457.jpg"
-    },
-    {
-      "titre": "Anthony Joshua bat Tyson Fury aux points par décision majoritaire et remporte la ceinture WBA des poids lourds",
-      "lien": "https://www.franceinfo.fr/sports/boxe/anthony-joshua-bat-tyson-fury-aux-points-par-decision-majoritaire-et-remporte-la-ceinture-wba-des-poids-lourds_8326374.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-12T09:18:52+01:00",
-      "resume": "Anthony Joshua a remporté la ceinture WBA des poids lourds en battant Tyson Fury aux points par décision majoritaire. Ce combat très médiatisé, qualifié de \"Bataille d'Angleterre\", s'est déroulé à Cardiff dans la nuit de vendredi à samedi. Joshua s'est ainsi imposé au terme d'une confrontation serrée entre deux champions britanniques de premier plan.",
-      "contexte": "Ce duel au sommet de la boxe mondiale était attendu depuis de nombreuses années par le public et les spécialistes pour arbitrer la rivalité entre les deux boxeurs. La victoire de Joshua lui permet de revenir au premier plan de la catégorie reine après plusieurs revers passés. Ce succès ouvre la perspective de nouveaux combats d'unification de ceintures ou de revanches lucratives dans les prochains mois.",
-      "image": "https://www.franceinfo.fr/pictures/Ie0pS4_Lmh33vfHy1ki43-r7wdg/0x0:3162x1778/432x243/filters:format(jpg)/2026/12/12/6b1d024e59f50102087373.jpg"
-    },
-    {
-      "titre": "Election du secrétaire général de l’ONU : les liens entre Londres et les Emirats compliquent la décision britannique",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/12/election-du-secretaire-general-de-l-onu-les-liens-entre-londres-et-les-emirats-compliquent-la-decision-britannique_6821141_3210.html",
+      "titre": "Aux Antilles, Emmanuel Macron inaugure le CHU de Guadeloupe et annonce une réunion à la mi-janvier au sujet de l’eau potable",
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/12/aux-antilles-emmanuel-macron-inaugure-le-chu-de-guadeloupe-et-annonce-une-reunion-a-la-mi-janvier-au-sujet-de-l-eau-potable_6821199_823448.html",
       "source": "Le Monde",
-      "date": "2026-12-12T09:00:18+01:00",
-      "resume": "La diplomatie britannique refuse pour le moment d'approuver la candidature de l'Émiratie Lana Nusseibeh au poste de secrétaire général de l'ONU. Londres motive sa réserve par le rôle présumé joué par les Émirats arabes unis dans la guerre civile au Soudan. Ce blocage place toutefois le gouvernement britannique dans une posture délicate au regard des importants liens économiques liant les deux nations.",
-      "contexte": "L'accès aux plus hautes responsabilités des Nations unies nécessite l'assentiment des puissances détenant un siège permanent au Conseil de sécurité, dont fait partie le Royaume-Uni. Le soutien supposé d'Abou Dhabi à certains belligérants soudanais suscite de vives inquiétudes internationales quant aux violations des droits humains dans cette région. Londres se trouve ainsi confronté à un arbitrage complexe entre le respect de ses engagements diplomatiques et la sauvegarde de ses intérêts commerciaux.",
-      "image": "https://img.lemde.fr/2026/12/12/258/0/4491/2245/644/322/60/0/9a74977_upload-1-nspk1u4bfpzb-2026-10-27t223717z-1504501797-rc2yboa94dtl-rtrmadp-3-un-secretarygeneral-emirates.JPG"
+      "date": "2026-12-12T19:25:24+01:00",
+      "resume": "Lors de son déplacement aux Antilles, le président Emmanuel Macron a inauguré le nouveau centre hospitalier universitaire (CHU) de Guadeloupe, un projet dont il avait posé la première pierre en 2018. À cette occasion, le chef de l'État a assuré que les investissements réalisés permettront de résorber les déserts médicaux dans les années à venir. Il a également promis l'organisation d'une réunion consacrée au dossier critique de l'eau potable à la mi-janvier.",
+      "contexte": "Les territoires d'outre-mer subissent de fortes tensions sur leurs infrastructures de santé publique ainsi que des défaillances chroniques sur les réseaux de distribution d'eau potable. Ces difficultés alimentent régulièrement la colère des habitants et des élus locaux, poussant l'exécutif à tenter de rassurer la population sur l'engagement financier de l'État.",
+      "image": "https://img.lemde.fr/2026/12/12/55/0/7428/3714/644/322/60/0/1978703_ftp-1-3od0viwaiw0d-afp-e2c776a.jpg"
+    },
+    {
+      "titre": "En Champions Cup de rugby, le Stade toulousain frappe fort en Afrique du Sud, Montpellier et Clermont s’inclinent",
+      "lien": "https://www.lemonde.fr/sport/article/2026/12/12/en-champions-cup-de-rugby-le-stade-toulousain-frappe-fort-en-afrique-du-sud-montpellier-et-clermont-s-inclinent_6821198_3242.html",
+      "source": "Le Monde",
+      "date": "2026-12-12T19:11:30+01:00",
+      "resume": "Lors de la deuxième journée de la Champions Cup de rugby, le Stade toulousain s'est imposé avec autorité à Johannesburg face aux Lions sur le score de 28 à 7. Le bilan des autres clubs français engagés samedi a été plus négatif, Montpellier s'inclinant d'une courte tête face aux Blue Bulls (26-29). De son côté, l'ASM Clermont a été battue à domicile par Leicester sur le score de 14 à 28.",
+      "contexte": "L'intégration récente des provinces sud-africaines dans les compétitions interclubs européennes a profondément modifié l'organisation du tournoi, imposant de longs déplacements aux équipes du continent. Une victoire à l'extérieur dans l'hémisphère sud constitue une performance précieuse pour la qualification en phases finales.",
+      "image": "https://img.lemde.fr/2026/12/12/447/0/5367/2683/644/322/60/0/590ba11_ftp-1-kj0f4bfmvdho-afp-e2cb6nq.jpg"
+    },
+    {
+      "titre": "En Allemagne, des dizaines de milliers de personnes manifestent contre l'arrivée au pouvoir de l'extrême droite en Saxe-Anhalt",
+      "lien": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-extreme-droite-en-saxe-anhalt_8326947.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-12T19:06:31+01:00",
+      "resume": "En Allemagne, des dizaines de milliers de citoyens ont manifesté en Saxe-Anhalt pour s'opposer à l'arrivée au pouvoir de l'extrême droite régionale. La mobilisation fait suite à la prise de fonction, mardi, d'Ulrich Siegmund à la tête de la région. Ce dernier avait mené le parti Alternative pour l'Allemagne (AfD) à la victoire lors du scrutin électoral tenu en septembre.",
+      "contexte": "La montée électorale de l'AfD, particulièrement ancrée dans les Länder de l'ex-Allemagne de l'Est, bouscule le paysage politique allemand et fragilise le traditionnel cordon sanitaire républicain qui isolait jusqu'alors ce parti. Cette accession au pouvoir local suscite de vives craintes au sein de la société civile quant à la préservation des principes démocratiques et des droits fondamentaux.",
+      "image": "https://www.franceinfo.fr/pictures/GEqew7zh39IHSe3sJ0v3Xrdrcmc/0x0:1200x675/432x243/filters:format(jpg)/2026/12/12/6b1d8ced61407646334017.jpg"
+    },
+    {
+      "titre": "Présidentielle 2027 : Edouard Philippe, en déplacement en Mayenne, appelle David Lisnard à débattre",
+      "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/12/presidentielle-2027-edouard-philippe-en-deplacement-en-mayenne-appelle-david-lisnard-a-debattre_6821196_6205049.html",
+      "source": "Le Monde",
+      "date": "2026-12-12T19:02:56+01:00",
+      "resume": "En déplacement en Mayenne aux côtés de plusieurs proches dont Christelle Morançais, Édouard Philippe a publiquement appelé David Lisnard à un débat de fond. Le candidat du parti Horizons a plaidé pour repousser la désignation d'un candidat unique entre la droite et le centre à la fin du mois de février. Il a souligné la nécessité de prendre le temps d'échanger sur les projets avant d'arrêter une décision.",
+      "contexte": "En vue de l'élection présidentielle de 2027, le bloc central et la droite républicaine cherchent à définir une stratégie pour éviter la dispersion des voix dès le premier tour. Les différentes figures de cette sensibilité politique rivalisent pour s'imposer comme la personnalité incontournable capable de rassembler leur électorat face à la gauche et à l'extrême droite.",
+      "image": "https://img.lemde.fr/2026/11/25/308/0/8000/4000/644/322/60/0/d8b5fe6_upload-1-1c1jskntpsjf-jmug261125069.jpg"
+    },
+    {
+      "titre": "La loi introduisant la \"réparation résiliente\" après une catastrophe naturelle a été promulguée",
+      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/la-loi-introduisant-la-reparation-resiliente-apres-une-catastrophe-naturelle-a-ete-promulguee_8326746.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-12T18:56:03+01:00",
+      "resume": "La loi introduisant le mécanisme de « réparation résiliente » après une catastrophe naturelle a été officiellement promulguée en France. Ce texte législatif modifie l'usage des indemnités d'assurance en permettant de financer des travaux plus onéreux et mieux adaptés aux aléas climatiques. Jusqu'alors, ces compensations devaient obligatoirement être affectées à une reconstruction strictement identique du bâti.",
+      "contexte": "Face à la multiplication et à l'intensification des inondations, des tempêtes et des mouvements de terrain, reconstruire à l'identique exposait les assurés aux mêmes sinistres répétés. Cette réforme vise à adapter le parc de logements au changement climatique et à limiter les coûts croissants pour le régime public-privé d'indemnisation des catastrophes naturelles.",
+      "image": "https://www.franceinfo.fr/pictures/nQuqmyvoaRQZQzrglVvngvbDGlQ/0x187:1800x1200/432x243/filters:format(jpg)/2026/12/12/6b1d897cb9379614936541.jpg"
+    },
+    {
+      "titre": "Explosions dans une usine en Serbie : le gouvernement décrète trois jours de deuil national, au moins 11 morts selon le dernier bilan",
+      "lien": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-12T18:38:52+01:00",
+      "resume": "En Serbie, le gouvernement a décrété trois jours de deuil national après des explosions meurtrières survenues dans la nuit de vendredi à samedi dans une usine d'explosifs. Le drame s'est produit à une trentaine de kilomètres de la capitale, Belgrade. Selon le dernier bilan communiqué par les autorités, la catastrophe a causé la mort d'au moins 11 personnes.",
+      "contexte": "Les sites de production pyrotechnique et d'explosifs sont soumis à des normes de sécurité industrielle très strictes en raison de leur dangerosité inhérente. Les accidents dans ce type d'infrastructures s'expliquent généralement par des dysfonctionnements matériels ou des erreurs de manipulation humaine, et ce sinistre devrait conduire à l'ouverture d'enquêtes pour déterminer d'éventuelles responsabilités pénales.",
+      "image": "https://www.franceinfo.fr/pictures/wt67NF8nVva8l4E9zr0xPMYNq_w/0x0:1200x675/432x243/filters:format(jpg)/2026/12/12/6b1d616749a4a413017542.jpg"
+    },
+    {
+      "titre": "Antarctique : des explorateurs parcourent plus de 3 000 kilomètres en 80 jours",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261212-antarctique-des-explorateurs-parcourent-plus-de-3-000-kilom%C3%A8tres-en-80-jours",
+      "source": "France 24",
+      "date": "2026-12-12T18:33:01+01:00",
+      "resume": "Une équipe d'explorateurs est engagée dans une expédition en Antarctique pour effectuer un parcours de 3 400 kilomètres. Le défi, qui a déjà permis de couvrir plus de 3 000 kilomètres en 80 jours, est réalisé intégralement sans utiliser de combustibles fossiles pour leurs déplacements. L'initiative met l'accent sur les mobilités douces en milieu extrême.",
+      "contexte": "Ce type d'expédition polaire cherche souvent à tester la résistance humaine et des équipements techniques dans des conditions d'isolation et de froid extrêmes. L'abandon des carburants vise généralement à réduire l'empreinte environnementale des missions scientifiques et sportives tout en sensibilisant à la fragilité de l'écosystème antarctique.",
+      "image": "https://s.france24.com/media/display/7d57ead8-f650-11f1-8086-af8654021c81/w:1024/p:16x9/FR-20261212-132335-132540-CS.jpg"
+    },
+    {
+      "titre": "Le ministère de l'Economie de nouveau victime d'une cyberattaque, cette fois à la direction générale du Trésor",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-economie-de-nouveau-victime-d-une-cyberattaque-cette-fois-a-la-direction-generale-du-tresor_8326923.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo · Le Monde",
+      "date": "2026-12-12T18:31:43+01:00",
+      "resume": "Le ministère de l'Économie français a annoncé que la direction générale du Trésor a été ciblée par une cyberattaque. Cette nouvelle intrusion informatique intervient après la mise en demeure de la direction générale des finances publiques par la CNIL pour des manquements de sécurité. Ces précédents incidents survenus cet été avaient déjà entraîné le vol de données personnelles d'environ un million de particuliers et de professionnels.",
+      "contexte": "Les ministères et administrations publiques représentent des cibles régulières pour les cybercriminels et des puissances étrangères en quête de renseignements stratégiques ou financiers. Cet événement illustre la vulnérabilité des systèmes informatiques publics face à des attaques de plus en plus sophistiquées, et pourrait inciter l'État à renforcer ses protocoles de cybersécurité.",
+      "image": "https://www.franceinfo.fr/pictures/zAElxzE1ADPE7hK6Mw34Y0dtbKY/0x0:1024x576/432x243/filters:format(jpg)/2026/12/12/6b1d7fca1b446141013319.jpg"
+    },
+    {
+      "titre": "Kenya : Nairobi pourrait manquer d'eau d'ici avril 2027",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261212-kenya-nairobi-pourrait-manquer-d-eau-d-ici-avril-2027",
+      "source": "France 24",
+      "date": "2026-12-12T18:28:53+01:00",
+      "resume": "Le gouverneur de Nairobi, Johnson Sakaja, a appelé les habitants à réduire leur consommation d'eau en raison d'une forte diminution des réserves de la capitale kényane. Le principal réservoir d'approvisionnement n'est plus rempli qu'à 47,5 %, contre 84 % à la même période l'année précédente, la saison des pluies de fin d'année n'ayant pas suffi à le recharger. En l'absence d'efforts d'économie, la ville risque d'épuiser totalement ses réserves d'eau d'ici au 8 avril 2027.",
+      "contexte": "L'Afrique de l'Est est confrontée à des dérèglements climatiques marqués par l'irrégularité accrue des saisons des pluies et des épisodes de sécheresse prolongés. La croissance démographique rapide de métropoles comme Nairobi accentue la pression sur des infrastructures hydriques vieillissantes, imposant des mesures de rationnement pour éviter une crise humanitaire.",
+      "image": "https://s.france24.com/media/display/a69df514-f613-11f1-8df0-efe0e62d6892/w:1024/p:16x9/FR-20261211-214638-214830-CS.jpg"
     }
   ],
-  "culture": [],
-  "quiz_jour": [
+  "culture": [
     {
-      "id": "95f20dd6ed",
-      "date": "2026-12-12",
-      "type": "actu",
-      "question": "Quelle espèce d'oiseau a fait l'objet d'un programme de réintroduction infructueux au Brésil en raison d'un virus mortel ?",
-      "choix": [
-        "Le condor des Andes",
-        "Le toucan toco",
-        "L'ara hyacinthe",
-        "L'ara de Spix"
-      ],
-      "reponse": 3,
-      "explication": "Le programme de réintroduction de l'ara de Spix, un perroquet bleu très rare menacé d'extinction au Brésil, a échoué suite à l'apparition d'un virus mortel.",
-      "lien": "https://www.franceinfo.fr/environnement/le-fiasco-de-la-tentative-de-reintroduction-des-aras-de-spix-au-bresil_8325402.html#xtor=RSS-3-%5Bmonde%5D",
-      "image": "https://www.franceinfo.fr/pictures/Flg7CQT192Wm23wZFDzx2zT70oo/0x0:900x1600/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/11/6b1c0f6444b74787454159.jpg"
+      "theme": "histoire",
+      "titre": "Le Grand Incendie de Londres",
+      "texte": "En septembre 1666, un violent incendie ravagea le cœur historique de la capitale anglaise durant quatre jours. Parti d'une boulangerie de Pudding Lane, le feu se propagea rapidement à travers les ruelles étroites bordées de maisons en bois. Bien qu'il détruisit plus de treize mille habitations ainsi que la vieille cathédrale Saint-Paul, le bilan humain officiel resta étonnamment très faible. Cette catastrophe permit de reconstruire une ville plus aérée et moderne en imposant l'usage exclusif de la brique et de la pierre. Elle contribua également, par l'assainissement brutal des quartiers insalubres, à mettre fin à la grande peste qui décimait la population depuis l'année précédente.",
+      "a_retenir": "Le Grand Incendie de 1666 a transformé le visage de Londres en chassant la peste et en imposant des constructions pérennes en brique et en pierre.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Great_Fire_London.jpg/960px-Great_Fire_London.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
-      "id": "b319a743c0",
-      "date": "2026-12-12",
-      "type": "actu",
-      "question": "Dans quel pays des explosions survenues dans une usine d'explosifs près de Belgrade ont-elles fait au moins 700 blessés ?",
-      "choix": [
-        "En Bulgarie",
-        "En Croatie",
-        "En Roumanie",
-        "En Serbie"
-      ],
-      "reponse": 3,
-      "explication": "Les déflagrations ont eu lieu dans une usine d'explosifs à Baric, près de la capitale serbe, Belgrade.",
-      "lien": "https://www.franceinfo.fr/monde/de-fortes-explosions-dans-une-usine-d-explosifs-en-serbie-font-un-tres-grand-nombre-de-blesses_8326308.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/0sjp9JHvwd5Rw4wrvBQCrDs12mQ/0x125:1200x800/432x243/filters:format(jpg)/2026/12/12/6b1ce7b858e91409227288.jpg"
+      "theme": "mythologie grecque",
+      "titre": "Le châtiment de Sisyphe",
+      "texte": "Dans la mythologie grecque, Sisyphe est le fondateur et roi de Corinthe, particulièrement réputé pour son intelligence et sa ruse. Après avoir défié les volontés divines et réussi à tromper la mort à deux reprises, il s'attira la colère irréversible de Zeus. En guise de punition dans les Enfers, il fut condamné à pousser un lourd rocher jusqu'au sommet d'une colline abrupte. Chaque fois que la pierre atteignait le sommet, son propre poids la faisait inévitablement rouler jusqu'en bas de la pente. Ce tourment éternel a traversé les siècles comme l'illustration suprême de la condition humaine face à une tâche vaine et absurde.",
+      "a_retenir": "Le mythe de Sisyphe incarne le symbole d'un effort éprouvant et interminable, condamné à être perpétuellement recommencé.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Sisyphus_by_von_Stuck.jpg/960px-Sisyphus_by_von_Stuck.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
-      "id": "191d1f5898",
-      "date": "2026-12-12",
-      "type": "actu",
-      "question": "Quel boxeur a décroché la ceinture WBA des poids lourds en battant Tyson Fury à Cardiff ?",
-      "choix": [
-        "Daniel Dubois",
-        "Deontay Wilder",
-        "Anthony Joshua",
-        "Oleksandr Usyk"
-      ],
-      "reponse": 2,
-      "explication": "Anthony Joshua s'est imposé aux points par décision majoritaire face à Tyson Fury lors de ce duel disputé à Cardiff.",
-      "lien": "https://www.franceinfo.fr/sports/boxe/anthony-joshua-bat-tyson-fury-aux-points-par-decision-majoritaire-et-remporte-la-ceinture-wba-des-poids-lourds_8326374.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/Ie0pS4_Lmh33vfHy1ki43-r7wdg/0x0:3162x1778/432x243/filters:format(jpg)/2026/12/12/6b1d024e59f50102087373.jpg"
-    },
-    {
-      "id": "aefbc06385",
-      "date": "2026-12-12",
-      "type": "actu",
-      "question": "Dans quel territoire ultramarin français Marine Le Pen s'est-elle rendue afin d'aborder en priorité l'immigration irrégulière ?",
-      "choix": [
-        "Mayotte",
-        "La Réunion",
-        "La Guyane",
-        "La Guadeloupe"
-      ],
-      "reponse": 0,
-      "explication": "Marine Le Pen est arrivée à Mayotte dans le cadre de la préparation de l'élection présidentielle de 2027 pour y aborder la question de l'immigration irrégulière.",
-      "lien": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/-li17IwfM40d8Ex5BlauszDOeTk/0x0:1800x1012/432x243/filters:format(jpg)/2026/12/12/6b1d0f154ba66222869183.jpg"
-    },
-    {
-      "id": "36d321e1b6",
-      "date": "2026-12-12",
-      "type": "actu",
-      "question": "D'après la Mutualité française, quelle disposition fiscale du budget de la Sécurité sociale pénalise le pouvoir d'achat des assurés ?",
-      "choix": [
-        "L'augmentation des cotisations salariales",
-        "Le déremboursement de certains médicaments",
-        "La hausse de la franchise médicale",
-        "La surtaxe visant les complémentaires santé"
-      ],
-      "reponse": 3,
-      "explication": "Eric Chenut, président de la Mutualité française, s'est insurgé contre la surtaxe visant les complémentaires santé, accusant le gouvernement d'amputer le pouvoir d'achat.",
-      "lien": "https://www.franceinfo.fr/economie/budget/pour-le-budget-de-la-secu-le-gouvernement-fait-le-choix-de-ponctionner-le-pouvoir-d-achat-des-francais-regrette-le-president-de-la-mutualite-francaise_8110718.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/pvBygW4gmVJBxImhwmBYy0kKVqA/0x339:5184x3255/432x243/filters:format(jpg)/2026/12/12/6b1d061f88bca684907335.jpg"
+      "theme": "sport",
+      "titre": "La naissance du judo",
+      "texte": "Le judo a été fondé au Japon à la fin du dix-neuvième siècle par un jeune pédagogue nommé Jigoro Kano. Souhaitant adapter les techniques ancestrales du ju-jitsu à une pratique éducative moderne, il en élimina les mouvements les plus dangereux pour préserver l'intégrité des pratiquants. La discipline repose sur l'exploitation judicieuse de la force et du déséquilibre de l'adversaire plutôt que sur la puissance musculaire pure. Le mot « judo » signifie littéralement la « voie de la souplesse », résumant un idéal d'efficacité maximale et de respect mutuel. Devenu sport olympique lors des Jeux de Tokyo en 1964, il figure aujourd'hui parmi les arts martiaux les plus populaires de la planète.",
+      "a_retenir": "Conçu par Jigoro Kano comme une méthode d'éducation physique et morale, le judo privilégie l'esquive et l'utilisation de l'énergie adverse plutôt que la force brute.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/Uchimata-illustration.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     }
-  ]
+  ],
+  "quiz_jour": []
 }
