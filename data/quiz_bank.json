@@ -1,81 +1,6 @@
 {
   "questions": [
     {
-      "id": "6b672ce0fa",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Quelle personnalité publique a présenté ses excuses après une polémique liée à une plaisanterie sur Mao Zedong ?",
-      "choix": [
-        "Un dirigeant d'un club de football chinois",
-        "Emmanuel Macron",
-        "Le président de la Liga",
-        "Kylian Mbappé"
-      ],
-      "reponse": 3,
-      "explication": "Kylian Mbappé a présenté ses excuses après sa plaisanterie sur Mao Zedong qui avait entraîné la perte de partenariats.",
-      "lien": "https://www.franceinfo.fr/sports/foot/kylian-mbappe/jce-propos-etait-maladroit-kylian-mbappe-presente-ses-excuses-a-la-chine-apres-avoir-declenche-une-polemique-a-cause-d-une-plaisanterie-sur-mao-zedong_8255830.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "30e297d264",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Combien de ressortissants français ont été condamnés à la réclusion criminelle à perpétuité par un tribunal irakien pour appartenance à l'État islamique ?",
-      "choix": [
-        "Quatre",
-        "Sept",
-        "Six",
-        "Cinq"
-      ],
-      "reponse": 2,
-      "explication": "Six Français ont été condamnés à la perpétuité et un septième à 15 ans de prison par un tribunal en Irak.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261027-irak-six-fran%C3%A7ais-condamn%C3%A9s-%C3%A0-la-perp%C3%A9tuit%C3%A9-pour-appartenance-%C3%A0-l-ei"
-    },
-    {
-      "id": "2979e56084",
-      "date": "2026-10-27",
-      "type": "culture",
-      "question": "Selon la légende populaire, quel élève aurait inventé le rugby moderne en attrapant le ballon à pleines mains lors d'un match de football ?",
-      "choix": [
-        "Richard Lindon",
-        "Thomas Arnold",
-        "William Webb Ellis",
-        "Arthur Conan Doyle"
-      ],
-      "reponse": 2,
-      "explication": "William Webb Ellis est associé par la légende à l'invention du rugby dans la ville de Rugby en Angleterre.",
-      "lien": ""
-    },
-    {
-      "id": "223cf657c7",
-      "date": "2026-10-27",
-      "type": "culture",
-      "question": "Quelle île méditerranéenne abritait la brillante civilisation minoenne centrée autour du palais de Cnossos ?",
-      "choix": [
-        "La Sicile",
-        "La Crète",
-        "Chypre",
-        "La Sardaigne"
-      ],
-      "reponse": 1,
-      "explication": "La civilisation minoenne s'est épanouie sur l'île de Crète avant de subir le contrecoup de l'éruption de Santorin.",
-      "lien": ""
-    },
-    {
-      "id": "45b930b497",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Quel événement politique a eu lieu en Serbie concernant l'ex-dirigeant Aleksandar Vucic ?",
-      "choix": [
-        "Il a gagné les élections présidentielles",
-        "Il a annoncé son retrait définitif de la vie politique mondiale",
-        "Il a perdu les élections législatives face à un mouvement étudiant",
-        "Il a fondé un nouveau parti nationaliste"
-      ],
-      "reponse": 2,
-      "explication": "Aleksandar Vucic a perdu les élections législatives face à un mouvement étudiant, bien que les relations avec la Russie ne devraient pas rompre immédiatement.",
-      "lien": "https://www.france24.com/fr/europe/20261027-serbie-ex-dirigeant-aleksandar-vucic-vraiment-manquer-russie"
-    },
-    {
       "id": "90b929bfe5",
       "date": "2026-10-27",
       "type": "actu",
@@ -9372,6 +9297,86 @@
       "explication": "La proprioception repose sur des récepteurs situés dans les muscles, tendons et articulations qui informent le cerveau de la position du corps sans l'aide des yeux.",
       "lien": "",
       "image": ""
+    },
+    {
+      "id": "95f20dd6ed",
+      "date": "2026-12-12",
+      "type": "actu",
+      "question": "Quelle espèce d'oiseau a fait l'objet d'un programme de réintroduction infructueux au Brésil en raison d'un virus mortel ?",
+      "choix": [
+        "Le condor des Andes",
+        "Le toucan toco",
+        "L'ara hyacinthe",
+        "L'ara de Spix"
+      ],
+      "reponse": 3,
+      "explication": "Le programme de réintroduction de l'ara de Spix, un perroquet bleu très rare menacé d'extinction au Brésil, a échoué suite à l'apparition d'un virus mortel.",
+      "lien": "https://www.franceinfo.fr/environnement/le-fiasco-de-la-tentative-de-reintroduction-des-aras-de-spix-au-bresil_8325402.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/Flg7CQT192Wm23wZFDzx2zT70oo/0x0:900x1600/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/11/6b1c0f6444b74787454159.jpg"
+    },
+    {
+      "id": "b319a743c0",
+      "date": "2026-12-12",
+      "type": "actu",
+      "question": "Dans quel pays des explosions survenues dans une usine d'explosifs près de Belgrade ont-elles fait au moins 700 blessés ?",
+      "choix": [
+        "En Bulgarie",
+        "En Croatie",
+        "En Roumanie",
+        "En Serbie"
+      ],
+      "reponse": 3,
+      "explication": "Les déflagrations ont eu lieu dans une usine d'explosifs à Baric, près de la capitale serbe, Belgrade.",
+      "lien": "https://www.franceinfo.fr/monde/de-fortes-explosions-dans-une-usine-d-explosifs-en-serbie-font-un-tres-grand-nombre-de-blesses_8326308.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/0sjp9JHvwd5Rw4wrvBQCrDs12mQ/0x125:1200x800/432x243/filters:format(jpg)/2026/12/12/6b1ce7b858e91409227288.jpg"
+    },
+    {
+      "id": "191d1f5898",
+      "date": "2026-12-12",
+      "type": "actu",
+      "question": "Quel boxeur a décroché la ceinture WBA des poids lourds en battant Tyson Fury à Cardiff ?",
+      "choix": [
+        "Daniel Dubois",
+        "Deontay Wilder",
+        "Anthony Joshua",
+        "Oleksandr Usyk"
+      ],
+      "reponse": 2,
+      "explication": "Anthony Joshua s'est imposé aux points par décision majoritaire face à Tyson Fury lors de ce duel disputé à Cardiff.",
+      "lien": "https://www.franceinfo.fr/sports/boxe/anthony-joshua-bat-tyson-fury-aux-points-par-decision-majoritaire-et-remporte-la-ceinture-wba-des-poids-lourds_8326374.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/Ie0pS4_Lmh33vfHy1ki43-r7wdg/0x0:3162x1778/432x243/filters:format(jpg)/2026/12/12/6b1d024e59f50102087373.jpg"
+    },
+    {
+      "id": "aefbc06385",
+      "date": "2026-12-12",
+      "type": "actu",
+      "question": "Dans quel territoire ultramarin français Marine Le Pen s'est-elle rendue afin d'aborder en priorité l'immigration irrégulière ?",
+      "choix": [
+        "Mayotte",
+        "La Réunion",
+        "La Guyane",
+        "La Guadeloupe"
+      ],
+      "reponse": 0,
+      "explication": "Marine Le Pen est arrivée à Mayotte dans le cadre de la préparation de l'élection présidentielle de 2027 pour y aborder la question de l'immigration irrégulière.",
+      "lien": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/-li17IwfM40d8Ex5BlauszDOeTk/0x0:1800x1012/432x243/filters:format(jpg)/2026/12/12/6b1d0f154ba66222869183.jpg"
+    },
+    {
+      "id": "36d321e1b6",
+      "date": "2026-12-12",
+      "type": "actu",
+      "question": "D'après la Mutualité française, quelle disposition fiscale du budget de la Sécurité sociale pénalise le pouvoir d'achat des assurés ?",
+      "choix": [
+        "L'augmentation des cotisations salariales",
+        "Le déremboursement de certains médicaments",
+        "La hausse de la franchise médicale",
+        "La surtaxe visant les complémentaires santé"
+      ],
+      "reponse": 3,
+      "explication": "Eric Chenut, président de la Mutualité française, s'est insurgé contre la surtaxe visant les complémentaires santé, accusant le gouvernement d'amputer le pouvoir d'achat.",
+      "lien": "https://www.franceinfo.fr/economie/budget/pour-le-budget-de-la-secu-le-gouvernement-fait-le-choix-de-ponctionner-le-pouvoir-d-achat-des-francais-regrette-le-president-de-la-mutualite-francaise_8110718.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/pvBygW4gmVJBxImhwmBYy0kKVqA/0x339:5184x3255/432x243/filters:format(jpg)/2026/12/12/6b1d061f88bca684907335.jpg"
     }
   ]
 }

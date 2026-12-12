@@ -1,336 +1,191 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "mode": "evening",
-  "updated": "2026-12-11T23:48:47.146155+01:00",
-  "deja_presente": [
-    {
-      "titre": "L'Union Européenne va légiférer pour mettre fin à l'élevage des poules en cage",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261210-l-union-europ%C3%A9enne-va-l%C3%A9gif%C3%A9rer-pour-mettre-fin-%C3%A0-l-%C3%A9levage-des-poules-en-cage",
-      "source": "France 24",
-      "date": "2026-12-10T19:32:32+01:00",
-      "resume": "La Commission européenne a annoncé son intention d'interdire l'élevage de poules pondeuses en cage d'ici 12 ans. Cette décision fait suite à une injonction de la Cour de justice de l'Union européenne, saisie après une pétition ayant recueilli 1,5 million de signatures. Actuellement, un tiers des poules pondeuses dans l'UE sont encore élevées en cage, avec des disparités importantes selon les États membres.",
-      "contexte": "Cette mesure s'inscrit dans un mouvement croissant en faveur du bien-être animal au sein de l'Union européenne. Elle répond à une pression citoyenne forte et à une évolution des standards éthiques, visant à harmoniser les conditions d'élevage à travers le bloc communautaire tout en répondant aux attentes des consommateurs.",
-      "image": "https://s.france24.com/media/display/b8858108-f4c3-11f1-8ec9-af8654021c81/w:1024/p:16x9/capture-9853d7db.jpg"
-    },
-    {
-      "titre": "Rima Hassan fait appel de sa condamnation pour apologie du terrorisme, et saisit la CEDH après le classement de sa plainte contre Laurent Nuñez",
-      "lien": "https://www.lemonde.fr/societe/article/2026/12/10/rima-hassan-fait-appel-de-sa-condamnation-pour-apologie-du-terrorisme-et-saisit-la-cedh-apres-le-classement-de-sa-plainte-contre-laurent-nunez_6820368_3225.html",
-      "source": "Le Monde · franceinfo",
-      "date": "2026-12-10T19:24:39+01:00",
-      "resume": "L'eurodéputée LFI Rima Hassan a fait appel de sa condamnation du 30 novembre pour apologie du terrorisme, liée à un tweet citant un auteur japonais impliqué dans un attentat. Parallèlement, elle a annoncé saisir la Cour européenne des droits de l'homme (CEDH) après le classement sans suite de sa plainte contre le préfet Laurent Nuñez. Ces procédures interviennent dans un contexte de polémiques médiatiques entourant l'élue, notamment sur des rumeurs concernant sa garde à vue en avril.",
-      "contexte": "Ces actions judiciaires illustrent les tensions politiques et juridiques fortes entourant les prises de position de l'élue sur le conflit au Proche-Orient. Le recours à la CEDH est une étape ultime pour contester des décisions judiciaires nationales lorsque les plaignants estiment que leurs droits fondamentaux ou la procédure ont été bafoués.",
-      "image": "https://img.lemde.fr/2026/12/10/71/0/2945/1472/644/322/60/0/34a831c_ftp-1-1khhnegvvbs7-afp-e24y4t8.jpg"
-    },
-    {
-      "titre": "\"Prête\" à la reprise des négociations de paix en Ukraine, la France \"regrette que la Russie continue de se dérober\", selon Emmanuel Macron",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/prete-a-la-reprise-des-negociations-de-paix-en-ukraine-la-france-regrette-que-la-russie-continue-de-se-derober-selon-emmanuel-macron_8324031.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-10T19:19:53+01:00",
-      "resume": "Emmanuel Macron a exprimé sa volonté de reprendre les négociations de paix en Ukraine, tout en regrettant que la Russie évite le dialogue. De son côté, Vladimir Poutine a déclaré espérer qu'après l'élection présidentielle française, la rhétorique française à l'égard de la Russie évoluerait vers une volonté de coopération accrue.",
-      "contexte": "Cette déclaration souligne le gel diplomatique persistant entre les puissances occidentales et Moscou depuis l'invasion de l'Ukraine. Les dirigeants russes cherchent régulièrement à influencer le débat politique intérieur des pays européens en misant sur l'alternance électorale pour infléchir les politiques de sanctions et de soutien militaire.",
-      "image": "https://www.franceinfo.fr/pictures/n_apwJergkoydpWwfLlyEpIxWts/0x156:3000x1843/432x243/filters:format(jpg)/2026/12/10/6b1ae62532c17522982995.jpg"
-    },
-    {
-      "titre": "En Espagne, les tensions autour de la passation de pouvoir bousculent l’agenda européen",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/10/en-espagne-les-tensions-autour-de-la-passation-de-pouvoir-bousculent-l-agenda-europeen_6820380_3210.html",
-      "source": "Le Monde",
-      "date": "2026-12-10T19:17:59+01:00",
-      "resume": "L'Espagne traverse une période de forte instabilité politique alors que le conservateur Alberto Nuñez Feijoo tente de former une coalition incluant l'extrême droite. Ces négociations tendues avec le gouvernement socialiste sortant ralentissent le fonctionnement institutionnel et perturbent l'agenda européen de Madrid.",
-      "contexte": "La montée des partis populistes ou d'extrême droite en Europe complique souvent la formation de gouvernements stables dans les systèmes parlementaires. Cette situation met en péril la continuité de la politique nationale et peut affaiblir la position du pays au sein des institutions de l'Union européenne.",
-      "image": "https://img.lemde.fr/2026/12/10/500/0/6000/3000/644/322/60/0/d269e32_upload-1-w4luty1wp5zf-afp-20261129-d8xv8vl-v1-highres-spainelectionpoliticsvote.jpg"
-    },
-    {
-      "titre": "\"Sale juif, sale Arabe\" : Sabyl Ghoussoub dénonce la montée du racisme en France",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261210-sale-juif-sale-arabe-sabyl-ghoussoub-d%C3%A9nonce-la-mont%C3%A9e-du-racisme-en-france",
-      "source": "France 24",
-      "date": "2026-12-10T19:04:35+01:00",
-      "resume": "L'écrivain franco-libanais Sabyl Ghoussoub a dénoncé lors d'un entretien la montée du racisme en France. Il revient sur son parcours personnel, marqué par son héritage familial lié à la guerre civile au Liban, et sur la place prépondérante de l'écriture dans son analyse de la société actuelle.",
-      "contexte": "Le témoignage d'auteurs issus de l'immigration permet de mettre en lumière les enjeux de cohésion sociale et de discrimination en France. Ces récits personnels sont souvent utilisés pour illustrer les fractures persistantes au sein de la société et la difficulté d'intégration des mémoires familiales liées aux conflits mondiaux.",
-      "image": "https://s.france24.com/media/display/66f9a014-f4c1-11f1-b9a9-f7e012e49acf/w:1024/p:16x9/Vignette-verticale-Avec-Judith-12-100.png"
-    },
-    {
-      "titre": "La Chine découvre les nouveaux dilemmes de la décarbonation",
-      "lien": "https://www.lemonde.fr/planete/article/2026/12/10/la-chine-decouvre-les-nouveaux-dilemmes-de-la-decarbonation_6820375_3244.html",
-      "source": "Le Monde",
-      "date": "2026-12-10T19:00:14+01:00",
-      "resume": "La Chine parvient à limiter ses émissions de gaz à effet de serre grâce au développement massif des énergies renouvelables et au ralentissement de son économie. Toutefois, le pays reste le premier émetteur mondial de CO₂ en raison de la persistance du charbon dans son mix énergétique.",
-      "contexte": "Le dilemme chinois illustre la difficulté pour les grandes économies industrielles de concilier croissance économique et objectifs climatiques. La transition énergétique est un enjeu majeur pour la Chine, dont la dépendance historique aux énergies fossiles freine ses ambitions de décarbonation totale.",
-      "image": "https://img.lemde.fr/2026/11/05/286/0/3418/1709/644/322/60/0/aadcb51_upload-1-hxcoopao92uo-000-c9lz2zf.jpg"
-    },
-    {
-      "titre": "Affaire Saint-Genès : l’enseignant, jugé pour une série de viols et d’agressions sexuelles sur mineurs, condamné à 20 ans de réclusion",
-      "lien": "https://www.lemonde.fr/societe/article/2026/12/10/affaire-saint-genes-l-enseignant-juge-pour-une-serie-de-viols-et-d-agressions-sexuelles-sur-mineurs-condamne-a-20-ans-de-reclusion_6820373_3224.html",
-      "source": "Le Monde",
-      "date": "2026-12-10T18:53:45+01:00",
-      "resume": "Gilles Delignac, ancien enseignant en CM1 à l'institution Saint-Genès La Salle de Bordeaux, a été condamné à 20 ans de réclusion criminelle. Il était jugé pour 18 viols et 6 agressions sexuelles sur mineurs commis entre 2008 et 2023.",
-      "contexte": "Ce procès souligne les enjeux de protection des mineurs au sein des institutions scolaires. La condamnation sévère reflète la gravité des faits commis sur une période prolongée et la responsabilité des autorités dans la prévention des violences sexuelles en milieu éducatif.",
-      "image": "https://img.lemde.fr/2026/12/10/666/0/7998/3999/644/322/60/0/178aba1_ftp-1-fbmzmp7ecb1p-afp-e2363mh.jpg"
-    },
-    {
-      "titre": "La Nobel de la paix Navanethem Pillay rappelle aux chefs d’Etat qu’il n’y a pas d’immunité pour les crimes de guerre et les génocides",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/10/la-nobel-de-la-paix-navanethem-pillay-rappelle-aux-chefs-d-etats-qu-il-n-y-a-pas-d-immunite-pour-les-crimes-de-guerre-et-les-genocides_6820371_3210.html",
-      "source": "Le Monde",
-      "date": "2026-12-10T18:47:56+01:00",
-      "resume": "La lauréate du prix Nobel de la paix, Navanethem Pillay, a rappelé à Oslo l'importance de l'absence d'immunité pour les auteurs de crimes de guerre et de génocides. Elle a vivement critiqué les attaques actuelles contre la justice internationale.",
-      "contexte": "Ce discours intervient alors que le système de justice pénale internationale est contesté par plusieurs puissances mondiales. L'enjeu est de maintenir l'autorité des instances juridiques internationales face à l'impunité dont bénéficient parfois les dirigeants impliqués dans des violations massives des droits humains.",
-      "image": "https://img.lemde.fr/2026/12/10/720/0/8640/4320/644/322/60/0/7c4a377_ftp-1-4kqskk5kisqp-869dd4ee09b3418bbcbeed2d5a86cdc6-1-730ddd57ee34488389f5c4b88f3fa3f2.jpg"
-    },
-    {
-      "titre": "EN DIRECT, Israël : le président palestinien prêt à coopérer avec le nouveau gouvernement israélien s’il endigue les violences des colons",
-      "lien": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-israel-le-president-palestinien-pret-a-cooperer-avec-le-nouveau-gouvernement-israelien-s-il-endigue-les-violences-des-colons_6820328_3210.html",
-      "source": "Le Monde",
-      "date": "2026-12-10T18:46:27+01:00",
-      "resume": "En Israël, le président palestinien s'est dit prêt à coopérer avec un éventuel nouveau gouvernement israélien, sous réserve que celui-ci limite les violences des colons. Parallèlement, Gadi Eisenkot propose la formation d'un gouvernement d'urgence minoritaire pour remplacer celui de Benyamin Nétanyahou.",
-      "contexte": "Le paysage politique israélien est actuellement fragmenté, exacerbé par le conflit et les tensions sécuritaires. La proposition d'un gouvernement d'urgence illustre la recherche de solutions politiques internes pour faire face à la crise, tandis que la question des colonies reste un obstacle majeur à tout dialogue de paix.",
-      "image": "https://img.lemde.fr/2026/12/10/702/0/6000/3000/644/322/60/0/205d24d_ftp-1-bsyhe0vzqoti-2026-12-10t163456z-1978151384-rc235pajdwku-rtrmadp-3-israel-politics.JPG"
-    }
-  ],
+  "updated": "2026-12-12T10:13:26.658483+01:00",
+  "deja_presente": [],
   "depuis_hier": [],
   "aujourdhui": [
     {
-      "titre": "La jeunesse paloise pas de taille à Glasgow en Champions Cup, le Stade Français cale aussi",
-      "lien": "https://www.franceinfo.fr/sports/rugby/champions-cup/la-jeunesse-paloise-pas-de-taille-a-glasgow-en-champions-cup-le-stade-francais-cale-aussi_8325981.html#xtor=RSS-3-[lestitres]",
+      "titre": "Présidentielle 2027 : Marine Le Pen est arrivée à Mayotte, où elle compte notamment aborder la question de l'immigration irrégulière",
+      "lien": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-11T23:26:16+01:00",
-      "resume": "La Section Paloise et le Stade Français ont tous deux été battus lors de la deuxième journée de la Champions Cup de rugby. Les jeunes joueurs palois se sont inclinés en déplacement face à Glasgow. De leur côté, les Parisiens ont calé sur leur terrain en s'inclinant contre les Anglais de Northampton.",
-      "contexte": "La Champions Cup est la compétition interclubs la plus relevée du rugby de l'hémisphère nord, opposant les meilleures équipes des championnats français, anglais et de l'United Rugby Championship. Avec un format court où chaque défaite pèse lourdement sur le classement, ces revers compromettent les chances de qualification pour les phases finales. Pour Pau comme pour le Stade Français, la suite de la campagne européenne exigera des victoires impératives lors des prochains tours.",
-      "image": "https://www.franceinfo.fr/pictures/dLmwH3gL_747xyOwUoK99NRIrzU/0x276:5000x3089/432x243/filters:format(jpg)/2026/12/11/6b1c78334d3cd416930299.jpg"
+      "date": "2026-12-12T10:09:25+01:00",
+      "resume": "Marine Le Pen s'est rendue à Mayotte dans le cadre de la préparation de l'élection présidentielle de 2027. Durant ce déplacement, la responsable politique compte principalement aborder la question de l'immigration irrégulière. Le maire de Mamoudzou, Ambdilwahedou Soumaïla, a souligné que cette thématique conditionnait l'ensemble des autres défis auxquels l'archipel fait face.",
+      "contexte": "Mayotte subit depuis de nombreuses années une forte pression migratoire en provenance des Comores, ce qui fragilise les services publics locaux et alimente les tensions sociales. Le département constitue un symbole central dans le discours du Rassemblement national en matière de contrôle des frontières et de sécurité. L'objectif d'une telle visite est généralement de mobiliser les électeurs locaux et de réaffirmer ses priorités programmatiques sur le plan national.",
+      "image": "https://www.franceinfo.fr/pictures/-li17IwfM40d8Ex5BlauszDOeTk/0x0:1800x1012/432x243/filters:format(jpg)/2026/12/12/6b1d0f154ba66222869183.jpg"
     },
     {
-      "titre": "EuroMillions : le jackpot de 157 millions d'euros remporté en France",
-      "lien": "https://www.franceinfo.fr/culture/euromillions-le-jackpot-de-157-millions-d-euros-remporte-en-france_8325975.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-11T23:16:53+01:00",
-      "resume": "Un joueur a remporté le jackpot de 157 millions d'euros lors du tirage de l'EuroMillions en France. Pour empocher la somme, le gagnant a sélectionné les numéros 22, 25, 32, 37 et 39, associés aux étoiles 3 et 4. L'information a été communiquée par l'opérateur FDJ United.",
-      "contexte": "L'EuroMillions est une loterie transnationale regroupant plusieurs pays européens, dont la France, l'Espagne et le Royaume-Uni. Les gains majeurs, qui s'accumulent au fil des tirages sans vainqueur de rang un, figurent parmi les plus élevés distribués sur le continent européen. En France, les gains de jeux de hasard ne sont pas imposables l'année de leur perception, mais le patrimoine ainsi constitué est ensuite soumis à la fiscalité ordinaire.",
-      "image": "https://www.franceinfo.fr/pictures/pu8t4L5kIGpby1YLZNb7IgwbcSA/0x428:8192x5036/432x243/filters:format(jpg)/2026/12/11/6b1c7608af8b7080657131.jpg"
-    },
-    {
-      "titre": "A Draguignan, un jeune homme de 19 ans condamné à quatre ans de prison ferme pour avoir contraint une adolescente de 15 ans à se prostituer",
-      "lien": "https://www.franceinfo.fr/faits-divers/justice-proces/a-draguignan-un-jeune-homme-de-19-ans-condamne-a-quatre-ans-de-prison-ferme-pour-avoir-contraint-une-adolescente-de-15-ans-a-se-prostituer_8325978.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-11T23:07:43+01:00",
-      "resume": "Le tribunal de Draguignan a condamné un jeune homme de 19 ans à quatre ans de prison ferme pour proxénétisme. L'accusé avait contraint une adolescente de 15 ans à se prostituer. Lors des audiences, les enquêteurs de la gendarmerie ont estimé que la victime avait été livrée à un nombre compris entre 900 et 1 350 clients.",
-      "contexte": "Ce dossier illustre le phénomène croissant du proxénétisme de mineurs en France, souvent amplifié par les réseaux sociaux et les plateformes de messagerie qui facilitent l'emprise sur des jeunes vulnérables. La justice et les services sociaux alertent depuis plusieurs années sur la multiplication de ces réseaux locaux exploitant des adolescentes en rupture familiale ou en grande précarité. Les sanctions pénales visent à punir sévèrement des faits qui relèvent de la traite des êtres humains.",
-      "image": "https://www.franceinfo.fr/pictures/gi6ixcA5CYl2t-7qLz840gI5_aw/0x0:3968x2232/432x243/filters:format(jpg)/2026/12/11/6b1c741d3861b066105326.jpg"
-    },
-    {
-      "titre": "Volodymyr Zelensky soutient le projet de cessez-le-feu pour les fêtes de fin d'année proposé par les Etats-Unis et accepté par la Russie",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-propose-deux-periodes-de-cessez-le-feu-en-ukraine-pour-les-fetes-de-fin-d-annee-et-un-important-echange-de-prisonniers-sous-l-egide-des-etats-unis_8325753.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-11T22:58:44+01:00",
-      "resume": "Le président ukrainien Volodymyr Zelensky a apporté son soutien à un projet de trêve pour les fêtes de fin d'année, proposé par les États-Unis. Selon le président américain Donald Trump, Vladimir Poutine a accepté un cessez-le-feu pour le Nouvel An, les 31 décembre et 1er janvier, ainsi que pour le Noël orthodoxe les 6 et 7 janvier. Une pause des combats autour du 25 décembre est également envisagée sur le front.",
-      "contexte": "Depuis le retour de Donald Trump sur la scène politique américaine, Washington accentue la pression diplomatique pour geler ou suspendre les hostilités en Ukraine. Une telle trêve, bien que temporaire, constituerait l'un des premiers arrêts coordonnés des combats à grande échelle depuis le début de l'invasion russe en 2022. L'objectif est souvent de tester la viabilité d'un dialogue plus large en vue de futures négociations de paix.",
-      "image": "https://www.franceinfo.fr/pictures/PY0zF7lADQLTVlnQzWohhbK16a8/0x0:1200x675/432x243/filters:format(jpg)/2026/12/11/6b1c46e61396c785350795.jpg"
-    },
-    {
-      "titre": "La doyenne de l'humanité, la Britannique Ethel Caterham, est morte à l'âge de 117 ans et 111 jours",
-      "lien": "https://www.franceinfo.fr/monde/royaume-uni/la-doyenne-de-l-humanite-la-britannique-ethel-caterham-est-morte-a-l-age-de-117-ans-et-111-jours_8325963.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-11T22:52:54+01:00",
-      "resume": "La doyenne de l'humanité, la Britannique Ethel Caterham, est décédée à l'âge de 117 ans et 111 jours. Elle s'est éteinte paisiblement dans son sommeil jeudi au sein de la maison de retraite anglaise où elle vivait. Elle détenait le statut officiel de personne la plus âgée du monde au moment de sa disparition.",
-      "contexte": "Le suivi des supercentenaires, les personnes atteignant ou dépassant l'âge de 110 ans, fait l'objet d'un suivi scientifique rigoureux pour documenter la longévité humaine. Ce titre mondial se transmet généralement à la personne suivante la plus âgée dont l'état civil a été formellement validé par des instituts de gérontologie. Ces profils permettent souvent aux chercheurs d'étudier les facteurs génétiques, environnementaux et médicaux liés au vieillissement extrême.",
-      "image": "https://www.franceinfo.fr/pictures/IQmXHuFgVoBchaEJN6H3yyX-rCE/0x329:961x870/432x243/filters:format(jpg)/2026/12/11/6b1c6eda9a7bd819050134.jpg"
-    },
-    {
-      "titre": "\"Nous l'emporterons\" : Emmanuel Macron annonce de nouveaux moyens pour lutter contre le narcotrafic aux Antilles",
-      "lien": "https://la1ere.franceinfo.fr/guadeloupe/nous-l-emporterons-macron-annonce-de-nouveaux-moyens-contre-le-narcotrafic-aux-antilles-1766603.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-11T22:45:26+01:00",
-      "resume": "En déplacement en Martinique vendredi, Emmanuel Macron a promis de nouveaux moyens pour lutter contre le narcotrafic aux Antilles. Le président français a affirmé la détermination de l'État avec la formule : « Nous ne lâcherons rien et nous l'emporterons ». Il a rappelé que la zone caribéenne est devenue un carrefour majeur pour l'acheminement des stupéfiants entre l'Amérique du Sud, les États-Unis et le continent européen.",
-      "contexte": "Les îles françaises des Antilles font face à une explosion de la criminalité et des violences armées directement liées aux réseaux de trafic de drogue. En raison de leur position géographique stratégique, la Martinique et la Guadeloupe servent de plaques tournantes pour la cocaïne à destination du marché européen. Ce renforcement sécuritaire répond à une forte inquiétude des élus et des populations locales quant à la dégradation de la sécurité.",
-      "image": "https://www.franceinfo.fr/pictures/iCsxJWIfbrkwFPThqQZ9Yd_GfnA/432x243/filters:format(jpg)/2026/12/11/6b1c6ef6605a8886929461.jpg"
-    },
-    {
-      "titre": "La taxe sur les produits de vapotage dans l'UE jugée \"décevante\" par une association de lutte contre le tabagisme",
-      "lien": "https://www.franceinfo.fr/sante/drogue-addictions/cigarette-electronique/la-taxe-sur-les-produits-de-vapotage-dans-l-ue-jugee-decevante-par-une-association-de-lutte-contre-le-tabagisme_8325945.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-11T22:44:30+01:00",
-      "resume": "Les pays de l'Union européenne ont décidé vendredi de relever les taxes minimales sur le tabac et d'étendre la taxation aux produits de vapotage ainsi qu'aux sachets de nicotine. Une association de lutte contre le tabagisme est intervenue sur France Inter pour qualifier cette mesure de « décevante ». La réforme a pourtant été officiellement présentée par les États membres au nom de la protection de la santé publique.",
-      "contexte": "La fiscalité est traditionnellement l'un des leviers les plus efficaces utilisés par les gouvernements pour freiner la consommation de tabac, en particulier chez les plus jeunes. Cependant, les associations antitabac jugent souvent les hausses européennes trop modérées pour provoquer un réel choc dissuasif sur les prix. Le débat porte également sur le vapotage, perçu par certains comme un outil de sevrage tabagique mais par d'autres comme une porte d'entrée vers la dépendance à la nicotine.",
-      "image": "https://www.franceinfo.fr/pictures/fyLcxMvUp0WMhHdm6X2Mh4rEBmI/0x90:4928x2862/432x243/filters:format(jpg)/2026/12/11/6b1c6e170ab72925120092.jpg"
-    },
-    {
-      "titre": "L'Estonie, un pays à la pointe de la cybersécurité dans tous les aspects du quotidien",
-      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/l-estonie-un-pays-a-la-pointe-de-la-cybersecurite-dans-tous-les-aspects-du-quotidien_8325933.html#xtor=RSS-3-%5Bmonde%5D",
+      "titre": "Le fiasco de la tentative de réintroduction des aras de Spix au Brésil",
+      "lien": "https://www.franceinfo.fr/environnement/le-fiasco-de-la-tentative-de-reintroduction-des-aras-de-spix-au-bresil_8325402.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "franceinfo Monde",
-      "date": "2026-12-11T22:37:20+01:00",
-      "resume": "Frontalière de la Russie et membre de l'Otan, l'Estonie poursuit son soutien actif à l'Ukraine face à l'agression russe. Craignant d'être directement visée par Moscou à l'avenir, la république balte s'est préparée en investissant massivement dans la défense. Le pays est notamment reconnu comme l'un des plus avancés au monde dans la protection contre les cyberattaques, intégrée à tous les aspects du quotidien.",
-      "contexte": "La vulnérabilité numérique de l'Estonie s'était révélée en 2007 lors d'une vague massive de cyberattaques attribuée à des acteurs russes, qui avait paralysé ses services bancaires et gouvernementaux. Depuis cet électrochoc, le petit pays balte a totalement refondu ses infrastructures pour devenir un modèle de numérisation sécurisée et accueille le centre d'excellence de cyberdéfense de l'Otan. Dans le contexte de la guerre en Ukraine, cette expertise est devenue un pilier central de sa stratégie de dissuasion.",
-      "image": "https://www.franceinfo.fr/pictures/R3HIOR4Tvx2DA-y91agSmMGgFJo/0x7:1295x736/432x243/filters:format(jpg)/2026/12/11/6b1c6ad2ed3e1633183785.jpg"
+      "date": "2026-12-12T10:00:06+01:00",
+      "resume": "Au Brésil, le programme destiné à réintroduire dans la nature l'ara de Spix, un perroquet bleu très rare, s'est soldé par un échec. Cette opération visait initialement à sauver de l'extinction cette espèce menacée. L'apparition d'un virus mortel a décimé les oiseaux et mis un terme aux espoirs des biologistes de rétablir une population sauvage.",
+      "contexte": "L'ara de Spix avait disparu de son habitat naturel et ne subsistait plus que grâce à des spécimens élevés en captivité à travers le monde. Les opérations de réintroduction en milieu sauvage demeurent extrêmement délicates et restent dépendantes d'aléas sanitaires et environnementaux. Cet épisode souligne la grande vulnérabilité des animaux réintroduits face à des agents pathogènes contre lesquels ils ne possèdent souvent aucune défense immunitaire.",
+      "image": "https://www.franceinfo.fr/pictures/Flg7CQT192Wm23wZFDzx2zT70oo/0x0:900x1600/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/11/6b1c0f6444b74787454159.jpg"
     },
     {
-      "titre": "Madagascar: l’Assemblée nationale vote la mise en accusation de l'ancien président Andry Rajoelina",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261211-madagascar-l-assembl%C3%A9e-nationale-vote-la-mise-en-accusation-de-l-ancien-pr%C3%A9sident-andry-rajoelina",
-      "source": "France 24",
-      "date": "2026-12-11T22:34:39+01:00",
-      "resume": "L'Assemblée nationale de Madagascar a voté jeudi la mise en accusation de l'ancien président Andry Rajoelina devant la Haute Cour de justice. Cette décision met fin à un blocage procédural de plus d'un an et ouvre la voie à un possible procès pour des soupçons de mauvaise gestion des fonds anti-Covid et pour l'opacité de certains contrats miniers. Actuellement à l'étranger, l'ex-chef d'État a rejeté ces accusations et annoncé qu'il s'exprimerait publiquement dimanche.",
-      "contexte": "Cette mise en cause marque une étape politique et judiciaire rare dans l'histoire récente de Madagascar, où les anciens dirigeants échappent fréquemment aux poursuites. L'utilisation des aides internationales pendant la pandémie et la gestion des ressources naturelles constituent deux sujets majeurs de controverse sur l'île. Si le procès a lieu, il pourrait redéfinir les équilibres politiques malgaches et les exigences de transparence financière.",
-      "image": "https://s.france24.com/media/display/5a9fb256-f5aa-11f1-8742-f11af202405b/w:1024/p:16x9/capture-93b69ed7-1.png"
+      "titre": "\"Mariage au goût d'orange\" : les souvenirs émouvants de Christophe Honoré",
+      "lien": "https://www.franceinfo.fr/replay-radio/les-experts-cinema/mariage-au-gout-d-orange-les-souvenirs-emouvants-de-christophe-honore_8303973.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-12T10:00:04+01:00",
+      "resume": "Le journaliste Matteu Maestracci a consacré une chronique culturelle aux souvenirs intimes de Christophe Honoré à travers son œuvre \"Mariage au goût d'orange\". Il a également présenté le travail de l'artiste iranienne Pegah Ahangarani intitulé \"Viendra la révolution\". Ces deux créations mettent en avant des trajectoires personnelles et des regards artistiques singuliers.",
+      "contexte": "Christophe Honoré est un auteur et cinéaste reconnu pour son exploration des thèmes du deuil, de la mémoire et de l'intime dans la création contemporaine. De son côté, Pegah Ahangarani s'inscrit dans le paysage des artistes qui témoignent des tensions et des aspirations de liberté dans le contexte iranien. La mise en lumière de ces œuvres permet d'éclairer le public sur la manière dont les parcours individuels résonnent avec des enjeux sociétaux ou politiques.",
+      "image": "https://www.franceinfo.fr/pictures/KGAJxYk-EbA050vfu_GKXSDEM8g/0x84:1620x995/432x243/filters:format(jpg)/2026/12/11/6b1ba95b4a1c2829417148.jpg"
     },
     {
-      "titre": "Art contemporain : Mariane Ibrahim, une galeriste qui redessine les frontières de l'art",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261211-art-contemporain-mariane-ibrahim-une-galeriste-qui-redessine-les-fronti%C3%A8res-de-l-art",
-      "source": "France 24",
-      "date": "2026-12-11T22:16:29+01:00",
-      "resume": "La galeriste franco-somalienne Mariane Ibrahim a retracé son parcours international dans le Journal de l'Afrique sur France 24. Installée successivement à Seattle, Chicago, Paris et Mexico, elle s'attache depuis 2012 à promouvoir le travail des artistes africains et de la diaspora, dont le peintre ghanéen Amoako Boafo. Elle s'est exprimée sur les leviers permettant de bousculer le marché mondial de l'art contemporain et de dépasser les cloisonnements géographiques.",
-      "contexte": "Le marché mondial de l'art contemporain a longtemps été largement dominé par des institutions et des collectionneurs occidentaux, laissant les créateurs du continent africain en marge des grandes foires. Depuis une décennie, une nouvelle génération de galeristes et de curateurs s'emploie à structurer un marché propre et à valoriser la scène africaine sur le plan international. L'enjeu est à la fois de modifier les canons artistiques et de favoriser l'émergence d'infrastructures culturelles pérennes sur le continent.",
-      "image": "https://s.france24.com/media/display/9ccd9cf4-f5a7-11f1-9cc4-f11af202405b/w:1024/p:16x9/FR-20261211-214830-215814-CS.jpg"
+      "titre": "REPORTAGE. À Gaza, peu d'espoir que les choses s'améliorent malgré le remplacement de Benyamin Nétanyahou par Gadi Eisenkot en Israël",
+      "lien": "https://www.franceinfo.fr/monde/palestine/gaza/reportage-a-gaza-peu-d-espoir-que-les-choses-s-ameliorent-malgre-le-remplacement-de-benyamin-netanyahou-par-gadi-eisenkot-en-israel_8326356.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-12T09:58:28+01:00",
+      "resume": "Dans la bande de Gaza, les bombardements se poursuivent malgré l'existence d'un cessez-le-feu, laissant peu d'espoir d'accalmie à la population. Cette situation perdure alors que Gadi Eisenkot a remplacé Benyamin Nétanyahou à la tête du gouvernement israélien. Sur le terrain, les habitants s'apprêtent à affronter leur quatrième hiver dans des conditions matérielles particulièrement difficiles.",
+      "contexte": "Les changements au sein de la direction politique en Israël suscitent souvent des attentes concernant de possibles évolutions tactiques ou diplomatiques. Toutefois, la population de Gaza reste sceptique face à la continuité des opérations militaires sur le terrain. La poursuite des destructions aggrave l'urgence humanitaire et complique durablement l'acheminement des secours et toute perspective de reconstruction.",
+      "image": "https://www.franceinfo.fr/pictures/Iz8A5co4DT89uT_BmxkkJu69DZI/0x53:1024x629/432x243/filters:format(jpg)/2026/12/12/6b1d06a589c72289537443.jpg"
     },
     {
-      "titre": "Le ministère du Travail et de la Santé touché par une cyberattaque, pas de vol de données recensé à ce stade",
-      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-du-travail-et-de-la-sante-touche-par-une-cyberattaque-pas-de-vol-de-donnees-recense-a-ce-stade_8325921.html#xtor=RSS-3-[lestitres]",
+      "titre": "Plusieurs fortes explosions dans une usine d'explosifs en Serbie font au moins 700 blessés",
+      "lien": "https://www.franceinfo.fr/monde/de-fortes-explosions-dans-une-usine-d-explosifs-en-serbie-font-un-tres-grand-nombre-de-blesses_8326308.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo · France 24",
+      "date": "2026-12-12T09:58:01+01:00",
+      "resume": "Dans la nuit de vendredi à samedi, plusieurs fortes explosions sont survenues dans une usine d'explosifs située à Baric, près de Belgrade en Serbie. La déflagration a provoqué la mort de plusieurs personnes et fait au moins 700 blessés. Face à l'ampleur du sinistre, les autorités serbes ont ordonné l'évacuation préventive de la population locale.",
+      "contexte": "Les accidents au sein des sites de production d'armements et d'explosifs présentent des risques majeurs pour les zones résidentielles environnantes. De tels événements entraînent généralement l'ouverture d'enquêtes pour déterminer s'il s'agit d'une défaillance technique, d'une négligence des protocoles de sécurité ou d'un acte extérieur. Cette catastrophe impose une mobilisation d'urgence des services hospitaliers et pose la question de la sécurité des installations industrielles à proximité des agglomérations.",
+      "image": "https://www.franceinfo.fr/pictures/0sjp9JHvwd5Rw4wrvBQCrDs12mQ/0x125:1200x800/432x243/filters:format(jpg)/2026/12/12/6b1ce7b858e91409227288.jpg"
+    },
+    {
+      "titre": "Le Congrès américain adopte un budget et évite la paralysie de l'Etat fédéral avant Noël",
+      "lien": "https://www.franceinfo.fr/monde/usa/le-congres-americain-adopte-un-budget-et-evite-la-paralysie-de-l-etat-federal-avant-noel_8326407.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-11T22:11:30+01:00",
-      "resume": "Le ministère du Travail et de la Santé a été la cible d'une cyberattaque. Le cabinet de la ministre a toutefois indiqué qu'aucun vol de données n'avait été constaté à ce stade et qu'aucune revendication n'avait été formulée. Les services essentiels de l'administration sont restés pleinement opérationnels malgré cet incident informatique.",
-      "contexte": "Les ministères et les infrastructures publiques sont des cibles récurrentes d'attaques informatiques, qu'elles soient menées par des cybercriminels à des fins de rançon ou par des acteurs étatiques dans un but d'espionnage ou de déstabilisation. Même sans fuite immédiate de données, ces intrusions révèlent des vulnérabilités dans les réseaux administratifs sensibles. Elles rappellent l'importance de renforcer en permanence les protocoles de sécurité numérique des services de l'État.",
-      "image": "https://www.franceinfo.fr/pictures/rBmNbf5OFzjWb2IBwnSllpEDaiA/0x0:1024x576/432x243/filters:format(jpg)/2026/12/11/6b1c66cbce952153939115.jpg"
+      "date": "2026-12-12T09:53:03+01:00",
+      "resume": "Le Congrès des États-Unis a approuvé un budget fédéral, permettant d'éviter une paralysie des services publics juste avant les fêtes de Noël. Le président Donald Trump avait fait part de son optimisme quant à une issue favorable en affirmant que ni les démocrates ni les républicains ne souhaitaient un blocage. Cet accord assure le maintien du financement de l'État fédéral sans interruption.",
+      "contexte": "Le risque de \"shutdown\" réapparaît régulièrement à Washington lorsque les deux grands partis peinent à s'accorder sur les niveaux de dépenses publiques avant l'expiration des crédits. Une fermeture de l'administration fédérale entraîne la mise en congé sans solde de nombreux fonctionnaires et perturbe fortement le fonctionnement économique du pays. L'adoption d'un compromis vise généralement à préserver la stabilité institutionnelle et à éviter un coût politique élevé auprès de l'opinion publique.",
+      "image": "https://www.franceinfo.fr/pictures/XTeCcQBljCLv5pwUnrNggkRKkc8/0x0:1024x576/432x243/filters:format(jpg)/2026/12/12/6b1d0b0b971a8779305188.jpg"
     },
     {
-      "titre": "L'équipe de France débute tambour battant le tour principal de l'Euro de handball en dominant les Pays-Bas",
-      "lien": "https://www.franceinfo.fr/sports/handball/l-equipe-de-france-debute-tambour-battant-le-tour-principal-de-l-euro-de-handball-en-dominant-les-pays-bas_8325915.html#xtor=RSS-3-[lestitres]",
+      "titre": "Percée de David Lisnard, discussion budgétaire, réforme nécessaire de la gouvernance... Le \"8h30 franceinfo\" d'Hervé Novelli",
+      "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/percee-de-david-lisnard-discussion-budgetaire-reforme-necessaire-de-la-gouvernance-le-8h30-franceinfo-d-herve-novelli_8303940.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-11T22:06:09+01:00",
-      "resume": "L'équipe de France féminine de handball a remporté son premier match du tour principal de l'Euro face aux Pays-Bas vendredi. Les Bleues ont pris l'avantage dès les premières minutes et ont maîtrisé la rencontre de bout en bout. Cette victoire nette leur permet de démarrer cette deuxième phase de la compétition dans d'excellentes dispositions comptables.",
-      "contexte": "Après une phase de groupes réussie, les Françaises doivent accumuler des points dans ce tour principal pour décrocher une place en demi-finale. L'équipe de France féminine, régulièrement médaillée dans les tournois internationaux majeurs, compte parmi les grandes favorites pour le titre européen. Dominer un adversaire de premier plan comme les Pays-Bas renforce la dynamique sportive et la confiance du collectif tricolore.",
-      "image": "https://www.franceinfo.fr/pictures/o84xrzgsXQ4SqYxIzbFHu46gulo/0x0:4053x2279/432x243/filters:format(jpg)/2026/12/11/6b1c65743cd70704293295.jpg"
+      "date": "2026-12-12T09:49:17+01:00",
+      "resume": "Hervé Novelli, ancien ministre de Nicolas Sarkozy et coordinateur du projet présidentiel de David Lisnard, était l'invité de l'émission \"8h30 franceinfo\" samedi matin. Il s'est exprimé sur la progression politique de David Lisnard ainsi que sur les discussions budgétaires actuelles. L'ancien député a également insisté sur la nécessité de réformer la gouvernance publique.",
+      "contexte": "David Lisnard, maire de Cannes et président de l'Association des maires de France, s'efforce d'incarner une sensibilité libérale et décentralisatrice au sein de la droite. La structuration d'une équipe autour de figures expérimentées comme Hervé Novelli permet de préparer le terrain en vue des échéances électorales nationales. Ces interventions médiatiques servent généralement à tester des propositions programmatiques et à mesurer l'écho de leur démarche auprès des citoyens.",
+      "image": "https://www.franceinfo.fr/pictures/2jh2kafWDT8UG_gpzaCWP-i8b-M/0x0:1600x900/432x243/filters:format(jpg)/2026/12/12/6b1d083741502769997197.jpg"
+    },
+    {
+      "titre": "Pour le budget de la Sécu, \"le gouvernement fait le choix de ponctionner le pouvoir d'achat des Français\", regrette le président de la Mutualité française",
+      "lien": "https://www.franceinfo.fr/economie/budget/pour-le-budget-de-la-secu-le-gouvernement-fait-le-choix-de-ponctionner-le-pouvoir-d-achat-des-francais-regrette-le-president-de-la-mutualite-francaise_8110718.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-12T09:30:33+01:00",
+      "resume": "Eric Chenut, président de la Mutualité française, a vivement critiqué les orientations du projet de loi de financement de la Sécurité sociale pour 2027. Il s'est dit extrêmement en colère contre la surtaxe visant les complémentaires santé, accusant le gouvernement d'amputer le pouvoir d'achat des Français. Selon lui, cette décision financière pèsera directement sur le budget des assurés.",
+      "contexte": "Pour combler le déficit persistant des comptes de la santé, l'exécutif cherche couramment de nouvelles sources de recettes fiscales et sociales. L'augmentation des taxes imposées aux mutuelles et assureurs entraîne généralement une répercussion mécanique sur le montant des cotisations payées par les ménages. Ce désaccord illustre la difficulté récurrente de redresser les finances de la Sécurité sociale sans renchérir le coût de la couverture santé individuelle.",
+      "image": "https://www.franceinfo.fr/pictures/pvBygW4gmVJBxImhwmBYy0kKVqA/0x339:5184x3255/432x243/filters:format(jpg)/2026/12/12/6b1d061f88bca684907335.jpg"
+    },
+    {
+      "titre": "Nouvelles frappes meurtrières en Ukraine: un bus visé",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/nouvelles-frappes-meurtrieres-en-ukraine-un-bus-vise_8326383.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-12T09:21:38+01:00",
+      "resume": "En Ukraine, une frappe russe visant un bus a causé la mort d'au moins 20 personnes vendredi 11 décembre dans la ville de Zaporijia. Au même moment à Kiev, l'explosion d'une voiture a fait quatre morts, dont trois militaires de haut rang. Ces deux attaques meurtrières témoignent de la violence continue des affrontements à travers le territoire ukrainien.",
+      "contexte": "Les villes situées à proximité relative de la ligne de front comme Zaporijia subissent régulièrement des tirs de missiles et d'artillerie touchant des infrastructures civiles. Parallèlement, les opérations ciblées contre des gradés à l'intérieur de la capitale reflètent une guerre de l'ombre et de renseignement menée en profondeur. Ces événements s'inscrivent dans une logique d'usure visant à la fois le moral des populations et les capacités de commandement des forces armées.",
+      "image": "https://www.franceinfo.fr/pictures/hNM7DOmIFpvrld07qIyh0yDNuw4/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/12/6b1d0069ec310115250457.jpg"
+    },
+    {
+      "titre": "Anthony Joshua bat Tyson Fury aux points par décision majoritaire et remporte la ceinture WBA des poids lourds",
+      "lien": "https://www.franceinfo.fr/sports/boxe/anthony-joshua-bat-tyson-fury-aux-points-par-decision-majoritaire-et-remporte-la-ceinture-wba-des-poids-lourds_8326374.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-12T09:18:52+01:00",
+      "resume": "Anthony Joshua a remporté la ceinture WBA des poids lourds en battant Tyson Fury aux points par décision majoritaire. Ce combat très médiatisé, qualifié de \"Bataille d'Angleterre\", s'est déroulé à Cardiff dans la nuit de vendredi à samedi. Joshua s'est ainsi imposé au terme d'une confrontation serrée entre deux champions britanniques de premier plan.",
+      "contexte": "Ce duel au sommet de la boxe mondiale était attendu depuis de nombreuses années par le public et les spécialistes pour arbitrer la rivalité entre les deux boxeurs. La victoire de Joshua lui permet de revenir au premier plan de la catégorie reine après plusieurs revers passés. Ce succès ouvre la perspective de nouveaux combats d'unification de ceintures ou de revanches lucratives dans les prochains mois.",
+      "image": "https://www.franceinfo.fr/pictures/Ie0pS4_Lmh33vfHy1ki43-r7wdg/0x0:3162x1778/432x243/filters:format(jpg)/2026/12/12/6b1d024e59f50102087373.jpg"
+    },
+    {
+      "titre": "Election du secrétaire général de l’ONU : les liens entre Londres et les Emirats compliquent la décision britannique",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/12/election-du-secretaire-general-de-l-onu-les-liens-entre-londres-et-les-emirats-compliquent-la-decision-britannique_6821141_3210.html",
+      "source": "Le Monde",
+      "date": "2026-12-12T09:00:18+01:00",
+      "resume": "La diplomatie britannique refuse pour le moment d'approuver la candidature de l'Émiratie Lana Nusseibeh au poste de secrétaire général de l'ONU. Londres motive sa réserve par le rôle présumé joué par les Émirats arabes unis dans la guerre civile au Soudan. Ce blocage place toutefois le gouvernement britannique dans une posture délicate au regard des importants liens économiques liant les deux nations.",
+      "contexte": "L'accès aux plus hautes responsabilités des Nations unies nécessite l'assentiment des puissances détenant un siège permanent au Conseil de sécurité, dont fait partie le Royaume-Uni. Le soutien supposé d'Abou Dhabi à certains belligérants soudanais suscite de vives inquiétudes internationales quant aux violations des droits humains dans cette région. Londres se trouve ainsi confronté à un arbitrage complexe entre le respect de ses engagements diplomatiques et la sauvegarde de ses intérêts commerciaux.",
+      "image": "https://img.lemde.fr/2026/12/12/258/0/4491/2245/644/322/60/0/9a74977_upload-1-nspk1u4bfpzb-2026-10-27t223717z-1504501797-rc2yboa94dtl-rtrmadp-3-un-secretarygeneral-emirates.JPG"
     }
   ],
-  "culture": [
-    {
-      "theme": "sport",
-      "titre": "Le jeu de paume, ancêtre de nos raquettes",
-      "texte": "Le jeu de paume est considéré comme l'ancêtre direct de la plupart des sports de raquette modernes, en premier lieu le tennis. Pratiqué dès le Moyen Âge en France, il se jouait initialement avec la paume de la main avant l'apparition de gants protecteurs, puis de battoirs en bois et de raquettes cordées. Très populaire auprès des cours royales européennes, ce sport a laissé une empreinte durable dans la langue française à travers des expressions comme « épater la galerie » ou « qui va à la chasse perd sa place ». Il a également marqué l'histoire politique en 1789 avec le serment du Jeu de paume prononcé à Versailles par les députés du tiers état. Même s'il a été largement supplanté par le tennis à la fin du XIXe siècle, il continue d'être pratiqué par quelques centaines de passionnés.",
-      "a_retenir": "Ancêtre direct du tennis, le jeu de paume a façonné l'histoire sportive, politique et linguistique de la France pendant plusieurs siècles.",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Jeu_de_paume_court%2C_1772.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
-      "theme": "santé et corps humain",
-      "titre": "La proprioception, notre sixième sens",
-      "texte": "Souvent méconnue du grand public, la proprioception désigne la capacité du système nerveux à percevoir la position et les mouvements du corps sans recourir à la vue. Ce mécanisme repose sur des milliers de récepteurs sensoriels nichés au cœur de nos muscles, de nos tendons et de nos articulations. Ces capteurs envoient continuellement des signaux au cerveau pour lui indiquer l'orientation exacte de chaque membre dans l'espace. C'est grâce à elle que nous pouvons fermer les yeux et toucher le bout de notre nez avec précision, ou descendre un escalier sans regarder constamment nos pieds. Une bonne proprioception est indispensable pour ajuster la posture, maintenir l'équilibre et éviter les chutes.",
-      "a_retenir": "Véritable boussole interne, la proprioception nous permet de coordonner nos mouvements et de maintenir notre équilibre de manière totalement inconsciente.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Futur_en_Seine_2012_25.jpg/960px-Futur_en_Seine_2012_25.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "theme": "technologie",
-      "titre": "Le transistor, cœur de l'ère numérique",
-      "texte": "Mis au point à la fin des années 1940 au sein des laboratoires Bell, le transistor est l'une des inventions les plus déterminantes de l'histoire moderne. Ce composant électronique à base de semi-conducteurs a été conçu pour remplacer les tubes à vide, qui étaient très volumineux, fragiles et gourmands en électricité. Capable d'amplifier un signal ou de bloquer le passage d'un courant à grande vitesse, il agit comme un interrupteur miniature. Sa conception a rendu possible la miniaturisation spectaculaire des circuits imprimés et l'essor des ordinateurs personnels. De nos jours, les puces électroniques de nos smartphones abritent plusieurs milliards de transistors gravés à l'échelle nanométrique.",
-      "a_retenir": "En remplaçant les tubes à vide par des composants minuscules et fiables, le transistor a rendu possible la révolution informatique et toute l'électronique moderne.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Transistors.agr.jpg/960px-Transistors.agr.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    }
-  ],
+  "culture": [],
   "quiz_jour": [
     {
-      "id": "fc3cf41f2b",
-      "date": "2026-12-11",
+      "id": "95f20dd6ed",
+      "date": "2026-12-12",
       "type": "actu",
-      "question": "Quel âge avait la doyenne de l'humanité, la Britannique Ethel Caterham, dont le décès a été récemment annoncé ?",
+      "question": "Quelle espèce d'oiseau a fait l'objet d'un programme de réintroduction infructueux au Brésil en raison d'un virus mortel ?",
       "choix": [
-        "117 ans",
-        "122 ans",
-        "114 ans",
-        "120 ans"
-      ],
-      "reponse": 0,
-      "explication": "Ethel Caterham est décédée paisiblement dans son sommeil à l'âge de 117 ans et 111 jours en Angleterre.",
-      "lien": "https://www.franceinfo.fr/monde/royaume-uni/la-doyenne-de-l-humanite-la-britannique-ethel-caterham-est-morte-a-l-age-de-117-ans-et-111-jours_8325963.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/IQmXHuFgVoBchaEJN6H3yyX-rCE/0x329:961x870/432x243/filters:format(jpg)/2026/12/11/6b1c6eda9a7bd819050134.jpg"
-    },
-    {
-      "id": "e3ff485464",
-      "date": "2026-12-11",
-      "type": "actu",
-      "question": "Quel montant exceptionnel a été remporté par un joueur en France lors d'un récent tirage de l'EuroMillions ?",
-      "choix": [
-        "112 millions d'euros",
-        "75 millions d'euros",
-        "210 millions d'euros",
-        "157 millions d'euros"
+        "Le condor des Andes",
+        "Le toucan toco",
+        "L'ara hyacinthe",
+        "L'ara de Spix"
       ],
       "reponse": 3,
-      "explication": "Un joueur a remporté le jackpot de 157 millions d'euros en France avec les numéros 22, 25, 32, 37, 39 et les étoiles 3 et 4.",
-      "lien": "https://www.franceinfo.fr/culture/euromillions-le-jackpot-de-157-millions-d-euros-remporte-en-france_8325975.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/pu8t4L5kIGpby1YLZNb7IgwbcSA/0x428:8192x5036/432x243/filters:format(jpg)/2026/12/11/6b1c7608af8b7080657131.jpg"
+      "explication": "Le programme de réintroduction de l'ara de Spix, un perroquet bleu très rare menacé d'extinction au Brésil, a échoué suite à l'apparition d'un virus mortel.",
+      "lien": "https://www.franceinfo.fr/environnement/le-fiasco-de-la-tentative-de-reintroduction-des-aras-de-spix-au-bresil_8325402.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/Flg7CQT192Wm23wZFDzx2zT70oo/0x0:900x1600/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/11/6b1c0f6444b74787454159.jpg"
     },
     {
-      "id": "b4d6e8daba",
-      "date": "2026-12-11",
+      "id": "b319a743c0",
+      "date": "2026-12-12",
       "type": "actu",
-      "question": "Dans quel territoire ultramarin Emmanuel Macron s'est-il rendu pour annoncer de nouveaux moyens contre le narcotrafic ?",
+      "question": "Dans quel pays des explosions survenues dans une usine d'explosifs près de Belgrade ont-elles fait au moins 700 blessés ?",
       "choix": [
-        "En Guyane",
-        "En Martinique",
-        "En Guadeloupe",
-        "À La Réunion"
-      ],
-      "reponse": 1,
-      "explication": "Emmanuel Macron s'est déplacé en Martinique pour promettre un renforcement de la lutte contre le narcotrafic dans la région des Antilles.",
-      "lien": "https://la1ere.franceinfo.fr/guadeloupe/nous-l-emporterons-macron-annonce-de-nouveaux-moyens-contre-le-narcotrafic-aux-antilles-1766603.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/iCsxJWIfbrkwFPThqQZ9Yd_GfnA/432x243/filters:format(jpg)/2026/12/11/6b1c6ef6605a8886929461.jpg"
-    },
-    {
-      "id": "c2ca688c51",
-      "date": "2026-12-11",
-      "type": "actu",
-      "question": "Quel ancien président fait l'objet d'un vote de mise en accusation devant la Haute Cour de justice à Madagascar ?",
-      "choix": [
-        "Andry Rajoelina",
-        "Hery Rajaonarimampianina",
-        "Marc Ravalomanana",
-        "Didier Ratsiraka"
-      ],
-      "reponse": 0,
-      "explication": "L'Assemblée nationale malgache a voté la mise en accusation d'Andry Rajoelina pour des soupçons de mauvaise gestion de fonds et de contrats miniers.",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261211-madagascar-l-assembl%C3%A9e-nationale-vote-la-mise-en-accusation-de-l-ancien-pr%C3%A9sident-andry-rajoelina",
-      "image": "https://s.france24.com/media/display/5a9fb256-f5aa-11f1-8742-f11af202405b/w:1024/p:16x9/capture-93b69ed7-1.png"
-    },
-    {
-      "id": "5ad5fd6edb",
-      "date": "2026-12-11",
-      "type": "actu",
-      "question": "Quelle nation l'équipe de France féminine de handball a-t-elle battue pour son entrée dans le tour principal de l'Euro ?",
-      "choix": [
-        "Les Pays-Bas",
-        "La Norvège",
-        "Le Danemark",
-        "L'Espagne"
-      ],
-      "reponse": 0,
-      "explication": "Les handballeuses françaises ont dominé les Pays-Bas dès les premières minutes pour remporter leur premier match du tour principal.",
-      "lien": "https://www.franceinfo.fr/sports/handball/l-equipe-de-france-debute-tambour-battant-le-tour-principal-de-l-euro-de-handball-en-dominant-les-pays-bas_8325915.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/o84xrzgsXQ4SqYxIzbFHu46gulo/0x0:4053x2279/432x243/filters:format(jpg)/2026/12/11/6b1c65743cd70704293295.jpg"
-    },
-    {
-      "id": "919ca3f585",
-      "date": "2026-12-11",
-      "type": "culture",
-      "question": "Quel sport contemporain est considéré comme le descendant direct du jeu de paume ?",
-      "choix": [
-        "Le tennis de table",
-        "Le badminton",
-        "Le squash",
-        "Le tennis"
+        "En Bulgarie",
+        "En Croatie",
+        "En Roumanie",
+        "En Serbie"
       ],
       "reponse": 3,
-      "explication": "Pratiqué dès le Moyen Âge en France, le jeu de paume est considéré comme l'ancêtre direct de la plupart des sports de raquette, en premier lieu le tennis.",
-      "lien": "",
-      "image": ""
+      "explication": "Les déflagrations ont eu lieu dans une usine d'explosifs à Baric, près de la capitale serbe, Belgrade.",
+      "lien": "https://www.franceinfo.fr/monde/de-fortes-explosions-dans-une-usine-d-explosifs-en-serbie-font-un-tres-grand-nombre-de-blesses_8326308.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/0sjp9JHvwd5Rw4wrvBQCrDs12mQ/0x125:1200x800/432x243/filters:format(jpg)/2026/12/12/6b1ce7b858e91409227288.jpg"
     },
     {
-      "id": "890542c9a0",
-      "date": "2026-12-11",
-      "type": "culture",
-      "question": "En physiologie, qu'est-ce que la proprioception ?",
+      "id": "191d1f5898",
+      "date": "2026-12-12",
+      "type": "actu",
+      "question": "Quel boxeur a décroché la ceinture WBA des poids lourds en battant Tyson Fury à Cardiff ?",
       "choix": [
-        "La capacité à percevoir la position du corps sans utiliser la vue",
-        "La sensibilité des papilles gustatives aux différentes saveurs",
-        "Le mécanisme d'adaptation de la vision dans l'obscurité",
-        "La faculté du cerveau à réguler la température interne du corps"
+        "Daniel Dubois",
+        "Deontay Wilder",
+        "Anthony Joshua",
+        "Oleksandr Usyk"
+      ],
+      "reponse": 2,
+      "explication": "Anthony Joshua s'est imposé aux points par décision majoritaire face à Tyson Fury lors de ce duel disputé à Cardiff.",
+      "lien": "https://www.franceinfo.fr/sports/boxe/anthony-joshua-bat-tyson-fury-aux-points-par-decision-majoritaire-et-remporte-la-ceinture-wba-des-poids-lourds_8326374.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/Ie0pS4_Lmh33vfHy1ki43-r7wdg/0x0:3162x1778/432x243/filters:format(jpg)/2026/12/12/6b1d024e59f50102087373.jpg"
+    },
+    {
+      "id": "aefbc06385",
+      "date": "2026-12-12",
+      "type": "actu",
+      "question": "Dans quel territoire ultramarin français Marine Le Pen s'est-elle rendue afin d'aborder en priorité l'immigration irrégulière ?",
+      "choix": [
+        "Mayotte",
+        "La Réunion",
+        "La Guyane",
+        "La Guadeloupe"
       ],
       "reponse": 0,
-      "explication": "La proprioception repose sur des récepteurs situés dans les muscles, tendons et articulations qui informent le cerveau de la position du corps sans l'aide des yeux.",
-      "lien": "",
-      "image": ""
+      "explication": "Marine Le Pen est arrivée à Mayotte dans le cadre de la préparation de l'élection présidentielle de 2027 pour y aborder la question de l'immigration irrégulière.",
+      "lien": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/-li17IwfM40d8Ex5BlauszDOeTk/0x0:1800x1012/432x243/filters:format(jpg)/2026/12/12/6b1d0f154ba66222869183.jpg"
+    },
+    {
+      "id": "36d321e1b6",
+      "date": "2026-12-12",
+      "type": "actu",
+      "question": "D'après la Mutualité française, quelle disposition fiscale du budget de la Sécurité sociale pénalise le pouvoir d'achat des assurés ?",
+      "choix": [
+        "L'augmentation des cotisations salariales",
+        "Le déremboursement de certains médicaments",
+        "La hausse de la franchise médicale",
+        "La surtaxe visant les complémentaires santé"
+      ],
+      "reponse": 3,
+      "explication": "Eric Chenut, président de la Mutualité française, s'est insurgé contre la surtaxe visant les complémentaires santé, accusant le gouvernement d'amputer le pouvoir d'achat.",
+      "lien": "https://www.franceinfo.fr/economie/budget/pour-le-budget-de-la-secu-le-gouvernement-fait-le-choix-de-ponctionner-le-pouvoir-d-achat-des-francais-regrette-le-president-de-la-mutualite-francaise_8110718.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/pvBygW4gmVJBxImhwmBYy0kKVqA/0x339:5184x3255/432x243/filters:format(jpg)/2026/12/12/6b1d061f88bca684907335.jpg"
     }
   ]
 }
