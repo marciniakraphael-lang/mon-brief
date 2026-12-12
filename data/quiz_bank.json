@@ -1,111 +1,6 @@
 {
   "questions": [
     {
-      "id": "90b929bfe5",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Quel organisme l'Union européenne souhaite-t-elle renforcer avec de nouveaux pouvoirs d'expulsion ?",
-      "choix": [
-        "Interpol",
-        "L'agence Frontex",
-        "La Cour pénale internationale",
-        "L'OTAN"
-      ],
-      "reponse": 1,
-      "explication": "La présidente de la Commission européenne a proposé de renforcer les pouvoirs de l'agence Frontex pour accroître les capacités d'expulsion des personnes exilées.",
-      "lien": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-veut-renforcer-frontex-et-elargir-ses-pouvoirs-d-expulsion-de-migrants_8255833.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "9a15a5da32",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Dans quel passage maritime stratégique un pétrolier a-t-il pris feu après avoir percuté des mines ?",
-      "choix": [
-        "Le détroit d'Ormuz",
-        "Le détroit de Malacca",
-        "Le canal de Suez",
-        "Le détroit de Gibraltar"
-      ],
-      "reponse": 0,
-      "explication": "L'incident a eu lieu dans le détroit d'Ormuz, une zone cruciale pour le transit des hydromondiaux.",
-      "lien": "https://www.franceinfo.fr/monde/iran/crise-dans-le-detroit-d-ormuz/l-armee-iranienne-affirme-qu-un-petrolier-a-pris-feu-dans-le-detroit-d-ormuz-apres-avoir-percute-des-mines_8256169.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "f57717fab0",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Quel projet le gouvernement français a-t-il annoncé vouloir remplacer d'ici 2027 suite à une mobilisation lycéenne ?",
-      "choix": [
-        "Le baccalauréat",
-        "Parcoursup",
-        "Le Service National Universel",
-        "La réforme des retraites"
-      ],
-      "reponse": 1,
-      "explication": "Le gouvernement a annoncé des mesures pour remplacer Parcoursup d'ici 2027, bien que la méthode de communication auprès de créateurs de contenu ait fâché les syndicats.",
-      "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/mobilisation-lyceenne-pourquoi-le-gouvernement-a-t-il-annonce-ses-mesures-a-des-createurs-de-contenu-en-avant-premiere_8253583.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "d9333751dd",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Pourquoi la star du football Kylian Mbappé a-t-elle présenté des excuses en Chine ?",
-      "choix": [
-        "Pour avoir critiqué la cuisine locale",
-        "Pour avoir semblé plaisanter au sujet de Mao Zedong",
-        "Pour avoir refusé de signer un contrat publicitaire",
-        "Pour avoir raté un penalty décisif"
-      ],
-      "reponse": 1,
-      "explication": "Kylian Mbappé s'est excusé après la diffusion d'une vidéo où il semblait plaisanter au sujet de Mao Zedong, provoquant une vive polémique.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261027-mbapp%C3%A9-s-excuse-apr%C3%A8s-avoir-%C3%A9t%C3%A9-accus%C3%A9-d-offense-aux-sentiments-nationaux"
-    },
-    {
-      "id": "4ca2f40938",
-      "date": "2026-10-27",
-      "type": "culture",
-      "question": "Selon la légende populaire, quel élève aurait inventé le rugby moderne en attrapant un ballon à pleines mains lors d'un match de football ?",
-      "choix": [
-        "Henry Fielding",
-        "William Webb Ellis",
-        "Charles Goodyear",
-        "Arthur Rugby"
-      ],
-      "reponse": 1,
-      "explication": "La légende attribue l'invention du rugby à William Webb Ellis dans la ville de Rugby en Angleterre.",
-      "lien": ""
-    },
-    {
-      "id": "3a14fe3132",
-      "date": "2026-10-27",
-      "type": "culture",
-      "question": "Quelle île a abrité la brillante civilisation minoenne autour du palais de Cnossos avant sa disparition causée par une éruption volcanique ?",
-      "choix": [
-        "Chypre",
-        "La Crète",
-        "La Sicile",
-        "Malte"
-      ],
-      "reponse": 1,
-      "explication": "La civilisation minoenne s'est épanouie sur l'île de Crète autour du palais de Cnossos.",
-      "lien": ""
-    },
-    {
-      "id": "1a795f4609",
-      "date": "2026-10-27",
-      "type": "actu",
-      "question": "Combien d'annonces suspectes de revente en ligne ont été supprimées après la manifestation du 17 octobre ?",
-      "choix": [
-        "Plus de 1 200",
-        "Plus de 500",
-        "Plus de 1 700",
-        "Plus de 3 000"
-      ],
-      "reponse": 2,
-      "explication": "Le gouvernement a indiqué que plus de 1 700 annonces suspectes ont été supprimées des plateformes de revente en ligne.",
-      "lien": "https://www.franceinfo.fr/societe/manifestations/apres-les-pillages-de-commerces-plus-de-1-700-annonces-suspectes-ont-ete-supprimees-des-plateformes-de-revente-en-ligne-selon-le-gouvernement_8256394.html#xtor=RSS-3-[lestitres]"
-    },
-    {
       "id": "9a60fb508c",
       "date": "2026-10-27",
       "type": "actu",
@@ -9377,6 +9272,118 @@
       "explication": "Eric Chenut, président de la Mutualité française, s'est insurgé contre la surtaxe visant les complémentaires santé, accusant le gouvernement d'amputer le pouvoir d'achat.",
       "lien": "https://www.franceinfo.fr/economie/budget/pour-le-budget-de-la-secu-le-gouvernement-fait-le-choix-de-ponctionner-le-pouvoir-d-achat-des-francais-regrette-le-president-de-la-mutualite-francaise_8110718.html#xtor=RSS-3-[lestitres]",
       "image": "https://www.franceinfo.fr/pictures/pvBygW4gmVJBxImhwmBYy0kKVqA/0x339:5184x3255/432x243/filters:format(jpg)/2026/12/12/6b1d061f88bca684907335.jpg"
+    },
+    {
+      "id": "bbc547a882",
+      "date": "2026-12-12",
+      "type": "actu",
+      "question": "Quel titre religieux, représentant le plus haut rang du clergé chiite, le nouveau guide suprême iranien Mojtaba Khamenei a-t-il refusé ?",
+      "choix": [
+        "Marja",
+        "Ayatollah",
+        "Imam",
+        "Mollah"
+      ],
+      "reponse": 0,
+      "explication": "Mojtaba Khamenei a annoncé dans un message écrit qu'il refusait le titre de « marja », qui constitue le plus haut rang du clergé chiite.",
+      "lien": "https://www.france24.com/fr/asie-pacifique/20261212-iran-le-guide-supr%C3%AAme-mojtaba-khamenei-refuse-le-titre-de-marja-plus-haut-rang-du-clerg%C3%A9-chiite",
+      "image": "https://s.france24.com/media/display/5e8cb464-f671-11f1-a6cc-79671445f994/w:1024/p:16x9/AP26300806078295.jpg"
+    },
+    {
+      "id": "3225285ec5",
+      "date": "2026-12-12",
+      "type": "actu",
+      "question": "Selon un nouvel indice sur la couverture santé universelle en Afrique, quel pays se classe en tête du continent ?",
+      "choix": [
+        "Le Rwanda",
+        "Le Sénégal",
+        "Le Cameroun",
+        "Le Kenya"
+      ],
+      "reponse": 0,
+      "explication": "L'indice élaboré par des chercheurs africains classe le Rwanda en première position pour la couverture santé universelle, tandis que le Cameroun figure en dernière.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261212-afrique-comment-se-soigner-sans-se-ruiner-le-d%C3%A9fi-de-la-couverture-sant%C3%A9-universelle",
+      "image": "https://s.france24.com/media/display/18b9b280-f670-11f1-aa17-2733bb4eb9ba/w:1024/p:16x9/FR-20261212-214758-215642-CS.jpg"
+    },
+    {
+      "id": "9e5efc2586",
+      "date": "2026-12-12",
+      "type": "actu",
+      "question": "Pour quelle cause majeure l'ancien inspecteur du travail et militant politique Gérard Filoche s'était-il particulièrement illustré ?",
+      "choix": [
+        "La défense du Code du travail",
+        "La réécriture de la Constitution",
+        "L'interdiction des énergies fossiles",
+        "La réforme du système carcéral"
+      ],
+      "reponse": 0,
+      "explication": "Figure de la gauche décédée à 80 ans, Gérard Filoche s'était illustré tout au long de sa carrière politique et professionnelle par sa défense constante du Code du travail.",
+      "lien": "https://www.franceinfo.fr/politique/gerard-filoche-figure-du-ps-puis-de-la-gauche-de-la-gauche-est-mort-a-l-age-de-80-ans_8327067.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/WVJKtMbNXyz6UQ7dwU1fK4oaOGs/0x53:1024x629/432x243/filters:format(jpg)/2026/12/12/6b1daebeaf07a923636269.jpg"
+    },
+    {
+      "id": "b99bf86927",
+      "date": "2026-12-12",
+      "type": "actu",
+      "question": "Selon le ministère de l'Environnement péruvien, quelle proportion de sa surface glaciaire le Pérou a-t-il perdue en 62 ans ?",
+      "choix": [
+        "Près de 45 %",
+        "Près de 75 %",
+        "Près de 30 %",
+        "Près de 60 %"
+      ],
+      "reponse": 3,
+      "explication": "D'après les autorités environnementales du Pérou, le réchauffement climatique a provoqué la perte de près de 60 % de la surface glaciaire du pays en 62 ans.",
+      "lien": "https://www.lemonde.fr/planete/article/2026/12/12/le-perou-a-perdu-pres-de-60-de-sa-surface-glaciere-en-62-ans-en-raison-du-rechauffement-climatique-selon-le-ministere-de-l-environnement_6821204_3244.html",
+      "image": "https://img.lemde.fr/2025/03/15/766/0/5500/2750/644/322/60/0/0a816ef_ftp-import-images-1-cbra9hljjh5e-2025-03-15t100420z-356713756-rc2o5dazj79p-rtrmadp-3-climate-change-rwe-peru.JPG"
+    },
+    {
+      "id": "90accfbef4",
+      "date": "2026-12-12",
+      "type": "actu",
+      "question": "Pourquoi le gouvernement serbe a-t-il décrété trois jours de deuil national ?",
+      "choix": [
+        "Un effondrement majeur dans une mine de charbon",
+        "Un accident ferroviaire ayant fait de nombreuses victimes",
+        "Des explosions meurtrières dans une usine d'explosifs",
+        "Un tremblement de terre dévastateur près de Belgrade"
+      ],
+      "reponse": 2,
+      "explication": "Le gouvernement serbe a instauré trois jours de deuil national après des explosions dans une usine d'explosifs à une trentaine de kilomètres de Belgrade, qui ont fait au moins 11 morts.",
+      "lien": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/au5JMNEQFW9j1G2dbb60GaWf6m4/0x54:1200x729/432x243/filters:format(jpg)/2026/12/12/6b1da60a13413479913110.jpg"
+    },
+    {
+      "id": "65610e972d",
+      "date": "2026-12-12",
+      "type": "culture",
+      "question": "Où a débuté le Grand Incendie de Londres en septembre 1666 ?",
+      "choix": [
+        "Dans une boulangerie de Pudding Lane",
+        "Dans une taverne du quartier de Westminster",
+        "Dans un entrepôt de bois sur la Tamise",
+        "Dans les combles de la cathédrale Saint-Paul"
+      ],
+      "reponse": 0,
+      "explication": "Le feu s'est déclaré dans une boulangerie située sur Pudding Lane avant de se propager rapidement aux ruelles de la capitale anglaise.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "9ed70aaf70",
+      "date": "2026-12-12",
+      "type": "culture",
+      "question": "Que signifie littéralement le mot « judo » en japonais ?",
+      "choix": [
+        "La maîtrise du corps",
+        "La voie de la souplesse",
+        "La force de l'esprit",
+        "L'art du combat"
+      ],
+      "reponse": 1,
+      "explication": "Le mot « judo », discipline fondée par Jigoro Kano, se traduit littéralement par la « voie de la souplesse ».",
+      "lien": "",
+      "image": ""
     }
   ]
 }

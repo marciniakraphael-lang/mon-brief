@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
-  "mode": "morning",
-  "updated": "2026-12-12T19:39:33.972480+01:00",
+  "mode": "evening",
+  "updated": "2026-12-12T22:29:26.578467+01:00",
   "deja_presente": [
     {
       "titre": "Emmanuel Macron en Martinique : \"Nous voulons agir encore plus vite, agir encore plus fort\", le président de la République annonce un renforcement des moyens contre le narcotrafic aux Antilles",
@@ -70,85 +70,103 @@
   "depuis_hier": [],
   "aujourdhui": [
     {
-      "titre": "Aux Antilles, Emmanuel Macron inaugure le CHU de Guadeloupe et annonce une réunion à la mi-janvier au sujet de l’eau potable",
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/12/aux-antilles-emmanuel-macron-inaugure-le-chu-de-guadeloupe-et-annonce-une-reunion-a-la-mi-janvier-au-sujet-de-l-eau-potable_6821199_823448.html",
-      "source": "Le Monde",
-      "date": "2026-12-12T19:25:24+01:00",
-      "resume": "Lors de son déplacement aux Antilles, le président Emmanuel Macron a inauguré le nouveau centre hospitalier universitaire (CHU) de Guadeloupe, un projet dont il avait posé la première pierre en 2018. À cette occasion, le chef de l'État a assuré que les investissements réalisés permettront de résorber les déserts médicaux dans les années à venir. Il a également promis l'organisation d'une réunion consacrée au dossier critique de l'eau potable à la mi-janvier.",
-      "contexte": "Les territoires d'outre-mer subissent de fortes tensions sur leurs infrastructures de santé publique ainsi que des défaillances chroniques sur les réseaux de distribution d'eau potable. Ces difficultés alimentent régulièrement la colère des habitants et des élus locaux, poussant l'exécutif à tenter de rassurer la population sur l'engagement financier de l'État.",
-      "image": "https://img.lemde.fr/2026/12/12/55/0/7428/3714/644/322/60/0/1978703_ftp-1-3od0viwaiw0d-afp-e2c776a.jpg"
+      "titre": "Iran : le guide suprême Mojtaba Khamenei refuse le titre de \"marja\", plus haut rang du clergé chiite",
+      "lien": "https://www.france24.com/fr/asie-pacifique/20261212-iran-le-guide-supr%C3%AAme-mojtaba-khamenei-refuse-le-titre-de-marja-plus-haut-rang-du-clerg%C3%A9-chiite",
+      "source": "France 24",
+      "date": "2026-12-12T22:18:00+01:00",
+      "resume": "Le nouveau guide suprême iranien, l'ayatollah Mojtaba Khamenei, a annoncé samedi par un message écrit diffusé à la télévision d'État qu'il refusait le titre de « marja ». Ce statut religieux constitue le plus haut rang du clergé chiite et faisait de son prédécesseur et père, Ali Khamenei, une référence doctrinale incontournable. Le nouveau dirigeant ne s'est toujours pas exprimé en public depuis son accession au pouvoir.",
+      "contexte": "Dans le système théocratique iranien, le rang de « marja » (source d'imitation) confère une légitimité théologique majeure qui permet d'émettre des avis religieux faisant autorité pour les fidèles. En déclinant ce statut, Mojtaba Khamenei pourrait chercher à éviter des contestations théologiques au sein du haut clergé chiite, tout en concentrant son autorité sur le pouvoir politique et institutionnel de la République islamique.",
+      "image": "https://s.france24.com/media/display/5e8cb464-f671-11f1-a6cc-79671445f994/w:1024/p:16x9/AP26300806078295.jpg"
     },
     {
-      "titre": "En Champions Cup de rugby, le Stade toulousain frappe fort en Afrique du Sud, Montpellier et Clermont s’inclinent",
-      "lien": "https://www.lemonde.fr/sport/article/2026/12/12/en-champions-cup-de-rugby-le-stade-toulousain-frappe-fort-en-afrique-du-sud-montpellier-et-clermont-s-inclinent_6821198_3242.html",
-      "source": "Le Monde",
-      "date": "2026-12-12T19:11:30+01:00",
-      "resume": "Lors de la deuxième journée de la Champions Cup de rugby, le Stade toulousain s'est imposé avec autorité à Johannesburg face aux Lions sur le score de 28 à 7. Le bilan des autres clubs français engagés samedi a été plus négatif, Montpellier s'inclinant d'une courte tête face aux Blue Bulls (26-29). De son côté, l'ASM Clermont a été battue à domicile par Leicester sur le score de 14 à 28.",
-      "contexte": "L'intégration récente des provinces sud-africaines dans les compétitions interclubs européennes a profondément modifié l'organisation du tournoi, imposant de longs déplacements aux équipes du continent. Une victoire à l'extérieur dans l'hémisphère sud constitue une performance précieuse pour la qualification en phases finales.",
-      "image": "https://img.lemde.fr/2026/12/12/447/0/5367/2683/644/322/60/0/590ba11_ftp-1-kj0f4bfmvdho-afp-e2cb6nq.jpg"
-    },
-    {
-      "titre": "En Allemagne, des dizaines de milliers de personnes manifestent contre l'arrivée au pouvoir de l'extrême droite en Saxe-Anhalt",
-      "lien": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-extreme-droite-en-saxe-anhalt_8326947.html#xtor=RSS-3-[lestitres]",
+      "titre": "La piste raciste non retenue après la mort de Valentin à Nîmes, la victime déjà connue de la justice",
+      "lien": "https://www.franceinfo.fr/faits-divers/la-piste-raciste-non-retenue-apres-la-mort-de-valentin-a-nimes-la-victime-deja-connue-de-la-justice_8326788.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-12T19:06:31+01:00",
-      "resume": "En Allemagne, des dizaines de milliers de citoyens ont manifesté en Saxe-Anhalt pour s'opposer à l'arrivée au pouvoir de l'extrême droite régionale. La mobilisation fait suite à la prise de fonction, mardi, d'Ulrich Siegmund à la tête de la région. Ce dernier avait mené le parti Alternative pour l'Allemagne (AfD) à la victoire lors du scrutin électoral tenu en septembre.",
-      "contexte": "La montée électorale de l'AfD, particulièrement ancrée dans les Länder de l'ex-Allemagne de l'Est, bouscule le paysage politique allemand et fragilise le traditionnel cordon sanitaire républicain qui isolait jusqu'alors ce parti. Cette accession au pouvoir local suscite de vives craintes au sein de la société civile quant à la préservation des principes démocratiques et des droits fondamentaux.",
-      "image": "https://www.franceinfo.fr/pictures/GEqew7zh39IHSe3sJ0v3Xrdrcmc/0x0:1200x675/432x243/filters:format(jpg)/2026/12/12/6b1d8ced61407646334017.jpg"
+      "date": "2026-12-12T22:16:10+01:00",
+      "resume": "Les investigations menées après la mort de Valentin, tué de deux coups de couteau à Nîmes au début du mois de décembre, ont conduit à l'écartement de la piste raciste par les enquêteurs. Dans cette procédure, un couple a été formellement mis en examen et placé en détention provisoire. Les autorités ont par ailleurs indiqué que la jeune victime était déjà connue des services de justice.",
+      "contexte": "Ce meurtre avait suscité une vive émotion locale et d'importants rassemblements ces derniers jours. Les précisions apportées par l'autorité judiciaire permettent de recentrer l'enquête sur les mobiles réels de l'agression, écartant les hypothèses idéologiques initialement évoquées dans un climat de forte tension.",
+      "image": "https://www.franceinfo.fr/pictures/zdr7Nh2ybUrzR0rwaJJkhdP_zBA/432x243/filters:format(jpg)/2026/12/12/6b1d2975efa29207519220.jpg"
     },
     {
-      "titre": "Présidentielle 2027 : Edouard Philippe, en déplacement en Mayenne, appelle David Lisnard à débattre",
-      "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/12/presidentielle-2027-edouard-philippe-en-deplacement-en-mayenne-appelle-david-lisnard-a-debattre_6821196_6205049.html",
+      "titre": "Afrique : comment se soigner sans se ruiner ? Le défi de la couverture santé universelle",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261212-afrique-comment-se-soigner-sans-se-ruiner-le-d%C3%A9fi-de-la-couverture-sant%C3%A9-universelle",
+      "source": "France 24",
+      "date": "2026-12-12T22:08:50+01:00",
+      "resume": "À l'occasion de la Journée internationale de la couverture sanitaire universelle, l'OMS a rappelé que 609 millions de personnes restaient privées de soins essentiels en Afrique en 2025. Un nouvel indice élaboré par des chercheurs africains met en lumière d'importants écarts continentaux, le Rwanda se classant en tête tandis que le Cameroun figure en dernière position. Les spécialistes s'interrogent sur les moyens d'assurer l'accès aux soins sans endetter les familles ni dépendre de l'aide internationale.",
+      "contexte": "L'accès aux soins demeure l'un des principaux freins au développement humain sur le continent africain, où les dépenses médicales directes poussent fréquemment les ménages dans l'extrême pauvreté. La mise en place de systèmes d'assurance maladie pérennes dépend fortement de la capacité des États à mobiliser des ressources fiscales propres.",
+      "image": "https://s.france24.com/media/display/18b9b280-f670-11f1-aa17-2733bb4eb9ba/w:1024/p:16x9/FR-20261212-214758-215642-CS.jpg"
+    },
+    {
+      "titre": "Les ministères de la santé, du travail et de l’économie visés par des cyberattaques, sans vol de données",
+      "lien": "https://www.lemonde.fr/pixels/article/2026/12/12/les-ministeres-de-la-sante-du-travail-et-de-l-economie-vises-par-des-cyberattaques-sans-vol-de-donnees_6821192_4408997.html",
       "source": "Le Monde",
-      "date": "2026-12-12T19:02:56+01:00",
-      "resume": "En déplacement en Mayenne aux côtés de plusieurs proches dont Christelle Morançais, Édouard Philippe a publiquement appelé David Lisnard à un débat de fond. Le candidat du parti Horizons a plaidé pour repousser la désignation d'un candidat unique entre la droite et le centre à la fin du mois de février. Il a souligné la nécessité de prendre le temps d'échanger sur les projets avant d'arrêter une décision.",
-      "contexte": "En vue de l'élection présidentielle de 2027, le bloc central et la droite républicaine cherchent à définir une stratégie pour éviter la dispersion des voix dès le premier tour. Les différentes figures de cette sensibilité politique rivalisent pour s'imposer comme la personnalité incontournable capable de rassembler leur électorat face à la gauche et à l'extrême droite.",
-      "image": "https://img.lemde.fr/2026/11/25/308/0/8000/4000/644/322/60/0/d8b5fe6_upload-1-1c1jskntpsjf-jmug261125069.jpg"
+      "date": "2026-12-12T21:39:54+01:00",
+      "resume": "Les ministères français de la Santé, du Travail et de l'Économie ont été la cible de cyberattaques, bien qu'aucun vol de données n'ait été constaté selon les autorités. Ces incidents interviennent peu après la mise en demeure de la direction générale des finances publiques par la CNIL pour de nombreux manquements. Cette autorité de contrôle réagissait à deux intrusions survenues cet été ayant entraîné la fuite des données de près d'un million de particuliers et professionnels.",
+      "contexte": "Les administrations publiques représentent des cibles récurrentes pour les cybercriminels et certains acteurs étatiques, dont les attaques visent souvent à bloquer les services ou à dérober des données sensibles. Cet événement met en lumière les vulnérabilités persévérantes des réseaux informatiques de l'État malgré le renforcement continu des protocoles de cybersécurité.",
+      "image": "https://img.lemde.fr/2025/10/03/250/0/3000/1500/644/322/60/0/91e11b7_upload-1-zomyvip8slgd-papier-404.jpg"
     },
     {
-      "titre": "La loi introduisant la \"réparation résiliente\" après une catastrophe naturelle a été promulguée",
-      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/la-loi-introduisant-la-reparation-resiliente-apres-une-catastrophe-naturelle-a-ete-promulguee_8326746.html#xtor=RSS-3-[lestitres]",
+      "titre": "Gérard Filoche, figure du PS puis de la gauche de la gauche, est mort à l'âge de 80 ans",
+      "lien": "https://www.franceinfo.fr/politique/gerard-filoche-figure-du-ps-puis-de-la-gauche-de-la-gauche-est-mort-a-l-age-de-80-ans_8327067.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-12T18:56:03+01:00",
-      "resume": "La loi introduisant le mécanisme de « réparation résiliente » après une catastrophe naturelle a été officiellement promulguée en France. Ce texte législatif modifie l'usage des indemnités d'assurance en permettant de financer des travaux plus onéreux et mieux adaptés aux aléas climatiques. Jusqu'alors, ces compensations devaient obligatoirement être affectées à une reconstruction strictement identique du bâti.",
-      "contexte": "Face à la multiplication et à l'intensification des inondations, des tempêtes et des mouvements de terrain, reconstruire à l'identique exposait les assurés aux mêmes sinistres répétés. Cette réforme vise à adapter le parc de logements au changement climatique et à limiter les coûts croissants pour le régime public-privé d'indemnisation des catastrophes naturelles.",
-      "image": "https://www.franceinfo.fr/pictures/nQuqmyvoaRQZQzrglVvngvbDGlQ/0x187:1800x1200/432x243/filters:format(jpg)/2026/12/12/6b1d897cb9379614936541.jpg"
+      "date": "2026-12-12T21:30:13+01:00",
+      "resume": "L'ancien inspecteur du travail et militant politique Gérard Filoche s'est éteint à l'âge de 80 ans, comme l'a annoncé sa famille. Figure historique de l'aile gauche du Parti socialiste avant de rejoindre la gauche radicale, il s'était illustré par sa défense constante du Code du travail. Ses proches ont souligné que sa disparition plongeait la gauche dans le deuil.",
+      "contexte": "Personnage médiatique et débatteur passionné, Gérard Filoche incarnait une ligne politique fermement opposée aux dérégulations sociales et aux politiques économiques d'inspiration libérale. Sa trajectoire marque la mémoire des luttes syndicales et des débats idéologiques qui ont traversé le mouvement socialiste français au cours des dernières décennies.",
+      "image": "https://www.franceinfo.fr/pictures/WVJKtMbNXyz6UQ7dwU1fK4oaOGs/0x53:1024x629/432x243/filters:format(jpg)/2026/12/12/6b1daebeaf07a923636269.jpg"
+    },
+    {
+      "titre": "Le Pérou a perdu près de 60 % de sa surface glacière en 62 ans en raison du réchauffement climatique, selon le ministère de l’environnement",
+      "lien": "https://www.lemonde.fr/planete/article/2026/12/12/le-perou-a-perdu-pres-de-60-de-sa-surface-glaciere-en-62-ans-en-raison-du-rechauffement-climatique-selon-le-ministere-de-l-environnement_6821204_3244.html",
+      "source": "Le Monde",
+      "date": "2026-12-12T21:29:21+01:00",
+      "resume": "Selon le ministère péruvien de l'Environnement, le Pérou a perdu près de 60 % de sa surface glaciaire en l'espace de 62 ans en raison du réchauffement climatique. Entre 2020 et 2024, la fonte a encore réduit cette couverture de 70 kilomètres carrés, provoquant la disparition de 121 glaciers. Au total, 1 635 glaciers se sont volatilisés dans le pays depuis 1962.",
+      "contexte": "Le Pérou abrite la plus grande partie des glaciers tropicaux de la planète, qui jouent un rôle crucial de châteaux d'eau naturels pour les populations andines. Leur régression accélérée menace directement l'approvisionnement en eau potable, l'agriculture locale et la production hydroélectrique dans un contexte de crise climatique globale.",
+      "image": "https://img.lemde.fr/2025/03/15/766/0/5500/2750/644/322/60/0/0a816ef_ftp-import-images-1-cbra9hljjh5e-2025-03-15t100420z-356713756-rc2o5dazj79p-rtrmadp-3-climate-change-rwe-peru.JPG"
+    },
+    {
+      "titre": "\"Un gilet pare-balles avec une croix gammée\" : un tireur fait un mort devant une mosquée aux États-Unis avant d'être abattu",
+      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/un-gilet-pare-balles-avec-une-croix-gammee-un-tireur-fait-un-mort-devant-une-mosquee-aux-etats-unis-avant-d-etre-abattu_8327049.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-12T21:22:08+01:00",
+      "resume": "Aux États-Unis, un homme armé et équipé d'un gilet pare-balles orné d'une croix gammée a ouvert le feu aux abords d'un centre islamique à Milwaukee. L'attaque a fait un mort et un blessé parmi les personnes présentes sur place. L'assaillant a ensuite été abattu lors de l'intervention.",
+      "contexte": "Cette fusillade s'inscrit dans un contexte d'inquiétude croissante aux États-Unis face à la résurgence des violences commises par des partisans de l'idéologie néonazie et suprémaciste blanche. Les attaques ciblant des lieux de culte musulmans relancent le débat sur la protection des minorités religieuses et la lutte contre la radicalisation extrémiste.",
+      "image": "https://www.franceinfo.fr/pictures/992NR61EAcnbzrUBFZ4F3SSUSps/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/12/6b1daa7defd2e917932731.jpg"
     },
     {
       "titre": "Explosions dans une usine en Serbie : le gouvernement décrète trois jours de deuil national, au moins 11 morts selon le dernier bilan",
       "lien": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo · franceinfo Monde",
+      "date": "2026-12-12T20:59:47+01:00",
+      "resume": "Dans la nuit de vendredi à samedi, une série de violentes explosions s'est produite dans une usine d'explosifs située à une trentaine de kilomètres de Belgrade, en Serbie. Le dernier bilan fait état d'au moins 11 morts et d'importants dégâts matériels causés par les projections de débris. Face à cette catastrophe, le gouvernement serbe a décrété trois jours de deuil national, tandis que la Hongrie et la Bulgarie ont proposé leur aide.",
+      "contexte": "Ce type d'accident industriel soulève généralement de vives interrogations sur l'application des normes de sécurité et la manipulation de matières dangereuses dans les sites pyrotechniques. L'événement plonge la Serbie dans l'émoi et mobilise les pays voisins dans un élan de solidarité régionale face à la gravité du bilan humain.",
+      "image": "https://www.franceinfo.fr/pictures/au5JMNEQFW9j1G2dbb60GaWf6m4/0x54:1200x729/432x243/filters:format(jpg)/2026/12/12/6b1da60a13413479913110.jpg"
+    },
+    {
+      "titre": "L'effort supplémentaire de 4 milliards d'euros pour le budget 2027 reposera, pour \"plus de la moitié\" sur l'Etat et ses opérateurs",
+      "lien": "https://www.franceinfo.fr/economie/budget/l-effort-supplementaire-de-4-milliards-d-euros-pour-le-budget-2027-reposera-pour-plus-de-la-moitie-sur-l-etat-et-ses-operateurs_8327028.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-12T18:38:52+01:00",
-      "resume": "En Serbie, le gouvernement a décrété trois jours de deuil national après des explosions meurtrières survenues dans la nuit de vendredi à samedi dans une usine d'explosifs. Le drame s'est produit à une trentaine de kilomètres de la capitale, Belgrade. Selon le dernier bilan communiqué par les autorités, la catastrophe a causé la mort d'au moins 11 personnes.",
-      "contexte": "Les sites de production pyrotechnique et d'explosifs sont soumis à des normes de sécurité industrielle très strictes en raison de leur dangerosité inhérente. Les accidents dans ce type d'infrastructures s'expliquent généralement par des dysfonctionnements matériels ou des erreurs de manipulation humaine, et ce sinistre devrait conduire à l'ouverture d'enquêtes pour déterminer d'éventuelles responsabilités pénales.",
-      "image": "https://www.franceinfo.fr/pictures/wt67NF8nVva8l4E9zr0xPMYNq_w/0x0:1200x675/432x243/filters:format(jpg)/2026/12/12/6b1d616749a4a413017542.jpg"
+      "date": "2026-12-12T20:49:38+01:00",
+      "resume": "L'effort budgétaire supplémentaire de 4 milliards d'euros annoncé pour 2027 reposera pour plus de la moitié sur l'État et ses opérateurs. Cette cure d'austérité a été confirmée par Sébastien Lecornu après avoir été annoncée plus tôt dans la semaine. L'objectif officiel reste de ramener le déficit public de la France à 5 % du produit intérieur brut.",
+      "contexte": "La France fait face à une surveillance étroite de ses comptes publics par l'Union européenne et les marchés financiers en raison d'un niveau d'endettement très élevé. La réduction des dépenses des ministères et agences étatiques est l'un des leviers privilégiés pour freiner l'endettement sans alourdir de manière excessive la fiscalité des ménages.",
+      "image": "https://www.franceinfo.fr/pictures/62PWdGY9yu1ijyKJio42Byo0IGs/0x0:1024x576/432x243/filters:format(jpg)/2026/12/12/6b1da4a03e615108428906.jpg"
     },
     {
-      "titre": "Antarctique : des explorateurs parcourent plus de 3 000 kilomètres en 80 jours",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261212-antarctique-des-explorateurs-parcourent-plus-de-3-000-kilom%C3%A8tres-en-80-jours",
-      "source": "France 24",
-      "date": "2026-12-12T18:33:01+01:00",
-      "resume": "Une équipe d'explorateurs est engagée dans une expédition en Antarctique pour effectuer un parcours de 3 400 kilomètres. Le défi, qui a déjà permis de couvrir plus de 3 000 kilomètres en 80 jours, est réalisé intégralement sans utiliser de combustibles fossiles pour leurs déplacements. L'initiative met l'accent sur les mobilités douces en milieu extrême.",
-      "contexte": "Ce type d'expédition polaire cherche souvent à tester la résistance humaine et des équipements techniques dans des conditions d'isolation et de froid extrêmes. L'abandon des carburants vise généralement à réduire l'empreinte environnementale des missions scientifiques et sportives tout en sensibilisant à la fragilité de l'écosystème antarctique.",
-      "image": "https://s.france24.com/media/display/7d57ead8-f650-11f1-8086-af8654021c81/w:1024/p:16x9/FR-20261212-132335-132540-CS.jpg"
+      "titre": "\"On voit que ça avance\" : le chantier titanesque de la mairie de Limoges",
+      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-voit-que-ca-avance-le-chantier-titanesque-de-la-mairie-de-limoges_8327025.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-12T20:37:17+01:00",
+      "resume": "D'importants travaux de sécurisation et de restauration se poursuivent sur le bâtiment de la mairie de Limoges, lourdement endommagé le 17 octobre par un incendie criminel. Le chantier, engagé en urgence pour parer au risque d'effondrement de la façade principale, montre des signes d'avancement. Les ouvriers mènent une véritable course contre la montre pour préserver ce patrimoine architectural.",
+      "contexte": "Les dégradations causées aux édifices publics lors de tensions sociales représentent un lourd préjudice financier pour les collectivités locales et affectent la continuité des services aux citoyens. La reconstruction de tels monuments historiques exige une expertise technique pointue et des financements publics conséquents sur plusieurs mois, voire plusieurs années.",
+      "image": "https://www.franceinfo.fr/pictures/KHJyMKieiV51KfIKECLlZHZHDJE/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/12/6b1da0d2462e1075681542.jpg"
     },
     {
-      "titre": "Le ministère de l'Economie de nouveau victime d'une cyberattaque, cette fois à la direction générale du Trésor",
-      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-economie-de-nouveau-victime-d-une-cyberattaque-cette-fois-a-la-direction-generale-du-tresor_8326923.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo · Le Monde",
-      "date": "2026-12-12T18:31:43+01:00",
-      "resume": "Le ministère de l'Économie français a annoncé que la direction générale du Trésor a été ciblée par une cyberattaque. Cette nouvelle intrusion informatique intervient après la mise en demeure de la direction générale des finances publiques par la CNIL pour des manquements de sécurité. Ces précédents incidents survenus cet été avaient déjà entraîné le vol de données personnelles d'environ un million de particuliers et de professionnels.",
-      "contexte": "Les ministères et administrations publiques représentent des cibles régulières pour les cybercriminels et des puissances étrangères en quête de renseignements stratégiques ou financiers. Cet événement illustre la vulnérabilité des systèmes informatiques publics face à des attaques de plus en plus sophistiquées, et pourrait inciter l'État à renforcer ses protocoles de cybersécurité.",
-      "image": "https://www.franceinfo.fr/pictures/zAElxzE1ADPE7hK6Mw34Y0dtbKY/0x0:1024x576/432x243/filters:format(jpg)/2026/12/12/6b1d7fca1b446141013319.jpg"
-    },
-    {
-      "titre": "Kenya : Nairobi pourrait manquer d'eau d'ici avril 2027",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261212-kenya-nairobi-pourrait-manquer-d-eau-d-ici-avril-2027",
-      "source": "France 24",
-      "date": "2026-12-12T18:28:53+01:00",
-      "resume": "Le gouverneur de Nairobi, Johnson Sakaja, a appelé les habitants à réduire leur consommation d'eau en raison d'une forte diminution des réserves de la capitale kényane. Le principal réservoir d'approvisionnement n'est plus rempli qu'à 47,5 %, contre 84 % à la même période l'année précédente, la saison des pluies de fin d'année n'ayant pas suffi à le recharger. En l'absence d'efforts d'économie, la ville risque d'épuiser totalement ses réserves d'eau d'ici au 8 avril 2027.",
-      "contexte": "L'Afrique de l'Est est confrontée à des dérèglements climatiques marqués par l'irrégularité accrue des saisons des pluies et des épisodes de sécheresse prolongés. La croissance démographique rapide de métropoles comme Nairobi accentue la pression sur des infrastructures hydriques vieillissantes, imposant des mesures de rationnement pour éviter une crise humanitaire.",
-      "image": "https://s.france24.com/media/display/a69df514-f613-11f1-8df0-efe0e62d6892/w:1024/p:16x9/FR-20261211-214638-214830-CS.jpg"
+      "titre": "\"Si on s'arrête maintenant, on n'a rien gagné\" : après trois mois de mobilisation, des lycéens déterminés à poursuivre la lutte",
+      "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-si-on-s-arrete-maintenant-on-n-a-rien-gagne-apres-trois-mois-de-mobilisation-des-lyceens-determines-a-poursuivre-la-lutte_8326881.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-12T20:28:04+01:00",
+      "resume": "Des lycéens se sont rassemblés samedi à Paris pour réaffirmer leur volonté de poursuivre la contestation après déjà trois mois de mobilisation. Malgré les récentes déclarations du gouvernement et le calendrier scolaire marqué par l'approche du baccalauréat, les manifestants refusent d'arrêter le mouvement sans concessions. De nouvelles journées d'action ont d'ores et déjà été programmées.",
+      "contexte": "Les mouvements de contestation lycéenne s'opposent régulièrement aux réformes de l'enseignement ou aux critères d'orientation jugés trop sélectifs. Le maintien de cette mobilisation sur la durée illustre un mécontentement persistant d'une partie de la jeunesse vis-à-vis des politiques éducatives gouvernementales.",
+      "image": "https://www.franceinfo.fr/pictures/ltOejoIF0fGnJuW4mm-BEhowIIM/37x0:7709x4315/432x243/filters:format(jpg)/2026/12/12/6b1d815637f58916651247.jpg"
     }
   ],
   "culture": [
@@ -174,5 +192,118 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/Uchimata-illustration.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     }
   ],
-  "quiz_jour": []
+  "quiz_jour": [
+    {
+      "id": "bbc547a882",
+      "date": "2026-12-12",
+      "type": "actu",
+      "question": "Quel titre religieux, représentant le plus haut rang du clergé chiite, le nouveau guide suprême iranien Mojtaba Khamenei a-t-il refusé ?",
+      "choix": [
+        "Marja",
+        "Ayatollah",
+        "Imam",
+        "Mollah"
+      ],
+      "reponse": 0,
+      "explication": "Mojtaba Khamenei a annoncé dans un message écrit qu'il refusait le titre de « marja », qui constitue le plus haut rang du clergé chiite.",
+      "lien": "https://www.france24.com/fr/asie-pacifique/20261212-iran-le-guide-supr%C3%AAme-mojtaba-khamenei-refuse-le-titre-de-marja-plus-haut-rang-du-clerg%C3%A9-chiite",
+      "image": "https://s.france24.com/media/display/5e8cb464-f671-11f1-a6cc-79671445f994/w:1024/p:16x9/AP26300806078295.jpg"
+    },
+    {
+      "id": "3225285ec5",
+      "date": "2026-12-12",
+      "type": "actu",
+      "question": "Selon un nouvel indice sur la couverture santé universelle en Afrique, quel pays se classe en tête du continent ?",
+      "choix": [
+        "Le Rwanda",
+        "Le Sénégal",
+        "Le Cameroun",
+        "Le Kenya"
+      ],
+      "reponse": 0,
+      "explication": "L'indice élaboré par des chercheurs africains classe le Rwanda en première position pour la couverture santé universelle, tandis que le Cameroun figure en dernière.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261212-afrique-comment-se-soigner-sans-se-ruiner-le-d%C3%A9fi-de-la-couverture-sant%C3%A9-universelle",
+      "image": "https://s.france24.com/media/display/18b9b280-f670-11f1-aa17-2733bb4eb9ba/w:1024/p:16x9/FR-20261212-214758-215642-CS.jpg"
+    },
+    {
+      "id": "9e5efc2586",
+      "date": "2026-12-12",
+      "type": "actu",
+      "question": "Pour quelle cause majeure l'ancien inspecteur du travail et militant politique Gérard Filoche s'était-il particulièrement illustré ?",
+      "choix": [
+        "La défense du Code du travail",
+        "La réécriture de la Constitution",
+        "L'interdiction des énergies fossiles",
+        "La réforme du système carcéral"
+      ],
+      "reponse": 0,
+      "explication": "Figure de la gauche décédée à 80 ans, Gérard Filoche s'était illustré tout au long de sa carrière politique et professionnelle par sa défense constante du Code du travail.",
+      "lien": "https://www.franceinfo.fr/politique/gerard-filoche-figure-du-ps-puis-de-la-gauche-de-la-gauche-est-mort-a-l-age-de-80-ans_8327067.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/WVJKtMbNXyz6UQ7dwU1fK4oaOGs/0x53:1024x629/432x243/filters:format(jpg)/2026/12/12/6b1daebeaf07a923636269.jpg"
+    },
+    {
+      "id": "b99bf86927",
+      "date": "2026-12-12",
+      "type": "actu",
+      "question": "Selon le ministère de l'Environnement péruvien, quelle proportion de sa surface glaciaire le Pérou a-t-il perdue en 62 ans ?",
+      "choix": [
+        "Près de 45 %",
+        "Près de 75 %",
+        "Près de 30 %",
+        "Près de 60 %"
+      ],
+      "reponse": 3,
+      "explication": "D'après les autorités environnementales du Pérou, le réchauffement climatique a provoqué la perte de près de 60 % de la surface glaciaire du pays en 62 ans.",
+      "lien": "https://www.lemonde.fr/planete/article/2026/12/12/le-perou-a-perdu-pres-de-60-de-sa-surface-glaciere-en-62-ans-en-raison-du-rechauffement-climatique-selon-le-ministere-de-l-environnement_6821204_3244.html",
+      "image": "https://img.lemde.fr/2025/03/15/766/0/5500/2750/644/322/60/0/0a816ef_ftp-import-images-1-cbra9hljjh5e-2025-03-15t100420z-356713756-rc2o5dazj79p-rtrmadp-3-climate-change-rwe-peru.JPG"
+    },
+    {
+      "id": "90accfbef4",
+      "date": "2026-12-12",
+      "type": "actu",
+      "question": "Pourquoi le gouvernement serbe a-t-il décrété trois jours de deuil national ?",
+      "choix": [
+        "Un effondrement majeur dans une mine de charbon",
+        "Un accident ferroviaire ayant fait de nombreuses victimes",
+        "Des explosions meurtrières dans une usine d'explosifs",
+        "Un tremblement de terre dévastateur près de Belgrade"
+      ],
+      "reponse": 2,
+      "explication": "Le gouvernement serbe a instauré trois jours de deuil national après des explosions dans une usine d'explosifs à une trentaine de kilomètres de Belgrade, qui ont fait au moins 11 morts.",
+      "lien": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/au5JMNEQFW9j1G2dbb60GaWf6m4/0x54:1200x729/432x243/filters:format(jpg)/2026/12/12/6b1da60a13413479913110.jpg"
+    },
+    {
+      "id": "65610e972d",
+      "date": "2026-12-12",
+      "type": "culture",
+      "question": "Où a débuté le Grand Incendie de Londres en septembre 1666 ?",
+      "choix": [
+        "Dans une boulangerie de Pudding Lane",
+        "Dans une taverne du quartier de Westminster",
+        "Dans un entrepôt de bois sur la Tamise",
+        "Dans les combles de la cathédrale Saint-Paul"
+      ],
+      "reponse": 0,
+      "explication": "Le feu s'est déclaré dans une boulangerie située sur Pudding Lane avant de se propager rapidement aux ruelles de la capitale anglaise.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "9ed70aaf70",
+      "date": "2026-12-12",
+      "type": "culture",
+      "question": "Que signifie littéralement le mot « judo » en japonais ?",
+      "choix": [
+        "La maîtrise du corps",
+        "La voie de la souplesse",
+        "La force de l'esprit",
+        "L'art du combat"
+      ],
+      "reponse": 1,
+      "explication": "Le mot « judo », discipline fondée par Jigoro Kano, se traduit littéralement par la « voie de la souplesse ».",
+      "lien": "",
+      "image": ""
+    }
+  ]
 }
