@@ -1,66 +1,5 @@
 {
   "days": {
-    "2026-10-28": {
-      "morning_run": "2026-10-28T10:53:23.996110+01:00",
-      "morning_items": [
-        {
-          "titre": "Collision de deux trains en Espagne : les autorités locales déplorent \"au moins 10 morts\"",
-          "lien": "https://www.franceinfo.fr/monde/espagne/direct-collision-de-deux-trains-en-espagne-les-autorites-locales-deplorent-au-moins-10-morts_8257045.html#xtor=RSS-3-[lestitres]",
-          "source": "franceinfo",
-          "date": "2026-10-28T10:45:15+01:00",
-          "resume": "Une collision entre deux trains, l'un de l'opérateur privé Yrio et l'autre de la compagnie nationale Renfe, s'est produite à 8h54 en Espagne. Les autorités locales et les services d'urgence déplorent au moins 10 morts.",
-          "contexte": "Les accidents ferroviaires impliquant des pertes humaines majeures entraînent généralement l'ouverture immédiate d'enquêtes techniques et judiciaires pour déterminer les causes de la collision, qu'il s'agisse d'une défaillance humaine, d'un problème de signalisation ou d'un dysfonctionnement technique."
-        },
-        {
-          "titre": "\"Il a mordu la main qui le nourrit\" : malgré ses excuses, Kylian Mbappé est toujours très critiqué en Chine pour ses propos sur Mao Zedong",
-          "lien": "https://www.franceinfo.fr/sports/foot/kylian-mbappe/boycott-contrats-rompus-malgre-ses-excuses-kylian-mbappe-est-toujours-tres-critique-en-chine-pour-ses-propos-sur-mao-zedong_8256967.html#xtor=RSS-3-[lestitres]",
-          "source": "franceinfo · franceinfo Monde",
-          "date": "2026-10-28T10:44:46+01:00",
-          "resume": "Kylian Mbappé fait l'objet de vives critiques et de pressions en Chine après avoir qualifié Mao Zedong de dictateur dans une vidéo sur les réseaux sociaux. La polémique, qui a pris une dimension importante, a conduit deux grandes compagnies chinoises à rompre leurs contrats avec le joueur pour avoir heurté les sentiments nationaux.",
-          "contexte": "Cet épisode illustre l'impact géopolitique du 'sharp power' et la sensibilité extrême des marchés asiatiques, notamment chinois, vis-à-vis des déclarations publiques de personnalités occidentales sur des sujets mémoriels ou politiques sensibles. Les sportifs de premier plan, érigés en marques mondiales, se trouvent ainsi exposés aux répercussions économiques de prises de position jugées contraires aux intérêts des régimes partenaires."
-        },
-        {
-          "titre": "Législatives en Israël : le camp de Netanyahu en tête, mais sans majorité",
-          "lien": "https://www.france24.com/fr/moyen-orient/20261027-l%C3%A9gislatives-isra%C3%ABl-participation-record-netanyahu-eisenkot-coude-%C3%A0-coude",
-          "source": "France 24 · franceinfo",
-          "date": "2026-10-28T10:42:25+01:00",
-          "resume": "Les élections législatives en Israël n'ont pas permis de dégager de majorité claire après le dépouillement d'une grande partie des suffrages et le rejet d'une demande de prolongation du vote par la Commission électorale. Le Premier ministre sortant Benjamin Netanyahu arrive légèrement en tête, au coude-à-coude avec le bloc de l'opposition emmené par Gadi Eisenkot. Les deux rivaux se sont dits prêts à former un gouvernement, ouvrant une période d'intenses tractations dans un paysage politique très fragmenté.",
-          "contexte": "Ces élections se tiennent dans un contexte géopolitique et sécuritaire extrêmement tendu depuis les attaques du Hamas du 7 octobre 2023. L'absence de majorité claire prolonge l'instabilité politique chronique du pays, où la formation de coalitions gouvernementales nécessite traditionnellement de laborieuses négociations avec les partis religieux et nationalistes."
-        },
-        {
-          "titre": "En Serbie, un assaillant abattu près de l’ambassade israélienne à Belgrade ; Israël confirme une tentative d’« attentat terroriste »",
-          "lien": "https://www.lemonde.fr/international/article/2026/10/28/en-serbie-un-assaillant-abattu-pres-de-l-ambassade-israelienne-a-belgrade-israel-confirme-une-tentative-d-attentat-terroriste_6801547_3210.html",
-          "source": "Le Monde",
-          "date": "2026-10-28T10:31:44+01:00",
-          "resume": "Une tentative d'attentat terroriste s'est produite dans la nuit près de l'ambassade israélienne à Belgrade, en Serbie, se soldez par la mort d'un assaillant. La diplomatie israélienne a rapidement confirmé l'incident, survenu peu après l'annonce des premiers résultats des élections législatives en Israël.",
-          "contexte": "Les représentations diplomatiques israéliennes à l'étranger font l'objet d'un renforcement constant de leur sécurité en raison des tensions géopolitiques mondiales et du risque accru d'attaques ciblées en période de crise au Proche-Orient."
-        },
-        {
-          "titre": "\"Un projet qui n'est pas le bon pour la France\" : Bruno Retailleau balaie la main tendue du RN en vue d'un éventuel gouvernement d'union des droites",
-          "lien": "https://www.franceinfo.fr/politique/bruno-retailleau/un-projet-qui-n-est-pas-le-bon-pour-la-france-bruno-retailleau-balaie-la-main-tendue-du-rn-en-vue-d-un-eventuel-gouvernement-d-union-des-droites_8257030.html#xtor=RSS-3-[lestitres]",
-          "source": "franceinfo",
-          "date": "2026-10-28T10:28:51+01:00",
-          "resume": "Le responsable politique Bruno Retailleau a balayé la main tendue du Rassemblement national en vue d'un gouvernement d'union des droites, qualifiant le projet du RN de non adapté pour la France. Il a toutefois reconnu des convergences idéologiques avec Marine Le Pen sur des sujets régaliens et l'ordre public.",
-          "contexte": "Ces positionnements traduisent les stratégies d'alliance ou de démarcation au sein de la droite et de l'extrême droite françaises en vue des échéances électorales, oscillant entre la volonté de préserver une autonomie partisane et la tentation de rapprochements thématiques."
-        },
-        {
-          "titre": "Paris continuera de plaider pour une solution à deux Etats, quel que soit le résultat des élections législatives en Israël, affirme Jean-Noël Barrot",
-          "lien": "https://www.franceinfo.fr/monde/israel/la-diplomatie-francaise-continuera-de-pousser-pour-une-solution-a-deux-etats-quel-que-soit-le-resultat-des-elections-legislatives-en-israel-affirme-jean-noel-barrot_8256982.html#xtor=RSS-3-%5Bgeneral%5D",
-          "source": "franceinfo Monde",
-          "date": "2026-10-28T10:14:55+01:00",
-          "resume": "Le ministre français des Affaires étrangères, Jean-Noël Barrot, a affirmé que Paris continuerait de plaider pour une solution à deux États au Proche-Orient, indépendamment des résultats des élections législatives en Israël.",
-          "contexte": "La France maintient une ligne diplomatique constante sur le dossier israélo-palestinien, rappelant régulièrement son attachement au droit international et à la solution à deux États malgré les soubresauts de la vie politique locale en Israël."
-        },
-        {
-          "titre": "A Marseille, un homme succombe à des tirs de kalachnikov sur un point de deal du 11ᵉ arrondissement",
-          "lien": "https://www.lemonde.fr/societe/article/2026/10/28/a-marseille-un-homme-succombe-a-des-tirs-de-kalachnikov-sur-un-point-de-deal-du-11-arrondissement_6801546_3224.html",
-          "source": "Le Monde",
-          "date": "2026-10-28T10:08:32+01:00",
-          "resume": "Un homme de 21 ans a été tué par des tirs de kalachnikov mardi soir à la cité Air Bel, dans le 11e arrondissement de Marseille, sur un point de deal. La victime était déjà connue de la justice pour trafic de stupéfiants.",
-          "contexte": "Ce type d'homicide s'inscrit généralement dans le cadre de règlements de comptes liés au trafic de drogue, un phénomène persistant dans les grandes métropoles que les autorités tentent de combattre par des opérations de police ciblées."
-        }
-      ]
-    },
     "2026-10-29": {
       "morning_run": "2026-10-29T11:15:49.361183+01:00",
       "morning_items": [
@@ -3161,6 +3100,83 @@
           "image": "https://s.france24.com/media/display/a69df514-f613-11f1-8df0-efe0e62d6892/w:1024/p:16x9/FR-20261211-214638-214830-CS.jpg"
         }
       ]
+    },
+    "2026-12-13": {
+      "morning_run": "2026-12-13T19:06:51.361514+01:00",
+      "morning_items": [
+        {
+          "titre": "L'Union européenne est \"prête à relancer\" les relations avec Israël après l'arrivée au pouvoir de Gadi Eisenkot, affirme Ursula von der Leyen",
+          "lien": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-est-prete-a-relancer-les-relations-avec-israel-apres-l-arrivee-au-pouvoir-de-gadi-einsekot-affirme-ursula-von-der-leyen_8327928.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-13T19:03:23+01:00",
+          "resume": "La présidente de la Commission européenne, Ursula von der Leyen, s'est entretenue dimanche avec Gadi Eisenkot, le nouveau Premier ministre israélien, affirmant que l'Union européenne est prête à relancer ses relations avec Israël. Parallèlement, des tirs israéliens à Gaza ont fait quatre morts, dont une fillette de sept ans, quelques jours seulement après l'investiture de ce nouveau gouvernement.",
+          "contexte": "Ces développements interviennent dans un contexte géopolitique extrêmement tendu au Proche-Orient, marqué par le conflit en cours et les efforts diplomatiques internationaux. La volonté de Bruxelles de renouer le dialogue cherche à peser sur la situation régionale, tandis que les actions militaires à Gaza rappellent la persistance des affrontements malgré les changements politiques à la tête de l'État israélien.",
+          "image": "https://www.franceinfo.fr/pictures/gvs7CsiWuZXI_Os_eMvwtKM9-kw/0x255:7929x4715/432x243/filters:format(jpg)/2026/12/13/6b1eda6045986937417569.jpg"
+        },
+        {
+          "titre": "Présidentielle 2027 : \"Il fallait un budget pour une campagne sereine\", estime le ministre des Comptes publics à propos de l'utilisation du 49.3",
+          "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-13T18:58:02+01:00",
+          "resume": "Le ministre des Comptes publics a justifié l'utilisation de l'article 49.3 de la Constitution pour faire adopter plusieurs textes budgétaires dans la semaine, dont celui concernant la Sécurité sociale. Selon lui, cette décision était nécessaire pour garantir un budget élaboré dans le cadre d'une campagne sereine.",
+          "contexte": "Le recours à l'article 49.3 est un outil constitutionnel fréquemment utilisé par le gouvernement en l'absence de majorité absolue à l'Assemblée nationale pour faire passer des textes budgétaires sensibles. Cela permet d'engager la responsabilité du gouvernement tout en évitant un vote, s'exposant toutefois à une motion de censure de l'opposition.",
+          "image": "https://www.franceinfo.fr/pictures/Tktf9COLUy9fwjdrmKUON5_O3DE/0x0:1371x771/432x243/filters:format(jpg)/2026/12/13/6b1ed4442720f098415781.jpg"
+        },
+        {
+          "titre": "David Lisnard se présente en candidat du \"bon sens\" et se voit déjà au second tour de la présidentielle \"devant Jean-Luc Mélenchon\", lors de son premier meeting à Lyon",
+          "lien": "https://www.franceinfo.fr/politique/david-lisnard/david-lisnard-se-presente-en-candidat-du-bon-sens-et-se-voit-deja-au-second-tour-de-la-presidentielle-devant-jean-luc-melenchon-lors-de-son-premier-meeting-de-campagne-a-lyon_8327898.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-13T18:56:14+01:00",
+          "resume": "Le maire de Cannes et candidat de droite libérale David Lisnard a tenu son premier grand meeting de campagne pour l'élection présidentielle de 2027 à Lyon, rassemblant près de 15 000 spectateurs selon son entourage. S'exprimant devant des sympathisants du mouvement Nouvelle Energie, il s'est présenté comme le candidat du \"bon sens\" et a affirmé se voir déjà au second tour face à Jean-Luc Mélenchon.",
+          "contexte": "Cette démonstration de force à Lyon marque le lancement actif de la course à la présidentielle de 2027 au sein de la droite, dans un paysage politique fragmenté où les personnalités locales cherchent à se positionner tôt. Les candidats tentent de mobiliser un electorat en quête de renouveau et de figures providentialistes face aux crises institutionnelles et économiques.",
+          "image": "https://www.franceinfo.fr/pictures/y3nLMs0gQCOI5TwXYrBxOCGxoAY/0x194:5021x3018/432x243/filters:format(jpg)/2026/12/13/6b1ed0c57b7ad645768129.jpg"
+        },
+        {
+          "titre": "« Mon émotion était brute et incontrôlable. J’étais tellement heureuse pour elle » : quand le bonheur de nos proches nous fait pleurer de joie",
+          "lien": "https://www.lemonde.fr/intimites/article/2026/12/13/mon-emotion-etait-brute-et-incontrolable-j-etais-tellement-heureuse-pour-elle-quand-le-bonheur-de-nos-proches-nous-fait-pleurer-de-joie_6821401_6190330.html",
+          "source": "Le Monde",
+          "date": "2026-12-13T18:00:15+01:00",
+          "resume": "Une analyse psychologique et sociale met en lumière le phénomène des larmes de joie partagée face aux bonheurs des proches, qu'il s'agisse de la réussite à un examen, de l'arrivée d'un enfant ou d'un nouvel amour. Ces émotions intenses soulignent la puissance des liens humains et de l'empathie au sein des relations interpersonnelles.",
+          "contexte": "Ce type de sujet illustre l'intérêt des médias pour la psychologie du quotidien et le bien-être émotionnel. Comprendre les mécanismes de la joie partagée permet d'explorer la sociabilité humaine et l'importance du soutien mutuel dans le renforcement de la cohésion sociale.",
+          "image": "https://img.lemde.fr/2026/12/09/298/0/1139/569/644/322/60/0/fc9f918_upload-1-3x6oisomqxnc-yann-joie-1.jpg"
+        },
+        {
+          "titre": "Extension des aéroports parisiens : des compagnies aériennes françaises veulent lancer un recours contre le projet",
+          "lien": "https://www.lemonde.fr/economie/article/2026/12/13/extension-des-aeroports-parisiens-des-compagnies-aeriennes-francaises-veulent-lancer-un-recours-contre-le-projet_6821400_3234.html",
+          "source": "Le Monde",
+          "date": "2026-12-13T18:00:09+01:00",
+          "resume": "Le Syndicat des compagnies aériennes autonomes, représentant huit transporteurs français, a annoncé son intention de déposer un recours auprès du Conseil d'État. L'objectif est de faire annuler l'autorisation accordée par l'État pour le projet d'extension des aéroports parisiens, les compagnies dénonçant une hausse sensible des redevances aéroportuaires qui pèserait sur leurs activités.",
+          "contexte": "Les projets d'extension d'infrastructures aéroportuaires font régulièrement l'objet de contestations juridiques et environnementales en raison de leur impact sur le trafic, les coûts pour les compagnies et les émissions de gaz à effet de serre. Le recours au Conseil d'État constitue la voie de droit classique pour contester la légalité des décisions administratives de l'État en France.",
+          "image": "https://img.lemde.fr/2026/12/13/214/0/4481/2240/644/322/60/0/cd32ace_upload-1-rsp8l0pyxv57-2020-06-24t000000z-2108129915-rc2sfh9ijnpd-rtrmadp-3-health-coronavirus-france-airport.JPG"
+        },
+        {
+          "titre": "Mort de Valentin à Nîmes : plusieurs centaines de personnes participent à un hommage interdit par la préfecture",
+          "lien": "https://www.franceinfo.fr/faits-divers/mort-de-valentin-a-nimes-plusieurs-centaines-de-personnes-participent-a-un-hommage-interdit-par-la-prefecture_8327847.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-13T17:55:58+01:00",
+          "resume": "Plusieurs centaines de personnes, environ 500 selon les estimations, se sont rassemblées dimanche à Nîmes pour rendre hommage à Valentin, mortellement poignardé dans la nuit du 5 au 6 décembre. Ce rassemblement s'est tenu malgré son interdiction prononcée par la préfecture du Gard et confirmée la veille par la justice administrative.",
+          "contexte": "L'interdiction de tels rassemblements par les autorités vise généralement à prévenir des troubles à l'ordre public ou des débordements émotionnels incontrôlés dans des affaires de faits divers très médiatisées. Le maintien de la mobilisation malgré l'interdiction met en lumière la tension persistante entre le respect des mesures préfectorales et le besoin de recueillement exprimé par les proches et les habitants.",
+          "image": "https://www.franceinfo.fr/pictures/JMq3uuBAeH7wwC9OeOedOFDoujI/0x0:1200x675/432x243/filters:format(jpg)/2026/12/13/6b1ece162dcee517531114.jpg"
+        },
+        {
+          "titre": "Ce qu’il faut retenir de l’actualité du week-end des 12 et 13 décembre",
+          "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/13/ce-qu-il-faut-retenir-de-l-actualite-du-week-end-des-12-et-13-decembre_6821399_4355770.html",
+          "source": "Le Monde",
+          "date": "2026-12-13T17:53:32+01:00",
+          "resume": "Le média Le Monde a publié une rétrospective synthétisant les faits marquants et les principaux titres de l'actualité qui ont rythmé le week-end des 12 et 13 décembre pour les lecteurs n'ayant pas suivi les informations en continu.",
+          "contexte": "Ce type de format récapitulatif est devenu un classique de la presse moderne pour permettre au public de maintenir sa culture générale et de ne pas perdre le fil des grands dossiers politiques, économiques ou internationaux dans un flux d'informations permanent.",
+          "image": "https://img.lemde.fr/2026/12/13/310/0/3000/1500/644/322/60/0/26e458d_ftp-1-aas9qgaq5ona-afp-e2dg8t9.jpg"
+        },
+        {
+          "titre": "L'acteur américain Lee Majors, connu pour la série \"L'homme qui valait trois milliards\", est mort à l'âge de 87 ans",
+          "lien": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-lee-majors-connu-pour-la-serie-l-homme-qui-valait-trois-milliards-est-mort-a-l-age-de-87-ans_8327769.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-13T17:36:24+01:00",
+          "resume": "L'acteur américain Lee Majors, mondialement connu pour ses rôles principaux dans les séries cultes \"L'homme qui valait trois milliards\" et \"L'homme qui tombe à pic\", est mort à l'âge de 87 ans.",
+          "contexte": "Figure incontournable de la télévision des années 1970 et 1980, Lee Majors a marqué la pop culture internationale à travers des personnages devenus iconiques, dont les adaptations continuent d'influencer le cinéma contemporain, à l'image du film inspiré de \"L'homme qui tombe à pic\" sorti en 2024.",
+          "image": "https://www.franceinfo.fr/pictures/vQn4LyxeQKbvQy79-rkH6UhCX14/0x0:1024x576/432x243/filters:format(jpg)/2026/12/13/6b1eac9b63a48723591554.jpg"
+        }
+      ]
     }
   },
   "culture_seen": [
@@ -3307,6 +3323,9 @@
     "Le transistor, cœur de l'ère numérique",
     "Le Grand Incendie de Londres",
     "Le châtiment de Sisyphe",
-    "La naissance du judo"
+    "La naissance du judo",
+    "La partition de la Corée",
+    "La barrière hémato-encéphalique",
+    "La supraconductivité"
   ]
 }

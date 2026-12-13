@@ -1,191 +1,187 @@
 {
   "date": "2026-12-13",
-  "mode": "evening",
-  "updated": "2026-12-13T08:22:01.837041+01:00",
-  "deja_presente": [],
+  "mode": "morning",
+  "updated": "2026-12-13T19:06:51.361514+01:00",
+  "deja_presente": [
+    {
+      "titre": "Aux Antilles, Emmanuel Macron inaugure le CHU de Guadeloupe et annonce une réunion à la mi-janvier au sujet de l’eau potable",
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/12/aux-antilles-emmanuel-macron-inaugure-le-chu-de-guadeloupe-et-annonce-une-reunion-a-la-mi-janvier-au-sujet-de-l-eau-potable_6821199_823448.html",
+      "source": "Le Monde",
+      "date": "2026-12-12T19:25:24+01:00",
+      "resume": "Lors de son déplacement aux Antilles, le président Emmanuel Macron a inauguré le nouveau centre hospitalier universitaire (CHU) de Guadeloupe, un projet dont il avait posé la première pierre en 2018. À cette occasion, le chef de l'État a assuré que les investissements réalisés permettront de résorber les déserts médicaux dans les années à venir. Il a également promis l'organisation d'une réunion consacrée au dossier critique de l'eau potable à la mi-janvier.",
+      "contexte": "Les territoires d'outre-mer subissent de fortes tensions sur leurs infrastructures de santé publique ainsi que des défaillances chroniques sur les réseaux de distribution d'eau potable. Ces difficultés alimentent régulièrement la colère des habitants et des élus locaux, poussant l'exécutif à tenter de rassurer la population sur l'engagement financier de l'État.",
+      "image": "https://img.lemde.fr/2026/12/12/55/0/7428/3714/644/322/60/0/1978703_ftp-1-3od0viwaiw0d-afp-e2c776a.jpg"
+    },
+    {
+      "titre": "En Champions Cup de rugby, le Stade toulousain frappe fort en Afrique du Sud, Montpellier et Clermont s’inclinent",
+      "lien": "https://www.lemonde.fr/sport/article/2026/12/12/en-champions-cup-de-rugby-le-stade-toulousain-frappe-fort-en-afrique-du-sud-montpellier-et-clermont-s-inclinent_6821198_3242.html",
+      "source": "Le Monde",
+      "date": "2026-12-12T19:11:30+01:00",
+      "resume": "Lors de la deuxième journée de la Champions Cup de rugby, le Stade toulousain s'est imposé avec autorité à Johannesburg face aux Lions sur le score de 28 à 7. Le bilan des autres clubs français engagés samedi a été plus négatif, Montpellier s'inclinant d'une courte tête face aux Blue Bulls (26-29). De son côté, l'ASM Clermont a été battue à domicile par Leicester sur le score de 14 à 28.",
+      "contexte": "L'intégration récente des provinces sud-africaines dans les compétitions interclubs européennes a profondément modifié l'organisation du tournoi, imposant de longs déplacements aux équipes du continent. Une victoire à l'extérieur dans l'hémisphère sud constitue une performance précieuse pour la qualification en phases finales.",
+      "image": "https://img.lemde.fr/2026/12/12/447/0/5367/2683/644/322/60/0/590ba11_ftp-1-kj0f4bfmvdho-afp-e2cb6nq.jpg"
+    },
+    {
+      "titre": "En Allemagne, des dizaines de milliers de personnes manifestent contre l'arrivée au pouvoir de l'extrême droite en Saxe-Anhalt",
+      "lien": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-extreme-droite-en-saxe-anhalt_8326947.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-12T19:06:31+01:00",
+      "resume": "En Allemagne, des dizaines de milliers de citoyens ont manifesté en Saxe-Anhalt pour s'opposer à l'arrivée au pouvoir de l'extrême droite régionale. La mobilisation fait suite à la prise de fonction, mardi, d'Ulrich Siegmund à la tête de la région. Ce dernier avait mené le parti Alternative pour l'Allemagne (AfD) à la victoire lors du scrutin électoral tenu en septembre.",
+      "contexte": "La montée électorale de l'AfD, particulièrement ancrée dans les Länder de l'ex-Allemagne de l'Est, bouscule le paysage politique allemand et fragilise le traditionnel cordon sanitaire républicain qui isolait jusqu'alors ce parti. Cette accession au pouvoir local suscite de vives craintes au sein de la société civile quant à la préservation des principes démocratiques et des droits fondamentaux.",
+      "image": "https://www.franceinfo.fr/pictures/GEqew7zh39IHSe3sJ0v3Xrdrcmc/0x0:1200x675/432x243/filters:format(jpg)/2026/12/12/6b1d8ced61407646334017.jpg"
+    },
+    {
+      "titre": "Présidentielle 2027 : Edouard Philippe, en déplacement en Mayenne, appelle David Lisnard à débattre",
+      "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/12/presidentielle-2027-edouard-philippe-en-deplacement-en-mayenne-appelle-david-lisnard-a-debattre_6821196_6205049.html",
+      "source": "Le Monde",
+      "date": "2026-12-12T19:02:56+01:00",
+      "resume": "En déplacement en Mayenne aux côtés de plusieurs proches dont Christelle Morançais, Édouard Philippe a publiquement appelé David Lisnard à un débat de fond. Le candidat du parti Horizons a plaidé pour repousser la désignation d'un candidat unique entre la droite et le centre à la fin du mois de février. Il a souligné la nécessité de prendre le temps d'échanger sur les projets avant d'arrêter une décision.",
+      "contexte": "En vue de l'élection présidentielle de 2027, le bloc central et la droite républicaine cherchent à définir une stratégie pour éviter la dispersion des voix dès le premier tour. Les différentes figures de cette sensibilité politique rivalisent pour s'imposer comme la personnalité incontournable capable de rassembler leur électorat face à la gauche et à l'extrême droite.",
+      "image": "https://img.lemde.fr/2026/11/25/308/0/8000/4000/644/322/60/0/d8b5fe6_upload-1-1c1jskntpsjf-jmug261125069.jpg"
+    },
+    {
+      "titre": "La loi introduisant la \"réparation résiliente\" après une catastrophe naturelle a été promulguée",
+      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/la-loi-introduisant-la-reparation-resiliente-apres-une-catastrophe-naturelle-a-ete-promulguee_8326746.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-12T18:56:03+01:00",
+      "resume": "La loi introduisant le mécanisme de « réparation résiliente » après une catastrophe naturelle a été officiellement promulguée en France. Ce texte législatif modifie l'usage des indemnités d'assurance en permettant de financer des travaux plus onéreux et mieux adaptés aux aléas climatiques. Jusqu'alors, ces compensations devaient obligatoirement être affectées à une reconstruction strictement identique du bâti.",
+      "contexte": "Face à la multiplication et à l'intensification des inondations, des tempêtes et des mouvements de terrain, reconstruire à l'identique exposait les assurés aux mêmes sinistres répétés. Cette réforme vise à adapter le parc de logements au changement climatique et à limiter les coûts croissants pour le régime public-privé d'indemnisation des catastrophes naturelles.",
+      "image": "https://www.franceinfo.fr/pictures/nQuqmyvoaRQZQzrglVvngvbDGlQ/0x187:1800x1200/432x243/filters:format(jpg)/2026/12/12/6b1d897cb9379614936541.jpg"
+    },
+    {
+      "titre": "Explosions dans une usine en Serbie : le gouvernement décrète trois jours de deuil national, au moins 11 morts selon le dernier bilan",
+      "lien": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-12T18:38:52+01:00",
+      "resume": "En Serbie, le gouvernement a décrété trois jours de deuil national après des explosions meurtrières survenues dans la nuit de vendredi à samedi dans une usine d'explosifs. Le drame s'est produit à une trentaine de kilomètres de la capitale, Belgrade. Selon le dernier bilan communiqué par les autorités, la catastrophe a causé la mort d'au moins 11 personnes.",
+      "contexte": "Les sites de production pyrotechnique et d'explosifs sont soumis à des normes de sécurité industrielle très strictes en raison de leur dangerosité inhérente. Les accidents dans ce type d'infrastructures s'expliquent généralement par des dysfonctionnements matériels ou des erreurs de manipulation humaine, et ce sinistre devrait conduire à l'ouverture d'enquêtes pour déterminer d'éventuelles responsabilités pénales.",
+      "image": "https://www.franceinfo.fr/pictures/wt67NF8nVva8l4E9zr0xPMYNq_w/0x0:1200x675/432x243/filters:format(jpg)/2026/12/12/6b1d616749a4a413017542.jpg"
+    },
+    {
+      "titre": "Antarctique : des explorateurs parcourent plus de 3 000 kilomètres en 80 jours",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261212-antarctique-des-explorateurs-parcourent-plus-de-3-000-kilom%C3%A8tres-en-80-jours",
+      "source": "France 24",
+      "date": "2026-12-12T18:33:01+01:00",
+      "resume": "Une équipe d'explorateurs est engagée dans une expédition en Antarctique pour effectuer un parcours de 3 400 kilomètres. Le défi, qui a déjà permis de couvrir plus de 3 000 kilomètres en 80 jours, est réalisé intégralement sans utiliser de combustibles fossiles pour leurs déplacements. L'initiative met l'accent sur les mobilités douces en milieu extrême.",
+      "contexte": "Ce type d'expédition polaire cherche souvent à tester la résistance humaine et des équipements techniques dans des conditions d'isolation et de froid extrêmes. L'abandon des carburants vise généralement à réduire l'empreinte environnementale des missions scientifiques et sportives tout en sensibilisant à la fragilité de l'écosystème antarctique.",
+      "image": "https://s.france24.com/media/display/7d57ead8-f650-11f1-8086-af8654021c81/w:1024/p:16x9/FR-20261212-132335-132540-CS.jpg"
+    },
+    {
+      "titre": "Le ministère de l'Economie de nouveau victime d'une cyberattaque, cette fois à la direction générale du Trésor",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-economie-de-nouveau-victime-d-une-cyberattaque-cette-fois-a-la-direction-generale-du-tresor_8326923.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo · Le Monde",
+      "date": "2026-12-12T18:31:43+01:00",
+      "resume": "Le ministère de l'Économie français a annoncé que la direction générale du Trésor a été ciblée par une cyberattaque. Cette nouvelle intrusion informatique intervient après la mise en demeure de la direction générale des finances publiques par la CNIL pour des manquements de sécurité. Ces précédents incidents survenus cet été avaient déjà entraîné le vol de données personnelles d'environ un million de particuliers et de professionnels.",
+      "contexte": "Les ministères et administrations publiques représentent des cibles régulières pour les cybercriminels et des puissances étrangères en quête de renseignements stratégiques ou financiers. Cet événement illustre la vulnérabilité des systèmes informatiques publics face à des attaques de plus en plus sophistiquées, et pourrait inciter l'État à renforcer ses protocoles de cybersécurité.",
+      "image": "https://www.franceinfo.fr/pictures/zAElxzE1ADPE7hK6Mw34Y0dtbKY/0x0:1024x576/432x243/filters:format(jpg)/2026/12/12/6b1d7fca1b446141013319.jpg"
+    },
+    {
+      "titre": "Kenya : Nairobi pourrait manquer d'eau d'ici avril 2027",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261212-kenya-nairobi-pourrait-manquer-d-eau-d-ici-avril-2027",
+      "source": "France 24",
+      "date": "2026-12-12T18:28:53+01:00",
+      "resume": "Le gouverneur de Nairobi, Johnson Sakaja, a appelé les habitants à réduire leur consommation d'eau en raison d'une forte diminution des réserves de la capitale kényane. Le principal réservoir d'approvisionnement n'est plus rempli qu'à 47,5 %, contre 84 % à la même période l'année précédente, la saison des pluies de fin d'année n'ayant pas suffi à le recharger. En l'absence d'efforts d'économie, la ville risque d'épuiser totalement ses réserves d'eau d'ici au 8 avril 2027.",
+      "contexte": "L'Afrique de l'Est est confrontée à des dérèglements climatiques marqués par l'irrégularité accrue des saisons des pluies et des épisodes de sécheresse prolongés. La croissance démographique rapide de métropoles comme Nairobi accentue la pression sur des infrastructures hydriques vieillissantes, imposant des mesures de rationnement pour éviter une crise humanitaire.",
+      "image": "https://s.france24.com/media/display/a69df514-f613-11f1-8df0-efe0e62d6892/w:1024/p:16x9/FR-20261211-214638-214830-CS.jpg"
+    }
+  ],
   "depuis_hier": [],
   "aujourdhui": [
     {
-      "titre": "Inde : le fitness à la sauce Bollywood",
-      "lien": "https://www.franceinfo.fr/monde/inde/inde-le-fitness-a-la-sauce-bollywood_8327409.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-13T08:18:50+01:00",
-      "resume": "D'après franceinfo Monde, la pratique du cardio Bollywood connaît un succès grandissant en Inde, séduisant de nombreux nouveaux pratiquants chaque année. Cette discipline sportive combine les bienfaits des entraînements de fitness traditionnels avec les chorégraphies et les musiques du cinéma indien. Elle propose ainsi un moyen d'allier l'exercice corporel au divertissement culturel.",
-      "contexte": "L'engouement pour ces séances s'explique souvent par la recherche d'activités physiques perçues comme plus motivantes et ludiques que les entraînements en salle conventionnels. L'ancrage profond de l'industrie cinématographique de Bollywood dans la société indienne favorise l'adoption naturelle de ce type de format par le grand public. Cela s'inscrit également dans le développement rapide du marché du bien-être et du sport dans les centres urbains du pays.",
-      "image": "https://www.franceinfo.fr/pictures/2cl6TTF-n9YzvAZZDY5mFJjeBt8/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/13/6b1e46d38f4a2307223295.jpg"
-    },
-    {
-      "titre": "Présidentielle 2027 : à Lyon, David Lisnard veut consolider sa campagne avant la trêve de Noël",
-      "lien": "https://www.france24.com/fr/france/20261213-en-direct-presidentielle-2027-lyon-david-lisnard-meeting-campagne-avant-treve-noel-france-politique",
-      "source": "France 24 · Le Monde",
-      "date": "2026-12-13T07:47:35+01:00",
-      "resume": "Selon des informations rapportées par France 24 et Le Monde, les préparatifs pour l'élection présidentielle de 2027 s'accélèrent ce dimanche dans plusieurs camps politiques. À Lyon, le candidat ultralibéral David Lisnard tient son premier grand meeting devant 12 000 participants attendus afin de s'imposer face au duel annoncé entre Marine Le Pen et Jean-Luc Mélenchon. Parallèlement, Les Écologistes dévoilent les résultats de leur consultation interne pour décider d'une candidature autonome ou d'un ralliement à Jean-Luc Mélenchon, ce qui pourrait sceller le retrait de Marine Tondelier.",
-      "contexte": "Ces manœuvres préélectorales précoces s'expliquent généralement par la volonté des formations politiques d'occuper le terrain médiatique et de clarifier les rapports de force bien avant le scrutin. L'enjeu consiste pour les partis à tester des dynamiques de rassemblement ou à sceller des alliances afin d'éviter l'éparpillement des suffrages au premier tour. Les choix arrêtés ce week-end contribuent ainsi à esquisser les futurs équilibres politiques à gauche comme à droite.",
-      "image": "https://s.france24.com/media/display/7086b966-f68b-11f1-a13f-efe0e62d6892/w:1024/p:16x9/fb939b893243bac7201bb6ffcdeb35296fa54d60.jpg"
-    },
-    {
-      "titre": "Les dirigeants invités au G20 attendus à Miami, Vladimir Poutine participera en visioconférence",
-      "lien": "https://www.franceinfo.fr/monde/g20/les-dirigeants-du-g20-arrivent-a-miami-vladimir-poutine-participera-en-visioconference_8327376.html#xtor=RSS-3-[lestitres]",
+      "titre": "L'Union européenne est \"prête à relancer\" les relations avec Israël après l'arrivée au pouvoir de Gadi Eisenkot, affirme Ursula von der Leyen",
+      "lien": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-est-prete-a-relancer-les-relations-avec-israel-apres-l-arrivee-au-pouvoir-de-gadi-einsekot-affirme-ursula-von-der-leyen_8327928.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-13T07:44:12+01:00",
-      "resume": "Selon franceinfo, le sommet du G20 doit s'ouvrir lundi à Miami en Floride avec la venue de plusieurs chefs d'État de premier plan. Le président français Emmanuel Macron, le président américain Donald Trump et le président chinois Xi Jinping figurent parmi les dirigeants attendus sur place. De son côté, le président russe Vladimir Poutine participera aux travaux par le biais d'une visioconférence.",
-      "contexte": "Ce sommet multilatéral réunit les principales économies du globe pour débattre des équilibres financiers et des grandes tensions internationales. La présence conjointe des dirigeants des premières puissances mondiales offre un cadre de négociation direct face aux désaccords économiques et stratégiques. La participation à distance de Vladimir Poutine témoigne des contraintes diplomatiques et judiciaires pesant sur ses déplacements à l'étranger.",
-      "image": "https://www.franceinfo.fr/pictures/dqydmUp6IddvDV7BWFOjJd-V5bs/0x54:1200x729/432x243/filters:format(jpg)/2026/12/13/6b1e3eabddca4440428574.jpg"
+      "date": "2026-12-13T19:03:23+01:00",
+      "resume": "La présidente de la Commission européenne, Ursula von der Leyen, s'est entretenue dimanche avec Gadi Eisenkot, le nouveau Premier ministre israélien, affirmant que l'Union européenne est prête à relancer ses relations avec Israël. Parallèlement, des tirs israéliens à Gaza ont fait quatre morts, dont une fillette de sept ans, quelques jours seulement après l'investiture de ce nouveau gouvernement.",
+      "contexte": "Ces développements interviennent dans un contexte géopolitique extrêmement tendu au Proche-Orient, marqué par le conflit en cours et les efforts diplomatiques internationaux. La volonté de Bruxelles de renouer le dialogue cherche à peser sur la situation régionale, tandis que les actions militaires à Gaza rappellent la persistance des affrontements malgré les changements politiques à la tête de l'État israélien.",
+      "image": "https://www.franceinfo.fr/pictures/gvs7CsiWuZXI_Os_eMvwtKM9-kw/0x255:7929x4715/432x243/filters:format(jpg)/2026/12/13/6b1eda6045986937417569.jpg"
     },
     {
-      "titre": "\"C'était comme un film d'horreur\" : en Serbie, la solidarité s'organise dans les villes voisines de l'usine soufflée par une explosion",
-      "lien": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-c-etait-comme-un-film-d-horreur-en-serbie-la-solidarite-s-organise-dans-les-villes-voisines-de-l-usine-soufflee-par-une-explosion_8141603.html#xtor=RSS-3-[lestitres]",
+      "titre": "Présidentielle 2027 : \"Il fallait un budget pour une campagne sereine\", estime le ministre des Comptes publics à propos de l'utilisation du 49.3",
+      "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-13T07:39:13+01:00",
-      "resume": "D'après franceinfo, une violente explosion est survenue dans la nuit de samedi à dimanche au sein d'une usine d'explosifs située près de Belgrade, en Serbie. Le drame a provoqué la mort d'au moins onze personnes et blessé près de 1 800 personnes. Face à l'ampleur des dégâts, les villes voisines s'organisent pour secourir les rescapés, tandis que les autorités ont décrété un deuil national de trois jours.",
-      "contexte": "Les incidents au sein de structures industrielles pyrotechniques entraînent généralement des conséquences humaines dramatiques en raison de la violence de l'onde de choc. Ce type de catastrophe soumet l'appareil hospitalier et les services d'urgence à une tension immédiate pour soigner un grand nombre de blessés. Les enquêtes ouvertes en pareille situation visent généralement à déterminer d'éventuelles défaillances techniques ou des manquements aux protocoles de sécurité.",
-      "image": "https://www.franceinfo.fr/pictures/fPcoz66C7FRrV4PS2-Hk3VBq_cg/0x0:8256x4644/432x243/filters:format(jpg)/2026/12/13/6b1e3bf9ad492830765158.jpg"
+      "date": "2026-12-13T18:58:02+01:00",
+      "resume": "Le ministre des Comptes publics a justifié l'utilisation de l'article 49.3 de la Constitution pour faire adopter plusieurs textes budgétaires dans la semaine, dont celui concernant la Sécurité sociale. Selon lui, cette décision était nécessaire pour garantir un budget élaboré dans le cadre d'une campagne sereine.",
+      "contexte": "Le recours à l'article 49.3 est un outil constitutionnel fréquemment utilisé par le gouvernement en l'absence de majorité absolue à l'Assemblée nationale pour faire passer des textes budgétaires sensibles. Cela permet d'engager la responsabilité du gouvernement tout en évitant un vote, s'exposant toutefois à une motion de censure de l'opposition.",
+      "image": "https://www.franceinfo.fr/pictures/Tktf9COLUy9fwjdrmKUON5_O3DE/0x0:1371x771/432x243/filters:format(jpg)/2026/12/13/6b1ed4442720f098415781.jpg"
     },
     {
-      "titre": "Shana Mendes, Miss Nord-Pas-de-Calais, devient Miss France 2027 à 19 ans",
-      "lien": "https://www.franceinfo.fr/culture/tv/miss-france/shana-mendes-miss-nord-pas-de-calais-devient-miss-france-2027-a-19-ans_8327370.html#xtor=RSS-3-[lestitres]",
+      "titre": "David Lisnard se présente en candidat du \"bon sens\" et se voit déjà au second tour de la présidentielle \"devant Jean-Luc Mélenchon\", lors de son premier meeting à Lyon",
+      "lien": "https://www.franceinfo.fr/politique/david-lisnard/david-lisnard-se-presente-en-candidat-du-bon-sens-et-se-voit-deja-au-second-tour-de-la-presidentielle-devant-jean-luc-melenchon-lors-de-son-premier-meeting-de-campagne-a-lyon_8327898.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-13T07:22:41+01:00",
-      "resume": "Selon franceinfo, Shana Mendes a été élue Miss France 2027 à l'âge de 19 ans en représentant la région Nord-Pas-de-Calais. Elle apporte ainsi à son département son cinquième titre national lors des douze dernières éditions du concours. Elle succède à plusieurs lauréates régionales de cette période, parmi lesquelles Camille Cerf, Iris Mittenaere, Maëva Coucke et Ève Gilles.",
-      "contexte": "Ce concours télévisé annuel confère une visibilité publique immédiate à la lauréate auprès de millions de téléspectateurs. La récurrence des victoires du Nord-Pas-de-Calais souligne l'efficacité de la préparation régionale et l'importance de la mobilisation populaire locale lors du vote. Cette élection marque le départ d'une année d'engagements médiatiques, caritatifs et protocolaires à travers tout le territoire.",
-      "image": "https://www.franceinfo.fr/pictures/WTHIvHQqDuS59rWuRMEuh9RAfHc/0x0:1200x675/432x243/filters:format(jpg)/2026/12/13/6b1e399389eb3021658828.jpg"
+      "date": "2026-12-13T18:56:14+01:00",
+      "resume": "Le maire de Cannes et candidat de droite libérale David Lisnard a tenu son premier grand meeting de campagne pour l'élection présidentielle de 2027 à Lyon, rassemblant près de 15 000 spectateurs selon son entourage. S'exprimant devant des sympathisants du mouvement Nouvelle Energie, il s'est présenté comme le candidat du \"bon sens\" et a affirmé se voir déjà au second tour face à Jean-Luc Mélenchon.",
+      "contexte": "Cette démonstration de force à Lyon marque le lancement actif de la course à la présidentielle de 2027 au sein de la droite, dans un paysage politique fragmenté où les personnalités locales cherchent à se positionner tôt. Les candidats tentent de mobiliser un electorat en quête de renouveau et de figures providentialistes face aux crises institutionnelles et économiques.",
+      "image": "https://www.franceinfo.fr/pictures/y3nLMs0gQCOI5TwXYrBxOCGxoAY/0x194:5021x3018/432x243/filters:format(jpg)/2026/12/13/6b1ed0c57b7ad645768129.jpg"
     },
     {
-      "titre": "\"Ça a été un choc\" : Gabriel Attal raconte comment il a appris la dissolution de l'Assemblée nationale",
-      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/video-ca-a-ete-un-choc-gabriel-attal-raconte-comment-il-a-appris-la-dissolution-de-l-assemblee-nationale_8302782.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-13T07:02:42+01:00",
-      "resume": "D'après franceinfo, l'ancien Premier ministre Gabriel Attal a confié avoir ressenti un véritable « choc » lors de l'annonce de la dissolution de l'Assemblée nationale. Ce témoignage s'inscrit au sein d'une série documentaire consacrée aux équilibres du pouvoir au sommet de l'État. Le projet réunit les récits de douze anciens chefs de gouvernement revenant sur les coulisses de l'exercice exécutif.",
-      "contexte": "Sous la Cinquième République, le droit de dissolution constitue une prérogative propre au président de la République, qui peut être décidée sans accord préalable de son Premier ministre. Cette mécanique institutionnelle illustre la prééminence du chef de l'État sur la conduite des affaires publiques et les frictions qui peuvent en découler à Matignon. De tels retours d'expérience permettent de mieux appréhender la complexité et la solitude associées aux décisions prises au sommet du pouvoir.",
-      "image": "https://www.franceinfo.fr/pictures/VWOcMDuSucsawfU1ZQJtms0Uorw/0x17:432x260/432x243/filters:format(jpg)/2026/12/01/6b0e999d057f6222298538.png"
-    },
-    {
-      "titre": "Faites-vous partie des 2,3 millions de foyers qui toucheront la prime de Noël à partir de mardi ?",
-      "lien": "https://www.franceinfo.fr/economie/faites-vous-partie-des-2-3-millions-de-foyers-qui-toucheront-la-prime-de-noel-a-partir-de-mardi_8324871.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-13T07:01:49+01:00",
-      "resume": "D'après franceinfo, la prime de Noël commencera à être versée dès mardi à environ 2,3 millions de foyers. Cette allocation exceptionnelle est destinée aux bénéficiaires de certains minima sociaux pour les soutenir financièrement en fin d'année. Les montants attribués oscillent entre 152 et 500 euros en fonction de la situation familiale et des ressources de chaque foyer.",
-      "contexte": "Cette aide financière annuelle a été conçue pour compenser la hausse des dépenses constatée durant la période hivernale, notamment pour l'énergie ou les fêtes de famille. L'objectif est généralement d'apporter un complément de pouvoir d'achat ponctuel aux populations les plus vulnérables. Dans un climat économique contraint pour les ménages modestes, cette mesure constitue un soutien social ciblé très attendu.",
-      "image": "https://www.franceinfo.fr/pictures/b6UldL-RifisVt4MT3d0WnKnkFg/0x325:6240x3835/432x243/filters:format(jpg)/2026/12/11/6b1bc91f9fab8189992552.jpg"
-    },
-    {
-      "titre": "\"Un langage que les humains ne comprennent pas\" : pourquoi le \"neuralese\", utilisé par les intelligences artificielles, inquiète les spécialistes",
-      "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-langage-que-les-humains-ne-comprennent-pas-pourquoi-le-neuralese-utilise-par-les-intelligences-artificielles-inquiete-les-specialistes_8324838.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-13T07:01:24+01:00",
-      "resume": "Selon franceinfo, l'apparition du « neuralese », une modalité de communication directe entre intelligences artificielles, suscite des réserves parmi les spécialistes du secteur. Le dirigeant de Microsoft a souligné que ce mode d'échange échappe à la compréhension humaine. Cette autonomisation des interactions risque de rendre les mécanismes de calcul et de raisonnement des agents informatiques de moins en moins vérifiables.",
-      "contexte": "Le déploiement de modèles d'intelligence artificielle autonomes soulève d'importants enjeux d'explicabilité et de sécurité technique. Lorsque des systèmes créent leurs propres protocoles d'échange, il devient difficile pour les ingénieurs d'auditer leurs processus de décision et de prévenir d'éventuels comportements inattendus. Cette situation alimente le débat international autour de la régulation et des garde-fous à imposer au développement de ces outils.",
-      "image": "https://www.franceinfo.fr/pictures/pSRjBl24VFyocrZzY8dRjeCYtnI/0x429:8250x5070/432x243/filters:format(jpg)/2026/12/11/6b1bcdce7755d515487749.jpg"
-    },
-    {
-      "titre": "Donald Trump écarte l’hypothèse d’une intervention militaire imminente à Cuba",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/13/cuba-donald-trump-ecarte-une-intervention-militaire-imminente_6821352_3210.html",
+      "titre": "« Mon émotion était brute et incontrôlable. J’étais tellement heureuse pour elle » : quand le bonheur de nos proches nous fait pleurer de joie",
+      "lien": "https://www.lemonde.fr/intimites/article/2026/12/13/mon-emotion-etait-brute-et-incontrolable-j-etais-tellement-heureuse-pour-elle-quand-le-bonheur-de-nos-proches-nous-fait-pleurer-de-joie_6821401_6190330.html",
       "source": "Le Monde",
-      "date": "2026-12-13T06:43:02+01:00",
-      "resume": "Selon Le Monde, le président des États-Unis Donald Trump a écarté la perspective d'une intervention militaire imminente à Cuba. Il a toutefois affirmé que des changements notables interviendraient sur l'île dans un futur proche. Dans le même temps, la presse américaine fait état de réflexions portant sur des offres d'exil pour les dirigeants cubains et sur l'éventualité d'un coup d'État.",
-      "contexte": "Ces déclarations interviennent dans un contexte de contentieux historique prolongé entre Washington et le pouvoir cubain. La communication des autorités américaines cherche souvent à maintenir une pression diplomatique sans franchir le seuil d'un conflit armé. Ces spéculations reflètent les incertitudes récurrentes autour de la stabilité institutionnelle et des perspectives de transition politique à Cuba.",
-      "image": "https://img.lemde.fr/2026/12/04/681/0/8170/4085/644/322/60/0/cb7fbbd_ftp-1-u6qwbojozciw-0d18e580e896457b888f971bf0435f7a-0-1fed734086eb4e9da3620c728ac2a328.jpg"
+      "date": "2026-12-13T18:00:15+01:00",
+      "resume": "Une analyse psychologique et sociale met en lumière le phénomène des larmes de joie partagée face aux bonheurs des proches, qu'il s'agisse de la réussite à un examen, de l'arrivée d'un enfant ou d'un nouvel amour. Ces émotions intenses soulignent la puissance des liens humains et de l'empathie au sein des relations interpersonnelles.",
+      "contexte": "Ce type de sujet illustre l'intérêt des médias pour la psychologie du quotidien et le bien-être émotionnel. Comprendre les mécanismes de la joie partagée permet d'explorer la sociabilité humaine et l'importance du soutien mutuel dans le renforcement de la cohésion sociale.",
+      "image": "https://img.lemde.fr/2026/12/09/298/0/1139/569/644/322/60/0/fc9f918_upload-1-3x6oisomqxnc-yann-joie-1.jpg"
     },
     {
-      "titre": "Ara Norenzayan, professeur de psychologie : « La création de dieux omniscients a permis l’émergence de sociétés à grande échelle »",
-      "lien": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/13/ara-norenzayan-professeur-de-psychologie-la-creation-de-dieux-omniscients-a-permis-l-emergence-de-societes-a-grande-echelle_6821349_6038514.html",
+      "titre": "Extension des aéroports parisiens : des compagnies aériennes françaises veulent lancer un recours contre le projet",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/13/extension-des-aeroports-parisiens-des-compagnies-aeriennes-francaises-veulent-lancer-un-recours-contre-le-projet_6821400_3234.html",
       "source": "Le Monde",
-      "date": "2026-12-13T06:00:36+01:00",
-      "resume": "D'après Le Monde, le psychologue social Ara Norenzayan avance que l'avènement de dieux omniscients à la fin de la préhistoire a joué un rôle moteur dans l'essor des sociétés à grande échelle. Dans un entretien accordé au journal, le chercheur explique que les croyances religieuses ont contribué à réguler les comportements humains. Cette standardisation morale a permis d'encourager la coopération au sein de groupes démographiques beaucoup plus vastes.",
-      "contexte": "Les sciences cognitives et sociales cherchent régulièrement à expliquer comment les humains sont passés de petites bandes de chasseurs-cueilleurs à de vastes civilisations sédentaires. L'idée d'une autorité divine veillant sur les actions individuelles est souvent analysée comme un instrument clé pour établir la confiance et le respect de règles communes entre inconnus. Ces recherches permettent de mieux saisir les fonctions sociologiques historiques des structures spirituelles.",
-      "image": "https://img.lemde.fr/2023/11/16/0/26/948/474/644/322/60/0/899c909_1700125927213-unnamed-20.jpg"
+      "date": "2026-12-13T18:00:09+01:00",
+      "resume": "Le Syndicat des compagnies aériennes autonomes, représentant huit transporteurs français, a annoncé son intention de déposer un recours auprès du Conseil d'État. L'objectif est de faire annuler l'autorisation accordée par l'État pour le projet d'extension des aéroports parisiens, les compagnies dénonçant une hausse sensible des redevances aéroportuaires qui pèserait sur leurs activités.",
+      "contexte": "Les projets d'extension d'infrastructures aéroportuaires font régulièrement l'objet de contestations juridiques et environnementales en raison de leur impact sur le trafic, les coûts pour les compagnies et les émissions de gaz à effet de serre. Le recours au Conseil d'État constitue la voie de droit classique pour contester la légalité des décisions administratives de l'État en France.",
+      "image": "https://img.lemde.fr/2026/12/13/214/0/4481/2240/644/322/60/0/cd32ace_upload-1-rsp8l0pyxv57-2020-06-24t000000z-2108129915-rc2sfh9ijnpd-rtrmadp-3-health-coronavirus-france-airport.JPG"
     },
     {
-      "titre": "En Ukraine, la défense antiaérienne peine à s’adapter au cycle très court des innovations russes",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/13/en-ukraine-la-defense-antiaerienne-peine-a-s-adapter-au-cycle-tres-court-des-innovations-russes_6821347_3210.html",
+      "titre": "Mort de Valentin à Nîmes : plusieurs centaines de personnes participent à un hommage interdit par la préfecture",
+      "lien": "https://www.franceinfo.fr/faits-divers/mort-de-valentin-a-nimes-plusieurs-centaines-de-personnes-participent-a-un-hommage-interdit-par-la-prefecture_8327847.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-13T17:55:58+01:00",
+      "resume": "Plusieurs centaines de personnes, environ 500 selon les estimations, se sont rassemblées dimanche à Nîmes pour rendre hommage à Valentin, mortellement poignardé dans la nuit du 5 au 6 décembre. Ce rassemblement s'est tenu malgré son interdiction prononcée par la préfecture du Gard et confirmée la veille par la justice administrative.",
+      "contexte": "L'interdiction de tels rassemblements par les autorités vise généralement à prévenir des troubles à l'ordre public ou des débordements émotionnels incontrôlés dans des affaires de faits divers très médiatisées. Le maintien de la mobilisation malgré l'interdiction met en lumière la tension persistante entre le respect des mesures préfectorales et le besoin de recueillement exprimé par les proches et les habitants.",
+      "image": "https://www.franceinfo.fr/pictures/JMq3uuBAeH7wwC9OeOedOFDoujI/0x0:1200x675/432x243/filters:format(jpg)/2026/12/13/6b1ece162dcee517531114.jpg"
+    },
+    {
+      "titre": "Ce qu’il faut retenir de l’actualité du week-end des 12 et 13 décembre",
+      "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/13/ce-qu-il-faut-retenir-de-l-actualite-du-week-end-des-12-et-13-decembre_6821399_4355770.html",
       "source": "Le Monde",
-      "date": "2026-12-13T06:00:16+01:00",
-      "resume": "D'après Le Monde, les forces de défense antiaérienne ukrainiennes rencontrent des difficultés croissantes face à la cadence des innovations russes. Les frappes récentes combinent des tirs massifs de missiles balistiques, l'usage de drones à réaction et l'intégration de technologies d'intelligence artificielle. Cette réactivité technologique dans le domaine aérien progresse à un rythme nettement plus soutenu que sur le théâtre terrestre.",
-      "contexte": "La confrontation en Ukraine s'est transformée en une course technologique où chaque camp s'efforce de saturer les capacités de riposte adverses. Les failles dans la couverture aérienne font peser une menace directe sur les infrastructures stratégiques et sur les populations civiles. Cette situation accentue la dépendance de l'Ukraine vis-à-vis du soutien logistique et matériel des pays occidentaux pour moderniser ses défenses.",
-      "image": "https://img.lemde.fr/2026/12/06/443/0/2953/1476/644/322/60/0/8319e3e_upload-1-cc6auug23vr2-2026-12-06-heg-ukraine-0182.JPG"
+      "date": "2026-12-13T17:53:32+01:00",
+      "resume": "Le média Le Monde a publié une rétrospective synthétisant les faits marquants et les principaux titres de l'actualité qui ont rythmé le week-end des 12 et 13 décembre pour les lecteurs n'ayant pas suivi les informations en continu.",
+      "contexte": "Ce type de format récapitulatif est devenu un classique de la presse moderne pour permettre au public de maintenir sa culture générale et de ne pas perdre le fil des grands dossiers politiques, économiques ou internationaux dans un flux d'informations permanent.",
+      "image": "https://img.lemde.fr/2026/12/13/310/0/3000/1500/644/322/60/0/26e458d_ftp-1-aas9qgaq5ona-afp-e2dg8t9.jpg"
+    },
+    {
+      "titre": "L'acteur américain Lee Majors, connu pour la série \"L'homme qui valait trois milliards\", est mort à l'âge de 87 ans",
+      "lien": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-lee-majors-connu-pour-la-serie-l-homme-qui-valait-trois-milliards-est-mort-a-l-age-de-87-ans_8327769.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-13T17:36:24+01:00",
+      "resume": "L'acteur américain Lee Majors, mondialement connu pour ses rôles principaux dans les séries cultes \"L'homme qui valait trois milliards\" et \"L'homme qui tombe à pic\", est mort à l'âge de 87 ans.",
+      "contexte": "Figure incontournable de la télévision des années 1970 et 1980, Lee Majors a marqué la pop culture internationale à travers des personnages devenus iconiques, dont les adaptations continuent d'influencer le cinéma contemporain, à l'image du film inspiré de \"L'homme qui tombe à pic\" sorti en 2024.",
+      "image": "https://www.franceinfo.fr/pictures/vQn4LyxeQKbvQy79-rkH6UhCX14/0x0:1024x576/432x243/filters:format(jpg)/2026/12/13/6b1eac9b63a48723591554.jpg"
     }
   ],
-  "culture": [],
-  "quiz_jour": [
+  "culture": [
     {
-      "id": "4f9506340e",
-      "date": "2026-12-13",
-      "type": "actu",
-      "question": "Sous quelle forme le président russe Vladimir Poutine doit-il participer au sommet du G20 prévu à Miami ?",
-      "choix": [
-        "En envoyant son ministre des Affaires étrangères comme unique représentant",
-        "Il a refusé de prendre part aux discussions",
-        "Par le biais d'une visioconférence",
-        "En se déplaçant personnellement sur place"
-      ],
-      "reponse": 2,
-      "explication": "Tandis que plusieurs dirigeants comme Emmanuel Macron, Donald Trump et Xi Jinping sont attendus sur place à Miami, Vladimir Poutine interviendra en visioconférence.",
-      "lien": "https://www.franceinfo.fr/monde/g20/les-dirigeants-du-g20-arrivent-a-miami-vladimir-poutine-participera-en-visioconference_8327376.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/dqydmUp6IddvDV7BWFOjJd-V5bs/0x54:1200x729/432x243/filters:format(jpg)/2026/12/13/6b1e3eabddca4440428574.jpg"
+      "theme": "origine des grands événements ou conflits actuels",
+      "titre": "La partition de la Corée",
+      "texte": "En 1945, la capitulation du Japon met fin à plus de trois décennies de colonisation sur la péninsule coréenne. Les États-Unis et l'Union soviétique s'entendent alors pour occuper temporairement le pays et choisissent le 38e parallèle nord comme ligne de démarcation. Cette séparation arbitraire se fige rapidement avec l'essor de la guerre froide, aboutissant dès 1948 à la proclamation de deux États idéologiquement opposés. Le conflit ouvert éclate en 1950 et ravage la région avant de s'achever en 1953 par un simple armistice, sans signature de traité de paix. De nos jours, la zone démilitarisée qui sépare le Nord et le Sud demeure l'une des frontières les plus surveillées et sensibles de la planète.",
+      "a_retenir": "Tracée arbitrairement en 1945, la frontière du 38e parallèle divise toujours la péninsule coréenne dans le cadre d'un armistice qui n'a jamais été conclu par un traité de paix.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Korea_DMZ.svg/960px-Korea_DMZ.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
-      "id": "a9a100693d",
-      "date": "2026-12-13",
-      "type": "actu",
-      "question": "Quelle région française a remporté le titre de Miss France 2027 avec l'élection de Shana Mendes ?",
-      "choix": [
-        "L'Alsace",
-        "La Provence",
-        "L'Île-de-France",
-        "Le Nord-Pas-de-Calais"
-      ],
-      "reponse": 3,
-      "explication": "Shana Mendes, élue Miss France 2027 à l'âge de 19 ans, représentait la région Nord-Pas-de-Calais.",
-      "lien": "https://www.franceinfo.fr/culture/tv/miss-france/shana-mendes-miss-nord-pas-de-calais-devient-miss-france-2027-a-19-ans_8327370.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/WTHIvHQqDuS59rWuRMEuh9RAfHc/0x0:1200x675/432x243/filters:format(jpg)/2026/12/13/6b1e399389eb3021658828.jpg"
+      "theme": "santé et corps humain",
+      "titre": "La barrière hémato-encéphalique",
+      "texte": "Le cerveau bénéficie d'une protection microscopique unique qui isole son environnement chimique du reste de l'organisme. Appelée barrière hémato-encéphalique, cette structure tapisse la paroi des vaisseaux sanguins cérébraux grâce à des cellules très étroitement imbriquées. Elle laisse circuler librement les éléments indispensables à la vie cellulaire, comme le glucose et l'oxygène, tout en bloquant les toxines et la plupart des agents infectieux. Si ce bouclier est vital pour préserver les neurones, il complique également les soins en empêchant la majorité des médicaments de pénétrer dans le tissu cérébral. La recherche médicale actuelle explore donc activement des techniques novatrices, telles que les ultrasons ou les nanoparticules, pour franchir temporairement cette forteresse naturelle.",
+      "a_retenir": "Véritable filtre biologique ultra-sélectif, la barrière hémato-encéphalique protège le cerveau des agressions extérieures mais freine l'accès de nombreux traitements thérapeutiques.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Blood_Brain_Barriere.jpg/960px-Blood_Brain_Barriere.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
-      "id": "09163ba5fe",
-      "date": "2026-12-13",
-      "type": "actu",
-      "question": "Combien de foyers sont concernés par le versement de la prime de Noël ?",
-      "choix": [
-        "Environ 800 000 foyers",
-        "Environ 1,5 million de foyers",
-        "Environ 4 millions de foyers",
-        "Environ 2,3 millions de foyers"
-      ],
-      "reponse": 3,
-      "explication": "La prime de Noël, destinée aux bénéficiaires de certains minima sociaux, sera versée à environ 2,3 millions de foyers.",
-      "lien": "https://www.franceinfo.fr/economie/faites-vous-partie-des-2-3-millions-de-foyers-qui-toucheront-la-prime-de-noel-a-partir-de-mardi_8324871.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/b6UldL-RifisVt4MT3d0WnKnkFg/0x325:6240x3835/432x243/filters:format(jpg)/2026/12/11/6b1bc91f9fab8189992552.jpg"
-    },
-    {
-      "id": "dc1d3ab792",
-      "date": "2026-12-13",
-      "type": "actu",
-      "question": "Qu'est-ce que le « neuralese », dont l'essor inquiète plusieurs spécialistes de la tech ?",
-      "choix": [
-        "Un nouveau virus informatique ciblant les serveurs cloud",
-        "Un protocole de cryptage quantique inviolable",
-        "Une interface reliant le cerveau humain à un ordinateur",
-        "Une modalité de communication directe entre intelligences artificielles"
-      ],
-      "reponse": 3,
-      "explication": "Le « neuralese » est un mode de communication direct entre intelligences artificielles qui échappe à la compréhension des êtres humains.",
-      "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-langage-que-les-humains-ne-comprennent-pas-pourquoi-le-neuralese-utilise-par-les-intelligences-artificielles-inquiete-les-specialistes_8324838.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/pSRjBl24VFyocrZzY8dRjeCYtnI/0x429:8250x5070/432x243/filters:format(jpg)/2026/12/11/6b1bcdce7755d515487749.jpg"
-    },
-    {
-      "id": "8311d54f59",
-      "date": "2026-12-13",
-      "type": "actu",
-      "question": "En Inde, quelle pratique sportive en plein essor associe le fitness aux chorégraphies du cinéma national ?",
-      "choix": [
-        "Le cardio Bollywood",
-        "La gymnastique védique",
-        "Le yoga asana",
-        "Le crossfit punjabi"
-      ],
-      "reponse": 0,
-      "explication": "Le cardio Bollywood connaît un succès grandissant en Inde en combinant le fitness traditionnel avec la danse et la musique de l'industrie cinématographique indienne.",
-      "lien": "https://www.franceinfo.fr/monde/inde/inde-le-fitness-a-la-sauce-bollywood_8327409.html#xtor=RSS-3-%5Bmonde%5D",
-      "image": "https://www.franceinfo.fr/pictures/2cl6TTF-n9YzvAZZDY5mFJjeBt8/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/13/6b1e46d38f4a2307223295.jpg"
+      "theme": "science",
+      "titre": "La supraconductivité",
+      "texte": "Découverte en 1911 par le physicien néerlandais Heike Kamerlingh Onnes, la supraconductivité caractérise la disparition totale de résistance électrique dans certains matériaux. Lorsqu'ils sont refroidis sous une température critique très basse, ces conducteurs particuliers permettent au courant de circuler indéfiniment sans aucune perte d'énergie sous forme de chaleur. Cette propriété s'accompagne de l'effet Meissner, un phénomène qui expulse les champs magnétiques et autorise la lévitation spectaculaire d'un aimant au-dessus du matériau. Aujourd'hui, les supraconducteurs sont cruciaux pour faire fonctionner les puissants électroaimants des scanners d'IRM médicale et des accélérateurs de particules. Le défi majeur des physiciens reste de concevoir des supraconducteurs opérant à température ambiante pour transformer le transport mondial d'électricité.",
+      "a_retenir": "À très basse température, les supraconducteurs conduisent l'électricité sans la moindre résistance et permettent la lévitation magnétique en expulsant les champs magnétiques.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Meissner_effect_p1390048.jpg/960px-Meissner_effect_p1390048.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     }
-  ]
+  ],
+  "quiz_jour": []
 }
