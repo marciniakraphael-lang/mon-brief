@@ -1,111 +1,6 @@
 {
   "questions": [
     {
-      "id": "00a9a159a7",
-      "date": "2026-10-27",
-      "type": "culture",
-      "question": "Quelle catastrophe naturelle est aujourd'hui considérée par la majorité des scientifiques comme la cause principale de l'affaiblissement de la civilisation minoenne ?",
-      "choix": [
-        "Une éruption volcanique sur l'île de Théra",
-        "Un tsunami d'origine sismique en provenance d'Égypte",
-        "Une sécheresse prolongée",
-        "Un violent tremblement de terre à Cnossos"
-      ],
-      "reponse": 0,
-      "explication": "Une gigantesque éruption volcanique sur l'île voisine de Théra (Santorin) a déclenché des tsunamis et des pluies de cendre ayant ruiné l'économie minoenne.",
-      "lien": ""
-    },
-    {
-      "id": "f8423737bc",
-      "date": "2026-10-28",
-      "type": "actu",
-      "question": "Près de quelle ville espagnole une violente collision ferroviaire s'est-elle produite sur l'axe reliant Madrid à l'Andalousie ?",
-      "choix": [
-        "Valence",
-        "Séville",
-        "Tolède",
-        "Saragosse"
-      ],
-      "reponse": 2,
-      "explication": "La collision meurtrière entre deux trains s'est déroulée près de Tolède, sur l'axe reliant la capitale Madrid au sud de l'Espagne.",
-      "lien": "https://www.franceinfo.fr/monde/espagne/accident-de-trains-pres-de-tolede/video-les-images-aeriennes-de-la-collision-meurtriere-entre-deux-trains-pres-de-tolede-en-espagne_8257246.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "2ef9a9ab3b",
-      "date": "2026-10-28",
-      "type": "actu",
-      "question": "Quel cyclone a frappé le littoral sud-est de l'Inde avec des rafales atteignant plus de 150 km/h ?",
-      "choix": [
-        "Arnab",
-        "Nargis",
-        "Amphan",
-        "Fani"
-      ],
-      "reponse": 0,
-      "explication": "Le cyclone Arnab a balayé le sud-est de l'Inde le 28 octobre, causant d'importantes intempéries et la mort de trois personnes.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261028-inde-le-cyclone-arnab-fait-trois-morts-dans-le-sud-est-du-pays-avec-des-rafales-%C3%A0-150-km-h"
-    },
-    {
-      "id": "53954bdbd6",
-      "date": "2026-10-28",
-      "type": "actu",
-      "question": "Quelle star du football s'est récemment excusée auprès de la Chine après avoir suscité une vive polémique en mentionnant Mao Zedong ?",
-      "choix": [
-        "Antoine Griezmann",
-        "Ousmane Dembélé",
-        "Karim Benzema",
-        "Kylian Mbappé"
-      ],
-      "reponse": 3,
-      "explication": "Kylian Mbappé s'est excusé après avoir cité Mao Zedong dans un podcast, provoquant de nombreuses critiques en Chine et la réaction de Pékin.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261028-chine-la-star-fran%C3%A7aise-kylian-mbapp%C3%A9-s-excuse-p%C3%A9kin-dit-prendre-ses-mots-au-s%C3%A9rieux"
-    },
-    {
-      "id": "98b279a294",
-      "date": "2026-10-28",
-      "type": "actu",
-      "question": "Quel instrument d'origine méditerranéenne l'artiste Donal Lunny est-il réputé avoir introduit dans la musique traditionnelle irlandaise ?",
-      "choix": [
-        "La mandoline italienne",
-        "Le bouzouki grec",
-        "Le sitar",
-        "Le luth arabe"
-      ],
-      "reponse": 1,
-      "explication": "Le musicien et arrangeur Donal Lunny s'est distingué en intégrant le bouzouki grec au répertoire traditionnel irlandais.",
-      "lien": "https://www.lemonde.fr/disparitions/article/2026/10/28/donal-lunny-l-homme-qui-a-revolutionne-la-musique-traditionnelle-irlandaise-est-mort_6801570_3382.html"
-    },
-    {
-      "id": "fb9142f3aa",
-      "date": "2026-10-28",
-      "type": "actu",
-      "question": "Au Japon, à quelle obligation matérielle les demandeurs d'aide sociale doivent-ils généralement se soumettre pour toucher leurs allocations ?",
-      "choix": [
-        "Donner leurs appareils électroménagers",
-        "Vendre leur véhicule personnel",
-        "Résilier leur forfait Internet",
-        "Quitter les logements de plus d'une pièce"
-      ],
-      "reponse": 1,
-      "explication": "Les bénéficiaires de l'aide sociale au Japon doivent vendre leur voiture, l'État considérant qu'elle engendre des frais superflus et n'est pas indispensable.",
-      "lien": "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/au-japon-les-demandeurs-d-aide-sociale-doivent-vendre-leur-voiture-pour-toucher-de-l-argent-de-l-etat_8236291.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "6b659d0340",
-      "date": "2026-10-28",
-      "type": "culture",
-      "question": "Pour quelle raison pratique Léonard de Vinci rédigeait-il la plupart de ses carnets de droite à gauche (écriture spéculaire) ?",
-      "choix": [
-        "Il était gaucher et évitait ainsi d'étaler l'encre fraîche avec sa main",
-        "Il compensait un trouble visuel qui l'empêchait d'écrire normalement",
-        "Il suivait les consignes graphiques imposées par l'Église",
-        "Il souhaitait crypter ses inventions pour échapper aux plagiaires"
-      ],
-      "reponse": 0,
-      "explication": "Étant gaucher, Léonard de Vinci écrivait de droite à gauche pour ne pas frotter sa main sur l'encre qui venait d'être posée sur le papier.",
-      "lien": ""
-    },
-    {
       "id": "7ddaa633d0",
       "date": "2026-10-28",
       "type": "culture",
@@ -9389,6 +9284,118 @@
       "explication": "Le cardio Bollywood connaît un succès grandissant en Inde en combinant le fitness traditionnel avec la danse et la musique de l'industrie cinématographique indienne.",
       "lien": "https://www.franceinfo.fr/monde/inde/inde-le-fitness-a-la-sauce-bollywood_8327409.html#xtor=RSS-3-%5Bmonde%5D",
       "image": "https://www.franceinfo.fr/pictures/2cl6TTF-n9YzvAZZDY5mFJjeBt8/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/13/6b1e46d38f4a2307223295.jpg"
+    },
+    {
+      "id": "a0dafbadbe",
+      "date": "2026-12-13",
+      "type": "actu",
+      "question": "Quelle est la principale revendication des agents en grève sur le RER A et les lignes L et J du Transilien ?",
+      "choix": [
+        "L'augmentation immédiate des effectifs de sécurité",
+        "L'opposition à la future ouverture à la concurrence",
+        "Le report de l'âge légal de départ à la retraite",
+        "Le refus d'une modification des horaires de nuit"
+      ],
+      "reponse": 1,
+      "explication": "Le mouvement social est motivé par la protestation contre l'ouverture à la concurrence sur ces lignes ferroviaires et la défense des garanties sociales des salariés.",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/13/plusieurs-lignes-de-rer-et-trains-de-l-ouest-francilien-fortement-perturbees-lundi-14-decembre-par-une-greve-contre-la-concurrence_6821420_3224.html",
+      "image": "https://img.lemde.fr/2026/11/23/500/0/6000/3000/644/322/60/0/ddbc251_upload-1-ymfadphijgyf-cbi1359033.jpg"
+    },
+    {
+      "id": "d07bc7111d",
+      "date": "2026-12-13",
+      "type": "actu",
+      "question": "Dans quel État d'Inde une quarantaine de mineurs ont-ils été piégés à la suite d'une explosion dans une mine de charbon ?",
+      "choix": [
+        "Le Rajasthan",
+        "L'Uttar Pradesh",
+        "Le Gujarat",
+        "Le Bengale-Occidental"
+      ],
+      "reponse": 3,
+      "explication": "L'accident s'est déroulé près de la ville d'Asansol, située dans l'État du Bengale-Occidental à environ 230 kilomètres de Kolkata.",
+      "lien": "https://www.franceinfo.fr/monde/inde/en-inde-le-gouvernement-previent-qu-une-quarantaine-de-mineurs-sont-pieges-dans-une-mine-de-charbon-apres-une-explosion_8328030.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/Je1RpSzBOwHSNZ86qvV061ABX74/0x306:5951x3653/432x243/filters:format(jpg)/2026/12/13/6b1ef51b2f8e3039232849.jpg"
+    },
+    {
+      "id": "27bfca9901",
+      "date": "2026-12-13",
+      "type": "actu",
+      "question": "Quel événement dévastateur Emmanuel Macron est-il venu commémorer à Saint-Martin neuf ans après les faits ?",
+      "choix": [
+        "Le passage de l'ouragan Irma",
+        "Le glissement de terrain de Marigot",
+        "L'éruption de la Soufrière",
+        "Le séisme de 2010"
+      ],
+      "reponse": 0,
+      "explication": "Emmanuel Macron s'est rendu à Saint-Martin pour évaluer le bilan de la reconstruction neuf ans après le passage de l'ouragan historique Irma.",
+      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-de-retour-a-saint-martin-neuf-ans-apres-l-ouragan-irma-qui-avait-devaste-l-ile-des-caraibes_8328021.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/WOwRWOj9-hb4-5PgSKiz_8kjQEo/0x0:7818x4397/432x243/filters:format(jpg)/2026/12/13/6b1eed61ab51c462139417.jpg"
+    },
+    {
+      "id": "e28a7cf921",
+      "date": "2026-12-13",
+      "type": "actu",
+      "question": "Dans quelle ville française un rassemblement d'environ 500 personnes s'est-il tenu malgré l'interdiction de la préfecture ?",
+      "choix": [
+        "Montpellier",
+        "Béziers",
+        "Avignon",
+        "Nîmes"
+      ],
+      "reponse": 3,
+      "explication": "Environ 500 personnes se sont réunies à Nîmes pour rendre hommage à Valentin, malgré l'interdiction émise par la préfecture du Gard.",
+      "lien": "https://www.franceinfo.fr/faits-divers/mort-de-valentin-a-nimes-plusieurs-centaines-de-personnes-participent-a-un-hommage-interdit-par-la-prefecture_8327847.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/JMq3uuBAeH7wwC9OeOedOFDoujI/0x0:1200x675/432x243/filters:format(jpg)/2026/12/13/6b1ece162dcee517531114.jpg"
+    },
+    {
+      "id": "7ee9dec734",
+      "date": "2026-12-13",
+      "type": "actu",
+      "question": "Quelle équipe a infligé sa première défaite aux handballeuses françaises lors du tour principal de l'Euro féminin ?",
+      "choix": [
+        "La Suède",
+        "Le Danemark",
+        "L'Allemagne",
+        "La Croatie"
+      ],
+      "reponse": 2,
+      "explication": "Les Bleues ont concédé leur premier revers du tournoi face à l'Allemagne avec un score serré de 22 à 23.",
+      "lien": "https://www.lemonde.fr/sport/article/2026/12/13/a-l-euro-feminin-de-handball-les-bleues-subissent-leur-premiere-defaite-du-tournoi-contre-l-allemagne_6821414_3242.html",
+      "image": "https://img.lemde.fr/2026/12/13/291/0/3497/1748/644/322/60/0/5368db4_ftp-1-vazgqcsxe6tt-afp-e2e7324.jpg"
+    },
+    {
+      "id": "856521fbd0",
+      "date": "2026-12-13",
+      "type": "culture",
+      "question": "Quelle ligne géographique a servi de démarcation pour diviser la Corée entre les zones soviétique et américaine en 1945 ?",
+      "choix": [
+        "Le 17e parallèle nord",
+        "Le tropique du Cancer",
+        "Le 38e parallèle nord",
+        "Le 49e parallèle nord"
+      ],
+      "reponse": 2,
+      "explication": "En 1945, les États-Unis et l'URSS se sont accordés pour utiliser le 38e parallèle nord comme frontière de démarcation temporaire de la péninsule coréenne.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "0f5e1d7a11",
+      "date": "2026-12-13",
+      "type": "culture",
+      "question": "Comment appelle-t-on le phénomène d'expulsion des champs magnétiques propre aux matériaux supraconducteurs ?",
+      "choix": [
+        "L'effet Meissner",
+        "L'effet Doppler",
+        "L'effet photoélectrique",
+        "L'effet Joule"
+      ],
+      "reponse": 0,
+      "explication": "L'effet Meissner caractérise l'expulsion complète du champ magnétique à l'intérieur d'un matériau supraconducteur, rendant possible la lévitation magnétique.",
+      "lien": "",
+      "image": ""
     }
   ]
 }

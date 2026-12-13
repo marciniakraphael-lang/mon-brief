@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
-  "mode": "morning",
-  "updated": "2026-12-13T19:06:51.361514+01:00",
+  "mode": "evening",
+  "updated": "2026-12-13T21:50:40.797800+01:00",
   "deja_presente": [
     {
       "titre": "Aux Antilles, Emmanuel Macron inaugure le CHU de Guadeloupe et annonce une réunion à la mi-janvier au sujet de l’eau potable",
@@ -88,76 +88,103 @@
   "depuis_hier": [],
   "aujourdhui": [
     {
-      "titre": "L'Union européenne est \"prête à relancer\" les relations avec Israël après l'arrivée au pouvoir de Gadi Eisenkot, affirme Ursula von der Leyen",
-      "lien": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-est-prete-a-relancer-les-relations-avec-israel-apres-l-arrivee-au-pouvoir-de-gadi-einsekot-affirme-ursula-von-der-leyen_8327928.html#xtor=RSS-3-[lestitres]",
+      "titre": "Le père de Marion Wagon, disparue en 1996, demande à Emmanuel Macron de publier un décret qui pourrait faire avancer l'enquête",
+      "lien": "https://www.franceinfo.fr/faits-divers/disparition-de-marion-wagon-en-1996-le-pere-de-la-disparue-demande-a-emmanuel-macron-de-publier-un-decret-qui-pourrait-faire-avancer-l-enquete_8327631.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-13T19:03:23+01:00",
-      "resume": "La présidente de la Commission européenne, Ursula von der Leyen, s'est entretenue dimanche avec Gadi Eisenkot, le nouveau Premier ministre israélien, affirmant que l'Union européenne est prête à relancer ses relations avec Israël. Parallèlement, des tirs israéliens à Gaza ont fait quatre morts, dont une fillette de sept ans, quelques jours seulement après l'investiture de ce nouveau gouvernement.",
-      "contexte": "Ces développements interviennent dans un contexte géopolitique extrêmement tendu au Proche-Orient, marqué par le conflit en cours et les efforts diplomatiques internationaux. La volonté de Bruxelles de renouer le dialogue cherche à peser sur la situation régionale, tandis que les actions militaires à Gaza rappellent la persistance des affrontements malgré les changements politiques à la tête de l'État israélien.",
-      "image": "https://www.franceinfo.fr/pictures/gvs7CsiWuZXI_Os_eMvwtKM9-kw/0x255:7929x4715/432x243/filters:format(jpg)/2026/12/13/6b1eda6045986937417569.jpg"
+      "date": "2026-12-13T21:47:46+01:00",
+      "resume": "Michel Wagon, le père de Marion Wagon disparue en 1996, a demandé à Emmanuel Macron dans un entretien paru dimanche de publier un décret d'application attendu. Il déplore que l'enregistrement génétique des victimes de crimes sériels ou non élucidés dans un fichier national ne soit toujours pas effectif. Cette démarche vise à relancer et faciliter les investigations autour de la disparition non résolue de sa fille.",
+      "contexte": "L'absence de ce décret retarde la centralisation des profils génétiques, un outil jugé essentiel pour les dossiers criminels anciens sans issue. Dans les enquêtes non élucidées, la mise en commun des données scientifiques permet généralement de croiser des indices à l'échelle nationale et d'identifier d'éventuels criminels en série.",
+      "image": "https://www.franceinfo.fr/pictures/mUwsEgFwOK9fwHUjmr9Zu5UTP-I/0x91:3040x1801/432x243/filters:format(jpg)/2026/12/13/6b1e88d2793af107686803.jpg"
     },
     {
-      "titre": "Présidentielle 2027 : \"Il fallait un budget pour une campagne sereine\", estime le ministre des Comptes publics à propos de l'utilisation du 49.3",
-      "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html#xtor=RSS-3-[lestitres]",
+      "titre": "\"Privilégier le nombre de vies que vous pouvez sauver\" : un médecin raconte l'horreur de Crans-Montana",
+      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/privilegier-le-nombre-de-vies-que-vous-pouvez-sauver-un-medecin-raconte-l-horreur-de-crans-montana_8328033.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-13T18:58:02+01:00",
-      "resume": "Le ministre des Comptes publics a justifié l'utilisation de l'article 49.3 de la Constitution pour faire adopter plusieurs textes budgétaires dans la semaine, dont celui concernant la Sécurité sociale. Selon lui, cette décision était nécessaire pour garantir un budget élaboré dans le cadre d'une campagne sereine.",
-      "contexte": "Le recours à l'article 49.3 est un outil constitutionnel fréquemment utilisé par le gouvernement en l'absence de majorité absolue à l'Assemblée nationale pour faire passer des textes budgétaires sensibles. Cela permet d'engager la responsabilité du gouvernement tout en évitant un vote, s'exposant toutefois à une motion de censure de l'opposition.",
-      "image": "https://www.franceinfo.fr/pictures/Tktf9COLUy9fwjdrmKUON5_O3DE/0x0:1371x771/432x243/filters:format(jpg)/2026/12/13/6b1ed4442720f098415781.jpg"
+      "date": "2026-12-13T21:33:47+01:00",
+      "resume": "À Crans-Montana, un médecin a témoigné auprès de France Télévisions de son intervention lors d'un grave incendie survenu dans un bar. Alors qu'il rentrait d'une fête, il s'est immédiatement rendu sur les lieux du drame pour porter assistance. Le praticien a notamment expliqué avoir dû prioriser la prise en charge des victimes afin de sauver le plus grand nombre de vies possible.",
+      "contexte": "Face à des sinistres soudains dans des établissements recevant du public, les soignants sont souvent contraints d'appliquer des protocoles de triage médical en situation d'urgence absolue. Ce type d'événement dramatique relance fréquemment le débat sur le respect des normes anti-incendie et la sécurisation des lieux festifs.",
+      "image": "https://www.franceinfo.fr/pictures/0zXN5yZceDopz1b-QP3KJdKGgJs/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/13/6b1ef732ee824338002326.jpg"
     },
     {
-      "titre": "David Lisnard se présente en candidat du \"bon sens\" et se voit déjà au second tour de la présidentielle \"devant Jean-Luc Mélenchon\", lors de son premier meeting à Lyon",
-      "lien": "https://www.franceinfo.fr/politique/david-lisnard/david-lisnard-se-presente-en-candidat-du-bon-sens-et-se-voit-deja-au-second-tour-de-la-presidentielle-devant-jean-luc-melenchon-lors-de-son-premier-meeting-de-campagne-a-lyon_8327898.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-13T18:56:14+01:00",
-      "resume": "Le maire de Cannes et candidat de droite libérale David Lisnard a tenu son premier grand meeting de campagne pour l'élection présidentielle de 2027 à Lyon, rassemblant près de 15 000 spectateurs selon son entourage. S'exprimant devant des sympathisants du mouvement Nouvelle Energie, il s'est présenté comme le candidat du \"bon sens\" et a affirmé se voir déjà au second tour face à Jean-Luc Mélenchon.",
-      "contexte": "Cette démonstration de force à Lyon marque le lancement actif de la course à la présidentielle de 2027 au sein de la droite, dans un paysage politique fragmenté où les personnalités locales cherchent à se positionner tôt. Les candidats tentent de mobiliser un electorat en quête de renouveau et de figures providentialistes face aux crises institutionnelles et économiques.",
-      "image": "https://www.franceinfo.fr/pictures/y3nLMs0gQCOI5TwXYrBxOCGxoAY/0x194:5021x3018/432x243/filters:format(jpg)/2026/12/13/6b1ed0c57b7ad645768129.jpg"
-    },
-    {
-      "titre": "« Mon émotion était brute et incontrôlable. J’étais tellement heureuse pour elle » : quand le bonheur de nos proches nous fait pleurer de joie",
-      "lien": "https://www.lemonde.fr/intimites/article/2026/12/13/mon-emotion-etait-brute-et-incontrolable-j-etais-tellement-heureuse-pour-elle-quand-le-bonheur-de-nos-proches-nous-fait-pleurer-de-joie_6821401_6190330.html",
+      "titre": "Grève sur le RER A et les lignes L et J du Transilien : le trafic perturbé lundi par un mouvement social opposé à la concurrence",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/13/plusieurs-lignes-de-rer-et-trains-de-l-ouest-francilien-fortement-perturbees-lundi-14-decembre-par-une-greve-contre-la-concurrence_6821420_3224.html",
       "source": "Le Monde",
-      "date": "2026-12-13T18:00:15+01:00",
-      "resume": "Une analyse psychologique et sociale met en lumière le phénomène des larmes de joie partagée face aux bonheurs des proches, qu'il s'agisse de la réussite à un examen, de l'arrivée d'un enfant ou d'un nouvel amour. Ces émotions intenses soulignent la puissance des liens humains et de l'empathie au sein des relations interpersonnelles.",
-      "contexte": "Ce type de sujet illustre l'intérêt des médias pour la psychologie du quotidien et le bien-être émotionnel. Comprendre les mécanismes de la joie partagée permet d'explorer la sociabilité humaine et l'importance du soutien mutuel dans le renforcement de la cohésion sociale.",
-      "image": "https://img.lemde.fr/2026/12/09/298/0/1139/569/644/322/60/0/fc9f918_upload-1-3x6oisomqxnc-yann-joie-1.jpg"
+      "date": "2026-12-13T21:03:04+01:00",
+      "resume": "Un mouvement de grève perturbe fortement le trafic ce lundi sur le RER A ainsi que sur les lignes L et J du Transilien. Les agents mobilisés protestent contre l'ouverture prochaine à la concurrence sur ces axes ferroviaires régionaux. L'intersyndicale et les salariés exigent le maintien intégral de leurs garanties et de leurs droits sociaux face à ces changements.",
+      "contexte": "Les transports franciliens sont engagés dans un processus graduel de mise en concurrence voulu par les réformes ferroviaires européennes et nationales. Les syndicats craignent principalement une dégradation des conditions de travail et des statuts du personnel lors du transfert d'exploitation vers de nouveaux opérateurs.",
+      "image": "https://img.lemde.fr/2026/11/23/500/0/6000/3000/644/322/60/0/ddbc251_upload-1-ymfadphijgyf-cbi1359033.jpg"
     },
     {
-      "titre": "Extension des aéroports parisiens : des compagnies aériennes françaises veulent lancer un recours contre le projet",
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/13/extension-des-aeroports-parisiens-des-compagnies-aeriennes-francaises-veulent-lancer-un-recours-contre-le-projet_6821400_3234.html",
+      "titre": "En Inde, le gouvernement prévient qu'une quarantaine de mineurs sont piégés dans une mine de charbon après une explosion",
+      "lien": "https://www.franceinfo.fr/monde/inde/en-inde-le-gouvernement-previent-qu-une-quarantaine-de-mineurs-sont-pieges-dans-une-mine-de-charbon-apres-une-explosion_8328030.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-13T20:42:56+01:00",
+      "resume": "Une explosion survenue dans une mine de charbon en Inde a pris au piège une quarantaine d'ouvriers, selon les alertes communiquées par le gouvernement. La catastrophe s'est produite près de la ville d'Asansol, située dans l'État du Bengale-Occidental à environ 230 kilomètres de Kolkata. Les autorités tentent d'évaluer la situation sous terre pour organiser les secours.",
+      "contexte": "L'Inde dépend encore très largement de l'extraction de charbon pour approvisionner son réseau électrique et répondre à sa demande industrielle. Les déflagrations dans les mines souterraines résultent souvent de coups de grisou ou de manquements aux mesures de sécurité, un problème récurrent dans les exploitations houillères.",
+      "image": "https://www.franceinfo.fr/pictures/Je1RpSzBOwHSNZ86qvV061ABX74/0x306:5951x3653/432x243/filters:format(jpg)/2026/12/13/6b1ef51b2f8e3039232849.jpg"
+    },
+    {
+      "titre": "Affaire Riaumont : l’ombre d’« un demi-siècle de violences » sur des enfants « sans recours, rejetés de tous »",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/13/affaire-riaumont-l-ombre-d-un-demi-siecle-de-violences-sur-des-enfants-sans-recours-rejetes-de-tous_6821418_3224.html",
       "source": "Le Monde",
-      "date": "2026-12-13T18:00:09+01:00",
-      "resume": "Le Syndicat des compagnies aériennes autonomes, représentant huit transporteurs français, a annoncé son intention de déposer un recours auprès du Conseil d'État. L'objectif est de faire annuler l'autorisation accordée par l'État pour le projet d'extension des aéroports parisiens, les compagnies dénonçant une hausse sensible des redevances aéroportuaires qui pèserait sur leurs activités.",
-      "contexte": "Les projets d'extension d'infrastructures aéroportuaires font régulièrement l'objet de contestations juridiques et environnementales en raison de leur impact sur le trafic, les coûts pour les compagnies et les émissions de gaz à effet de serre. Le recours au Conseil d'État constitue la voie de droit classique pour contester la légalité des décisions administratives de l'État en France.",
-      "image": "https://img.lemde.fr/2026/12/13/214/0/4481/2240/644/322/60/0/cd32ace_upload-1-rsp8l0pyxv57-2020-06-24t000000z-2108129915-rc2sfh9ijnpd-rtrmadp-3-health-coronavirus-france-airport.JPG"
+      "date": "2026-12-13T20:40:34+01:00",
+      "resume": "Six religieux d'une communauté traditionaliste doivent comparaître les 14 et 15 décembre devant le tribunal correctionnel de Béthune. Ils sont poursuivis pour des violences infligées à d'anciens pensionnaires mineurs accueillis dans leur structure. Les débats judiciaires porteront sur des soupçons d'abus et de brutalités physiques dénoncés sur une période d'un demi-siècle.",
+      "contexte": "Cette audience fait écho aux multiples affaires d'abus institutionnels révélées au sein d'établissements fermés accueillant des enfants réputés en difficulté. Ce procès doit permettre à la justice de statuer sur les violences systématiques alléguées et sur les défaillances de protection ayant entouré ces jeunes vulnérables.",
+      "image": "https://img.lemde.fr/2026/12/11/210/0/2303/1151/644/322/60/0/90ebd15_upload-1-yccxwlqrhwqj-aquindo-proces-riaumont.jpg"
+    },
+    {
+      "titre": "« Les souffrances des habitants de Gaza constituent une tragédie humaine » : le virage diplomatique du gouvernement Eisenkot",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/13/les-souffrances-des-habitants-de-gaza-constituent-une-tragedie-humaine-le-virage-diplomatique-du-gouvernement-eisenkot_6821416_3210.html",
+      "source": "Le Monde",
+      "date": "2026-12-13T20:32:00+01:00",
+      "resume": "Le nouveau ministre israélien des affaires étrangères Yaïr Lapid s'est nettement démarqué de la ligne précédente lors de son premier discours au sein du gouvernement Eisenkot. Il a explicitement qualifié les souffrances des habitants de Gaza de « tragédie humaine ». Le chef de la diplomatie a également insisté sur la nécessité de renouer un dialogue constructif avec les partenaires internationaux.",
+      "contexte": "Cette prise de position publique marque une évolution de ton importante alors qu'Israël subit d'intenses pressions diplomatiques en raison de la situation humanitaire critique à Gaza. L'objectif d'une telle inflexion est généralement d'apaiser les relations avec les capitales étrangères tout en répondant aux attentes d'une partie de l'opinion internationale.",
+      "image": "https://img.lemde.fr/2026/12/13/161/0/6000/3000/644/322/60/0/0977ce5_ftp-1-lctwqdrgbig5-afp-e2de4wh.jpg"
+    },
+    {
+      "titre": "Steve Witkoff et Jared Kushner, les envoyés très spécieux de Donald Trump pour résoudre la guerre en Ukraine",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/13/steve-witkoff-et-jared-kushner-les-envoyes-tres-specieux-de-donald-trump-pour-resoudre-le-conflit-ukrainien_6821415_3210.html",
+      "source": "Le Monde",
+      "date": "2026-12-13T20:30:08+01:00",
+      "resume": "Steve Witkoff et Jared Kushner, émissaires mandatés par Donald Trump, mènent des pourparlers diplomatiques alors qu'un G20 s'ouvre ce lundi à Miami. Les deux hommes d'affaires tentent d'intervenir pour négocier un règlement au conflit en Ukraine, malgré un bilan jusqu'ici qualifié de très médiocre. Leurs démarches sont également remarquées en raison de leurs liens de proximité avec les dirigeants de Moscou.",
+      "contexte": "L'usage d'émissaires issus du secteur privé reflète une méthode informelle récurrente de Donald Trump pour court-circuiter les canaux diplomatiques traditionnels. Les tractations sur la guerre en Ukraine soulèvent toutefois de vives craintes parmi les alliés occidentaux quant aux concessions territoriales ou géopolitiques qui pourraient être demandées à Kyiv.",
+      "image": "https://img.lemde.fr/2026/12/01/0/0/6151/3075/644/322/60/0/3675852_ftp-1-3y1llquc2vsj-2026-12-01t192115z-689446977-rc27zoa2xcre-rtrmadp-3-ukraine-crisis-usa-congress.JPG"
+    },
+    {
+      "titre": "Emmanuel Macron de retour à Saint-Martin, neuf ans après l'ouragan Irma qui avait dévasté l'île des Caraïbes",
+      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-de-retour-a-saint-martin-neuf-ans-apres-l-ouragan-irma-qui-avait-devaste-l-ile-des-caraibes_8328021.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-13T20:19:58+01:00",
+      "resume": "Emmanuel Macron s'est rendu à Saint-Martin neuf ans après le passage dévastateur de l'ouragan Irma qui avait frappé l'île des Caraïbes. Ce cyclone de catégorie historique, caractérisé par des rafales de plus de 350 km/h, avait causé la mort de 11 personnes sur le territoire. Cette visite officielle permet d'évaluer le bilan des chantiers de reconstruction menés depuis la catastrophe.",
+      "contexte": "Le passage d'Irma en 2017 a nécessité des investissements massifs de l'État pour rebâtir les infrastructures publiques et les réseaux insulaires. Ce suivi gouvernemental vise à renforcer la préparation des territoires d'outre-mer face à l'intensification des phénomènes climatiques extrêmes dans l'Atlantique.",
+      "image": "https://www.franceinfo.fr/pictures/WOwRWOj9-hb4-5PgSKiz_8kjQEo/0x0:7818x4397/432x243/filters:format(jpg)/2026/12/13/6b1eed61ab51c462139417.jpg"
     },
     {
       "titre": "Mort de Valentin à Nîmes : plusieurs centaines de personnes participent à un hommage interdit par la préfecture",
       "lien": "https://www.franceinfo.fr/faits-divers/mort-de-valentin-a-nimes-plusieurs-centaines-de-personnes-participent-a-un-hommage-interdit-par-la-prefecture_8327847.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-13T17:55:58+01:00",
-      "resume": "Plusieurs centaines de personnes, environ 500 selon les estimations, se sont rassemblées dimanche à Nîmes pour rendre hommage à Valentin, mortellement poignardé dans la nuit du 5 au 6 décembre. Ce rassemblement s'est tenu malgré son interdiction prononcée par la préfecture du Gard et confirmée la veille par la justice administrative.",
-      "contexte": "L'interdiction de tels rassemblements par les autorités vise généralement à prévenir des troubles à l'ordre public ou des débordements émotionnels incontrôlés dans des affaires de faits divers très médiatisées. Le maintien de la mobilisation malgré l'interdiction met en lumière la tension persistante entre le respect des mesures préfectorales et le besoin de recueillement exprimé par les proches et les habitants.",
+      "date": "2026-12-13T20:17:20+01:00",
+      "resume": "Environ 500 personnes se sont rassemblées dimanche à Nîmes pour rendre hommage à Valentin, mortellement poignardé dans la nuit du 5 au 6 décembre. Cet hommage s'est tenu en dépit d'une interdiction officielle décrétée par la préfecture du Gard. L'interdiction de cette manifestation avait été confirmée la veille par la justice administrative.",
+      "contexte": "Les autorités préfectorales interdisent régulièrement les rassemblements en marge de faits divers violents par crainte de troubles à l'ordre public ou d'instrumentalisations idéologiques. La décision de maintenir l'hommage illustre la forte émotion des proches et le climat de tension sécuritaire qui entoure ce type d'homicide.",
       "image": "https://www.franceinfo.fr/pictures/JMq3uuBAeH7wwC9OeOedOFDoujI/0x0:1200x675/432x243/filters:format(jpg)/2026/12/13/6b1ece162dcee517531114.jpg"
     },
     {
-      "titre": "Ce qu’il faut retenir de l’actualité du week-end des 12 et 13 décembre",
-      "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/13/ce-qu-il-faut-retenir-de-l-actualite-du-week-end-des-12-et-13-decembre_6821399_4355770.html",
+      "titre": "A l’Euro féminin de handball, les Bleues subissent leur première défaite du tournoi contre l’Allemagne",
+      "lien": "https://www.lemonde.fr/sport/article/2026/12/13/a-l-euro-feminin-de-handball-les-bleues-subissent-leur-premiere-defaite-du-tournoi-contre-l-allemagne_6821414_3242.html",
       "source": "Le Monde",
-      "date": "2026-12-13T17:53:32+01:00",
-      "resume": "Le média Le Monde a publié une rétrospective synthétisant les faits marquants et les principaux titres de l'actualité qui ont rythmé le week-end des 12 et 13 décembre pour les lecteurs n'ayant pas suivi les informations en continu.",
-      "contexte": "Ce type de format récapitulatif est devenu un classique de la presse moderne pour permettre au public de maintenir sa culture générale et de ne pas perdre le fil des grands dossiers politiques, économiques ou internationaux dans un flux d'informations permanent.",
-      "image": "https://img.lemde.fr/2026/12/13/310/0/3000/1500/644/322/60/0/26e458d_ftp-1-aas9qgaq5ona-afp-e2dg8t9.jpg"
+      "date": "2026-12-13T20:12:07+01:00",
+      "resume": "L'équipe de France féminine de handball a concédé sa première défaite de l'Euro en s'inclinant d'un point face à l'Allemagne (22-23) dimanche. Ce revers intervient à l'occasion du deuxième match des Bleues dans le tour principal de la compétition. Pour espérer accéder au dernier carré du tournoi, la sélection française devra obligatoirement l'emporter face à la Suède et à la Croatie.",
+      "contexte": "Le système de poules du tour principal des championnats d'Europe laisse très peu de marge d'erreur pour obtenir une qualification en demi-finale. Cette défaite surprise face aux Allemandes oblige le staff tricolore à remobiliser son effectif pour éviter une élimination prématurée.",
+      "image": "https://img.lemde.fr/2026/12/13/291/0/3497/1748/644/322/60/0/5368db4_ftp-1-vazgqcsxe6tt-afp-e2e7324.jpg"
     },
     {
-      "titre": "L'acteur américain Lee Majors, connu pour la série \"L'homme qui valait trois milliards\", est mort à l'âge de 87 ans",
-      "lien": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-lee-majors-connu-pour-la-serie-l-homme-qui-valait-trois-milliards-est-mort-a-l-age-de-87-ans_8327769.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-13T17:36:24+01:00",
-      "resume": "L'acteur américain Lee Majors, mondialement connu pour ses rôles principaux dans les séries cultes \"L'homme qui valait trois milliards\" et \"L'homme qui tombe à pic\", est mort à l'âge de 87 ans.",
-      "contexte": "Figure incontournable de la télévision des années 1970 et 1980, Lee Majors a marqué la pop culture internationale à travers des personnages devenus iconiques, dont les adaptations continuent d'influencer le cinéma contemporain, à l'image du film inspiré de \"L'homme qui tombe à pic\" sorti en 2024.",
-      "image": "https://www.franceinfo.fr/pictures/vQn4LyxeQKbvQy79-rkH6UhCX14/0x0:1024x576/432x243/filters:format(jpg)/2026/12/13/6b1eac9b63a48723591554.jpg"
+      "titre": "Être homosexuel au Sénégal : \"Je n'ai pas choisi de souffrir comme ça\"",
+      "lien": "https://www.france24.com/fr/afrique/20261213-%C3%AAtre-homosexuel-senegal-sonko-je-n-ai-pas-choisi-souffrir-lgbt",
+      "source": "France 24",
+      "date": "2026-12-13T19:46:56+01:00",
+      "resume": "Au Sénégal, 32 personnes sont renvoyées devant le tribunal correctionnel de Louga pour « acte contre nature » et « association de malfaiteurs ». Ces poursuites massives s'inscrivent dans une vague d'arrestations liée au durcissement de la législation contre l'homosexualité. Des témoins interrogés par France 24 ont rapporté un climat de peur permanente et les souffrances provoquées par le rejet de leur orientation sexuelle.",
+      "contexte": "Les relations entre personnes de même sexe demeurent lourdement criminalisées au Sénégal, où les pressions sociétales et religieuses en faveur d'une pénalisation accrue restent prégnantes. Les organisations de défense des droits humains dénoncent régulièrement ces procès collectifs, soulignant les risques d'atteintes aux libertés individuelles et de violences homophobes.",
+      "image": "https://s.france24.com/media/display/611dd502-f485-11f1-8d4e-efe0e62d6892/w:1024/p:16x9/AP26285352634459.jpg"
     }
   ],
   "culture": [
@@ -183,5 +210,118 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Meissner_effect_p1390048.jpg/960px-Meissner_effect_p1390048.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     }
   ],
-  "quiz_jour": []
+  "quiz_jour": [
+    {
+      "id": "a0dafbadbe",
+      "date": "2026-12-13",
+      "type": "actu",
+      "question": "Quelle est la principale revendication des agents en grève sur le RER A et les lignes L et J du Transilien ?",
+      "choix": [
+        "L'augmentation immédiate des effectifs de sécurité",
+        "L'opposition à la future ouverture à la concurrence",
+        "Le report de l'âge légal de départ à la retraite",
+        "Le refus d'une modification des horaires de nuit"
+      ],
+      "reponse": 1,
+      "explication": "Le mouvement social est motivé par la protestation contre l'ouverture à la concurrence sur ces lignes ferroviaires et la défense des garanties sociales des salariés.",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/13/plusieurs-lignes-de-rer-et-trains-de-l-ouest-francilien-fortement-perturbees-lundi-14-decembre-par-une-greve-contre-la-concurrence_6821420_3224.html",
+      "image": "https://img.lemde.fr/2026/11/23/500/0/6000/3000/644/322/60/0/ddbc251_upload-1-ymfadphijgyf-cbi1359033.jpg"
+    },
+    {
+      "id": "d07bc7111d",
+      "date": "2026-12-13",
+      "type": "actu",
+      "question": "Dans quel État d'Inde une quarantaine de mineurs ont-ils été piégés à la suite d'une explosion dans une mine de charbon ?",
+      "choix": [
+        "Le Rajasthan",
+        "L'Uttar Pradesh",
+        "Le Gujarat",
+        "Le Bengale-Occidental"
+      ],
+      "reponse": 3,
+      "explication": "L'accident s'est déroulé près de la ville d'Asansol, située dans l'État du Bengale-Occidental à environ 230 kilomètres de Kolkata.",
+      "lien": "https://www.franceinfo.fr/monde/inde/en-inde-le-gouvernement-previent-qu-une-quarantaine-de-mineurs-sont-pieges-dans-une-mine-de-charbon-apres-une-explosion_8328030.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/Je1RpSzBOwHSNZ86qvV061ABX74/0x306:5951x3653/432x243/filters:format(jpg)/2026/12/13/6b1ef51b2f8e3039232849.jpg"
+    },
+    {
+      "id": "27bfca9901",
+      "date": "2026-12-13",
+      "type": "actu",
+      "question": "Quel événement dévastateur Emmanuel Macron est-il venu commémorer à Saint-Martin neuf ans après les faits ?",
+      "choix": [
+        "Le passage de l'ouragan Irma",
+        "Le glissement de terrain de Marigot",
+        "L'éruption de la Soufrière",
+        "Le séisme de 2010"
+      ],
+      "reponse": 0,
+      "explication": "Emmanuel Macron s'est rendu à Saint-Martin pour évaluer le bilan de la reconstruction neuf ans après le passage de l'ouragan historique Irma.",
+      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-de-retour-a-saint-martin-neuf-ans-apres-l-ouragan-irma-qui-avait-devaste-l-ile-des-caraibes_8328021.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/WOwRWOj9-hb4-5PgSKiz_8kjQEo/0x0:7818x4397/432x243/filters:format(jpg)/2026/12/13/6b1eed61ab51c462139417.jpg"
+    },
+    {
+      "id": "e28a7cf921",
+      "date": "2026-12-13",
+      "type": "actu",
+      "question": "Dans quelle ville française un rassemblement d'environ 500 personnes s'est-il tenu malgré l'interdiction de la préfecture ?",
+      "choix": [
+        "Montpellier",
+        "Béziers",
+        "Avignon",
+        "Nîmes"
+      ],
+      "reponse": 3,
+      "explication": "Environ 500 personnes se sont réunies à Nîmes pour rendre hommage à Valentin, malgré l'interdiction émise par la préfecture du Gard.",
+      "lien": "https://www.franceinfo.fr/faits-divers/mort-de-valentin-a-nimes-plusieurs-centaines-de-personnes-participent-a-un-hommage-interdit-par-la-prefecture_8327847.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/JMq3uuBAeH7wwC9OeOedOFDoujI/0x0:1200x675/432x243/filters:format(jpg)/2026/12/13/6b1ece162dcee517531114.jpg"
+    },
+    {
+      "id": "7ee9dec734",
+      "date": "2026-12-13",
+      "type": "actu",
+      "question": "Quelle équipe a infligé sa première défaite aux handballeuses françaises lors du tour principal de l'Euro féminin ?",
+      "choix": [
+        "La Suède",
+        "Le Danemark",
+        "L'Allemagne",
+        "La Croatie"
+      ],
+      "reponse": 2,
+      "explication": "Les Bleues ont concédé leur premier revers du tournoi face à l'Allemagne avec un score serré de 22 à 23.",
+      "lien": "https://www.lemonde.fr/sport/article/2026/12/13/a-l-euro-feminin-de-handball-les-bleues-subissent-leur-premiere-defaite-du-tournoi-contre-l-allemagne_6821414_3242.html",
+      "image": "https://img.lemde.fr/2026/12/13/291/0/3497/1748/644/322/60/0/5368db4_ftp-1-vazgqcsxe6tt-afp-e2e7324.jpg"
+    },
+    {
+      "id": "856521fbd0",
+      "date": "2026-12-13",
+      "type": "culture",
+      "question": "Quelle ligne géographique a servi de démarcation pour diviser la Corée entre les zones soviétique et américaine en 1945 ?",
+      "choix": [
+        "Le 17e parallèle nord",
+        "Le tropique du Cancer",
+        "Le 38e parallèle nord",
+        "Le 49e parallèle nord"
+      ],
+      "reponse": 2,
+      "explication": "En 1945, les États-Unis et l'URSS se sont accordés pour utiliser le 38e parallèle nord comme frontière de démarcation temporaire de la péninsule coréenne.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "0f5e1d7a11",
+      "date": "2026-12-13",
+      "type": "culture",
+      "question": "Comment appelle-t-on le phénomène d'expulsion des champs magnétiques propre aux matériaux supraconducteurs ?",
+      "choix": [
+        "L'effet Meissner",
+        "L'effet Doppler",
+        "L'effet photoélectrique",
+        "L'effet Joule"
+      ],
+      "reponse": 0,
+      "explication": "L'effet Meissner caractérise l'expulsion complète du champ magnétique à l'intérieur d'un matériau supraconducteur, rendant possible la lévitation magnétique.",
+      "lien": "",
+      "image": ""
+    }
+  ]
 }
