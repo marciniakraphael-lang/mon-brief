@@ -1,81 +1,6 @@
 {
   "questions": [
     {
-      "id": "7ddaa633d0",
-      "date": "2026-10-28",
-      "type": "culture",
-      "question": "Pourquoi le célèbre quotidien « Financial Times » a-t-il été historiquement imprimé sur du papier rose saumon ?",
-      "choix": [
-        "Pour faciliter la lecture du journal dans les calèches et les trains",
-        "Parce que ce papier était moins cher à fabriquer que le papier blanc",
-        "Pour se démarquer symboliquement de la presse d'opinion rouge",
-        "Pour rendre hommage aux couleurs de la Banque d'Angleterre"
-      ],
-      "reponse": 1,
-      "explication": "Au tournant du XXe siècle, le Financial Times a opté pour le papier rose saumon car sa fabrication coûtait moins cher que celle du papier blanc.",
-      "lien": ""
-    },
-    {
-      "id": "eab73a883f",
-      "date": "2026-10-28",
-      "type": "actu",
-      "question": "Aux États-Unis, quelle proportion des sièges du Sénat sera remise en jeu lors des élections de mi-mandat (Midterms) de 2026 ?",
-      "choix": [
-        "Un quart des sièges",
-        "La moitié des sièges",
-        "La totalité des sièges",
-        "Un tiers des sièges"
-      ],
-      "reponse": 3,
-      "explication": "Lors des Midterms 2026, l'ensemble des sièges de la Chambre des représentants ainsi qu'un tiers de ceux du Sénat sont remis en jeu.",
-      "lien": "https://www.lemonde.fr/international/live/2026/10/28/en-direct-midterms-2026-donald-trump-attendu-dans-l-ohio-barack-obama-en-georgie-suivez-la-campagne-des-elections-de-mi-mandat-aux-etats-unis_6801590_3210.html"
-    },
-    {
-      "id": "d2d3422387",
-      "date": "2026-10-28",
-      "type": "actu",
-      "question": "Quelle hypothèse est privilégiée par les enquêteurs concernant la collision meurtrière de deux trains survenue au sud de Madrid ?",
-      "choix": [
-        "Une erreur humaine consécutive à une panne de signalisation",
-        "Un glissement de terrain ayant endommagé la voie",
-        "Un acte de malveillance volontaire",
-        "Une rupture des freins liée à l'usure du matériel"
-      ],
-      "reponse": 0,
-      "explication": "Les premières investigations sur le drame ferroviaire en Espagne privilégient la piste d'une erreur humaine suite à une défaillance de la signalisation.",
-      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/collision-meurtriere-entre-deux-trains-en-espagne-la-piste-d-une-erreur-humaine-privilegiee_8257868.html#xtor=RSS-3-%5Bgeneral%5D"
-    },
-    {
-      "id": "1c49fdcaa2",
-      "date": "2026-10-28",
-      "type": "actu",
-      "question": "Dans quelle ville l'instauration d'un cessez-le-feu a-t-elle été qualifiée d'« immense succès » par le président ukrainien Volodymyr Zelensky ?",
-      "choix": [
-        "Bakhmout",
-        "Olechky",
-        "Marioupol",
-        "Kharkiv"
-      ],
-      "reponse": 1,
-      "explication": "Volodymyr Zelensky a qualifié le cessez-le-feu à Olechky d'« immense succès » qui offre un répit aux habitants de Kherson.",
-      "lien": "https://www.lemonde.fr/international/live/2026/10/28/en-direct-guerre-en-ukraine-le-cessez-le-feu-a-olechky-est-un-immense-succes-selon-volodymyr-zelensky-qui-appelle-a-une-rencontre-entre-moscou-kiev-et-washington-en-novembre_6799896_3210.html"
-    },
-    {
-      "id": "696b33517b",
-      "date": "2026-10-28",
-      "type": "actu",
-      "question": "Quelle mesure prévoit le projet de loi du gouvernement d'Andorre concernant la dépénalisation partielle de l'avortement ?",
-      "choix": [
-        "L'autorisation de l'IVG sans condition sur tout le territoire",
-        "La gratuité des soins liés à l'IVG remboursés par la principauté",
-        "L'absence de poursuites pénales pour les femmes recourant à l'IVG à l'étranger",
-        "La légalisation de l'avortement uniquement pour des raisons médicales"
-      ],
-      "reponse": 2,
-      "explication": "Le projet prévoit que les femmes ne soient plus poursuivies pénalement si elles avortent à l'étranger, bien que la pratique demeure interdite pour les médecins en Andorre.",
-      "lien": "https://www.franceinfo.fr/societe/ivg/le-gouvernement-d-andorre-veut-depenaliser-partiellement-l-avortement-sans-toutefois-l-autoriser-dans-la-principaute_8257832.html#xtor=RSS-3-[lestitres]"
-    },
-    {
       "id": "5bd43141de",
       "date": "2026-10-28",
       "type": "actu",
@@ -9396,6 +9321,86 @@
       "explication": "L'effet Meissner caractérise l'expulsion complète du champ magnétique à l'intérieur d'un matériau supraconducteur, rendant possible la lévitation magnétique.",
       "lien": "",
       "image": ""
+    },
+    {
+      "id": "1777fe13bd",
+      "date": "2026-12-14",
+      "type": "actu",
+      "question": "Dans quel État américain Donald Trump s'apprête-t-il à accueillir les dirigeants du sommet du G20 dans son complexe de Doral ?",
+      "choix": [
+        "Dans l'État de New York",
+        "En Californie",
+        "Au Texas",
+        "En Floride"
+      ],
+      "reponse": 3,
+      "explication": "Donald Trump doit accueillir les dirigeants internationaux pour le sommet du G20 dans son complexe de Doral, en Floride.",
+      "lien": "https://www.franceinfo.fr/monde/g20/donald-trump-s-apprete-a-accueillir-les-dirigeants-du-g20-en-floride-vladimir-poutine-participera-a-distance_8328351.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/IW8e3daL5zPqE5hFsFaAxp2msOE/0x49:937x577/432x243/filters:format(jpg)/2026/12/14/6b1f969297fde360947553.jpg"
+    },
+    {
+      "id": "2947a4c459",
+      "date": "2026-12-14",
+      "type": "actu",
+      "question": "Quel pays a été frappé dans sa région nord-ouest par un puissant séisme ayant causé la mort de 61 personnes ?",
+      "choix": [
+        "Le Japon",
+        "L'Indonésie",
+        "La Chine",
+        "L'Iran"
+      ],
+      "reponse": 2,
+      "explication": "Un séisme survenu dans le nord-ouest de la Chine a fait 61 morts et une centaine de blessés.",
+      "lien": "https://www.franceinfo.fr/monde/chine/un-seisme-fait-61-morts-et-une-centaine-de-blesses-dans-le-nord-ouest-de-la-chine_8328279.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/cZCdhT_age9ThNiRb61uPAapAhM/0x96:1024x672/432x243/filters:format(jpg)/2026/12/14/6b1f86b820594247236411.jpg"
+    },
+    {
+      "id": "18c623b480",
+      "date": "2026-12-14",
+      "type": "actu",
+      "question": "Dans quel pays européen des explosions meurtrières ont-elles détruit une usine d'armement à Baric, près de la capitale ?",
+      "choix": [
+        "En Hongrie",
+        "En Roumanie",
+        "En Bulgarie",
+        "En Serbie"
+      ],
+      "reponse": 3,
+      "explication": "Les explosions ont eu lieu dans une usine d'armement située dans le village de Baric, près de Belgrade, en Serbie.",
+      "lien": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-tout-s-est-mis-a-voler-autour-de-moi-en-serbie-les-habitants-de-baric-sous-le-choc-apres-les-explosions-meurtrieres-dans-une-usine-d-armement_8328243.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/VE7ljSqMT50MTWbHILb73RNMi_0/0x343:6600x4056/432x243/filters:format(jpg)/2026/12/14/6b1f8c57088e7137792353.jpg"
+    },
+    {
+      "id": "68d4b346b1",
+      "date": "2026-12-14",
+      "type": "actu",
+      "question": "Quel phénomène météorologique est à l'origine des intempéries ayant poussé l'Équateur à déclarer l'état d'urgence pour trois mois ?",
+      "choix": [
+        "Un cyclone tropical",
+        "La mousson",
+        "El Niño",
+        "La Niña"
+      ],
+      "reponse": 2,
+      "explication": "L'Équateur a instauré l'état d'urgence en raison de pluies torrentielles et d'inondations directement attribuées à El Niño.",
+      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/l-equateur-declare-l-etat-d-urgence-face-aux-fortes-pluies-et-inondations-liees-a-el-nino_8328303.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/vXLYGCGbf6AsOI0DGCwcfqRHMvk/0x125:1200x800/432x243/filters:format(jpg)/2026/12/14/6b1f8a096f2b6461322921.jpg"
+    },
+    {
+      "id": "acddb46fe4",
+      "date": "2026-12-14",
+      "type": "actu",
+      "question": "Pour quelle espèce de poisson les scientifiques préconisent-ils une baisse de 87 % des quotas de pêche en Manche d'ici 2027 ?",
+      "choix": [
+        "Le thon rouge",
+        "Le bar",
+        "Le cabillaud",
+        "La sole"
+      ],
+      "reponse": 3,
+      "explication": "En Normandie, les pêcheurs s'inquiètent d'une recommandation scientifique visant à réduire de 87 % les quotas de pêche de sole en Manche.",
+      "lien": "https://www.franceinfo.fr/environnement/il-y-aura-des-consequences-economiques-majeures-en-normandie-les-pecheurs-de-sole-redoutent-une-baisse-drastique-des-quotas_8327073.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/YsfzKOhzEAYog4iG7cSANESyl0M/0x327:6290x3865/432x243/filters:format(jpg)/2026/12/12/6b1db62f75d5c347427630.jpg"
     }
   ]
 }
