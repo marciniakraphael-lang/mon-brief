@@ -1,74 +1,5 @@
 {
   "days": {
-    "2026-10-29": {
-      "morning_run": "2026-10-29T11:15:49.361183+01:00",
-      "morning_items": [
-        {
-          "titre": "\"Joyeux Gauloinniversaire\" : Astérix fête son 67ème anniversaire avec une chanson inédite",
-          "lien": "https://www.franceinfo.fr/culture/bd/joyeux-gauloinniversaire-une-chanson-pour-feter-les-67-ans-d-asterix-et-obelix_8258573.html#xtor=RSS-3-[lestitres]",
-          "source": "franceinfo",
-          "date": "2026-10-29T11:10:08+01:00",
-          "resume": "À l'occasion du 67e anniversaire d'Astérix, une chanson inédite intitulée \"Joyeux Gauloinniversaire\" a été dévoilée jeudi. Produite par les Éditions Albert René, elle est interprétée par l'artiste Roland Karl pour célébrer la célèbre bande dessinée.",
-          "contexte": "La franchise Astérix demeure l'un des piliers de la culture populaire franco-belge et fait régulièrement l'objet d'opérations marketing et culturelles d'envergure pour entretenir sa popularité intergénérationnelle. Ces anniversaires sont l'occasion de rappeler le poids économique et patrimonial de la BD créée par Goscinny et Uderzo."
-        },
-        {
-          "titre": "TotalEnergies affiche des profits record, dopés par les tensions mondiales sur le gazole",
-          "lien": "https://www.lemonde.fr/economie/article/2026/10/29/totalenergies-affiche-des-profits-record-dopes-par-les-tensions-mondiales-sur-le-gazole_6802305_3234.html",
-          "source": "Le Monde",
-          "date": "2026-10-29T11:05:07+01:00",
-          "resume": "La major pétrolière française TotalEnergies a annoncé un bénéfice net en forte hausse de 124 % sur un an pour le troisième trimestre, atteignant 8,3 milliards de dollars. Cette progression est notamment portée par des raffineries tournant à plein régime et par les tensions sur le marché mondial du gazole.",
-          "contexte": "Les entreprises du secteur énergétique ont profité ces derniers mois des perturbations géopolitiques et de la volatilité des cours du pétrole et du gaz pour dégager des profits records. Ces résultats relancent régulièrement le débat politique sur la taxation des superprofits et le pouvoir d'achat des consommateurs face à la cherté des carburants."
-        },
-        {
-          "titre": "Santé publique France a recensé 441 morts par noyade entre mai et août, principalement pendant les canicules",
-          "lien": "https://www.franceinfo.fr/faits-divers/noyades/entre-le-1er-mai-et-le-31-aout-441-morts-par-noyade-principalement-pendant-les-canicules-denombre-sante-publique-france_8258543.html#xtor=RSS-3-[lestitres]",
-          "source": "franceinfo",
-          "date": "2026-10-29T10:56:18+01:00",
-          "resume": "Santé publique France a recensé 441 décès par noyade entre les mois de mai et d'août. L'organisme souligne que 82 % de ces drames mortels se sont produits au cours de périodes de \"vigilance canicule\".",
-          "contexte": "Les épisodes de forte chaleur incitent naturellement la population à se baigner pour se rafraîchir, ce qui accroît les risques de noyade, en particulier chez les personnes vulnérables ou en raison de chocs thermiques. Les campagnes de prévention rappellent chaque année l'importance de la surveillance accrue et du respect des consignes de sécurité aquatique."
-        },
-        {
-          "titre": "Choc violent, \"erreur humaine\" : ce que l'on sait du drame ferroviaire qui endeuille encore l'Espagne",
-          "lien": "https://www.france24.com/fr/europe/20261028-choc-violent-erreur-humaine-ce-que-l-on-sait-drame-ferroviaire-endeuille-encore-espagne-collision-trains-grande-vitesse-urda",
-          "source": "France 24 · franceinfo Monde · franceinfo",
-          "date": "2026-10-29T10:55:12+01:00",
-          "resume": "Une collision mortelle survenue mercredi ​matin entre deux trains à grande vitesse près d'Urda, au sud de Madrid, endeuille de nouveau l'Espagne, neuf mois après une précédente catastrophe ferroviaire d'ampleur. Cette fois, la piste de l'\"erreur humaine\" est privilégiée. Voici ce que l'on en sait.",
-          "contexte": ""
-        },
-        {
-          "titre": "Le prix Renaudot écarte l'écrivain Thélyson Orélien, accusé d'avoir utilisé l'IA, de la liste de ses finalistes",
-          "lien": "https://www.franceinfo.fr/culture/livres/prix-litteraires/le-prix-renaudot-ecarte-l-ecrivain-thelyson-orelien-accuse-d-avoir-utilise-l-ia-de-la-liste-de-ses-finalistes_8258492.html#xtor=RSS-3-[lestitres]",
-          "source": "franceinfo",
-          "date": "2026-10-29T10:49:32+01:00",
-          "resume": "Le prix littéraire Renaudot a décidé d'écarter l'écrivain Thélyson Orélien de sa liste de finalistes pour son roman \"C'était ça ou mourir\". Cette décision intervient après que l'éditeur canadien de l'auteur a rompu ses liens avec lui suite à des accusations d'utilisation de l'intelligence artificielle.",
-          "contexte": "L'irruption des outils d'intelligence artificielle générative dans la création littéraire soulève des questions éthiques et juridiques inédites, notamment sur l'authenticité des œuvres et le respect du droit d'auteur. De nombreux prix et maisons d'édition affichent une tolérance zéro face à l'usage non déclaré de ces technologies par les écrivains."
-        },
-        {
-          "titre": "Le général Christian Piquemal, qui avait signé en 2021 une tribune controversée de militaires, est mort",
-          "lien": "https://www.lemonde.fr/disparitions/article/2026/10/29/le-general-christian-piquemal-qui-avait-signe-en-2021-une-tribune-controversee-de-militaires-est-mort_6802303_3382.html",
-          "source": "Le Monde",
-          "date": "2026-10-29T10:39:10+01:00",
-          "resume": "Le général Christian Piquemal est décédé le 23 octobre à l'âge de 85 ans. Ancien légionnaire, il avait été radié des cadres de l'armée en 2016 pour avoir pris part à une manifestation interdite organisée par un mouvement islamophobe en Allemagne, avant de signer en 2021 une tribune controversée de militaires.",
-          "contexte": "Les prises de position publiques de figures militaires à la retraite sur des sujets politiques ou migratoires suscitent régulièrement des polémiques en France concernant le devoir de réserve et la neutralité de l'institution militaire. Le parcours de Christian Piquemal illustre les frictions entre certains anciens gradés et les autorités républicaines."
-        },
-        {
-          "titre": "\"Plus jamais un enfant victime d'inceste n'entendra qu'il était trop tard pour parler\" : le Sénat approuve l'imprescriptibilité des crimes sexuels commis sur les mineurs",
-          "lien": "https://www.franceinfo.fr/societe/harcelement-sexuel/plus-jamais-un-enfant-victime-d-inceste-n-entendra-qu-il-etait-trop-tard-pour-parler-le-senat-approuve-l-imprescriptibilite-des-crimes-sexuels-commis-sur-les-mineurs_8258195.html#xtor=RSS-3-[lestitres]",
-          "source": "franceinfo",
-          "date": "2026-10-29T10:37:22+01:00",
-          "resume": "Le Sénat a approuvé une proposition visant à rendre imprescriptibles les crimes sexuels commis sur des mineurs. Actuellement, les victimes de viols subis durant l'enfance disposent d'un délai de trente ans à compter de leur majorité pour porter plainte, une limite jugée insuffisante par plusieurs associations.",
-          "contexte": "L'évolution de la législation sur la prescription des infractions sexuelles répond à la libération de la parole et à la prise de conscience des traumatismes psychologiques de long terme, qui empêchent souvent les victimes de signaler les faits rapidement. Cette mesure législative doit encore suivre son parcours parlementaire pour être définitivement adoptée."
-        },
-        {
-          "titre": "Un deuxième suspect, âgé de 16 ans, mis en examen dans l'enquête sur la cyberattaque contre la Direction générale des finances publiques",
-          "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/un-deuxieme-suspect-age-de-16-ans-mis-en-examen-dans-l-enquete-sur-la-cyberattaque-contre-la-direction-generale-des-finances-publiques_8258519.html#xtor=RSS-3-[lestitres]",
-          "source": "franceinfo",
-          "date": "2026-10-29T10:34:10+01:00",
-          "resume": "Un deuxième adolescent âgé de 16 ans, surnommé \"Casquette\", a été mis en examen dans le cadre de l'enquête sur la cyberattaque et le vol de données visant la Direction générale des finances publiques. Il s'ajoute à un premier suspect de 18 ans, connu sous le pseudonyme \"ChatNoir\", les deux individus étant déjà poursuivis dans d'autres affaires de fuites de données.",
-          "contexte": "La recrudescence des cyberattaques ciblant des administrations publiques met en lumière la vulnérabilité des systèmes informatiques étatiques face à des groupes de pirates informatiques souvent jeunes mais organisés. Les enquêtes s'appuient sur la traçabilité numérique pour identifier les auteurs de ces vols d'informations sensibles."
-        }
-      ]
-    },
     "2026-10-30": {
       "morning_run": "2026-10-30T11:17:18.206713+01:00",
       "morning_items": [
@@ -3177,6 +3108,83 @@
           "image": "https://www.franceinfo.fr/pictures/vQn4LyxeQKbvQy79-rkH6UhCX14/0x0:1024x576/432x243/filters:format(jpg)/2026/12/13/6b1eac9b63a48723591554.jpg"
         }
       ]
+    },
+    "2026-12-14": {
+      "morning_run": "2026-12-14T20:46:25.601271+01:00",
+      "morning_items": [
+        {
+          "titre": "Sommet du G20 en Floride : Emmanuel Macron appelle Vladimir Poutine à mettre fin à la guerre en Ukraine s'il veut la levée des sanctions",
+          "lien": "https://www.franceinfo.fr/monde/g20/direct-sommet-du-g20-en-floride-la-russie-et-l-ukraine-veulent-parvenir-a-un-accord-declare-donald-trump_8329059.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo · franceinfo Monde",
+          "date": "2026-12-14T20:41:05+01:00",
+          "resume": "Le sommet du G20 s'est ouvert lundi à Miami, en Floride, réunissant les dirigeants des vingt premières puissances mondiales, avec la participation de Vladimir Poutine en visioconférence. À cette occasion, le président américain Donald Trump a affirmé que la Russie et l'Ukraine souhaitaient parvenir à un accord pour mettre fin au conflit. De son côté, Emmanuel Macron a appelé le président russe à cesser la guerre s'il souhaite obtenir la levée des sanctions économiques, tandis que Kiev a dénoncé les déclarations de Moscou.",
+          "contexte": "Le statut des sanctions économiques internationales et les conditions d'un cessez-le-feu restent au cœur des discussions diplomatiques multilatérales. Les sommets internationaux comme le G20 offrent un cadre direct de pression ou de négociation entre les grandes puissances sur les crises géopolitiques majeures. Les divergences persistent toutefois entre les exigences des alliés occidentaux de Kiev et les positions défendues par la Russie.",
+          "image": "https://www.franceinfo.fr/pictures/K8v8f49SwopXGPDFI-_b3hsKcPM/0x0:1200x675/432x243/filters:format(jpg)/2026/12/14/6b2045ffbd40d394977367.jpg"
+        },
+        {
+          "titre": "Trente ans après la disparition de Marion Wagon, le gouvernement va prendre un décret \"dans les prochains jours\" pour faire avancer l'enquête",
+          "lien": "https://www.franceinfo.fr/faits-divers/trente-ans-apres-la-disparition-de-marion-wagon-le-gouvernement-va-prendre-un-decret-dans-les-prochains-jours-pour-faire-avancer-l-enquete_8329200.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-14T20:39:31+01:00",
+          "resume": "Trente ans après la disparition de la jeune Marion Wagon en 1996, le gouvernement français a annoncé la publication prochaine d'un décret destiné à faire progresser l'enquête. Ce texte doit répondre favorablement à la demande formulée par le père de l'enfant auprès du chef de l'État. Il permettra d'intégrer l'empreinte génétique de la disparue dans le fichier national automatisé des empreintes génétiques (FNAEG).",
+          "contexte": "Le FNAEG, créé à l'origine pour les délinquants sexuels, a progressivement vu ses critères d'utilisation s'élargir pour les besoins judiciaires. Dans les dossiers de disparitions non élucidées de longue date, dits « cold cases », l'accès à ces bases de données génétiques modernisées représente souvent le dernier recours des enquêteurs pour identifier des correspondances avec des traces non attribuées.",
+          "image": "https://www.franceinfo.fr/pictures/5z49PXjaFYXWBkA6ruWAJmoHDw8/0x111:3040x1821/432x243/filters:format(jpg)/2026/12/14/6b20331aa5cba510917192.jpg"
+        },
+        {
+          "titre": "\"Il n'y a plus le droit à l'erreur\" : Marine Tondelier appelle Jean-Luc Mélenchon à avoir des \"mots forts\" contre l'antisémitisme",
+          "lien": "https://www.franceinfo.fr/elections/il-n-y-a-plus-le-droit-a-l-erreur-marine-tondelier-appelle-jean-luc-melenchon-a-avoir-des-mots-forts-contre-l-antisemitisme_8328945.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-14T20:37:19+01:00",
+          "resume": "Marine Tondelier, secrétaire nationale des Écologistes, a publiquement appelé son allié Jean-Luc Mélenchon à exprimer des « mots forts » contre l'antisémitisme. Elle a estimé qu'il n'y avait « plus le droit à l'erreur » sur cette question et a souhaité une prise de parole sincère du candidat de La France insoumise. Cette demande intervient alors que le parti écologiste a officialisé son soutien à la candidature de Jean-Luc Mélenchon pour la prochaine élection présidentielle.",
+          "contexte": "Les tensions et les accusations régulières d'ambiguïté sur l'antisémitisme créent régulièrement des frictions au sein des forces de gauche françaises. Alors que des démarches de rassemblement sont engagées en vue de l'élection présidentielle, les composantes de la coalition cherchent à dissiper les controverses récurrentes afin de consolider leur électorat et d'éviter les fragilités politiques face aux critiques de leurs adversaires.",
+          "image": "https://www.franceinfo.fr/pictures/I_EoDZguDqqRBW6O48MusmdtD1I/0x0:1200x675/432x243/filters:format(jpg)/2026/12/14/6b2043ab2fd8c978847109.jpg"
+        },
+        {
+          "titre": "En Israël, le gouvernement Eisenkot approuve une commission d'enquête indépendante sur les attentats terroristes du 7-Octobre",
+          "lien": "https://www.franceinfo.fr/monde/proche-orient/attaques-du-7-octobre/en-israel-le-gouvernement-du-nouveau-premier-ministre-approuve-une-commission-d-enquete-independante-sur-les-attentats-terroristes-du-7-octobre_8329254.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-14T20:31:13+01:00",
+          "resume": "Le nouveau gouvernement israélien dirigé par Gadi Eisenkot a validé la création d'une commission d'enquête indépendante consacrée aux attentats terroristes du 7 octobre 2023. Le Premier ministre a justifié cette démarche en déclarant qu'elle représentait le moyen le plus sûr de tirer les enseignements de ces événements. Il a souligné que ces travaux devaient permettre d'éviter qu'une catastrophe similaire ne se reproduise à l'avenir.",
+          "contexte": "En Israël, les défaillances politiques, militaires et du renseignement lors des attaques du 7-Octobre avaient suscité de vives critiques contre le précédent gouvernement, qui avait repoussé l'ouverture d'une commission indépendante tant que les combats se poursuivaient. La mise en place d'une telle instance répond à une forte attente de la société israélienne et des familles de victimes, soucieuses d'établir les responsabilités institutionnelles.",
+          "image": "https://www.franceinfo.fr/pictures/pBBKXH8LTDTu-Hd3_bgP8h5T-14/0x0:1200x675/432x243/filters:format(jpg)/2026/12/14/6b20397338c88775511721.jpg"
+        },
+        {
+          "titre": "Rima Hassan sanctionnée par le Parlement européen pour avoir perturbé une exposition sur le 7-Octobre",
+          "lien": "https://www.franceinfo.fr/monde/europe/union-europeenne/rima-hassan-sanctionnee-par-le-parlement-europeen-pour-avoir-perturbe-une-exposition-sur-le-7-octobre_8329230.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-14T20:26:42+01:00",
+          "resume": "L'eurodéputée française de La France insoumise, Rima Hassan, a fait l'objet d'une sanction officielle prononcée par le Parlement européen. Elle est accusée d'avoir renversé des drapeaux israélien et européen au cours d'une exposition consacrée aux attaques du 7-Octobre, survenue au début du mois d'octobre. En conséquence, l'élue est suspendue pendant deux mois de toute fonction de représentation de l'institution parlementaire européenne dans les instances interinstitutionnelles.",
+          "contexte": "Le règlement intérieur du Parlement européen encadre strictement le comportement des élus et prévoit des sanctions disciplinaires en cas de dégradation ou de perturbation des activités officielles dans l'enceinte de l'hémicycle. Ces règles visent généralement à maintenir la neutralité des espaces communs et à garantir la tenue pacifique des événements organisés par les groupes parlementaires.",
+          "image": "https://www.franceinfo.fr/pictures/jOKrCfUAZSqHeaw_C0auTQsJkU0/0x0:1024x576/432x243/filters:format(jpg)/2026/12/14/6b203eeb14db0799872740.jpg"
+        },
+        {
+          "titre": "Ce que vous pourrez désormais acheter ou non avec les titres-restaurant, dont l'utilisation a été réformée par les parlementaires",
+          "lien": "https://www.franceinfo.fr/economie/ce-que-vous-pourrez-desormais-acheter-ou-non-avec-les-titres-restaurant-dont-l-utilisation-a-ete-reformee-par-les-parlementaires_8328360.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-14T20:20:14+01:00",
+          "resume": "Le Parlement a définitivement entériné une réforme régissant les modalités d'utilisation des titres-restaurant. Cette nouvelle législation pérennise la possibilité d'utiliser ces moyens de paiement en supermarché pour régler l'ensemble des courses alimentaires. Le texte clarifie ainsi de manière durable la liste des produits éligibles et non éligibles pour les salariés bénéficiaires.",
+          "contexte": "La possibilité d'acheter des produits alimentaires non directement consommables en grande surface avait été initialement introduite à titre dérogatoire pour amortir l'impact de l'inflation sur le pouvoir d'achat des ménages. Ce dispositif a fait l'objet d'intenses débats entre les restaurateurs, qui craignaient une perte de clientèle au profit de la grande distribution, et les consommateurs soucieux de maîtriser leur budget alimentation au quotidien.",
+          "image": "https://www.franceinfo.fr/pictures/yct-WZtxhy7a4IbVQlbPo98Xt5E/0x420:4032x2688/432x243/filters:format(jpg)/2026/12/14/6b1fa6d0a182c063900409.jpg"
+        },
+        {
+          "titre": "Quatorze personnes interpellées dans plusieurs pays, dont la France, mises en cause dans une affaire de proxénétisme en bande organisée d'ampleur internationale",
+          "lien": "https://www.franceinfo.fr/faits-divers/quatorze-personnes-interpellees-dans-plusieurs-pays-dont-la-france-mises-en-cause-dans-une-affaire-de-proxenetisme-en-bande-organisee-d-ampleur-internationale_8329185.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-14T20:02:39+01:00",
+          "resume": "Quatorze individus ont été arrêtés lors d'une vaste opération de police coordonnée menée en France, en Espagne et en Colombie. Les enquêteurs ont mis au jour l'existence d'une organisation criminelle internationale spécialisée dans le proxénétisme en bande organisée. Sur le territoire français, quatre des personnes appréhendées ont déjà été formellement mises en examen par la justice.",
+          "contexte": "Les réseaux de traite des êtres humains et de proxénétisme reposent souvent sur des filières transfrontalières qui exploitent des victimes en situation de grande précarité importées depuis l'Amérique du Sud. Le démantèlement de telles structures nécessite une collaboration étroite entre les polices judiciaires et les magistrats de plusieurs continents pour tracer les flux financiers et sécuriser les arrestations simultanées.",
+          "image": "https://www.franceinfo.fr/pictures/m5_Fo7rplQMt7nalgEvFcfKqPnI/0x0:5581x3139/432x243/filters:format(jpg)/2026/12/14/6b203d2600304431406645.jpg"
+        },
+        {
+          "titre": "Du champagne au comté, le réchauffement climatique oblige de nombreuses AOP à demander des assouplissements de cahier des charges",
+          "lien": "https://www.lemonde.fr/planete/article/2026/12/14/du-champagne-au-comte-le-rechauffement-climatique-oblige-de-nombreuses-aop-a-demander-des-assouplissements-de-cahier-des-charges_6821623_3244.html",
+          "source": "Le Monde",
+          "date": "2026-12-14T20:00:08+01:00",
+          "resume": "Une étude publiée lundi par un organisme de recherche britannique révèle une hausse majeure des demandes de dérogation aux cahiers des charges des appellations d'origine protégée (AOP) en 2026. Des productions emblématiques comme le champagne ou le fromage de comté sont directement concernées par cette tendance. Ces requêtes d'assouplissement sont motivées par les effets de plus en plus marqués du réchauffement climatique sur les méthodes de production traditionnelles.",
+          "contexte": "Les cahiers des charges des AOP imposent des critères stricts sur les dates de récolte, les cépages, l'alimentation des animaux ou les rendements pour garantir l'authenticité et la typicité du terroir. Face aux sécheresses accrues, aux canicules et aux dérèglements saisonniers, les producteurs sont contraints de modifier leurs pratiques agricoles historiques pour maintenir la viabilité économique de leurs filières sans perdre leurs précieux labels.",
+          "image": "https://img.lemde.fr/2026/12/14/688/0/8256/4128/644/322/60/0/6c47b87_upload-1-w2bv4s1fs1hd-afp-20261210-e2363lj-v1-highres-franceindustryfoodcheese.jpg"
+        }
+      ]
     }
   },
   "culture_seen": [
@@ -3326,6 +3334,9 @@
     "La naissance du judo",
     "La partition de la Corée",
     "La barrière hémato-encéphalique",
-    "La supraconductivité"
+    "La supraconductivité",
+    "L'axolotl, champion de la régénération",
+    "Le Fosbury-flop et la révolution du saut en hauteur",
+    "L'invention accidentelle du four à micro-ondes"
   ]
 }
