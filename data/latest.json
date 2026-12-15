@@ -1,391 +1,152 @@
 {
-  "date": "2026-12-15",
-  "mode": "evening",
-  "updated": "2026-12-15T14:44:24.389424+01:00",
+  "date": "2026-12-16",
+  "mode": "morning",
+  "updated": "2026-12-16T00:32:29.499670+01:00",
   "deja_presente": [
     {
-      "titre": "Sommet du G20 en Floride : Emmanuel Macron appelle Vladimir Poutine à mettre fin à la guerre en Ukraine s'il veut la levée des sanctions",
-      "lien": "https://www.franceinfo.fr/monde/g20/direct-sommet-du-g20-en-floride-la-russie-et-l-ukraine-veulent-parvenir-a-un-accord-declare-donald-trump_8329059.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo · franceinfo Monde",
-      "date": "2026-12-14T20:41:05+01:00",
-      "resume": "Le sommet du G20 s'est ouvert lundi à Miami, en Floride, réunissant les dirigeants des vingt premières puissances mondiales, avec la participation de Vladimir Poutine en visioconférence. À cette occasion, le président américain Donald Trump a affirmé que la Russie et l'Ukraine souhaitaient parvenir à un accord pour mettre fin au conflit. De son côté, Emmanuel Macron a appelé le président russe à cesser la guerre s'il souhaite obtenir la levée des sanctions économiques, tandis que Kiev a dénoncé les déclarations de Moscou.",
-      "contexte": "Le statut des sanctions économiques internationales et les conditions d'un cessez-le-feu restent au cœur des discussions diplomatiques multilatérales. Les sommets internationaux comme le G20 offrent un cadre direct de pression ou de négociation entre les grandes puissances sur les crises géopolitiques majeures. Les divergences persistent toutefois entre les exigences des alliés occidentaux de Kiev et les positions défendues par la Russie.",
-      "image": "https://www.franceinfo.fr/pictures/K8v8f49SwopXGPDFI-_b3hsKcPM/0x0:1200x675/432x243/filters:format(jpg)/2026/12/14/6b2045ffbd40d394977367.jpg"
+      "titre": "EN DIRECT, G20 de Miami : plusieurs dirigeants soulignent l’impératif de réguler la croissance de l’IA",
+      "lien": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-plusieurs-dirigeants-soulignent-l-imperatif-de-reguler-la-croissance-de-l-ia_6821562_3210.html",
+      "source": "Le Monde · France 24",
+      "date": "2026-12-15T01:18:20+01:00",
+      "resume": "Réunis pour deux jours à Miami dans un golf de Donald Trump, 35 dirigeants du G20 et de pays invités poursuivent leurs discussions axées sur le commerce et l'énergie, en l'absence de l'Afrique du Sud qui n'a pas été conviée. Le président américain a formellement exclu la question climatique de l'ordre du jour, alors que les pays du G20 concentrent 76 % des émissions mondiales de gaz à effet de serre. Les débats portent également sur la régulation de l'intelligence artificielle ainsi que sur la guerre en Ukraine, Vladimir Poutine étant intervenu par visioconférence face à des dirigeants européens unis pour lui répondre.",
+      "contexte": "Ce sommet illustre la volonté de l'administration américaine d'imposer ses priorités diplomatiques en écartant les engagements multilatéraux traditionnels sur l'environnement. Le contraste est particulièrement marqué sur les nouvelles technologies, où Washington privilégie généralement la dérégulation face aux appels internationaux pour encadrer l'IA.",
+      "image": "https://img.lemde.fr/2026/12/14/837/0/5703/2851/644/322/60/0/2d59fc9_ftp-1-dmfn01ejxsih-2309918370.jpg"
     },
     {
-      "titre": "Trente ans après la disparition de Marion Wagon, le gouvernement va prendre un décret \"dans les prochains jours\" pour faire avancer l'enquête",
-      "lien": "https://www.franceinfo.fr/faits-divers/trente-ans-apres-la-disparition-de-marion-wagon-le-gouvernement-va-prendre-un-decret-dans-les-prochains-jours-pour-faire-avancer-l-enquete_8329200.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-14T20:39:31+01:00",
-      "resume": "Trente ans après la disparition de la jeune Marion Wagon en 1996, le gouvernement français a annoncé la publication prochaine d'un décret destiné à faire progresser l'enquête. Ce texte doit répondre favorablement à la demande formulée par le père de l'enfant auprès du chef de l'État. Il permettra d'intégrer l'empreinte génétique de la disparue dans le fichier national automatisé des empreintes génétiques (FNAEG).",
-      "contexte": "Le FNAEG, créé à l'origine pour les délinquants sexuels, a progressivement vu ses critères d'utilisation s'élargir pour les besoins judiciaires. Dans les dossiers de disparitions non élucidées de longue date, dits « cold cases », l'accès à ces bases de données génétiques modernisées représente souvent le dernier recours des enquêteurs pour identifier des correspondances avec des traces non attribuées.",
-      "image": "https://www.franceinfo.fr/pictures/5z49PXjaFYXWBkA6ruWAJmoHDw8/0x111:3040x1821/432x243/filters:format(jpg)/2026/12/14/6b20331aa5cba510917192.jpg"
+      "titre": "La Corée du Nord veut réviser sa stratégie de défense nucléaire et accélérer son programme",
+      "lien": "https://www.france24.com/fr/asie-pacifique/20261214-coree-du-nord-reviser-strategie-defense-nucleaire-accelerer-programme-kim-jong-un",
+      "source": "France 24",
+      "date": "2026-12-15T00:30:34+01:00",
+      "resume": "La Corée du Nord a annoncé mardi son intention de réviser sa stratégie de défense nucléaire afin d'accélérer le développement de son arsenal militaire. Cette décision a été formulée au lendemain d'une visite du dirigeant Kim Jong-un sur une base d'armes nucléaires. Pyongyang justifie ces orientations par des menaces sécuritaires attribuées aux États-Unis, à la Corée du Sud et au Japon.",
+      "contexte": "La péninsule coréenne connaît une montée régulière des tensions géopolitiques en raison des exercices conjoints menés par Washington et ses alliés asiatiques face aux tirs d'essais nord-coréens. En renforçant sa doctrine de dissuasion, le régime nord-coréen cherche généralement à consolider son statut de puissance atomique irréversible.",
+      "image": "https://s.france24.com/media/display/7447d676-f815-11f1-b529-81092073cb3d/w:1024/p:16x9/2026-12-14T221617Z-718244699-RC2BVOA41BZ4-RTRMADP-3-NORTHKOREA-NUCLEAR.jpg"
     },
     {
-      "titre": "\"Il n'y a plus le droit à l'erreur\" : Marine Tondelier appelle Jean-Luc Mélenchon à avoir des \"mots forts\" contre l'antisémitisme",
-      "lien": "https://www.franceinfo.fr/elections/il-n-y-a-plus-le-droit-a-l-erreur-marine-tondelier-appelle-jean-luc-melenchon-a-avoir-des-mots-forts-contre-l-antisemitisme_8328945.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-14T20:37:19+01:00",
-      "resume": "Marine Tondelier, secrétaire nationale des Écologistes, a publiquement appelé son allié Jean-Luc Mélenchon à exprimer des « mots forts » contre l'antisémitisme. Elle a estimé qu'il n'y avait « plus le droit à l'erreur » sur cette question et a souhaité une prise de parole sincère du candidat de La France insoumise. Cette demande intervient alors que le parti écologiste a officialisé son soutien à la candidature de Jean-Luc Mélenchon pour la prochaine élection présidentielle.",
-      "contexte": "Les tensions et les accusations régulières d'ambiguïté sur l'antisémitisme créent régulièrement des frictions au sein des forces de gauche françaises. Alors que des démarches de rassemblement sont engagées en vue de l'élection présidentielle, les composantes de la coalition cherchent à dissiper les controverses récurrentes afin de consolider leur électorat et d'éviter les fragilités politiques face aux critiques de leurs adversaires.",
-      "image": "https://www.franceinfo.fr/pictures/I_EoDZguDqqRBW6O48MusmdtD1I/0x0:1200x675/432x243/filters:format(jpg)/2026/12/14/6b2043ab2fd8c978847109.jpg"
+      "titre": "RDC : Félix Tshisekedi relance l’appel au dialogue national",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261214-rdc-f%C3%A9lix-tshisekedi-relance-l-appel-au-dialogue-national",
+      "source": "France 24",
+      "date": "2026-12-15T00:13:51+01:00",
+      "resume": "Le président de la République démocratique du Congo Félix Tshisekedi a renouvelé un appel au dialogue national lors de son allocution annuelle. Son intervention a passé en revue les principales difficultés actuelles du pays, marquées par des tensions politiques, la persistance de l'insécurité dans l'Est, la hausse du coût de la vie et des pénuries d'approvisionnement en carburant.",
+      "contexte": "La RDC traverse une période de forte instabilité sécuritaire liée à la résurgence de groupes armés comme le M23 dans ses provinces orientales. Ces crises sécuritaires et économiques accentuent les divisions avec l'opposition, incitant régulièrement le pouvoir en place à plaider pour une cohésion politique interne.",
+      "image": "https://s.france24.com/media/display/c451da3e-f812-11f1-b240-e3cb4e4733e8/w:1024/p:16x9/capture-4106f808.jpg"
     },
     {
-      "titre": "En Israël, le gouvernement Eisenkot approuve une commission d'enquête indépendante sur les attentats terroristes du 7-Octobre",
-      "lien": "https://www.franceinfo.fr/monde/proche-orient/attaques-du-7-octobre/en-israel-le-gouvernement-du-nouveau-premier-ministre-approuve-une-commission-d-enquete-independante-sur-les-attentats-terroristes-du-7-octobre_8329254.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-14T20:31:13+01:00",
-      "resume": "Le nouveau gouvernement israélien dirigé par Gadi Eisenkot a validé la création d'une commission d'enquête indépendante consacrée aux attentats terroristes du 7 octobre 2023. Le Premier ministre a justifié cette démarche en déclarant qu'elle représentait le moyen le plus sûr de tirer les enseignements de ces événements. Il a souligné que ces travaux devaient permettre d'éviter qu'une catastrophe similaire ne se reproduise à l'avenir.",
-      "contexte": "En Israël, les défaillances politiques, militaires et du renseignement lors des attaques du 7-Octobre avaient suscité de vives critiques contre le précédent gouvernement, qui avait repoussé l'ouverture d'une commission indépendante tant que les combats se poursuivaient. La mise en place d'une telle instance répond à une forte attente de la société israélienne et des familles de victimes, soucieuses d'établir les responsabilités institutionnelles.",
-      "image": "https://www.franceinfo.fr/pictures/pBBKXH8LTDTu-Hd3_bgP8h5T-14/0x0:1200x675/432x243/filters:format(jpg)/2026/12/14/6b20397338c88775511721.jpg"
-    },
-    {
-      "titre": "Rima Hassan sanctionnée par le Parlement européen pour avoir perturbé une exposition sur le 7-Octobre",
-      "lien": "https://www.franceinfo.fr/monde/europe/union-europeenne/rima-hassan-sanctionnee-par-le-parlement-europeen-pour-avoir-perturbe-une-exposition-sur-le-7-octobre_8329230.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-14T20:26:42+01:00",
-      "resume": "L'eurodéputée française de La France insoumise, Rima Hassan, a fait l'objet d'une sanction officielle prononcée par le Parlement européen. Elle est accusée d'avoir renversé des drapeaux israélien et européen au cours d'une exposition consacrée aux attaques du 7-Octobre, survenue au début du mois d'octobre. En conséquence, l'élue est suspendue pendant deux mois de toute fonction de représentation de l'institution parlementaire européenne dans les instances interinstitutionnelles.",
-      "contexte": "Le règlement intérieur du Parlement européen encadre strictement le comportement des élus et prévoit des sanctions disciplinaires en cas de dégradation ou de perturbation des activités officielles dans l'enceinte de l'hémicycle. Ces règles visent généralement à maintenir la neutralité des espaces communs et à garantir la tenue pacifique des événements organisés par les groupes parlementaires.",
-      "image": "https://www.franceinfo.fr/pictures/jOKrCfUAZSqHeaw_C0auTQsJkU0/0x0:1024x576/432x243/filters:format(jpg)/2026/12/14/6b203eeb14db0799872740.jpg"
-    },
-    {
-      "titre": "Ce que vous pourrez désormais acheter ou non avec les titres-restaurant, dont l'utilisation a été réformée par les parlementaires",
-      "lien": "https://www.franceinfo.fr/economie/ce-que-vous-pourrez-desormais-acheter-ou-non-avec-les-titres-restaurant-dont-l-utilisation-a-ete-reformee-par-les-parlementaires_8328360.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-14T20:20:14+01:00",
-      "resume": "Le Parlement a définitivement entériné une réforme régissant les modalités d'utilisation des titres-restaurant. Cette nouvelle législation pérennise la possibilité d'utiliser ces moyens de paiement en supermarché pour régler l'ensemble des courses alimentaires. Le texte clarifie ainsi de manière durable la liste des produits éligibles et non éligibles pour les salariés bénéficiaires.",
-      "contexte": "La possibilité d'acheter des produits alimentaires non directement consommables en grande surface avait été initialement introduite à titre dérogatoire pour amortir l'impact de l'inflation sur le pouvoir d'achat des ménages. Ce dispositif a fait l'objet d'intenses débats entre les restaurateurs, qui craignaient une perte de clientèle au profit de la grande distribution, et les consommateurs soucieux de maîtriser leur budget alimentation au quotidien.",
-      "image": "https://www.franceinfo.fr/pictures/yct-WZtxhy7a4IbVQlbPo98Xt5E/0x420:4032x2688/432x243/filters:format(jpg)/2026/12/14/6b1fa6d0a182c063900409.jpg"
-    },
-    {
-      "titre": "Quatorze personnes interpellées dans plusieurs pays, dont la France, mises en cause dans une affaire de proxénétisme en bande organisée d'ampleur internationale",
-      "lien": "https://www.franceinfo.fr/faits-divers/quatorze-personnes-interpellees-dans-plusieurs-pays-dont-la-france-mises-en-cause-dans-une-affaire-de-proxenetisme-en-bande-organisee-d-ampleur-internationale_8329185.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-14T20:02:39+01:00",
-      "resume": "Quatorze individus ont été arrêtés lors d'une vaste opération de police coordonnée menée en France, en Espagne et en Colombie. Les enquêteurs ont mis au jour l'existence d'une organisation criminelle internationale spécialisée dans le proxénétisme en bande organisée. Sur le territoire français, quatre des personnes appréhendées ont déjà été formellement mises en examen par la justice.",
-      "contexte": "Les réseaux de traite des êtres humains et de proxénétisme reposent souvent sur des filières transfrontalières qui exploitent des victimes en situation de grande précarité importées depuis l'Amérique du Sud. Le démantèlement de telles structures nécessite une collaboration étroite entre les polices judiciaires et les magistrats de plusieurs continents pour tracer les flux financiers et sécuriser les arrestations simultanées.",
-      "image": "https://www.franceinfo.fr/pictures/m5_Fo7rplQMt7nalgEvFcfKqPnI/0x0:5581x3139/432x243/filters:format(jpg)/2026/12/14/6b203d2600304431406645.jpg"
-    },
-    {
-      "titre": "Du champagne au comté, le réchauffement climatique oblige de nombreuses AOP à demander des assouplissements de cahier des charges",
-      "lien": "https://www.lemonde.fr/planete/article/2026/12/14/du-champagne-au-comte-le-rechauffement-climatique-oblige-de-nombreuses-aop-a-demander-des-assouplissements-de-cahier-des-charges_6821623_3244.html",
-      "source": "Le Monde",
-      "date": "2026-12-14T20:00:08+01:00",
-      "resume": "Une étude publiée lundi par un organisme de recherche britannique révèle une hausse majeure des demandes de dérogation aux cahiers des charges des appellations d'origine protégée (AOP) en 2026. Des productions emblématiques comme le champagne ou le fromage de comté sont directement concernées par cette tendance. Ces requêtes d'assouplissement sont motivées par les effets de plus en plus marqués du réchauffement climatique sur les méthodes de production traditionnelles.",
-      "contexte": "Les cahiers des charges des AOP imposent des critères stricts sur les dates de récolte, les cépages, l'alimentation des animaux ou les rendements pour garantir l'authenticité et la typicité du terroir. Face aux sécheresses accrues, aux canicules et aux dérèglements saisonniers, les producteurs sont contraints de modifier leurs pratiques agricoles historiques pour maintenir la viabilité économique de leurs filières sans perdre leurs précieux labels.",
-      "image": "https://img.lemde.fr/2026/12/14/688/0/8256/4128/644/322/60/0/6c47b87_upload-1-w2bv4s1fs1hd-afp-20261210-e2363lj-v1-highres-franceindustryfoodcheese.jpg"
+      "titre": "Aux États-Unis, un juge rejette des poursuites contre l'ex-patron du FBI James Comey",
+      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261214-etats-unis-juge-rejette-poursuites-contre-ex-patron-fbi-james-comey",
+      "source": "France 24",
+      "date": "2026-12-15T00:10:15+01:00",
+      "resume": "Un juge fédéral américain a rejeté lundi les poursuites pénales engagées contre l'ancien directeur du FBI James Comey. Ce dernier était accusé par le ministère de la Justice d'avoir divulgué des informations classées secrètes relatives à ses échanges officiels. James Comey avait été limogé de ses fonctions en 2017 par Donald Trump lors de son premier mandat présidentiel.",
+      "contexte": "Les relations entre l'ex-patron du bureau d'enquête fédéral et Donald Trump ont longtemps alimenté d'intenses controverses politiques aux États-Unis, notamment autour de l'enquête sur l'ingérence russe de 2016. L'abandon de ces poursuites met fin à un contentieux judiciaire de premier plan sur la gestion des notes confidentielles des hauts fonctionnaires.",
+      "image": "https://s.france24.com/media/display/c6932f14-f812-11f1-80a4-a9ed2c28c102/w:1024/p:16x9/AP25268458319853.jpg"
     }
   ],
   "depuis_hier": [
     {
-      "titre": "EN DIRECT, guerre en Ukraine : La Russie et l’Ukraine confirment des cessez-le-feu pendant les fêtes",
-      "lien": "https://www.lemonde.fr/international/live/2026/12/14/en-direct-guerre-en-ukraine-la-russie-et-l-ukraine-confirment-des-cessez-le-feu-pendant-les-fetes_6821338_3210.html",
+      "titre": "Présidentielle 2027 : Emmanuel Macron encore un peu plus sous pression pour avancer la date de l’élection",
+      "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-emmanuel-macron-encore-un-peu-plus-sous-pression-pour-avancer-la-date-de-l-election_6821918_6205049.html",
       "source": "Le Monde",
-      "date": "2026-12-14T22:43:20+01:00",
-      "resume": "La Russie et l’Ukraine ont confirmé lundi l'observation de trois cessez-le-feu militaires à l'occasion des fêtes de fin d'année. Ces trêves temporaires doivent s'appliquer pour Noël, pour le jour de l’An et lors du Noël orthodoxe russe. Cet accord intervient dans la continuité de propositions formulées la semaine précédente par Donald Trump.",
-      "contexte": "Depuis le déclenchement de l'invasion russe en 2022, les pauses dans les combats sont restées extrêmement rares et fragiles le long de la ligne de front. Si ces trêves peuvent offrir un répit humanitaire ponctuel, elles ne constituent pas encore un accord de paix durable ni un arrêt définitif des hostilités.",
-      "image": "https://img.lemde.fr/2026/12/10/476/0/5710/2855/644/322/60/0/a0e506f_ftp-1-o3z8vkqlauwg-afp-e26w3nq.jpg"
+      "date": "2026-12-15T23:44:18+01:00",
+      "resume": "Les représentants des forces politiques françaises se sont réunis mardi 15 décembre au ministère de l'Intérieur pour discuter du calendrier électoral sans parvenir à un consensus. Une majorité des acteurs s'est toutefois prononcée pour avancer le scrutin présidentiel d'une semaine. La décision d'entériner ou non ce changement de calendrier revient désormais à l'exécutif.",
+      "contexte": "La fixation des dates d'une élection majeure fait souvent l'objet de vifs débats, car elle peut avoir un impact sur le taux de participation, notamment en fonction des vacances scolaires ou des jours fériés de mai. En France, le calendrier doit également articuler l'élection présidentielle et les élections législatives qui suivent, afin de respecter les délais constitutionnels de passation et de renouvellement des pouvoirs.",
+      "image": "https://img.lemde.fr/2026/12/13/358/0/4294/2147/644/322/60/0/0189a58_ftp-1-kyvqrcdxgotf-afp-e2dy7y4.jpg"
     },
     {
-      "titre": "Au Sénégal, Bassirou Diomaye Faye adopte le budget 2027 par décret pour débloquer l'aide du FMI",
-      "lien": "https://www.france24.com/fr/afrique/20261214-au-s%C3%A9n%C3%A9gal-bassirou-diamoye-faye-adopte-le-budget-2027-par-d%C3%A9cret-pour-d%C3%A9bloquer-l-aide-du-fmi",
+      "titre": "Emmanuel Macron appelle le RN à \"tirer les conclusions\" de l'opposition de la famille de Ginette Kolinka à sa présence à l'hommage national",
+      "lien": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-tirer-les-conclusions-de-l-opposition-de-la-famille-a-sa-presence_8330961.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-15T23:42:40+01:00",
+      "resume": "Depuis le sommet du G20 à Miami, Emmanuel Macron a réagi à la polémique entourant l'hommage national rendu à Ginette Kolinka. Le président de la République a appelé le Rassemblement national à tirer les conclusions de l'opposition exprimée par la famille de l'ancienne déportée quant à sa présence. Il a estimé que les engagements de la rescapée et le vœu des siens devaient guider l'attitude de chacun.",
+      "contexte": "Ginette Kolinka, figure majeure de la mémoire de la Shoah et rescapée des camps d'extermination, a consacré plusieurs décennies de sa vie à témoigner auprès de la jeunesse. En France, la présence du RN aux hommages liés à la Seconde Guerre mondiale suscite fréquemment de vifs débats, en raison des racines historiques du Front national, cofondé notamment par des personnalités collaborationnistes ou négationnistes.",
+      "image": "https://www.franceinfo.fr/pictures/9OKJfNoha1B6btyze86TJPu7iIY/0x0:1200x675/432x243/filters:format(jpg)/2026/12/15/6b21c21331aab657279519.jpg"
+    },
+    {
+      "titre": "Ukraine en direct : sept morts dans une attaque de missiles balistiques sur Kiev",
+      "lien": "https://www.france24.com/fr/europe/20261215-en-direct-ukraine-russie-attaques-missiles-balistiques-kiev-morts-zelensky-poutine",
       "source": "France 24",
-      "date": "2026-12-14T22:13:05+01:00",
-      "resume": "Le président sénégalais Bassirou Diomaye Faye a promulgué lundi le budget national de 2027 par décret présidentiel. Cette décision contourne le blocage de l'Assemblée nationale, où l'opposition contestait le texte financier. L'adoption définitive du budget constituait une exigence formulée par le Fonds monétaire international pour débloquer un programme de soutien financier, destiné à répondre à la crise de la dette qui affecte le pays depuis mars 2025.",
-      "contexte": "Ce recours aux prérogatives réglementaires vise à éviter une paralysie de l'administration et à rassurer les bailleurs de fonds internationaux. L'exécutif sénégalais cherche ainsi à stabiliser rapidement ses comptes publics pour préserver la confiance des marchés financiers dans un contexte budgétaire sous tension.",
-      "image": "https://s.france24.com/media/display/8665b1b4-f7f9-11f1-b9c0-2dd007c79b74/w:1024/p:16x9/2026-11-30T095523Z-2133500927-RC24LOAG3V4M-RTRMADP-3-SENEGAL-POLITICS.jpg"
+      "date": "2026-12-15T23:40:56+01:00",
+      "resume": "Une attaque de missiles balistiques russes a fait au moins sept morts mardi soir à Kiev et provoqué des coupures de chauffage dans la capitale ukrainienne. En parallèle, Kiev et Moscou ont mené un échange de 500 prisonniers de guerre dans chaque camp. Les autorités ont décrit cette opération comme la première étape d'un échange d'une ampleur inédite, issu de pourparlers tenus le mois précédent.",
+      "contexte": "Les frappes contre la capitale s'inscrivent dans une stratégie récurrente visant à endommager les infrastructures civiles et énergétiques pour déstabiliser l'arrière ukrainien. Malgré la violence continue des affrontements, l'échange de prisonniers montre que des canaux de discussion ciblés subsistent entre les deux pays, souvent facilités par des médiateurs étrangers. Ces avancées humanitaires ponctuelles n'ont toutefois pas permis d'engager de réelles négociations en vue d'un cessez-le-feu.",
+      "image": "https://s.france24.com/media/display/eceb67ec-f8d7-11f1-b36a-dda51d11c6f2/w:1024/p:16x9/AP26349762943749.jpg"
     },
     {
-      "titre": "Un serpent dans la bouche de la Vierge Marie ? L'IA et Moscou derrière ces théories complotistes",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261214-un-serpent-dans-la-bouche-de-la-vierge-marie-l-ia-et-moscou-derri%C3%A8re-ces-th%C3%A9ories-complotistes",
+      "titre": "\"C'est le voyage de la mort, c'est du suicide\" : douze jours en enfer des traversées clandestines",
+      "lien": "https://www.franceinfo.fr/monde/europe/migrants/c-est-le-voyage-de-la-mort-c-est-du-suicide-douze-jours-en-enfer-des-traversees-clandestines_8330853.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-15T23:37:07+01:00",
+      "resume": "De nombreux migrants et réfugiés continuent d'embarquer quotidiennement à bord de pirogues de fortune depuis les côtes ouest-africaines pour tenter de gagner l'Europe. Cette traversée maritime de l'océan Atlantique dure en moyenne une douzaine de jours dans des conditions de très grande précarité. Ce périple clandestin particulièrement périlleux provoque régulièrement des naufrages mortels.",
+      "contexte": "La route des Canaries est répertoriée par les organisations internationales comme l'une des voies migratoires les plus dangereuses de la planète. Les départs s'expliquent généralement par la dégradation des conditions socio-économiques, l'absence d'emploi pour la jeunesse et les conflits locaux dans la zone sahélienne. Face à l'absence de voies légales d'immigration, les candidats à l'exil continuent de risquer leur vie auprès de réseaux de passeurs.",
+      "image": "https://www.franceinfo.fr/pictures/dZ56a-hWpYhGQi0QRloPPlEqO5w/0x10:1455x829/432x243/filters:format(jpg)/2026/12/15/6b219b29692b0228219542.jpg"
+    },
+    {
+      "titre": "Allemagne : le dirigeant de Saxe-Anhalt s'engage à appliquer sa politique anti-immigration",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261215-allemagne-le-dirigeant-de-saxe-anhalt-s-engage-%C3%A0-appliquer-sa-politique-anti-immigration",
       "source": "France 24",
-      "date": "2026-12-14T22:04:12+01:00",
-      "resume": "De fausses informations et des accusations de satanisme visent les nouveaux vitraux installés dans la cathédrale Notre-Dame de Paris, où certains prétendent déceler un serpent dans la bouche de la Vierge Marie. Ces polémiques reposent sur des visuels générés par intelligence artificielle ou sur des interprétations de formes fortuites. Un rapport signale également le rôle actif de réseaux de propagande russes dans l'amplification de cette controverse sur Internet.",
-      "contexte": "Les opérations de désinformation étrangère exploitent couramment des symboles patrimoniaux ou religieux pour attiser les clivages culturels dans les démocraties occidentales. La réouverture de la cathédrale parisienne fait l'objet d'une forte attention médiatique, ce qui en fait un sujet propice à la viralité en ligne.",
-      "image": "https://s.france24.com/media/display/0d7f44de-f800-11f1-8495-39a63247833c/w:1024/p:16x9/capture-9f8718b4.jpg"
+      "date": "2026-12-15T23:25:06+01:00",
+      "resume": "Lors de son premier discours officiel devant le parlement régional mardi, le ministre-président de Saxe-Anhalt s'est engagé à durcir la politique migratoire de son Land. Le responsable allemand a promis d'intensifier et d'accélérer les expulsions de migrants en situation irrégulière. Il a également annoncé vouloir développer des mesures incitatives pour favoriser les départs volontaires.",
+      "contexte": "La gestion des flux migratoires et de l'asile est redevenue un thème central du débat politique allemand, particulièrement dans les régions orientales où l'extrême droite enregistre de forts scores électoraux. Les dirigeants régionaux subissent une forte pression populaire et électorale les poussant à afficher une fermeté accrue sur les reconduites à la frontière pour contenir la contestation politique.",
+      "image": "https://s.france24.com/media/display/a4afe0c6-f8cc-11f1-9ca0-dda51d11c6f2/w:1024/p:16x9/FR-20261215-190136-190426-CS.jpg"
     },
     {
-      "titre": "Raoni: la mort du gardien de l'Amazonie",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261214-raoni-la-mort-du-gardien-de-l-amazonie",
+      "titre": "France 24 au Darfour, au cœur d’une région ravagée par la guerre et la famine",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261215-france-24-au-darfour-au-c%C5%93ur-d-une-r%C3%A9gion-ravag%C3%A9e-par-la-guerre-et-la-famine",
       "source": "France 24",
-      "date": "2026-12-14T21:53:25+01:00",
-      "resume": "Le chef indigène Raoni Metuktire, figure emblématique de la défense de l'Amazonie et du peuple kayapo, est décédé. Révélé au grand public à la fin des années 1970 par un documentaire puis par une campagne mondiale menée en 1989 avec le chanteur Sting, il s'est éteint un mois après la reconnaissance des droits de sa tribu sur leurs terres ancestrales par le président brésilien. Il a consacré l'ensemble de sa vie à la lutte contre la déforestation et à la protection des droits autochtones.",
-      "contexte": "Reconnaissable à son grand labret traditionnel, Raoni a été le porte-voix international des peuples amérindiens face aux pressions de l'agrobusiness et de l'exploitation minière. Sa disparition marque la fin d'une époque pour le militantisme environnemental brésilien, alors que les pressions écologiques sur le bassin amazonien demeurent aiguës.",
-      "image": "https://s.france24.com/media/display/74d111b4-f7fe-11f1-b2cf-2dd007c79b74/w:1024/p:16x9/add2a3352da79786e948f956ae9e71a2a558f1a8.jpg"
+      "date": "2026-12-15T23:10:01+01:00",
+      "resume": "Au Soudan, les affrontements armés continuent d'engendrer d'importants déplacements de civils, en particulier dans la région du Darfour. Cette guerre s'accompagne d'une grave crise alimentaire provoquée par la sécheresse, des récoltes très faibles et la paralysie des services de base. Les structures hospitalières locales constatent une hausse rapide et inquiétante des cas de malnutrition.",
+      "contexte": "Le Soudan est plongé depuis 2023 dans une guerre civile opposant l'armée régulière aux forces paramilitaires, ce qui a provoqué l'une des pires catastrophes humanitaires au monde. L'acheminement de l'aide alimentaire et médicale reste régulièrement entravé par les combats, les pillages et les blocages administratifs. Sans rétablissement rapide des circuits d'approvisionnement et sans cessez-le-feu, le risque d'une famine généralisée menace plusieurs millions d'habitants.",
+      "image": "https://s.france24.com/media/display/5b4b95c8-f8cd-11f1-bcac-c96e65c7c051/w:1024/p:16x9/FR-20261215-153227-153906-CS.jpg"
     },
     {
-      "titre": "« Il avait le pouvoir de vie ou de mort, d’ouvrir ou de fermer la barrière » : Madjaliwa Safari condamné à dix-huit années de prison par la justice française pour son rôle dans le génocide des Tutsi au Rwanda",
-      "lien": "https://www.lemonde.fr/afrique/article/2026/12/14/il-avait-le-pouvoir-de-vie-ou-de-mort-d-ouvrir-ou-de-fermer-la-barriere-madjaliwa-safari-condamne-a-dix-huit-annees-de-prison-par-la-justice-francaise-pour-son-role-dans-le-genocide-des-tutsi-au-rwanda_6821629_3212.html",
-      "source": "Le Monde",
-      "date": "2026-12-14T21:30:01+01:00",
-      "resume": "La cour d’assises de Paris a condamné lundi Madjaliwa Safari à dix-huit ans de réclusion criminelle pour son rôle dans le génocide des Tutsi au Rwanda en 1994. Cet ancien commerçant de 61 ans, qui avait été arrêté près de Tours en 2023, a été reconnu coupable de complicité de génocide et de crimes contre l’humanité par aide et assistance. Les débats ont notamment mis en lumière son contrôle des barrières où se décidait le sort des victimes.",
-      "contexte": "Cette décision s'inscrit dans le cadre de la compétence universelle de la justice française, qui lui permet de juger les crimes les plus graves commis à l'étranger lorsque les suspects se trouvent sur son sol. Plus de trente ans après les massacres, le pôle judiciaire spécialisé de Paris continue de traiter plusieurs dossiers liés aux événements du Rwanda.",
-      "image": "https://img.lemde.fr/2026/12/14/625/0/7488/3744/644/322/60/0/e2dc7f6_upload-1-w02sdxxprfak-afp-20231214-346a2vh-v4-highres-rwandawargenocide.jpg"
-    },
-    {
-      "titre": "Le Maroc nomme Zineb Bentahila ambassadrice du Maroc en Israël, une première",
-      "lien": "https://www.france24.com/fr/afrique/20261214-maroc-nomme-zineb-bentahila-ambassadrice-en-israel-premi%C3%A8re",
+      "titre": "Arménie-Azerbaïdjan, la \"route Trump\" au cœur d’un nouvel accord de paix",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261215-arm%C3%A9nie-azerba%C3%AFdjan-la-route-trump-au-c%C5%93ur-d-un-nouvel-accord-de-paix",
       "source": "France 24",
-      "date": "2026-12-14T21:07:47+01:00",
-      "resume": "Le Maroc a officialisé la désignation de Zineb Bentahila au poste d'ambassadrice auprès de l'État d'Israël. Il s'agit d'une première nomination à ce niveau de représentation diplomatique entre les deux pays.",
-      "contexte": "Rabat et Tel-Aviv avaient formellement normalisé leurs relations diplomatiques à la fin de l'année 2020 dans le sillage des accords d'Abraham parrainés par les États-Unis. L'envoi d'une ambassadrice titularisée concrétise un pas supplémentaire dans l'institutionnalisation des relations bilatérales, malgré les tensions régionales au Moyen-Orient.",
-      "image": ""
-    },
-    {
-      "titre": "David Lisnard, le trouble-fête ?",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261214-david-lisnard-le-trouble-f%C3%AAte",
-      "source": "France 24",
-      "date": "2026-12-14T20:58:11+01:00",
-      "resume": "Le maire de Cannes David Lisnard a réuni près de 15 000 personnes dimanche à Lyon à l'occasion du premier grand meeting de campagne de sa formation Nouvelle Énergie. Cette étape politique s'ajoute à son passage récent dans l'émission politique L’Heure de vérité sur France 2. L'élu cherche ainsi à s'établir comme une alternative de premier plan dans la perspective de l'élection présidentielle.",
-      "contexte": "À droite de l'échiquier politique français, la recomposition des candidatures reste très disputée face aux figures traditionnelles des partis historiques. En misant sur son ancrage municipal et un discours libéral, le dirigeant tente d'élargir sa notoriété nationale pour peser dans les futurs rapports de force électoraux.",
-      "image": "https://s.france24.com/media/display/34722d6e-f705-11f1-8713-250d84a13695/w:1024/p:16x9/AFP-20261213-E2DR4LC-v1-HighRes-France2027PoliticsElection.jpg"
+      "date": "2026-12-15T22:59:56+01:00",
+      "resume": "L'Arménie et l'Azerbaïdjan ont officialisé un nouvel accord diplomatique en marge du sommet du G20. Le document s'articule autour d'un projet baptisé la \"route Trump\", conçu comme un instrument de coopération et de stabilisation entre les deux pays. Cette signature marque une étape supplémentaire dans le processus de rapprochement bilatéral après plusieurs décennies de violentes tensions.",
+      "contexte": "Le conflit entre Bakou et Erevan a été profondément bouleversé ces dernières années par la reprise militaire du Haut-Karabakh par l'Azerbaïdjan. La création de couloirs de circulation et de voies de communication commerciales est souvent vue comme un moyen de pacifier durablement la région en créant des intérêts économiques partagés. Ce parrainage américain reflète également la volonté de Washington de limiter l'influence historique de Moscou dans le Caucase du Sud.",
+      "image": "https://s.france24.com/media/display/c9abeb3c-f8cb-11f1-a06d-216aed18483f/w:1024/p:16x9/FR-20261215-150500-151100-CS.jpg"
     }
   ],
   "aujourdhui": [
     {
-      "titre": "Affaire Marion Wagon : l'inscription de l'ADN des victimes au fichier national des empreintes génétiques est une \"victoire tardive\", salue l'avocat de la famille",
-      "lien": "https://www.franceinfo.fr/societe/justice/affaire-marion-wagon-l-inscription-de-l-adn-des-victimes-au-fichier-national-des-empreintes-genetiques-est-une-victoire-tardive-salue-l-avocat-de-la-famille_8330274.html#xtor=RSS-3-[lestitres]",
+      "titre": "Le député RN Julien Odoul associe la gauche à une \"idéologie pédophile\", les députés PS réclament des sanctions",
+      "lien": "https://www.franceinfo.fr/politique/front-national/le-depute-rn-julien-odoul-associe-la-gauche-a-une-ideologie-pedophile-les-deputes-ps-reclament-des-sanctions_8330940.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-15T14:28:57+01:00",
-      "resume": "Un décret publié mardi au Journal officiel autorise désormais l'inscription des empreintes génétiques des victimes au fichier national. L'avocat de la famille de Marion Wagon, disparue il y a trente ans, a salué cette avancée juridique. Cette mesure permet d'améliorer les capacités d'identification dans les dossiers non résolus.",
-      "contexte": "Cette évolution législative répond à une demande ancienne des familles de personnes disparues pour faciliter les rapprochements ADN. L'enjeu est de permettre une meilleure efficacité des enquêtes criminelles en croisant plus systématiquement les données biologiques collectées avec les bases de données nationales.",
-      "image": "https://www.franceinfo.fr/pictures/HImCPGDp0JFUDjeozfG5BgWly9Q/0x600:4512x3138/432x243/filters:format(jpg)/2026/12/15/6b213444a9ddd960847561.jpg"
+      "date": "2026-12-16T00:22:33+01:00",
+      "resume": "Le député Rassemblement national Julien Odoul a publiquement fait un lien entre les partis de gauche et une prétendue \"idéologie pédophile\". Il a justifié cette association en évoquant des affaires de violences sexuelles dans des écoles de Paris et le refus de la gauche de voter la réclusion criminelle à perpétuité pour les violeurs d'enfants récidivistes. Les députés du Parti socialiste ont aussitôt dénoncé ces propos et exigé des sanctions disciplinaires.",
+      "contexte": "Les débats sur la justice pénale et la protection des mineurs font l'objet d'affrontements particulièrement acrimonieux à l'Assemblée nationale. L'opposition de la gauche aux peines incompressibles s'explique généralement par la défense du pouvoir d'appréciation des magistrats et de la réinsertion, tandis que l'extrême droite privilégie une ligne punitive maximale pour cibler le bilan judiciaire de ses adversaires.",
+      "image": "https://www.franceinfo.fr/pictures/NJCEK_ciksZq2ArAsGGqSEUYV7U/0x0:1024x576/432x243/filters:format(jpg)/2026/12/15/6b21b1ae1a51e769958808.jpg"
     },
     {
-      "titre": "La présence du RN à l'hommage à Ginette Kolinka \"est un non-respect à la mémoire et à la dignité\", réagit le petit-fils des résistants Raymond et Lucie Aubrac",
-      "lien": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/la-presence-du-rn-a-l-hommage-a-ginette-kolinka-est-un-non-respect-a-la-memoire-et-a-la-dignite-reagit-le-petit-fils-des-resistants-raymond-et-lucie-aubrac_8330298.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-15T14:24:42+01:00",
-      "resume": "La participation du Rassemblement national à l'hommage national rendu à Ginette Kolinka, prévu ce jeudi, suscite une vive polémique. Des proches de figures de la Résistance, tels que le petit-fils de Raymond et Lucie Aubrac, ont dénoncé cette présence comme un manque de respect envers la mémoire de la survivante des camps.",
-      "contexte": "La question de la légitimité des partis d'extrême droite à participer aux commémorations liées à la Shoah et à la Résistance est récurrente en France. Elle cristallise les tensions mémorielles et politiques sur l'héritage historique du RN et sa rupture avec les idéologies passées.",
-      "image": "https://www.franceinfo.fr/pictures/O_yI1MhfKfxbwTwjpGyy-Wc6HGA/0x0:5476x3079/432x243/filters:format(jpg)/2024/06/18/maxnewsworldsix112411-6671ed81268f9003044499.jpg"
-    },
-    {
-      "titre": "A peine arrivé au pouvoir, le nouveau dirigeant d'extrême droite en Saxe-Anhalt annonce la création d'un service chargé de la \"remigration\"",
-      "lien": "https://www.franceinfo.fr/monde/europe/allemagne/a-peine-arrive-au-pouvoir-le-nouveau-dirigeant-d-extreme-droite-en-saxe-anhalt-annonce-la-creation-d-un-service-charge-de-la-remigration_8330295.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-15T14:23:47+01:00",
-      "resume": "Le nouveau dirigeant d'extrême droite en Saxe-Anhalt, issu de l'AfD, a annoncé la création d'un service dédié à la « remigration ». Cette mesure phare s'inscrit dans un plan plus large de durcissement radical de la politique migratoire de cette région allemande.",
-      "contexte": "Le concept de « remigration », prôné par certains courants de l'extrême droite, désigne l'expulsion massive d'immigrés ou de personnes d'origine étrangère. Cette annonce marque une étape supplémentaire dans la normalisation des discours radicaux au sein de la scène politique allemande locale.",
-      "image": "https://www.franceinfo.fr/pictures/T4N6abiLyEeSJgioPGa23Gn3Q1I/0x0:5670x3189/432x243/filters:format(jpg)/2026/12/15/6b213f4560ddb818025655.jpg"
-    },
-    {
-      "titre": "Présidentielle 2027 : en mauvaise posture, Gabriel Attal veut \"tracer sa route\"",
-      "lien": "https://www.france24.com/fr/france/20261215-france-presidentielle-2027-mauvaise-posture-gabriel-attal-veut-tracer-route",
-      "source": "France 24",
-      "date": "2026-12-15T14:14:41+01:00",
-      "resume": "Gabriel Attal a lancé une opération de communication pour tenter de relancer sa campagne présidentielle pour 2027. Le candidat de Renaissance a confirmé qu'aucune primaire ne serait organisée au sein de sa famille politique pour départager les différents prétendants.",
-      "contexte": "En difficulté dans les sondages, l'ancien Premier ministre cherche à reprendre l'initiative en s'affranchissant des dynamiques internes de son parti. Cette stratégie vise à unifier son camp autour de sa candidature face à une concurrence politique croissante à droite.",
-      "image": "https://s.france24.com/media/display/56a8ae74-f87e-11f1-b986-f32416972585/w:1024/p:16x9/AFP-20261207-D9PL7GH-v1-HighRes-France2027PoliticsElection.jpg"
-    },
-    {
-      "titre": "Concert avec Sting, rencontre avec le pape François, Festival de Cannes… Quinze moments marquants de la vie de combats du cacique Raoni",
-      "lien": "https://www.franceinfo.fr/environnement/en-images-concert-avec-sting-rencontre-avec-le-pape-francois-festival-de-cannes-quinze-moments-marquants-de-la-vie-de-combats-du-cacique-raoni_8330103.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-15T14:06:37+01:00",
-      "resume": "Le cacique Raoni, figure emblématique de la défense de l'Amazonie et des peuples autochtones, est décédé lundi. Durant plus de cinquante ans, il a mené un combat international pour la protection de l'environnement, multipliant les rencontres avec des chefs d'État et des personnalités mondiales.",
-      "contexte": "Raoni Metuktire était devenu le symbole mondial de la lutte contre la déforestation et de la préservation de la biodiversité. Sa disparition marque la perte d'un porte-parole majeur pour les droits des populations indigènes face aux pressions industrielles et climatiques.",
-      "image": "https://www.franceinfo.fr/pictures/0VpdTZ0cHtgSrGO15fqTHiS-zpg/0x520:5000x3333/432x243/filters:format(jpg)/2026/12/15/6b211795d9dad978647446.jpg"
-    },
-    {
-      "titre": "Le parquet de Brest affirme que les documents ont été détruits, après les saisies de trombinoscopes dans des lycées bretons",
-      "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-parquet-de-brest-affirme-que-les-documents-ont-ete-detruits-apres-les-saisies-de-trombinoscopes-dans-des-lycees-bretons_8330289.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-15T14:03:58+01:00",
-      "resume": "Le parquet de Brest a confirmé mardi la destruction des trombinoscopes de lycéens qui avaient été saisis par les autorités. Ces documents avaient été confisqués dans le cadre d'une enquête ouverte début novembre pour « mise en danger de la vie d'autrui » suite à un blocage routier.",
-      "contexte": "La saisie de documents d'identification au sein d'établissements scolaires lors de mouvements sociaux soulève régulièrement des débats sur les méthodes de maintien de l'ordre et le respect de la vie privée des mineurs. La destruction de ces pièces clôt un volet procédural controversé.",
-      "image": "https://www.franceinfo.fr/pictures/5nXcLVksfQybqvKJmdB0t7S7Ij4/0x200:5184x3116/432x243/filters:format(jpg)/2026/12/15/6b2139627629a176769049.jpg"
-    },
-    {
-      "titre": "Le président ukrainien Volodymyr Zelensky sera à Paris mercredi pour une réunion sur la défense antiaérienne",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-president-ukrainien-volodymyr-zelensky-sera-a-paris-mercredi-pour-une-reunion-sur-la-defense-antiaerienne_8330286.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-15T14:03:38+01:00",
-      "resume": "Le président ukrainien Volodymyr Zelensky est attendu à Paris ce mercredi pour une réunion consacrée au renforcement de la défense antiaérienne. Cette visite intervient alors que la Russie a intensifié ses frappes de missiles et de drones contre l'Ukraine ces dernières semaines.",
-      "contexte": "Face à la stratégie russe de ciblage des infrastructures critiques, l'Ukraine cherche activement à obtenir davantage de systèmes de défense aérienne auprès de ses alliés occidentaux. L'enjeu est de protéger les populations et le réseau énergétique face à l'hiver.",
-      "image": "https://www.franceinfo.fr/pictures/41J0n2ALmIHVotfhny_3qN2Kjxs/0x0:6737x3789/432x243/filters:format(jpg)/2026/12/15/6b213958b24c9453598988.jpg"
-    },
-    {
-      "titre": "Nscale, cette start-up britannique du « néocloud » aux yeux plus gros que le ventre",
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/15/nscale-cette-start-up-britannique-du-neocloud-aux-yeux-plus-gros-que-le-ventre_6821838_3234.html",
-      "source": "Le Monde",
-      "date": "2026-12-15T14:00:14+01:00",
-      "resume": "La start-up britannique Nscale fait face à d'importantes difficultés financières et opérationnelles. La société a dû suspendre un projet de centre de données aux États-Unis et a perdu son unique client sur un autre projet, remettant en cause son modèle économique.",
-      "contexte": "Le secteur du « néocloud » attire des investissements massifs mais reste soumis à une forte volatilité et à des exigences techniques très coûteuses. Les déboires de Nscale illustrent les risques financiers liés à une croissance rapide sans base de clients diversifiée.",
-      "image": "https://img.lemde.fr/2026/12/10/958/0/8256/4128/644/322/60/0/795b1c8_ftp-1-tn7uz4f4xgib-afp-e22n99w.jpg"
-    },
-    {
-      "titre": "Benoît Bastien dans la tourmente, Clément Turpin jugé \"très politique\"... On vous explique la polémique qui secoue l'arbitrage français",
-      "lien": "https://www.franceinfo.fr/sports/foot/ligue-1/benoit-bastien-dans-la-tourmente-clement-turpin-juge-tres-politique-on-vous-explique-la-polemique-qui-secoue-l-arbitrage-francais_8330010.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-15T13:55:36+01:00",
-      "resume": "Une vidéo impliquant Benoît Bastien et Philippe Jeanne a provoqué un scandale dans le milieu de l'arbitrage français. Les enregistrements relancent les critiques sur la gestion des arbitres, certains étant jugés trop proches de la sphère politique.",
-      "contexte": "L'arbitrage français traverse une période de tension liée à la transparence et à la neutralité des instances dirigeantes. Ces polémiques pèsent sur la crédibilité des officiels et alimentent les débats récurrents sur l'intégrité du football professionnel.",
-      "image": "https://www.franceinfo.fr/pictures/Iy7g2lAWMI_q1tu6P5QIvwmC1L8/0x0:3980x2238/432x243/filters:format(jpg)/2026/12/15/6b211007705db599088507.jpg"
-    },
-    {
-      "titre": "Le système européen de navigation par satellite Galileo fête ses dix ans : qu'est-ce qui le distingue de ses concurrents ?",
-      "lien": "https://www.franceinfo.fr/sciences/espace/le-systeme-europeen-de-navigation-par-satellite-galileo-fete-ses-dix-ans-qu-est-ce-qui-le-distingue-de-ses-concurrents_8330268.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-15T13:51:43+01:00",
-      "resume": "Le système européen de navigation par satellite Galileo célèbre ses dix ans de service, après son lancement le 15 décembre 2016. Il est aujourd'hui utilisé par plus de 4,5 milliards de personnes et son agence d'exploitation est basée à Prague.",
-      "contexte": "Galileo a été conçu pour offrir à l'Union européenne une indépendance technologique vis-à-vis du GPS américain. Il est devenu un outil indispensable pour les applications civiles et militaires, garantissant une précision accrue pour la navigation mondiale.",
-      "image": "https://www.franceinfo.fr/pictures/gplO4yFT4Ko3-r-qEOit7NCy10I/0x175:800x625/432x243/filters:format(jpg)/2026/12/15/6b213376b00d1875124500.jpeg"
-    },
-    {
-      "titre": "Un homme tire sur sa compagne puis sur des policiers en plein Paris avant de se suicider",
-      "lien": "https://www.franceinfo.fr/faits-divers/un-homme-se-suicide-apres-avoir-tire-sur-sa-compagne-puis-sur-des-policiers_8329431.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-15T13:50:57+01:00",
-      "resume": "Un homme a ouvert le feu sur sa compagne avant de tirer sur des policiers dans le 10e arrondissement de Paris. L'agresseur s'est ensuite suicidé, tandis qu'un policier a été blessé et transporté à l'hôpital en urgence relative.",
-      "contexte": "Ce drame s'inscrit dans une série de violences intrafamiliales qui se terminent parfois par des affrontements avec les forces de l'ordre. Les autorités enquêtent pour déterminer les circonstances précises de ce passage à l'acte.",
-      "image": "https://www.franceinfo.fr/pictures/dgvfhOEQg1QvJQRDpzyjNhmGUME/0x65:5431x3120/432x243/filters:format(jpg)/2026/12/15/6b20e88af1d9a072388389.jpg"
-    },
-    {
-      "titre": "Plus de morts que de naissances, moins de divorces, une natalité qui ne baisse plus aussi vite... L'Ined dresse le bilan démographique de la France en 2025",
-      "lien": "https://www.franceinfo.fr/societe/plus-de-morts-que-de-naissances-moins-de-divorces-une-baisse-demographique-stagnante-l-ined-dresse-le-bilan-de-l-annee-2025_8330232.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-15T13:46:30+01:00",
-      "resume": "L'Ined a publié son bilan démographique 2025 pour la France, révélant un solde naturel négatif avec plus de décès que de naissances. La croissance de la population française est désormais exclusivement portée par les mouvements migratoires.",
-      "contexte": "Ces chiffres confirment le vieillissement de la population française et le ralentissement structurel de la natalité. Ce phénomène pose des défis majeurs pour le financement des systèmes de protection sociale et l'organisation économique du pays à long terme.",
-      "image": "https://www.franceinfo.fr/pictures/gOYSHnkj_S5HFw9YvTTAJt7d-Jg/0x260:5000x3072/432x243/filters:format(jpg)/2026/12/15/6b212ff37b424616433982.jpg"
+      "titre": "Le sommet du G20 organisé par Donald Trump se termine sans un mot sur l'Ukraine dans la déclaration finale",
+      "lien": "https://www.franceinfo.fr/monde/g20/le-sommet-du-g20-organise-par-donald-trump-se-termine-sans-un-mot-sur-l-ukraine-dans-la-declaration-finale_8330970.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo · France 24",
+      "date": "2026-12-16T00:17:42+01:00",
+      "resume": "Donald Trump a clôturé le sommet du G20 à Miami par une conférence de presse présentant la déclaration finale des dirigeants. Ce texte de consensus a été adopté sans aucune mention de la guerre en Ukraine, les États-Unis ayant bloqué les demandes des pays européens qui souhaitaient dénoncer l'offensive russe. Donald Trump a également confirmé l'opposition formelle des États-Unis à la mise en place d'une régulation mondiale de l'intelligence artificielle.",
+      "contexte": "L'absence de référence à l'Ukraine dans le communiqué final constitue une victoire diplomatique pour Moscou, représentée sur place par Sergueï Lavrov et à distance par Vladimir Poutine. Pour Washington, cette ligne illustre la volonté de privilégier des démarches bilatérales directes plutôt que les déclarations multilatérales traditionnelles. Le refus d'encadrer l'IA vise généralement à préserver la compétitivité et la liberté de développement des grandes entreprises technologiques américaines face aux projets régulateurs de l'Union européenne.",
+      "image": "https://www.franceinfo.fr/pictures/5WJRRLjI-1RRqa3Bcq2XyN6Qm_I/0x53:1024x629/432x243/filters:format(jpg)/2026/12/16/6b21c9f3f3352507338454.jpg"
     }
   ],
   "culture": [
     {
-      "theme": "technologie",
-      "titre": "La batterie lithium-ion",
-      "texte": "Mise au point à la fin du vingtième siècle, la batterie lithium-ion a profondément transformé notre quotidien technologique. Elle repose sur la circulation réversible d'ions lithium entre deux électrodes pour stocker puis restituer de l'énergie. Sa densité énergétique élevée et son absence d'effet mémoire ont permis l'essor spectaculaire des ordinateurs portables et des smartphones. Aujourd'hui, cette technologie est devenue le moteur incontournable de la transition vers les véhicules électriques. L'importance de cette avancée a valu à ses inventeurs le prix Nobel de chimie en 2019.",
-      "a_retenir": "En combinant grande autonomie, légèreté et recharge efficace, la batterie lithium-ion a rendu possible la révolution des appareils électroniques portables.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Fujifilm_NP-50_20080723.jpg/960px-Fujifilm_NP-50_20080723.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "theme": "géographie et pays du monde",
+      "titre": "Le lac Titicaca, géant des Andes",
+      "texte": "Situé dans la cordillère des Andes, le lac Titicaca est partagé entre la Bolivie et le Pérou. Perché à plus de 3 800 mètres d'altitude, il est généralement considéré comme le plus haut lac navigable commercialement au monde. Selon la mythologie andine, c'est de ses eaux sacrées que seraient sortis les fondateurs de la civilisation inca. Le lac abrite également les Uros, un peuple autochtone vivant traditionnellement sur des îles artificielles tressées en roseaux de totora. Aujourd'hui, ce réservoir d'eau douce unique fait face à d'importants défis environnementaux liés à la pollution et au changement climatique.",
+      "a_retenir": "Perché à plus de 3 800 mètres d'altitude entre le Pérou et la Bolivie, le lac Titicaca est le plus haut plan d'eau navigable pour de grands navires de commerce.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Lake_Titicaca_on_the_Andes_from_Bolivia.jpg/960px-Lake_Titicaca_on_the_Andes_from_Bolivia.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
-      "theme": "histoire",
-      "titre": "L'expédition Amundsen au pôle Sud",
-      "texte": "À la fin de l'année 1911, l'explorateur norvégien Roald Amundsen s'élance dans une course audacieuse face au Britannique Robert Falcon Scott pour la conquête du pôle Sud. Pour maximiser ses chances de survie, Amundsen adopte les méthodes traditionnelles inuites, privilégiant les vêtements de fourrure et des traîneaux tirés par des chiens esquimaux. Le 14 décembre 1911, son équipe devient la première de l'histoire à fouler le point le plus austral du globe. Grâce à une logistique irréprochable, l'équipage norvégien regagne sa base sans aucune perte humaine. L'équipe de Scott, arrivée plus d'un mois après, connaîtra quant à elle une issue tragique sur le chemin du retour.",
-      "a_retenir": "Grâce à une préparation rigoureuse inspirée du mode de vie inuit, Roald Amundsen fut le premier homme à atteindre le pôle Sud en décembre 1911.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Nla.pic-an23814300.jpeg/960px-Nla.pic-an23814300.jpeg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "theme": "vie courante (argent, droit, logement, cuisine, consommation)",
+      "titre": "La fermentation lactique en cuisine",
+      "texte": "La fermentation lactique, ou lacto-fermentation, est un procédé ancestral de conservation des aliments qui ne nécessite aucune cuisson. En l'absence d'oxygène, des bactéries transforment les glucides naturellement présents dans la nourriture en acide lactique. Cette acidification abaisse le pH du milieu et empêche le développement des micro-organismes pathogènes responsables du pourrissement. Ce principe biologique est à l'origine de préparations très courantes comme la choucroute, les yaourts, le kimchi ou les cornichons traditionnels. En plus de préserver les denrées pendant des mois, ce processus enrichit les aliments en probiotiques bénéfiques pour la flore intestinale.",
+      "a_retenir": "En produisant de l'acide lactique qui bloque les mauvaises bactéries, la lacto-fermentation permet de conserver les aliments tout en favorisant la santé digestive.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/L-Milchs%C3%A4ure.svg/960px-L-Milchs%C3%A4ure.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
-      "theme": "science",
-      "titre": "La force de Coriolis",
-      "texte": "La force de Coriolis est une force d'inertie qui s'exerce sur tout corps en déplacement au sein d'un milieu en rotation. Sur Terre, ce phénomène résulte directement de la rotation de notre planète autour de son axe polaire. Il dévie les masses d'air et d'eau en mouvement vers la droite dans l'hémisphère nord, et vers la gauche dans l'hémisphère sud. Cette déviation à grande échelle explique notamment pourquoi les cyclones et les anticyclones tournent en sens inverse selon l'hémisphère où ils naissent. Contrairement à une croyance populaire tenace, cette force est en revanche bien trop faible pour influencer le sens du tourbillon dans un évier.",
-      "a_retenir": "Engendrée par la rotation de la Terre, la force de Coriolis dévie les grands flux terrestres et conditionne la trajectoire des vents et des courants marins.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Low_pressure_system_over_Iceland.jpg/960px-Low_pressure_system_over_Iceland.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "theme": "économie",
+      "titre": "L'asymétrie d'information sur les marchés",
+      "texte": "En économie, l'asymétrie d'information désigne une situation où l'une des parties à une transaction dispose de plus de renseignements cruciaux que l'autre. L'économiste George Akerlof a illustré ce phénomène en prenant l'exemple du marché des voitures d'occasion. Comme l'acheteur ne peut pas distinguer facilement les véhicules fiables des modèles défectueux, il refuse de payer un prix élevé et propose une moyenne prudente. Cette baisse des prix pousse les propriétaires de véhicules en parfait état à se retirer du marché, ne laissant que les mauvaises affaires. Ce mécanisme, connu sous le nom de sélection adverse, prouve que le manque de transparence peut complètement paralyser un marché.",
+      "a_retenir": "L'asymétrie d'information survient lorsqu'un vendeur ou un acheteur en sait plus que son partenaire, ce qui peut fausser les prix et exclure les biens de qualité.",
+      "image": ""
     }
   ],
-  "quiz_jour": [
-    {
-      "id": "d3109830fe",
-      "date": "2026-12-15",
-      "type": "actu",
-      "question": "Quel nouveau décret autorise l'inscription des empreintes génétiques des victimes au fichier national ?",
-      "choix": [
-        "Un arrêté municipal pris à Paris",
-        "Une directive de la Cour internationale de justice",
-        "Un décret publié mardi au Journal officiel",
-        "Une loi votée d'urgence au Parlement européen"
-      ],
-      "reponse": 2,
-      "explication": "Un décret publié mardi au Journal officiel autorise désormais l'inscription des empreintes génétiques des victimes au fichier national des empreintes génétiques.",
-      "lien": "https://www.franceinfo.fr/societe/justice/affaire-marion-wagon-l-inscription-de-l-adn-des-victimes-au-fichier-national-des-empreintes-genetiques-est-une-victoire-tardive-salue-l-avocat-de-la-famille_8330274.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/HImCPGDp0JFUDjeozfG5BgWly9Q/0x600:4512x3138/432x243/filters:format(jpg)/2026/12/15/6b213444a9ddd960847561.jpg"
-    },
-    {
-      "id": "d3acf33af4",
-      "date": "2026-12-15",
-      "type": "actu",
-      "question": "Quelle mesure le nouveau dirigeant d'extrême droite en Saxe-Anhalt a-t-il annoncé ?",
-      "choix": [
-        "L'organisation d'un référendum sur la monnaie unique",
-        "La fermeture immédiate des frontières avec la France",
-        "La suppression totale des impôts locaux",
-        "La création d'un service chargé de la 'remigration'"
-      ],
-      "reponse": 3,
-      "explication": "Le nouveau dirigeant d'extrême droite en Saxe-Anhalt a annoncé la création d'un service dédié à la 'remigration'.",
-      "lien": "https://www.franceinfo.fr/monde/europe/allemagne/a-peine-arrive-au-pouvoir-le-nouveau-dirigeant-d-extreme-droite-en-saxe-anhalt-annonce-la-creation-d-un-service-charge-de-la-remigration_8330295.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/T4N6abiLyEeSJgioPGa23Gn3Q1I/0x0:5670x3189/432x243/filters:format(jpg)/2026/12/15/6b213f4560ddb818025655.jpg"
-    },
-    {
-      "id": "d68c2a793a",
-      "date": "2026-12-15",
-      "type": "actu",
-      "question": "Quel était le principal combat du cacique Raoni, décédé récemment ?",
-      "choix": [
-        "La défense de l'Amazonie et des peuples autochtones",
-        "La réforme du système financier mondial",
-        "Le développement de l'intelligence artificielle",
-        "L'exploration spatiale habitée"
-      ],
-      "reponse": 0,
-      "explication": "Le cacique Raoni était une figure emblématique de la défense de l'Amazonie et des peuples autochtones.",
-      "lien": "https://www.franceinfo.fr/environnement/en-images-concert-avec-sting-rencontre-avec-le-pape-francois-festival-de-cannes-quinze-moments-marquants-de-la-vie-de-combats-du-cacique-raoni_8330103.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/0VpdTZ0cHtgSrGO15fqTHiS-zpg/0x520:5000x3333/432x243/filters:format(jpg)/2026/12/15/6b211795d9dad978647446.jpg"
-    },
-    {
-      "id": "44d2e98817",
-      "date": "2026-12-15",
-      "type": "actu",
-      "question": "Pourquoi le président ukrainien Volodymyr Zelensky s'est-il rendu à Paris ?",
-      "choix": [
-        "Pour une réunion sur la défense antiaérienne",
-        "Pour signer un accord commercial sur le blé",
-        "Pour participer au Festival de Cannes",
-        "Pour assister à la finale de la Coupe du monde"
-      ],
-      "reponse": 0,
-      "explication": "Volodymyr Zelensky était à Paris pour une réunion consacrée au renforcement de la défense antiaérienne face aux frappes russes.",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-president-ukrainien-volodymyr-zelensky-sera-a-paris-mercredi-pour-une-reunion-sur-la-defense-antiaerienne_8330286.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/41J0n2ALmIHVotfhny_3qN2Kjxs/0x0:6737x3789/432x243/filters:format(jpg)/2026/12/15/6b213958b24c9453598988.jpg"
-    },
-    {
-      "id": "1ab8a63e51",
-      "date": "2026-12-15",
-      "type": "actu",
-      "question": "Où est basée l'agence d'exploitation du système européen de navigation par satellite Galileo ?",
-      "choix": [
-        "À Prague",
-        "À Paris",
-        "À Bruxelles",
-        "À Berlin"
-      ],
-      "reponse": 0,
-      "explication": "Le système Galileo célèbre ses dix ans et son agence d'exploitation est basée à Prague.",
-      "lien": "https://www.franceinfo.fr/sciences/espace/le-systeme-europeen-de-navigation-par-satellite-galileo-fete-ses-dix-ans-qu-est-ce-qui-le-distingue-de-ses-concurrents_8330268.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/gplO4yFT4Ko3-r-qEOit7NCy10I/0x175:800x625/432x243/filters:format(jpg)/2026/12/15/6b213376b00d1875124500.jpeg"
-    },
-    {
-      "id": "317c637725",
-      "date": "2026-12-15",
-      "type": "culture",
-      "question": "En quelle année les inventeurs de la batterie lithium-ion ont-ils reçu le prix Nobel de chimie ?",
-      "choix": [
-        "En 2019",
-        "En 1990",
-        "En 2022",
-        "En 2005"
-      ],
-      "reponse": 0,
-      "explication": "L'importance de la batterie lithium-ion a valu à ses inventeurs le prix Nobel de chimie en 2019.",
-      "lien": "",
-      "image": ""
-    },
-    {
-      "id": "1f274e4e87",
-      "date": "2026-12-15",
-      "type": "culture",
-      "question": "Quel explorateur a atteint le pôle Sud le premier en décembre 1911 ?",
-      "choix": [
-        "Roald Amundsen",
-        "Ernest Shackleton",
-        "Robert Falcon Scott",
-        "Jean-Baptiste Charcot"
-      ],
-      "reponse": 0,
-      "explication": "Le 14 décembre 1911, l'équipe du Norvégien Roald Amundsen devient la première de l'histoire à atteindre le pôle Sud.",
-      "lien": "",
-      "image": ""
-    }
-  ]
+  "quiz_jour": []
 }
