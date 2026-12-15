@@ -1,111 +1,6 @@
 {
   "questions": [
     {
-      "id": "5bd43141de",
-      "date": "2026-10-28",
-      "type": "actu",
-      "question": "De quelle affaire judiciaire le juge fédéral américain Alvin Hellerstein, décédé à l'âge de 92 ans, avait-il notamment la charge ?",
-      "choix": [
-        "L'arbitrage de l'affaire liée à Julian Assange",
-        "La procédure visant Nicolas Maduro",
-        "Le procès fédéral de Donald Trump",
-        "L'inculpation des dirigeants d'Enron"
-      ],
-      "reponse": 1,
-      "explication": "Le juge Alvin Hellerstein était notamment en charge de la procédure judiciaire américaine visant le président vénézuélien déchu Nicolas Maduro.",
-      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261028-alvin-hellerstein-le-juge-americain-en-charge-affaire-maduro-est-mort-a-92-ans"
-    },
-    {
-      "id": "29d411e0ff",
-      "date": "2026-10-28",
-      "type": "culture",
-      "question": "Pour quelle raison pratique Léonard de Vinci rédigeait-il principalement ses carnets de droite à gauche ?",
-      "choix": [
-        "Parce qu'il était gaucher et évitait ainsi d'étaler l'encre",
-        "Pour économiser le parchemin en écrivant plus serré",
-        "Pour coder ses découvertes face à l'Inquisition",
-        "Pour imiter la calligraphie des manuscrits anciens"
-      ],
-      "reponse": 0,
-      "explication": "L'écriture spéculaire (en miroir) de Léonard de Vinci était une habitude pratique de gaucher afin de ne pas frotter sa main sur l'encre fraîche.",
-      "lien": ""
-    },
-    {
-      "id": "312a051c2c",
-      "date": "2026-10-28",
-      "type": "culture",
-      "question": "Pour quelle raison le journal économique britannique « Financial Times » a-t-il historiquement choisi d'imprimer ses pages sur du papier rose saumon ?",
-      "choix": [
-        "Pour se démarquer d'un concurrent qui utilisait déjà le bleu",
-        "Parce que ce papier était moins coûteux à fabriquer",
-        "Pour empêcher les contrefaçons et les copies illégales",
-        "Pour rendre hommage aux couleurs de la monarchie"
-      ],
-      "reponse": 1,
-      "explication": "Au tournant du XXe siècle, le Financial Times a opté pour le papier teinté rose tout simplement parce qu'il était moins cher à produire que le papier blanc de qualité.",
-      "lien": ""
-    },
-    {
-      "id": "a4d0372bf8",
-      "date": "2026-10-28",
-      "type": "actu",
-      "question": "Quelle est la principale piste privilégiée par l'enquête concernant la collision ferroviaire survenue en Espagne près de Tolède ?",
-      "choix": [
-        "Une erreur humaine consécutive à une panne",
-        "Un affaissement soudain des voies",
-        "Un acte malveillant prémédité",
-        "Des conditions météorologiques extrêmes"
-      ],
-      "reponse": 0,
-      "explication": "Les premiers éléments de l'enquête privilégient la piste d'une erreur humaine consécutive à une panne de signalisation ou informatique.",
-      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/collision-meurtriere-entre-deux-trains-en-espagne-la-piste-d-une-erreur-humaine-privilegiee_8257868.html#xtor=RSS-3-%5Bgeneral%5D"
-    },
-    {
-      "id": "65b2ee882b",
-      "date": "2026-10-28",
-      "type": "actu",
-      "question": "Dans quel pays Flavio Bolsonaro a-t-il fui après sa défaite électorale ?",
-      "choix": [
-        "Au Canada",
-        "Aux États-Unis",
-        "En Espagne",
-        "En France"
-      ],
-      "reponse": 1,
-      "explication": "Flavio Bolsonaro a fui le Brésil pour rejoindre Miami, aux États-Unis, après sa défaite à l'élection présidentielle.",
-      "lien": "https://www.franceinfo.fr/monde/bresil/un-citoyen-qui-fuit-son-pays-a-forcement-quelque-chose-a-cacher-la-fuite-de-flavio-bolsonaro-a-miami-apres-sa-defaite-au-bresil-fait-reagir-le-president-lula_8257958.html#xtor=RSS-3-%5Bgeneral%5D"
-    },
-    {
-      "id": "8dd72193b1",
-      "date": "2026-10-28",
-      "type": "actu",
-      "question": "Comment appelle-t-on les élections de mi-mandat aux États-Unis qui approchent et donnent lieu à de nombreuses rumeurs ?",
-      "choix": [
-        "Les Midterms",
-        "Les Primaires",
-        "Les General Elections",
-        "Les Caucuses"
-      ],
-      "reponse": 0,
-      "explication": "Le texte mentionne les élections de mi-mandat (Midterms) prévues le 3 novembre aux États-Unis.",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261028-%C3%A9tats-unis-vent-de-rumeurs-%C3%A0-l-approche-des-midterms"
-    },
-    {
-      "id": "da81deaeac",
-      "date": "2026-10-28",
-      "type": "actu",
-      "question": "Quelle issue a connu l'enquête pour agression sexuelle visant un policier à Metz lors d'une interpellation ?",
-      "choix": [
-        "Un renvoi devant les assises",
-        "Une condamnation ferme",
-        "Un classement sans suite",
-        "Un non-lieu prononcé par un juge d'instruction"
-      ],
-      "reponse": 2,
-      "explication": "L'enquête a été classée sans suite ce mercredi par le procureur de la République.",
-      "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/info-franceinfo-mobilisation-des-lyceens-l-enquete-pour-agression-sexuelle-visant-un-policier-a-metz-classee-sans-suite-procureur_8257907.html#xtor=RSS-3-[lestitres]"
-    },
-    {
       "id": "19cf762524",
       "date": "2026-10-28",
       "type": "culture",
@@ -9401,6 +9296,118 @@
       "explication": "En Normandie, les pêcheurs s'inquiètent d'une recommandation scientifique visant à réduire de 87 % les quotas de pêche de sole en Manche.",
       "lien": "https://www.franceinfo.fr/environnement/il-y-aura-des-consequences-economiques-majeures-en-normandie-les-pecheurs-de-sole-redoutent-une-baisse-drastique-des-quotas_8327073.html#xtor=RSS-3-[lestitres]",
       "image": "https://www.franceinfo.fr/pictures/YsfzKOhzEAYog4iG7cSANESyl0M/0x327:6290x3865/432x243/filters:format(jpg)/2026/12/12/6b1db62f75d5c347427630.jpg"
+    },
+    {
+      "id": "d3109830fe",
+      "date": "2026-12-15",
+      "type": "actu",
+      "question": "Quel nouveau décret autorise l'inscription des empreintes génétiques des victimes au fichier national ?",
+      "choix": [
+        "Un arrêté municipal pris à Paris",
+        "Une directive de la Cour internationale de justice",
+        "Un décret publié mardi au Journal officiel",
+        "Une loi votée d'urgence au Parlement européen"
+      ],
+      "reponse": 2,
+      "explication": "Un décret publié mardi au Journal officiel autorise désormais l'inscription des empreintes génétiques des victimes au fichier national des empreintes génétiques.",
+      "lien": "https://www.franceinfo.fr/societe/justice/affaire-marion-wagon-l-inscription-de-l-adn-des-victimes-au-fichier-national-des-empreintes-genetiques-est-une-victoire-tardive-salue-l-avocat-de-la-famille_8330274.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/HImCPGDp0JFUDjeozfG5BgWly9Q/0x600:4512x3138/432x243/filters:format(jpg)/2026/12/15/6b213444a9ddd960847561.jpg"
+    },
+    {
+      "id": "d3acf33af4",
+      "date": "2026-12-15",
+      "type": "actu",
+      "question": "Quelle mesure le nouveau dirigeant d'extrême droite en Saxe-Anhalt a-t-il annoncé ?",
+      "choix": [
+        "L'organisation d'un référendum sur la monnaie unique",
+        "La fermeture immédiate des frontières avec la France",
+        "La suppression totale des impôts locaux",
+        "La création d'un service chargé de la 'remigration'"
+      ],
+      "reponse": 3,
+      "explication": "Le nouveau dirigeant d'extrême droite en Saxe-Anhalt a annoncé la création d'un service dédié à la 'remigration'.",
+      "lien": "https://www.franceinfo.fr/monde/europe/allemagne/a-peine-arrive-au-pouvoir-le-nouveau-dirigeant-d-extreme-droite-en-saxe-anhalt-annonce-la-creation-d-un-service-charge-de-la-remigration_8330295.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/T4N6abiLyEeSJgioPGa23Gn3Q1I/0x0:5670x3189/432x243/filters:format(jpg)/2026/12/15/6b213f4560ddb818025655.jpg"
+    },
+    {
+      "id": "d68c2a793a",
+      "date": "2026-12-15",
+      "type": "actu",
+      "question": "Quel était le principal combat du cacique Raoni, décédé récemment ?",
+      "choix": [
+        "La défense de l'Amazonie et des peuples autochtones",
+        "La réforme du système financier mondial",
+        "Le développement de l'intelligence artificielle",
+        "L'exploration spatiale habitée"
+      ],
+      "reponse": 0,
+      "explication": "Le cacique Raoni était une figure emblématique de la défense de l'Amazonie et des peuples autochtones.",
+      "lien": "https://www.franceinfo.fr/environnement/en-images-concert-avec-sting-rencontre-avec-le-pape-francois-festival-de-cannes-quinze-moments-marquants-de-la-vie-de-combats-du-cacique-raoni_8330103.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/0VpdTZ0cHtgSrGO15fqTHiS-zpg/0x520:5000x3333/432x243/filters:format(jpg)/2026/12/15/6b211795d9dad978647446.jpg"
+    },
+    {
+      "id": "44d2e98817",
+      "date": "2026-12-15",
+      "type": "actu",
+      "question": "Pourquoi le président ukrainien Volodymyr Zelensky s'est-il rendu à Paris ?",
+      "choix": [
+        "Pour une réunion sur la défense antiaérienne",
+        "Pour signer un accord commercial sur le blé",
+        "Pour participer au Festival de Cannes",
+        "Pour assister à la finale de la Coupe du monde"
+      ],
+      "reponse": 0,
+      "explication": "Volodymyr Zelensky était à Paris pour une réunion consacrée au renforcement de la défense antiaérienne face aux frappes russes.",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-president-ukrainien-volodymyr-zelensky-sera-a-paris-mercredi-pour-une-reunion-sur-la-defense-antiaerienne_8330286.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/41J0n2ALmIHVotfhny_3qN2Kjxs/0x0:6737x3789/432x243/filters:format(jpg)/2026/12/15/6b213958b24c9453598988.jpg"
+    },
+    {
+      "id": "1ab8a63e51",
+      "date": "2026-12-15",
+      "type": "actu",
+      "question": "Où est basée l'agence d'exploitation du système européen de navigation par satellite Galileo ?",
+      "choix": [
+        "À Prague",
+        "À Paris",
+        "À Bruxelles",
+        "À Berlin"
+      ],
+      "reponse": 0,
+      "explication": "Le système Galileo célèbre ses dix ans et son agence d'exploitation est basée à Prague.",
+      "lien": "https://www.franceinfo.fr/sciences/espace/le-systeme-europeen-de-navigation-par-satellite-galileo-fete-ses-dix-ans-qu-est-ce-qui-le-distingue-de-ses-concurrents_8330268.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/gplO4yFT4Ko3-r-qEOit7NCy10I/0x175:800x625/432x243/filters:format(jpg)/2026/12/15/6b213376b00d1875124500.jpeg"
+    },
+    {
+      "id": "317c637725",
+      "date": "2026-12-15",
+      "type": "culture",
+      "question": "En quelle année les inventeurs de la batterie lithium-ion ont-ils reçu le prix Nobel de chimie ?",
+      "choix": [
+        "En 2019",
+        "En 1990",
+        "En 2022",
+        "En 2005"
+      ],
+      "reponse": 0,
+      "explication": "L'importance de la batterie lithium-ion a valu à ses inventeurs le prix Nobel de chimie en 2019.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "1f274e4e87",
+      "date": "2026-12-15",
+      "type": "culture",
+      "question": "Quel explorateur a atteint le pôle Sud le premier en décembre 1911 ?",
+      "choix": [
+        "Roald Amundsen",
+        "Ernest Shackleton",
+        "Robert Falcon Scott",
+        "Jean-Baptiste Charcot"
+      ],
+      "reponse": 0,
+      "explication": "Le 14 décembre 1911, l'équipe du Norvégien Roald Amundsen devient la première de l'histoire à atteindre le pôle Sud.",
+      "lien": "",
+      "image": ""
     }
   ]
 }
