@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
-  "mode": "evening",
-  "updated": "2026-12-16T09:23:39.453909+01:00",
+  "mode": "morning",
+  "updated": "2026-12-16T15:40:17.621157+01:00",
   "deja_presente": [
     {
       "titre": "EN DIRECT, G20 de Miami : plusieurs dirigeants soulignent l’impératif de réguler la croissance de l’IA",
@@ -40,298 +40,103 @@
       "image": "https://s.france24.com/media/display/c6932f14-f812-11f1-80a4-a9ed2c28c102/w:1024/p:16x9/AP25268458319853.jpg"
     }
   ],
-  "depuis_hier": [
-    {
-      "titre": "Présidentielle 2027 : Emmanuel Macron encore un peu plus sous pression pour avancer la date de l’élection",
-      "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-emmanuel-macron-encore-un-peu-plus-sous-pression-pour-avancer-la-date-de-l-election_6821918_6205049.html",
-      "source": "Le Monde",
-      "date": "2026-12-15T23:44:18+01:00",
-      "resume": "Les différentes forces politiques françaises ne sont pas parvenues à trouver un consensus sur le calendrier électoral lors de nouvelles consultations tenues mardi 15 décembre au ministère de l'Intérieur. La majorité a toutefois réclamé d'avancer le scrutin de la présidentielle de 2027 d'une semaine. L'arbitrage final revient désormais au président de la République et à l'exécutif.",
-      "contexte": "L'organisation des dates des élections nationales soulève souvent des enjeux logistiques et politiques complexes, touchant à la mobilisation des électeurs, aux périodes de congés scolaires et à l'enchaînement avec les législatives. Les désaccords entre partis reflètent la nervosité ambiante autour d'un scrutin présidentiel considéré comme particulièrement ouvert et incertain.",
-      "image": "https://img.lemde.fr/2026/12/13/358/0/4294/2147/644/322/60/0/0189a58_ftp-1-kyvqrcdxgotf-afp-e2dy7y4.jpg"
-    },
-    {
-      "titre": "Emmanuel Macron appelle le RN à \"tirer les conclusions\" de l'opposition de la famille de Ginette Kolinka à sa présence à l'hommage national",
-      "lien": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-tirer-les-conclusions-de-l-opposition-de-la-famille-a-sa-presence_8330961.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-15T23:42:40+01:00",
-      "resume": "Emmanuel Macron a estimé mardi que le Rassemblement national devrait « tirer les conclusions » de l'opposition manifestée par les proches de Ginette Kolinka quant à sa venue à l'hommage national. Le président de la République s'est exprimé sur cette polémique mémorielle en marge de son déplacement officiel à Miami. La famille de l'ancienne déportée a clairement fait savoir qu'elle ne souhaitait pas la présence du parti lors de cette commémoration.",
-      "contexte": "Ginette Kolinka, figure majeure de la mémoire de la Shoah et survivante d'Auschwitz, a consacré des décennies à la transmission auprès de la jeunesse. Les commémorations nationales liées à la déportation cristallisent régulièrement les tensions avec le Rassemblement national, dont les origines historiques et le passé de certains fondateurs demeurent un sujet de contestation politique et éthique.",
-      "image": "https://www.franceinfo.fr/pictures/9OKJfNoha1B6btyze86TJPu7iIY/0x0:1200x675/432x243/filters:format(jpg)/2026/12/15/6b21c21331aab657279519.jpg"
-    },
-    {
-      "titre": "Ukraine en direct : sept morts dans une attaque de missiles balistiques sur Kiev",
-      "lien": "https://www.france24.com/fr/europe/20261215-en-direct-ukraine-russie-attaques-missiles-balistiques-kiev-morts-zelensky-poutine",
-      "source": "France 24",
-      "date": "2026-12-15T23:40:56+01:00",
-      "resume": "Une attaque de missiles balistiques russes a fait au moins sept morts mardi soir à Kiev et provoqué d'importantes coupures de chauffage dans la capitale ukrainienne, selon les autorités locales. Le même jour, Moscou et Kiev ont procédé à la libération de 500 prisonniers de guerre de chaque camp. Il s'agit de la première phase d'un échange d'une ampleur inédite, issu de pourparlers menés le mois précédent pour tenter d'apaiser le conflit.",
-      "contexte": "Ces frappes massives sur les infrastructures énergétiques et urbaines s'inscrivent dans la stratégie récurrente de Moscou visant à affaiblir le moral de la population civile, particulièrement à l'approche des grands froids. En dépit de l'intensité des combats sur le front, le maintien de canaux de négociation indirects permet ponctuellement des avancées humanitaires, l'échange de prisonniers constituant l'un des rares terrains d'accord tangible entre les deux belligérants.",
-      "image": "https://s.france24.com/media/display/eceb67ec-f8d7-11f1-b36a-dda51d11c6f2/w:1024/p:16x9/AP26349762943749.jpg"
-    },
-    {
-      "titre": "\"C'est le voyage de la mort, c'est du suicide\" : douze jours en enfer des traversées clandestines",
-      "lien": "https://www.franceinfo.fr/monde/europe/migrants/c-est-le-voyage-de-la-mort-c-est-du-suicide-douze-jours-en-enfer-des-traversees-clandestines_8330853.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-15T23:37:07+01:00",
-      "resume": "De nombreux réfugiés continuent d'emprunter la route maritime de l'Atlantique au départ des côtes africaines à bord de pirogues clandestines dans l'espoir de rejoindre l'Europe. Ces traversées, qui durent souvent une douzaine de jours dans des conditions extrêmes, entraînent une très forte mortalité parmi les passagers.",
-      "contexte": "La route des Canaries est réputée comme l'une des voies migratoires les plus dangereuses du monde, caractérisée par des courants violents et des embarcations de fortune surchargées. Le renforcement des contrôles en Méditerranée et les crises économiques, sécuritaires et climatiques en Afrique de l'Ouest poussent de nombreux exilés à tenter ces traversées au péril de leur vie.",
-      "image": "https://www.franceinfo.fr/pictures/dZ56a-hWpYhGQi0QRloPPlEqO5w/0x10:1455x829/432x243/filters:format(jpg)/2026/12/15/6b219b29692b0228219542.jpg"
-    },
-    {
-      "titre": "France 24 au Darfour, au cœur d’une région ravagée par la guerre et la famine",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261215-france-24-au-darfour-au-c%C5%93ur-d-une-r%C3%A9gion-ravag%C3%A9e-par-la-guerre-et-la-famine",
-      "source": "France 24",
-      "date": "2026-12-15T23:10:01+01:00",
-      "resume": "La région soudanaise du Darfour continue d'enregistrer des déplacements massifs de populations sous l'effet des combats armés persistants, couplés à une grave crise alimentaire. Le déficit pluviométrique, l'effondrement des services essentiels et la baisse des récoltes ont aggravé la famine, provoquant une hausse importante des cas de malnutrition admis dans les hôpitaux locaux.",
-      "contexte": "Le conflit déclenché en 2023 entre l'armée régulière soudanaise et les Forces de soutien rapide a plongé le pays dans l'une des pires catastrophes humanitaires du XXIe siècle. L'accès des organisations internationales aux zones de guerre comme le Darfour est sévèrement entravé, laissant des millions de civils dépendants d'une aide d'urgence insuffisante face au risque de famine généralisée.",
-      "image": "https://s.france24.com/media/display/5b4b95c8-f8cd-11f1-bcac-c96e65c7c051/w:1024/p:16x9/FR-20261215-153227-153906-CS.jpg"
-    },
-    {
-      "titre": "Arménie-Azerbaïdjan, la \"route Trump\" au cœur d’un nouvel accord de paix",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261215-arm%C3%A9nie-azerba%C3%AFdjan-la-route-trump-au-c%C5%93ur-d-un-nouvel-accord-de-paix",
-      "source": "France 24",
-      "date": "2026-12-15T22:59:56+01:00",
-      "resume": "L'Arménie et l'Azerbaïdjan ont officialisé la signature d'un nouvel accord de paix en marge du sommet du G20. Ce texte s'articule principalement autour du projet dit de la « route Trump », pensé comme un levier de coopération économique et d'apaisement bilatéral. La cérémonie a été présentée par les signataires comme une étape déterminante pour solder plusieurs décennies de rivalités régionales.",
-      "contexte": "Le Caucase du Sud est une zone stratégique majeure où Erevan et Bakou se disputent des corridors de transport essentiels depuis la reprise du Haut-Karabakh par l'Azerbaïdjan. La création d'infrastructures de transit vise généralement à arrimer la paix à des intérêts commerciaux partagés. La médiation américaine permet également à Washington de réaffirmer son influence diplomatique dans un espace traditionnellement sous la sphère d'influence russe.",
-      "image": "https://s.france24.com/media/display/c9abeb3c-f8cb-11f1-a06d-216aed18483f/w:1024/p:16x9/FR-20261215-150500-151100-CS.jpg"
-    }
-  ],
+  "depuis_hier": [],
   "aujourdhui": [
     {
-      "titre": "En marge du G20, le Brésilien Lula reproche à Donald Trump de ne pas avoir reconnu sa victoire à la présidentielle",
-      "lien": "https://www.franceinfo.fr/monde/bresil/en-marge-du-g20-le-chef-d-etat-bresilien-lula-reproche-a-donald-trump-de-ne-pas-avoir-reconnu-sa-victoire-a-la-presidentielle_8331288.html#xtor=RSS-3-[lestitres]",
+      "titre": "Budget 2027 : le projet de loi de finances adopté en nouvelle lecture à l'Assemblée après l'échec de deux nouvelles motions de censure",
+      "lien": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-le-premier-ministre-sebastien-lecornu-fait-face-a-quatre-nouvelles-motions-de-censure-mercredi_8331321.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-16T09:10:14+01:00",
-      "resume": "En marge du sommet du G20, le président brésilien Lula a reproché à Donald Trump de ne pas avoir reconnu sa victoire à la présidentielle. Il a également qualifié d'\"erreur politique\" l'accueil et la fuite aux États-Unis du sénateur Flavio Bolsonaro par son homologue américain.",
-      "contexte": "Ces déclarations illustrent les tensions diplomatiques persistantes entre le Brésil et les États-Unis, notamment en raison des divergences politiques et des relations complexes entre leurs dirigeants respectifs. Ce type de critique publique met en lumière les désaccords sur la souveraineté et la gestion de figures politiques controversées réfugiées à l'étranger.",
-      "image": "https://www.franceinfo.fr/pictures/hY5HM4FYTTzbpW-eqn5EhLul7m4/0x81:4343x2524/432x243/filters:format(jpg)/2026/12/16/6b223b99a5bfb932793675.jpg"
+      "date": "2026-12-16T15:28:52+01:00",
+      "resume": "Le projet de loi de finances 2027 a été adopté en nouvelle lecture à l'Assemblée nationale après le rejet de deux motions de censure. Le texte, qui a nécessité le recours au 49.3 par le ministre Sébastien Lecornu, doit être définitivement approuvé ce vendredi après son passage au Sénat.",
+      "contexte": "L'utilisation fréquente de l'article 49.3 de la Constitution permet au gouvernement de faire adopter un texte sans vote, faute de majorité absolue. Cette procédure est souvent source de tensions politiques et reflète les difficultés du gouvernement à faire valider son budget dans un contexte parlementaire fragmenté.",
+      "image": "https://www.franceinfo.fr/pictures/3mRyuwahIYxnYIjSu_ZtcL48vro/0x62:1200x737/432x243/filters:format(jpg)/2026/12/16/6b22776866f4c477390592.jpg"
     },
     {
-      "titre": "Hommage à Ginette Kolinka : \"Il faut respecter les volontés de la famille\", estime Gérard Larcher au sujet de la présence du RN",
-      "lien": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-il-faut-respecter-les-volontes-de-la-famille-estime-gerard-larcher-au-sujet-de-la-presence-du-rn_8331501.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-16T09:03:20+01:00",
-      "resume": "Le président du Sénat Gérard Larcher et le grand rabbin de France Haïm Korsia ont tous deux appelé publiquement le Rassemblement national à faire marche arrière et à renoncer à sa participation à l'hommage national rendu à Ginette Kolinka. Cette demande fait suite au refus exprimé par la famille de la défunte de voir le parti assister à la cérémonie.",
-      "contexte": "Cette polémique pose la question du respect des volontés des familles lors d'hommages officiels à des personnalités historiques ou mémorielles, en particulier des survivants de la Shoah. Les figures politiques et religieuses cherchent ainsi à préserver la neutralité et la dignité de ces moments de recueillement face aux récupérations ou aux clivages partisans.",
-      "image": "https://www.franceinfo.fr/pictures/S1PZathCXjUreDTAkqPLksCNecs/54x0:974x518/432x243/filters:format(jpg)/2026/12/16/6b22449d275c4467262083.png"
-    },
-    {
-      "titre": "Olivier Sisti, l’homme qui déjoue la « malamorte » du banditisme corse, survit à un énième guet-apens",
-      "lien": "https://www.lemonde.fr/societe/article/2026/12/16/olivier-sisti-l-homme-qui-dejoue-la-malamorte-du-banditisme-corse-survit-a-un-enieme-guet-apens_6822161_3224.html",
+      "titre": "L’influenceuse Lou Suco, placée en garde à vue pour « menaces de mort » contre Rodolphe Saadé, comparaîtra en mars 2027",
+      "lien": "https://www.lemonde.fr/pixels/article/2026/12/16/l-influenceuse-lou-suco-placee-en-garde-a-vue-pour-menaces-de-mort-contre-rodolphe-saade-comparaitra-en-mars-2027_6822206_4408996.html",
       "source": "Le Monde",
-      "date": "2026-12-16T09:00:03+01:00",
-      "resume": "Olivier Sisti, un quinquagénaire soupçonné d'être lié au banditisme corse, a été blessé par balle ainsi que sa compagne lors d'un guet-apens survenu lundi 14 décembre. L'article relève qu'il s'agit de la huitième tentative d'assassinat dont il réchappe depuis 2010, et la cinquième où il est blessé.",
-      "contexte": "Ce type d'événement met en lumière la persistance de règlements de comptes et de violences endémiques liés au grand banditisme dans certaines régions. La récurrence de ces attaques sur une même personne illustre les difficultés des autorités à neutraliser les réseaux criminels et à assurer la sécurité face à la criminalité organisée.",
-      "image": "https://img.lemde.fr/2026/09/07/366/0/3000/1500/644/322/60/0/ba1083f_upload-1-9iex3evhy2nl-frame-1276-1.jpg"
+      "date": "2026-12-16T15:23:31+01:00",
+      "resume": "L'influenceuse Lou Suco a été placée en garde à vue pour des menaces de mort visant le milliardaire Rodolphe Saadé. Elle devra comparaître devant la justice en mars 2027 après avoir publié sur Instagram un portrait de l'homme d'affaires accompagné d'un émoji pistolet et du slogan « kill the rich ».",
+      "contexte": "La justice française sanctionne régulièrement les menaces et appels à la violence proférés sur les réseaux sociaux, même lorsqu'ils sont formulés sous forme de slogans politiques. Ce cas illustre la difficulté croissante pour les autorités de réguler les contenus haineux diffusés par des influenceurs suivis par de larges communautés.",
+      "image": "https://img.lemde.fr/2025/10/03/250/0/3000/1500/644/322/60/0/7c1ddb1_upload-1-viminvtfe4y1-papier-399.jpg"
     },
     {
-      "titre": "Un narcotraficant de premier plan relâché à la suite d’une erreur de délai judiciaire",
-      "lien": "https://www.lemonde.fr/societe/article/2026/12/16/un-narcotraficant-de-premier-plan-relache-a-la-suite-d-une-erreur-de-delai-judiciaire_6822160_3224.html",
+      "titre": "Le militant d’extrême droite britannique Tommy Robinson condamné à un an de prison avec sursis pour avoir harcelé des journalistes",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/16/le-militant-d-extreme-droite-britannique-tommy-robinson-condamne-a-un-an-de-prison-avec-sursis-pour-avoir-harcele-des-journalistes_6822205_3210.html",
       "source": "Le Monde",
-      "date": "2026-12-16T08:58:29+01:00",
-      "resume": "Mouez Kattoursi, un narcotraficant de 47 ans incarcéré dans un quartier de lutte contre la criminalité organisée, a été remis en liberté le 10 décembre. Cette libération fait suite à un dépassement de deux jours du délai légal par la justice pour se prononcer sur sa demande, un dysfonctionnement reconnu par l'entourage du ministre de la justice qui a ordonné une enquête.",
-      "contexte": "Ce genre d'incident procédural met en relief les difficultés et les failles administratives ou logistiques au sein du système judiciaire, en particulier dans la gestion des dossiers de criminalité de haute envergure. Ces erreurs peuvent entraîner la libération prématurée de détenus dangereux, suscitant des interrogations sur les moyens et l'efficacité des tribunaux.",
-      "image": "https://img.lemde.fr/2026/12/16/464/0/5568/2784/644/322/60/0/e4dd5b3_upload-1-zsqbrmv5b98l-afp-20251014-78t82we-v1-highres-franceprisonjustice.jpg"
+      "date": "2026-12-16T15:22:02+01:00",
+      "resume": "Le militant d'extrême droite britannique Tommy Robinson, de son vrai nom Stephen Yaxley-Lennon, a été condamné à un an de prison avec sursis. Il était poursuivi pour le harcèlement de journalistes, quelques années après avoir été identifié comme l'un des instigateurs des émeutes islamophobes d'août 2024 au Royaume-Uni.",
+      "contexte": "Tommy Robinson est une figure polarisante au Royaume-Uni, souvent associé à des mouvements anti-immigration. Sa condamnation s'inscrit dans un contexte de lutte accrue des autorités britanniques contre les discours de haine et les actions d'intimidation visant les médias et les minorités.",
+      "image": "https://img.lemde.fr/2026/12/16/483/0/5000/2500/644/322/60/0/ee39e57_upload-1-h8cs0hgufg35-afp-20261216-e2nu6xq-v1-highres-britainpoliticscrimemedia.jpg"
     },
     {
-      "titre": "\"Ce budget ne nous convient pas\" : le président du Sénat dénonce une \"rupture de confiance\" avec le gouvernement",
-      "lien": "https://www.franceinfo.fr/economie/budget/budget-le-president-du-senat-denonce-une-rupture-de-confiance-avec-le-gouvernement-ce-budget-ne-nous-convient-pas_8331498.html#xtor=RSS-3-[lestitres]",
+      "titre": "Guerre en Ukraine : le premier intercepteur antibalistique ukraino-européen sera testé \"au début de l'année 2027\", annonce Emmanuel Macron",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-16T08:57:18+01:00",
-      "resume": "Le président du Sénat Gérard Larcher a dénoncé une \"rupture de confiance\" avec le gouvernement, affirmant que le Sénat n'avait pas été suffisamment écouté lors de l'adoption du budget 2027 et de l'examen de quatre motions de censure.",
-      "contexte": "Cette prise de position témoigne des frictions institutionnelles régulières entre le Parlement et l'exécutif, en particulier lors des votes budgétaires sensibles où le Sénat cherche à affirmer son rôle de contre-pouvoir. Les désaccords sur les arbitrages financiers reflètent les difficultés politiques à trouver des compromis durables au sein de l'Assemblée et du Sénat.",
-      "image": "https://www.franceinfo.fr/pictures/HloPSsdE5DFFTbjNa9ybjO_jkYw/56x0:972x515/432x243/filters:format(jpg)/2026/12/16/6b22428fe7313488838192.png"
+      "date": "2026-12-16T15:12:10+01:00",
+      "resume": "Emmanuel Macron a annoncé que le premier intercepteur antibalistique issu d'une coopération ukraino-européenne sera testé début 2027. Ce projet, baptisé Freyja, vise à développer une capacité de défense aérienne alternative au système américain Patriot pour protéger l'Ukraine.",
+      "contexte": "Face à la menace constante des missiles russes, l'Ukraine cherche à renforcer son autonomie militaire en s'appuyant sur des partenariats technologiques européens. L'objectif est de réduire la dépendance aux livraisons d'équipements étrangers et de sécuriser durablement l'espace aérien ukrainien.",
+      "image": "https://www.franceinfo.fr/pictures/6Y4bI5d1g2EQgX7q5lpruExcCrA/0x282:2721x1813/432x243/filters:format(jpg)/2026/12/16/6b227e8028194075497399.jpg"
     },
     {
-      "titre": "IA : Donald Trump veut réguler seul ou avec « les véritables leaders » comme la Chine",
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/16/ia-donald-trump-veut-reguler-seul-ou-avec-les-veritables-leaders-comme-la-chine_6822158_3234.html",
+      "titre": "\"Un message important aux Français\" : le Sénat approuve en première lecture le projet de loi contre le racisme et l'antisémitisme",
+      "lien": "https://www.franceinfo.fr/societe/racisme/un-message-important-aux-francais-le-senat-approuve-en-premiere-lecture-le-projet-de-loi-contre-le-racisme-et-l-antisemitisme_8331936.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-16T15:11:36+01:00",
+      "resume": "Le Sénat a approuvé en première lecture un projet de loi visant à renforcer la lutte contre le racisme et l'antisémitisme. Si le gouvernement salue un front commun contre la haine, plusieurs élus de gauche critiquent un texte qu'ils jugent insuffisant, regrettant l'absence de mesures concrètes sur l'éducation ou les moyens financiers.",
+      "contexte": "Le débat sur la lutte contre les discriminations est récurrent en France, opposant souvent des approches symboliques ou législatives à des demandes d'investissements structurels. Ce texte intervient dans un contexte de recrudescence des actes à caractère haineux dans le débat public.",
+      "image": "https://www.franceinfo.fr/pictures/7W1TvRjd-SM1pMNDiXW8eaKRQHI/0x0:1024x576/432x243/filters:format(jpg)/2026/12/16/6b229c0a5ec4c840846693.jpg"
+    },
+    {
+      "titre": "Les nouveaux réseaux russes de recrutement de soldats en Afrique",
+      "lien": "https://www.lemonde.fr/afrique/article/2026/12/16/les-nouveaux-reseaux-russes-de-recrutement-de-soldats-en-afrique_6822203_3212.html",
       "source": "Le Monde",
-      "date": "2026-12-16T08:55:42+01:00",
-      "resume": "L'administration de Donald Trump a fait savoir qu'elle refusait toute négociation sur la régulation de l'intelligence artificielle avec les Européens et les Britanniques, qu'elle accuse d'entraver l'innovation et le commerce des géants technologiques américains. Le président américain privilégie une approche solitaire ou menée avec d'autres grands acteurs comme la Chine.",
-      "contexte": "Cette divergence illustre le fossé transatlantique en matière de gouvernance du numérique : d'un côté, l'Union européenne privilégie un cadre réglementaire strict pour protéger les citoyens, tandis que les États-Unis favorisent la liberté d'innovation de leurs entreprises technologiques. Cette situation pourrait compliquer la mise en place de standards internationaux communs pour l'intelligence artificielle.",
-      "image": "https://img.lemde.fr/2026/12/15/448/0/5392/2696/644/322/60/0/96f254a_ftp-1-titw8h26vk58-afp-e2mb6re.jpg"
+      "date": "2026-12-16T15:00:03+01:00",
+      "resume": "L'armée russe intensifie ses efforts pour recruter des soldats en Afrique, alors que plusieurs pays comme le Kenya, le Ghana et l'Afrique du Sud ont bloqué ces voies d'enrôlement. Depuis 2022, environ 5 500 Africains auraient été recrutés sous de fausses promesses d'emploi.",
+      "contexte": "La Russie cherche des effectifs supplémentaires pour soutenir son effort de guerre en Ukraine. L'utilisation de recruteurs dans des pays en développement, en jouant sur la précarité économique, est une stratégie documentée pour compenser les pertes humaines sur le front.",
+      "image": "https://img.lemde.fr/2026/12/15/486/0/5287/2643/644/322/60/0/a691245_upload-1-c4ewd61lmra0-afp-20260911-c7zq8cr-v3-highres-russiaukraineconflict.jpg"
     },
     {
-      "titre": "Exportations d'armes : comment la guerre en Ukraine fait évoluer la neutralité suisse",
-      "lien": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/exportations-d-armes-comment-la-guerre-en-ukraine-fait-evoluer-la-neutralite-suisse_8310282.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-16T08:50:56+01:00",
-      "resume": "Les citoyens suisses ont approuvé par référendum une réforme permettant à leur pays d'exporter plus facilement du matériel militaire. Soutenue par le gouvernement et les milieux économiques, cette modification législative intervient dans le contexte de la guerre en Ukraine et relance les débats historiques sur la neutralité helvétique.",
-      "contexte": "Cette décision marque une évolution notable pour la Suisse, dont la neutralité stricte interdisait traditionnellement toute contribution indirecte à des conflits armés par la vente d'armes. La pression économique et géopolitique liée aux crises internationales récentes pousse de plus en plus de pays neutres à adapter leurs doctrines stratégiques.",
-      "image": "https://www.franceinfo.fr/pictures/8N8ZeveCenBhNsMFZlC76n6y5j4/0x5:1024x581/432x243/filters:format(jpg)/2026/11/12/6af5755dea1a1921551249.jpg"
+      "titre": "Italie : les organisations ont subi en moyenne 25 % de cyberattaques de plus que la moyenne mondiale",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261216-italie-les-organisations-ont-subi-en-moyenne-25-de-cyberattaques-de-plus-que-la-moyenne-mondiale",
+      "source": "France 24",
+      "date": "2026-12-16T14:59:59+01:00",
+      "resume": "L'Europe fait face à une augmentation des menaces hybrides, incluant des cyberattaques et des campagnes d'influence attribuées à la Russie. En France, la nouvelle « loi résilience » impose désormais des sanctions financières aux entités qui ne respectent pas leurs obligations en cybersécurité, tandis qu'en Italie, des alertes à la bombe fictives ont perturbé le fonctionnement de nombreuses écoles.",
+      "contexte": "La guerre hybride regroupe des tactiques clandestines visant à déstabiliser les sociétés occidentales sans entrer en conflit ouvert. Ces actions, qui vont du sabotage aux cyberattaques massives, visent à affaiblir la cohésion sociale et la confiance des citoyens envers leurs institutions.",
+      "image": "https://s.france24.com/media/display/4dfe1502-f94b-11f1-b75a-c96e65c7c051/w:1024/p:16x9/FR-20261216-091228-091446-CS-01.jpg"
     },
     {
-      "titre": "Les lignes de production \"sont en train d'être remontées près de Béziers\", annonce le repreneur de la marque Cachou Lajaunie",
-      "lien": "https://www.franceinfo.fr/economie/entreprises/les-lignes-de-production-sont-en-train-d-etre-remontees-pres-de-beziers-annonce-le-repreneur-de-la-marque-cachou-lajaunie_8331477.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-16T08:41:57+01:00",
-      "resume": "Rémy Groussard, le repreneur de la marque de bonbons Cachou Lajaunie, a annoncé le déplacement des lignes de production près de Béziers, alors que la fabrication était totalement à l'arrêt depuis 2024.",
-      "contexte": "Le rachat et la relocalisation d'marques patrimoniales répondent souvent à une volonté de valoriser le terroir et de relancer des produits traditionnels appréciés des consommateurs. Cette relance s'inscrit dans une dynamique de redynamisation industrielle locale pour des marques historiques en difficulté.",
-      "image": "https://www.franceinfo.fr/pictures/JoupMjymE1KKazmT--BgW3LE9K0/0x224:4300x2643/432x243/filters:format(jpg)/2026/12/16/6b224135a3c5a237176972.jpg"
-    },
-    {
-      "titre": "Au G20, Donald Trump estime que Vladimir Poutine \"veut un accord\", mais doute de Volodymyr Zelensky",
-      "lien": "https://www.franceinfo.fr/monde/g20/au-g20-donald-trump-estime-que-vladimir-poutine-veut-un-accord-mais-doute-de-volodymyr-zelensky_8331474.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-16T08:34:22+01:00",
-      "resume": "À l'issue du sommet du G20 en Floride, dominé par la question ukrainienne, Donald Trump a déclaré penser que Vladimir Poutine souhaite un accord concernant l'Ukraine. En revanche, il a exprimé des doutes quant à la volonté de Volodymyr Zelensky d'y parvenir.",
-      "contexte": "Ces déclarations s'inscrivent dans la diplomatie personnelle et souvent imprévisible de Donald Trump vis-à-vis du conflit en Ukraine, cherchant à se positionner comme un médiateur potentiel. Les relations complexes entre Washington et Kiev, ainsi que la perception des intentions russes, influencent fortement les perspectives d'une éventuelle issue négociée au conflit.",
-      "image": "https://www.franceinfo.fr/pictures/RFSVZN3zp2yiAJ2k6jglFfpxhaE/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/16/6b223edb1a1fa603511613.png"
-    },
-    {
-      "titre": "L’alimentation bio au cours de la période de diversification du nourrisson réduirait le risque d’obésité infantile",
-      "lien": "https://www.lemonde.fr/sciences/article/2026/12/16/l-alimentation-bio-au-cours-de-la-periode-de-diversification-du-nourrisson-reduirait-le-risque-d-obesite-infantile_6822157_1650684.html",
-      "source": "Le Monde",
-      "date": "2026-12-16T08:30:03+01:00",
-      "resume": "Une étude menée sur une cohorte d'enfants français suggère qu'une alimentation biologique durant la période de diversification du nourrisson, entre 3 et 10 mois, contribuerait à réduire le risque d'obésité infantile. Les observations montrent un lien direct avec la baisse de l'indice de masse corporelle jusqu'à l'âge de 10 ans.",
-      "contexte": "Ces travaux s'inscrivent dans les recherches croissantes sur l'impact de l'alimentation et des résidus de pesticides sur la santé métabolique dès le plus jeune âge. Bien que ces corrulations encouragent la consommation de produits bio, la prudence reste de mise quant aux causes exactes et aux facteurs socio-économiques associés.",
-      "image": "https://img.lemde.fr/2026/12/15/500/0/6000/3000/644/322/60/0/31caddc_upload-1-9jnesdysdfpt-afp-20230708-33n84pz-v1-highres-franceagriculturefoodorganicconsumption.jpg"
-    },
-    {
-      "titre": "Papillomavirus : \"On est un très mauvais élève dans le pays de Pasteur\", regrette le président d'Unicancer, qui plaide pour une vaccination obligatoire",
-      "lien": "https://www.franceinfo.fr/sante/papillomavirus-on-est-un-tres-mauvais-eleve-dans-le-pays-de-pasteur-regrette-le-president-d-unicancer-qui-plaide-pour-une-vaccination-obligatoire_8331453.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-16T08:17:32+01:00",
-      "resume": "Le président d'Unicancer, Jean-Yves Blay, a regretté le retard de la France en matière de vaccination contre le papillomavirus, la qualifiant de « très mauvais élève dans le pays de Pasteur ». Il plaide pour une vaccination obligatoire, rappelant qu'environ 7 000 nouveaux cas de cancers liés à ce virus sont recensés chaque année.",
-      "contexte": "Le papillomavirus humain (HPV) est responsable de plusieurs types de cancers, notamment du col de l'utérus et de la gorge, et la prévention par la vaccination est jugée cruciale par les autorités de santé publique. Malgré les recommandations, la couverture vaccinale française reste souvent en deçà des objectifs fixés par l'Organisation mondiale de la santé, ce qui alimente les appels à des mesures plus contraignantes.",
-      "image": "https://www.franceinfo.fr/pictures/E4w939k0HIW2Hae1mRrBvvaW6aQ/0x592:6000x3967/432x243/filters:format(jpg)/2026/12/16/6b2239ee3cfa0553241744.jpg"
+      "titre": "Un indice pour mieux évaluer les soins et la santé en Afrique",
+      "lien": "https://www.france24.com/fr/afrique/20261216-comment-mieux-evaluer-soins-sante-afrique-indice-rwanda",
+      "source": "France 24",
+      "date": "2026-12-16T14:59:31+01:00",
+      "resume": "Un nouvel indice de santé a été créé par des chercheurs africains pour évaluer la couverture médicale sur le continent de manière transversale. Le constat est que 609 millions d'Africains ne bénéficient toujours pas d'une couverture de santé complète, cet outil visant à aider les gouvernements à mieux cibler les blocages.",
+      "contexte": "L'accès aux soins reste un défi majeur en Afrique, entravé par des infrastructures inégales et des financements insuffisants. Le développement d'outils d'évaluation locaux est une étape vers une meilleure gestion des politiques publiques de santé et une réduction des inégalités sanitaires.",
+      "image": "https://s.france24.com/media/display/c792233c-f931-11f1-9712-216aed18483f/w:1024/p:16x9/AP26343511237738.jpg"
     }
   ],
   "culture": [
     {
-      "theme": "nature et animaux",
-      "titre": "Le tardigrade, champion de la survie",
-      "texte": "Le tardigrade est un animal microscopique à huit pattes réputé pour son incroyable résistance aux conditions extrêmes. Pour survivre à la déshydratation, au gel intense ou aux radiations spatiales, il entre dans un état de léthargie avancée appelé cryptobiose. Durant cette phase, son métabolisme ralentit jusqu'à devenir presque indétectable et son corps perd la quasi-totalité de son eau. Protégé par des protéines particulières qui vitrifient l'intérieur de ses cellules, il peut patienter ainsi pendant plusieurs années. Dès que l'environnement redevient favorable et humide, le minuscule organisme se réhydrate et reprend une vie normale en quelques heures.",
-      "a_retenir": "Grâce à la cryptobiose, le tardigrade peut survivre des années sans eau ni nutriments face aux agressions environnementales les plus extrêmes.",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Hypsibiusdujardini.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+      "theme": "santé et corps humain",
+      "titre": "Le nerf vague, chef d'orchestre du repos",
+      "texte": "Le nerf vague est le plus long des nerfs crâniens du corps humain, reliant directement le tronc cérébral à de multiples organes vitaux. Il représente la voie principale du système nerveux parasympathique, dont la mission est de ralentir les fonctions de l'organisme. Lorsqu'il est stimulé, il favorise la baisse du rythme cardiaque, diminue la pression artérielle et active la digestion. Ce nerf transporte également en continu vers le cerveau des informations cruciales issues du système digestif. Des exercices de respiration lente et profonde permettent d'activer ce mécanisme naturel d'apaisement.",
+      "a_retenir": "Le nerf vague est le principal régulateur du système parasympathique, permettant au corps de ralentir et de récupérer après un stress.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Gray791.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
-      "theme": "vie courante (argent, droit, logement, cuisine, consommation)",
-      "titre": "Le délai de rétractation",
-      "texte": "Dans le droit de la consommation européen, le délai de rétractation protège l'acheteur lors d'une vente conclue à distance, par exemple sur Internet. Il accorde généralement au consommateur une période de quatorze jours calendaires pour changer d'avis sans avoir à motiver sa décision. Ce mécanisme vise à compenser le fait que l'acquéreur ne peut pas observer ni essayer le bien physiquement avant son achat. Une fois sa décision notifiée au vendeur, le client renvoie l'article et obtient le remboursement intégral des sommes versées. Certaines exceptions existent toutefois, notamment pour les denrées périssables ou les articles confectionnés sur mesure.",
-      "a_retenir": "Le délai légal de rétractation accorde quatorze jours pour renoncer à un achat à distance et être remboursé sans justification.",
+      "theme": "science",
+      "titre": "L'effet photoélectrique et la lumière quantique",
+      "texte": "L'effet photoélectrique correspond à l'éjection d'électrons par un matériau lorsqu'il est frappé par un faisceau lumineux. Au tournant du vingtième siècle, la physique traditionnelle échouait à expliquer pourquoi la vitesse des électrons dépendait de la couleur de la lumière plutôt que de son intensité. En 1905, Albert Einstein résout ce paradoxe en affirmant que la lumière n'est pas seulement une onde, mais se compose de paquets d'énergie appelés plus tard photons. Cette avancée théorique majeure lui a valu le prix Nobel de physique en 1921 et a ouvert l'ère de la mécanique quantique. De nos jours, ce phénomène physique est au cœur du fonctionnement des panneaux solaires photovoltaïques.",
+      "a_retenir": "L'explication de l'effet photoélectrique par Einstein a prouvé la nature corpusculaire de la lumière et fondé la physique quantique.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Photoelectric_effect_in_a_solid_-_diagram.svg/960px-Photoelectric_effect_in_a_solid_-_diagram.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "theme": "économie",
+      "titre": "Le coût d'opportunité, le prix de nos choix",
+      "texte": "Chaque décision humaine ou économique nécessite de choisir une option au détriment d'une autre. Le coût d'opportunité désigne la valeur de la meilleure alternative à laquelle on doit renoncer lorsqu'on effectue un choix. Par exemple, le coût réel d'une année d'études supérieures intègre non seulement les dépenses de formation, mais aussi le revenu auquel l'étudiant renonce en ne travaillant pas. Cette notion fondamentale permet d'analyser la façon dont les individus, les entreprises et les gouvernements allouent leurs ressources limitées. Elle montre qu'aucune décision n'est totalement gratuite, car choisir implique toujours de renoncer.",
+      "a_retenir": "Le coût d'opportunité mesure le gain auquel on renonce en ne choisissant pas la meilleure alternative disponible.",
       "image": ""
-    },
-    {
-      "theme": "géographie et pays du monde",
-      "titre": "La mer Morte, étendue sous le niveau de la mer",
-      "texte": "Située au Proche-Orient entre Israël, la Cisjordanie et la Jordanie, la mer Morte est un lac endoréique particulièrement singulier. Sa surface se trouve à plus de 400 mètres sous le niveau moyen des océans, ce qui en fait le point continental le plus bas de la Terre. Ne disposant d'aucun exutoire naturel, l'eau apportée par le fleuve Jourdain s'en échappe uniquement par une intense évaporation. Ce phénomène concentre les sels minéraux à un degré si élevé qu'aucune vie végétale ou animale complexe ne peut s'y développer. Cette densité minérale exceptionnelle engendre également une poussée d'Archimède très marquée, permettant aux baigneurs de flotter sans aucun effort.",
-      "a_retenir": "Avec des rivages situés à plus de 400 mètres sous le niveau des océans, la mer Morte constitue la terre émergée la plus basse du globe.",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Dode_zee.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     }
   ],
-  "quiz_jour": [
-    {
-      "id": "feff8d2499",
-      "date": "2026-12-16",
-      "type": "actu",
-      "question": "Quel dirigeant le président brésilien Lula a-t-il critiqué en marge du sommet du G20 concernant la reconnaissance de sa victoire électorale ?",
-      "choix": [
-        "Volodymyr Zelensky",
-        "Donald Trump",
-        "Vladimir Poutine",
-        "Emmanuel Macron"
-      ],
-      "reponse": 1,
-      "explication": "En marge du G20, Lula a reproché à Donald Trump de ne pas avoir reconnu sa victoire à la présidentielle.",
-      "lien": "https://www.franceinfo.fr/monde/bresil/en-marge-du-g20-le-chef-d-etat-bresilien-lula-reproche-a-donald-trump-de-ne-pas-avoir-reconnu-sa-victoire-a-la-presidentielle_8331288.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/hY5HM4FYTTzbpW-eqn5EhLul7m4/0x81:4343x2524/432x243/filters:format(jpg)/2026/12/16/6b223b99a5bfb932793675.jpg"
-    },
-    {
-      "id": "909ea3eb41",
-      "date": "2026-12-16",
-      "type": "actu",
-      "question": "Combien de tentatives d'assassinat Olivier Sisti, lié au banditisme corse, a-t-il réchappé depuis 2010 ?",
-      "choix": [
-        "Huit",
-        "Dix",
-        "Trois",
-        "Cinq"
-      ],
-      "reponse": 0,
-      "explication": "L'article relève qu'il s'agit de la huitième tentative d'assassinat dont Olivier Sisti réchappe depuis 2010.",
-      "lien": "https://www.lemonde.fr/societe/article/2026/12/16/olivier-sisti-l-homme-qui-dejoue-la-malamorte-du-banditisme-corse-survit-a-un-enieme-guet-apens_6822161_3224.html",
-      "image": "https://img.lemde.fr/2026/09/07/366/0/3000/1500/644/322/60/0/ba1083f_upload-1-9iex3evhy2nl-frame-1276-1.jpg"
-    },
-    {
-      "id": "50f6ae3614",
-      "date": "2026-12-16",
-      "type": "actu",
-      "question": "Quelle mesure concernant le matériel militaire les citoyens suisses ont-ils approuvée par référendum ?",
-      "choix": [
-        "La nationalisation des usines d'armement",
-        "Une réforme facilitant l'exportation de matériel militaire",
-        "L'interdiction totale de toute production d'armes",
-        "L'obligation de fournir gratuitement des armes à l'Ukraine"
-      ],
-      "reponse": 1,
-      "explication": "Les citoyens suisses ont approuvé par référendum une réforme permettant à leur pays d'exporter plus facilement du matériel militaire.",
-      "lien": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/exportations-d-armes-comment-la-guerre-en-ukraine-fait-evoluer-la-neutralite-suisse_8310282.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/8N8ZeveCenBhNsMFZlC76n6y5j4/0x5:1024x581/432x243/filters:format(jpg)/2026/11/12/6af5755dea1a1921551249.jpg"
-    },
-    {
-      "id": "d5d9668717",
-      "date": "2026-12-16",
-      "type": "actu",
-      "question": "Près de quelle ville française les lignes de production des bonbons Cachou Lajaunie sont-elles en train d'être remontées ?",
-      "choix": [
-        "Marseille",
-        "Toulouse",
-        "Bordeaux",
-        "Béziers"
-      ],
-      "reponse": 3,
-      "explication": "Le repreneur a annoncé le déplacement des lignes de production près de Béziers.",
-      "lien": "https://www.franceinfo.fr/economie/entreprises/les-lignes-de-production-sont-en-train-d-etre-remontees-pres-de-beziers-annonce-le-repreneur-de-la-marque-cachou-lajaunie_8331477.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/JoupMjymE1KKazmT--BgW3LE9K0/0x224:4300x2643/432x243/filters:format(jpg)/2026/12/16/6b224135a3c5a237176972.jpg"
-    },
-    {
-      "id": "81dcf6e2a0",
-      "date": "2026-12-16",
-      "type": "actu",
-      "question": "Quel organisme ou institution le président d'Unicancer, Jean-Yves Blay, représente-t-il lorsqu'il plaide pour une vaccination obligatoire contre le papillomavirus ?",
-      "choix": [
-        "Unicancer",
-        "L'Institut Pasteur",
-        "L'Ordre des médecins",
-        "L'Organisation mondiale de la santé"
-      ],
-      "reponse": 0,
-      "explication": "Jean-Yves Blay est le président d'Unicancer.",
-      "lien": "https://www.franceinfo.fr/sante/papillomavirus-on-est-un-tres-mauvais-eleve-dans-le-pays-de-pasteur-regrette-le-president-d-unicancer-qui-plaide-pour-une-vaccination-obligatoire_8331453.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/E4w939k0HIW2Hae1mRrBvvaW6aQ/0x592:6000x3967/432x243/filters:format(jpg)/2026/12/16/6b2239ee3cfa0553241744.jpg"
-    },
-    {
-      "id": "6bb5a6dfd8",
-      "date": "2026-12-16",
-      "type": "culture",
-      "question": "Quel nom porte l'état de léthargie avancée qui permet au tardigrade de résister à des conditions extrêmes ?",
-      "choix": [
-        "La dormance cellulaire",
-        "La cryptobiose",
-        "L'anabiose totale",
-        "L'hibernation"
-      ],
-      "reponse": 1,
-      "explication": "Pour survivre à la déshydratation ou au gel, le tardigrade entre dans un état de léthargie appelé cryptobiose.",
-      "lien": "",
-      "image": ""
-    },
-    {
-      "id": "16f2f800a4",
-      "date": "2026-12-16",
-      "type": "culture",
-      "question": "Quelle est la durée générale du délai de rétractation dans le droit de la consommation européen pour un achat à distance ?",
-      "choix": [
-        "30 jours calendaires",
-        "7 jours calendaires",
-        "14 jours calendaires",
-        "48 heures"
-      ],
-      "reponse": 2,
-      "explication": "Le délai de rétractation accorde généralement au consommateur une période de quatorze jours calendaires pour changer d'avis.",
-      "lien": "",
-      "image": ""
-    }
-  ]
+  "quiz_jour": []
 }
