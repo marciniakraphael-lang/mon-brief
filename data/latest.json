@@ -1,291 +1,103 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "mode": "evening",
-  "updated": "2026-12-16T17:38:48.866463+01:00",
-  "deja_presente": [
-    {
-      "titre": "EN DIRECT, G20 de Miami : plusieurs dirigeants soulignent l’impératif de réguler la croissance de l’IA",
-      "lien": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-plusieurs-dirigeants-soulignent-l-imperatif-de-reguler-la-croissance-de-l-ia_6821562_3210.html",
-      "source": "Le Monde · France 24",
-      "date": "2026-12-15T01:18:20+01:00",
-      "resume": "Réunis pour deux jours à Miami dans un golf de Donald Trump, 35 dirigeants du G20 et de pays invités poursuivent leurs discussions axées sur le commerce et l'énergie, en l'absence de l'Afrique du Sud qui n'a pas été conviée. Le président américain a formellement exclu la question climatique de l'ordre du jour, alors que les pays du G20 concentrent 76 % des émissions mondiales de gaz à effet de serre. Les débats portent également sur la régulation de l'intelligence artificielle ainsi que sur la guerre en Ukraine, Vladimir Poutine étant intervenu par visioconférence face à des dirigeants européens unis pour lui répondre.",
-      "contexte": "Ce sommet illustre la volonté de l'administration américaine d'imposer ses priorités diplomatiques en écartant les engagements multilatéraux traditionnels sur l'environnement. Le contraste est particulièrement marqué sur les nouvelles technologies, où Washington privilégie généralement la dérégulation face aux appels internationaux pour encadrer l'IA.",
-      "image": "https://img.lemde.fr/2026/12/14/837/0/5703/2851/644/322/60/0/2d59fc9_ftp-1-dmfn01ejxsih-2309918370.jpg"
-    },
-    {
-      "titre": "La Corée du Nord veut réviser sa stratégie de défense nucléaire et accélérer son programme",
-      "lien": "https://www.france24.com/fr/asie-pacifique/20261214-coree-du-nord-reviser-strategie-defense-nucleaire-accelerer-programme-kim-jong-un",
-      "source": "France 24",
-      "date": "2026-12-15T00:30:34+01:00",
-      "resume": "La Corée du Nord a annoncé mardi son intention de réviser sa stratégie de défense nucléaire afin d'accélérer le développement de son arsenal militaire. Cette décision a été formulée au lendemain d'une visite du dirigeant Kim Jong-un sur une base d'armes nucléaires. Pyongyang justifie ces orientations par des menaces sécuritaires attribuées aux États-Unis, à la Corée du Sud et au Japon.",
-      "contexte": "La péninsule coréenne connaît une montée régulière des tensions géopolitiques en raison des exercices conjoints menés par Washington et ses alliés asiatiques face aux tirs d'essais nord-coréens. En renforçant sa doctrine de dissuasion, le régime nord-coréen cherche généralement à consolider son statut de puissance atomique irréversible.",
-      "image": "https://s.france24.com/media/display/7447d676-f815-11f1-b529-81092073cb3d/w:1024/p:16x9/2026-12-14T221617Z-718244699-RC2BVOA41BZ4-RTRMADP-3-NORTHKOREA-NUCLEAR.jpg"
-    },
-    {
-      "titre": "RDC : Félix Tshisekedi relance l’appel au dialogue national",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261214-rdc-f%C3%A9lix-tshisekedi-relance-l-appel-au-dialogue-national",
-      "source": "France 24",
-      "date": "2026-12-15T00:13:51+01:00",
-      "resume": "Le président de la République démocratique du Congo Félix Tshisekedi a renouvelé un appel au dialogue national lors de son allocution annuelle. Son intervention a passé en revue les principales difficultés actuelles du pays, marquées par des tensions politiques, la persistance de l'insécurité dans l'Est, la hausse du coût de la vie et des pénuries d'approvisionnement en carburant.",
-      "contexte": "La RDC traverse une période de forte instabilité sécuritaire liée à la résurgence de groupes armés comme le M23 dans ses provinces orientales. Ces crises sécuritaires et économiques accentuent les divisions avec l'opposition, incitant régulièrement le pouvoir en place à plaider pour une cohésion politique interne.",
-      "image": "https://s.france24.com/media/display/c451da3e-f812-11f1-b240-e3cb4e4733e8/w:1024/p:16x9/capture-4106f808.jpg"
-    },
-    {
-      "titre": "Aux États-Unis, un juge rejette des poursuites contre l'ex-patron du FBI James Comey",
-      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261214-etats-unis-juge-rejette-poursuites-contre-ex-patron-fbi-james-comey",
-      "source": "France 24",
-      "date": "2026-12-15T00:10:15+01:00",
-      "resume": "Un juge fédéral américain a rejeté lundi les poursuites pénales engagées contre l'ancien directeur du FBI James Comey. Ce dernier était accusé par le ministère de la Justice d'avoir divulgué des informations classées secrètes relatives à ses échanges officiels. James Comey avait été limogé de ses fonctions en 2017 par Donald Trump lors de son premier mandat présidentiel.",
-      "contexte": "Les relations entre l'ex-patron du bureau d'enquête fédéral et Donald Trump ont longtemps alimenté d'intenses controverses politiques aux États-Unis, notamment autour de l'enquête sur l'ingérence russe de 2016. L'abandon de ces poursuites met fin à un contentieux judiciaire de premier plan sur la gestion des notes confidentielles des hauts fonctionnaires.",
-      "image": "https://s.france24.com/media/display/c6932f14-f812-11f1-80a4-a9ed2c28c102/w:1024/p:16x9/AP25268458319853.jpg"
-    }
-  ],
+  "updated": "2026-12-17T00:49:18.556005+01:00",
+  "deja_presente": [],
   "depuis_hier": [],
   "aujourdhui": [
     {
-      "titre": "Le ministère de la Culture veut exclure les œuvres créées par IA des aides publiques",
-      "lien": "https://www.franceinfo.fr/culture/le-ministere-de-la-culture-veut-exclure-les-uvres-creees-par-ia-des-aides-publiques_8332026.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-16T17:25:37+01:00",
-      "resume": "Le ministère de la Culture français souhaite exclure les œuvres créées par intelligence artificielle des aides publiques. Les demandeurs devront fournir une déclaration sur l'honneur ainsi qu'une note d'intention précisant le degré d'usage de l'IA. Cependant, la mesure repose pour l'instant sur un principe déclaratif.",
-      "contexte": "Cette décision s'inscrit dans les débats actuels sur la protection de la création humaine face à l'essor des contenus générés par l'intelligence artificielle. L'objectif est généralement de préserver la rémunération et la valeur du travail des artistes traditionnels, bien que l'efficacité d'un système purement déclaratif fasse l'objet de discussions dans le milieu culturel.",
-      "image": "https://www.franceinfo.fr/pictures/_YnZ8-aqUGtr0CcAhUJreFeqQZQ/0x0:7680x4320/432x243/filters:format(jpg)/2026/12/16/6b22b2b05b770774327059.jpg"
-    },
-    {
-      "titre": "Un chasseur tué par un sanglier lors d'une battue dans les Pyrénées-Atlantiques",
-      "lien": "https://www.franceinfo.fr/environnement/biodiversite/chasse-et-braconnage/un-chasseur-tue-par-un-sanglier-lors-d-une-battue-dans-les-pyrenees-atlantiques_8332221.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-16T17:25:25+01:00",
-      "resume": "Un chasseur a été mortellement blessé par un sanglier lors d'une battue organisée dans les Pyrénées-Atlantiques. L'animal, qu'il avait blessé dans un premier temps, s'est retourné contre lui et l'a chargé.",
-      "contexte": "Ce type d'accident relance régulièrement les débats sur la sécurité lors des parties de chasse en milieu rural. Les associations de protection de la nature et de sécurité publique rappellent souvent l'importance du respect strict des consignes de sécurité, tandis que les fédérations de chasse soulignent les risques inhérents à la gestion de la faune sauvage.",
-      "image": "https://www.franceinfo.fr/pictures/I4Sh8xtxtnMjkM_QK4VVhNTketg/432x243/filters:format(jpg)/2026/08/21/6a87d7e9bfbda486819326.jpg"
-    },
-    {
-      "titre": "L'Union européenne et l'Inde signent un accord commercial \"historique\" établissant une zone de libre-échange reliant deux milliards d'habitants",
-      "lien": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-et-l-inde-signent-un-accord-commercial-historique-etablissant-une-zone-de-libre-echange-reliant-deux-milliards-d-habitants_8332182.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-16T17:24:25+01:00",
-      "resume": "L'Union européenne et l'Inde ont signé à Bruxelles un accord commercial qualifié d'historique par le Premier ministre indien Narendra Modi. Cet accord établit une vaste zone de libre-échange reliant environ deux milliards d'habitants.",
-      "contexte": "Ce partenariat vise à renforcer les liens économiques et géopolitiques entre l'Europe et l'une des plus grandes économies en développement du monde. Dans un contexte international marqué par des tensions commerciales, ce rapprochement cherche à diversifier les marchés et à sécuriser les chaînes d'approvisionnement pour les deux parties.",
-      "image": "https://www.franceinfo.fr/pictures/DX3ExFzGFBQ3gr0ALwk1trmmuYw/0x0:1200x675/432x243/filters:format(jpg)/2026/12/16/6b22ba88abdeb456232372.jpg"
-    },
-    {
-      "titre": "\"S'il y a un pays qui veut la paix, c'est l'Ukraine\", répond Emmanuel Macron à Donald Trump",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-repond-emmanuel-macron-a-donald-trump_8331897.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-16T17:22:24+01:00",
-      "resume": "Le président français Emmanuel France-Macron a répondu aux déclarations de Donald Trump en affirmant que l'Ukraine était le pays qui souhaitait la paix. La veille, le président américain avait estimé que Vladimir Poutine cherchait à conclure un accord, contrairement à Volodymyr Zelensky.",
-      "contexte": "Ces échanges illustrent les divergences persistantes entre les alliés occidentaux concernant la stratégie à adopter pour mettre fin au conflit en Ukraine. Les discussions sur les conditions d'une éventuelle négociation de paix impliquent des visions contrastées sur la posture de la Russie et les garanties à apporter à Kiev.",
-      "image": "https://www.franceinfo.fr/pictures/xhTyx4IfmbJocqnSDMC9rLp7pRw/0x0:1200x675/432x243/filters:format(jpg)/2026/12/16/6b2294223a0af867752645.jpg"
-    },
-    {
-      "titre": "PSG-Mamelodi Sundowns : Paris impose déjà sa supériorité, les Sud-Africains résistent... Suivez la finale de la Coupe intercontinentale",
-      "lien": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-16T17:21:16+01:00",
-      "resume": "Le Paris Saint-Germain dispute mercredi la finale de la Coupe intercontinentale face au club sud-africain des Mamelodi Sundowns. Les Parisiens, déjà vainqueurs de l'édition 2025 face à Flamengo, tentent de s'imposer à nouveau dans cette compétition.",
-      "contexte": "La Coupe intercontinentale offre une vitrine internationale aux clubs de différents continents et permet de confronter les styles de football européens et sud-africains. Pour le PSG, l'enjeu est de confirmer son statut de grande puissance sur la scène mondiale après ses récents succès.",
-      "image": "https://www.franceinfo.fr/pictures/oTBS86w2XGZKsLMdoBqkSJ4yR5M/0x0:4196x2360/432x243/filters:format(jpg)/2026/12/16/6b226d7836910949036323.jpg"
-    },
-    {
-      "titre": "Au Brésil, cette minuscule pieuvre prend les déchets plastiques pour maison",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261216-au-br%C3%A9sil-cette-minuscule-pieuvre-prend-les-d%C3%A9chets-plastiques-pour-maison",
+      "titre": "Google paie un milliard de dollars pour solder les poursuites sur l'IA destinée aux jeunes",
+      "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261216-google-paie-un-milliard-de-dollars-solder-poursuites-ftc-ia-jeunes-ecoles-eleves",
       "source": "France 24",
-      "date": "2026-12-16T17:20:20+01:00",
-      "resume": "Au Brésil, des minuscules pieuvres naines ont été observées en train d'utiliser des déchets plastiques comme habitat. Ce comportement est la conséquence de la pollution marine, qui raréfie les coquilles naturelles servant habituellement de refuge à ces animaux.",
-      "contexte": "Cette situation met en lumière l'impact direct et souvent invisible de la pollution plastique sur les écosystèmes marins. Si la faune s'adapte parfois à la présence des déchets humains, cela témoigne de la dégradation profonde de leur habitat naturel.",
-      "image": "https://s.france24.com/media/display/a2b823cc-f968-11f1-a2f9-93f4f5b28d02/w:1024/p:16x9/Photo-vignette-pieuvre.png"
+      "date": "2026-12-17T00:41:38+01:00",
+      "resume": "Google a accepté de verser un milliard de dollars afin de mettre fin aux poursuites engagées par l'agence américaine de protection des consommateurs. L'autorité reprochait au géant de la tech d'avoir activé par défaut des outils d'intelligence artificielle sur son moteur de recherche à destination des élèves aux États-Unis. Dans le cadre de cet accord, une version exempte des fonctionnalités « AI Overviews » et « AI Mode » sera mise à disposition des écoles et des parents.",
+      "contexte": "Le déploiement rapide de l'intelligence artificielle générative auprès des mineurs suscite des inquiétudes croissantes concernant la fiabilité des réponses et la protection des données personnelles. Les régulateurs cherchent de plus en plus à encadrer les pratiques des grandes entreprises technologiques dans le milieu scolaire. Cet accord pourrait inciter d'autres acteurs du secteur à proposer des interfaces adaptées et sans IA par défaut pour les jeunes publics.",
+      "image": "https://s.france24.com/media/display/9b61a184-b5ca-11f1-9736-1d61c7110e09/w:1024/p:16x9/AP26264428506639.jpg"
     },
     {
-      "titre": "En Syrie, deux Casques bleus népalais tués dans une frappe \"accidentelle\" israélienne",
-      "lien": "https://www.france24.com/fr/moyen-orient/20261216-en-syrie-deux-casques-bleus-n%C3%A9palais-tu%C3%A9s-dans-une-frappe-accidentelle-isra%C3%A9lienne",
+      "titre": "Le Canada implique l'Iran dans des tirs contre la communauté juive et un consulat américain",
+      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261216-canada-implique-iran-tirs-contre-communaute-juive-un-consulat-americain",
       "source": "France 24",
-      "date": "2026-12-16T17:20:05+01:00",
-      "resume": "Deux Casques bleus népalais de l'ONU ont été tués mercredi en Syrie dans une frappe israélienne qualifiée d'accidentelle qui a touché une installation des Nations unies dans le sud du pays. Le Premier ministre israélien Gadi Eisenkot a exprimé ses profonds regrets, et l'armée israélienne a ouvert une enquête.",
-      "contexte": "Ce type d'incident dramatique survient dans un contexte de tensions régionales accrues où les forces de maintien de la paix de l'ONU se trouvent souvent exposées. Les enquêtes visent à déterminer les responsabilités exactes et à éviter de nouvelles atteintes au personnel international.",
-      "image": "https://s.france24.com/media/display/3e3ca394-f96a-11f1-8e91-216aed18483f/w:1024/p:16x9/AP26314637376492.jpg"
+      "date": "2026-12-17T00:15:29+01:00",
+      "resume": "Les services de renseignement canadiens ont affirmé que plusieurs fusillades perpétrées depuis des véhicules contre des commerces juifs, des synagogues et le consulat américain à Toronto portent la marque de modes d'action iraniens. Les autorités ont également indiqué que des projets d'attaques meurtrières attribués à Téhéran avaient été déjoués au cours de l'année. Ces déclarations lient directement des actes hostiles commis sur le sol canadien à des réseaux d'influence étrangers.",
+      "contexte": "Ces accusations s'inscrivent dans un contexte de vives tensions diplomatiques et sécuritaires internationales autour de l'Iran. Les agences de sécurité occidentales dénoncent régulièrement le recours présumé de puissances étrangères à des intermédiaires ou au crime organisé pour mener des intimidations à l'étranger. Si ces liens sont formellement établis, ils pourraient entraîner un durcissement des mesures de sécurité pour les sites sensibles et aggraver les relations entre Ottawa et Téhéran.",
+      "image": "https://s.france24.com/media/display/85ca9f18-f9a6-11f1-87f2-c96e65c7c051/w:1024/p:16x9/AP26350685492834.jpg"
     },
     {
-      "titre": "Marine Le Pen se dit prête à mener sa campagne présidentielle \"avec un boulet au pied\" pour \"sauver\" la France",
-      "lien": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-se-dit-prete-a-mener-sa-campagne-presidentielle-avec-un-boulet-au-pied-pour-sauver-la-france_8332059.html#xtor=RSS-3-[lestitres]",
+      "titre": "La Région Île-de-France suspend une subvention de 100 000 euros à la commune de Saint-Denis après des propos du maire Bally Bagayoko pendant la mobilisation lycéenne",
+      "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/la-region-ile-de-france-suspend-une-subvention-de-100-000-euros-a-la-commune-de-saint-denis-apres-des-propos-du-maire-lfi-bally-bagayoko-pendant-la-mobilisation-lyceenne_8332635.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-16T17:17:28+01:00",
-      "resume": "Marine Le Pen a déclaré qu'elle était prête à mener sa campagne présidentielle \"avec un boulet au pied\" pour \"sauver\" la France, alors qu'elle attend la décision sur son pourvoi en cassation dans l'affaire des assistants des eurodéputés FN. La candidate du Rassemblement national a estimé qu'une éventuelle peine d'un an sous bracelet électronique scandaliserait les Français.",
-      "contexte": "Cette affaire judiciaire intervient à l'approche d'échéances électorales majeures, plaçant la question de l'inéligibilité ou des sanctions pénales au cœur du débat politique. La défense cherche à mobiliser son electorat en présentant ces procédures comme un obstacle politique, tandis que les opposants rappellent le principe d'égalité devant la loi.",
-      "image": "https://www.franceinfo.fr/pictures/0kehZhSuIag_eb7mq-SpApGBDbw/0x110:1200x785/432x243/filters:format(jpg)/2026/12/16/6b22b0a820858978393969.jpg"
-    },
-    {
-      "titre": "REPORTAGE. \"Je n'ai jamais vraiment subi de cyberattaques\" : l'Estonie, le bon élève de l'Europe en matière de cybersécurité",
-      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/reportage-je-n-ai-jamais-vraiment-subi-de-cyberattaques-l-estonie-le-bon-eleve-de-l-europe-en-matiere-de-cybersecurite_8330079.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-16T17:10:04+01:00",
-      "resume": "L'Estonie se distingue en Europe par sa maturité en matière de cybersécurité grâce à des citoyens sensibilisés, des entreprises vigilantes et la sauvegarde de ses données publiques à l'étranger. Face à l'intensification des menaces informatiques sur le continent, le pays affiche une relative sérénité.",
-      "contexte": "Pionnière dans la digitalisation de ses services étatiques, l'Estonie a développé une culture robuste de la sécurité numérique à la suite d'attaques majeures subies par le passé. Ce modèle est souvent pris en exemple par les autres pays européens pour renforcer leur propre résilience face aux cyberattaques.",
-      "image": "https://www.franceinfo.fr/pictures/qYhUOnicLqlyOWGFmf9kLxQOSTc/0x120:1280x840/432x243/filters:format(jpg)/2026/12/16/6b22b7210f9f7068390314.jpeg"
-    },
-    {
-      "titre": "Les handballeuses françaises remplissent leur part du contrat face aux Croates mais ne sont pas encore qualifiées pour les demi-finales de l'Euro",
-      "lien": "https://www.franceinfo.fr/sports/handball/les-handballeuses-francaises-remplissent-leur-part-du-contrat-mais-ne-sont-pas-encore-qualifiees-pour-les-demi-finales-de-l-euro_8332128.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-16T17:05:09+01:00",
-      "resume": "L'équipe de France féminine de handball s'est nettement imposée face à la Croatie (24-15) mercredi lors de l'Euro, mais doit attendre le résultat du match entre l'Allemagne et les Pays-Bas pour savoir si elle est qualifiée pour les demi-finales.",
-      "contexte": "Dans les tournois internationaux majeurs, le format de la compétition oblige souvent les équipes à conjuguer victoires et calculs de résultats selon les confrontations directes des concurrents de poule. Les handballeuses françaises espèrent ainsi atteindre le dernier carré pour continuer à viser le titre.",
-      "image": "https://www.franceinfo.fr/pictures/TPjzw_SqKtTP3TcePvUqT2OgBTM/0x0:3042x1711/432x243/filters:format(jpg)/2026/12/16/6b22bcd4c28dd843119896.jpg"
-    },
-    {
-      "titre": "Timothée Chalamet en tyran et Zendaya en rebelle trahie dans le troisième et ultime volet de \"Dune\"",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261216-timoth%C3%A9e-chalamet-en-tyran-et-zendaya-en-rebelle-trahie-dans-le-troisi%C3%A8me-et-ultime-volet-de-dune",
-      "source": "France 24",
-      "date": "2026-12-16T17:04:26+01:00",
-      "resume": "Le troisième et ultime volet de la saga \"Dune\", réalisé par Denis Villeneuve, met en scène Timothée Chalamet dans le rôle d'un messie devenu tyran et Zendaya en rebelle trahie. Ce film a été présenté lors de la dernière émission cinéma de l'année aux côtés d'autres œuvres.",
-      "contexte": "Cette trilogie cinématographique adaptée des œuvres de Frank Herbert s'impose comme l'une des franchises de science-fiction majeures de ces dernières années. Le succès critique et public de ces films témoigne de la vitalité du cinéma de grand spectacle auteuriste.",
-      "image": "https://s.france24.com/media/display/d22d66aa-f95c-11f1-abfd-93f4f5b28d02/w:1024/p:16x9/capture-aecefbef.jpg"
-    },
-    {
-      "titre": "Après le 17 octobre, une hausse inédite des surveillances administratives calquée sur un modèle de lutte contre le terrorisme",
-      "lien": "https://www.lemonde.fr/societe/article/2026/12/16/apres-le-17-octobre-une-hausse-inedite-des-surveillances-administratives-calquee-sur-un-modele-de-lutte-contre-le-terrorisme_6822233_3224.html",
-      "source": "Le Monde",
-      "date": "2026-12-16T17:00:20+01:00",
-      "resume": "Après les événements du 17 octobre, les services secrets français ont enregistré un niveau inhabituellement élevé de demandes d'urgence pour des placements sous surveillance administrative. Le gendarme des renseignements a veillé à ce que ces requêtes respectent le cadre légal.",
-      "contexte": "Ce recours accru aux surveillances administratives illustre la volonté des autorités de renforcer le contrôle sécuritaire face à des risques de troubles à l'ordre public. L'utilisation de méthodes inspirées de la lutte antiterroriste soulève régulièrement des questions sur l'équilibre entre sécurité publique et respect des libertés individuelles.",
-      "image": "https://img.lemde.fr/2026/12/15/367/0/4785/2392/644/322/60/0/256ff9a_ftp-1-b8r96cpjjacf-afp-d8j44cq.jpg"
+      "date": "2026-12-17T00:06:19+01:00",
+      "resume": "La Région Île-de-France a décidé de suspendre le versement d'une subvention de 100 000 euros destinée à la commune de Saint-Denis. La majorité régionale de droite motive cette décision par des déclarations du maire Bally Bagayoko, issu de La France insoumise, tenues durant une mobilisation lycéenne. L'exécutif régional estime que ces propos semblaient légitimer la violence, ce que l'élu conteste.",
+      "contexte": "Les tensions entre collectivités de bords politiques opposés se traduisent parfois par des arbitrages budgétaires sur des aides facultatives. Ce type de mesure de rétorsion financière est généralement utilisé pour marquer une rupture politique face à des prises de position jugées inacceptables par une majorité. Cette décision illustre la polarisation croissante autour de la gestion des mouvements sociaux et des violences urbaines en milieu scolaire.",
+      "image": "https://www.franceinfo.fr/pictures/40_wOFe7Sm5PTT1c9mOOq79yaok/0x94:5071x2947/432x243/filters:format(jpg)/2026/12/16/6b23174f36902390194932.jpg"
     }
   ],
-  "culture": [
-    {
-      "theme": "santé et corps humain",
-      "titre": "Le nerf vague, chef d'orchestre du repos",
-      "texte": "Le nerf vague est le plus long des nerfs crâniens du corps humain, reliant directement le tronc cérébral à de multiples organes vitaux. Il représente la voie principale du système nerveux parasympathique, dont la mission est de ralentir les fonctions de l'organisme. Lorsqu'il est stimulé, il favorise la baisse du rythme cardiaque, diminue la pression artérielle et active la digestion. Ce nerf transporte également en continu vers le cerveau des informations cruciales issues du système digestif. Des exercices de respiration lente et profonde permettent d'activer ce mécanisme naturel d'apaisement.",
-      "a_retenir": "Le nerf vague est le principal régulateur du système parasympathique, permettant au corps de ralentir et de récupérer après un stress.",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Gray791.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
-      "theme": "science",
-      "titre": "L'effet photoélectrique et la lumière quantique",
-      "texte": "L'effet photoélectrique correspond à l'éjection d'électrons par un matériau lorsqu'il est frappé par un faisceau lumineux. Au tournant du vingtième siècle, la physique traditionnelle échouait à expliquer pourquoi la vitesse des électrons dépendait de la couleur de la lumière plutôt que de son intensité. En 1905, Albert Einstein résout ce paradoxe en affirmant que la lumière n'est pas seulement une onde, mais se compose de paquets d'énergie appelés plus tard photons. Cette avancée théorique majeure lui a valu le prix Nobel de physique en 1921 et a ouvert l'ère de la mécanique quantique. De nos jours, ce phénomène physique est au cœur du fonctionnement des panneaux solaires photovoltaïques.",
-      "a_retenir": "L'explication de l'effet photoélectrique par Einstein a prouvé la nature corpusculaire de la lumière et fondé la physique quantique.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Photoelectric_effect_in_a_solid_-_diagram.svg/960px-Photoelectric_effect_in_a_solid_-_diagram.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "theme": "économie",
-      "titre": "Le coût d'opportunité, le prix de nos choix",
-      "texte": "Chaque décision humaine ou économique nécessite de choisir une option au détriment d'une autre. Le coût d'opportunité désigne la valeur de la meilleure alternative à laquelle on doit renoncer lorsqu'on effectue un choix. Par exemple, le coût réel d'une année d'études supérieures intègre non seulement les dépenses de formation, mais aussi le revenu auquel l'étudiant renonce en ne travaillant pas. Cette notion fondamentale permet d'analyser la façon dont les individus, les entreprises et les gouvernements allouent leurs ressources limitées. Elle montre qu'aucune décision n'est totalement gratuite, car choisir implique toujours de renoncer.",
-      "a_retenir": "Le coût d'opportunité mesure le gain auquel on renonce en ne choisissant pas la meilleure alternative disponible.",
-      "image": ""
-    }
-  ],
+  "culture": [],
   "quiz_jour": [
     {
-      "id": "3ee9c5304c",
-      "date": "2026-12-16",
+      "id": "04d166cfa3",
+      "date": "2026-12-17",
       "type": "actu",
-      "question": "Comment le ministère de la Culture compte-t-il contrôler l'usage de l'IA pour les aides publiques ?",
+      "question": "Quel géant de la tech a accepté de verser un milliard de dollars aux États-Unis pour clore des poursuites sur l'IA déployée auprès des élèves ?",
       "choix": [
-        "En interdisant totalement les outils d'IA",
-        "Par un principe déclaratif avec note d'intention",
-        "Par un logiciel de détection automatique",
-        "Par un audit obligatoire de chaque œuvre"
-      ],
-      "reponse": 1,
-      "explication": "Le ministère repose sur un principe déclaratif où les demandeurs fournissent une déclaration sur l'honneur et une note d'intention.",
-      "lien": "https://www.franceinfo.fr/culture/le-ministere-de-la-culture-veut-exclure-les-uvres-creees-par-ia-des-aides-publiques_8332026.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/_YnZ8-aqUGtr0CcAhUJreFeqQZQ/0x0:7680x4320/432x243/filters:format(jpg)/2026/12/16/6b22b2b05b770774327059.jpg"
-    },
-    {
-      "id": "770b038db3",
-      "date": "2026-12-16",
-      "type": "actu",
-      "question": "Quel est l'objectif principal de l'accord signé entre l'Union européenne et l'Inde ?",
-      "choix": [
-        "La création d'une monnaie commune",
-        "L'unification des systèmes judiciaires",
-        "La signature d'un pacte de défense mutuelle",
-        "L'établissement d'une zone de libre-échange"
-      ],
-      "reponse": 3,
-      "explication": "L'accord établit une vaste zone de libre-échange reliant environ deux milliards d'habitants.",
-      "lien": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-et-l-inde-signent-un-accord-commercial-historique-etablissant-une-zone-de-libre-echange-reliant-deux-milliards-d-habitants_8332182.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/DX3ExFzGFBQ3gr0ALwk1trmmuYw/0x0:1200x675/432x243/filters:format(jpg)/2026/12/16/6b22ba88abdeb456232372.jpg"
-    },
-    {
-      "id": "cf9e1c0118",
-      "date": "2026-12-16",
-      "type": "actu",
-      "question": "Pourquoi les pieuvres naines au Brésil utilisent-elles des déchets plastiques ?",
-      "choix": [
-        "Pour faciliter leur reproduction",
-        "Pour se protéger des prédateurs terrestres",
-        "Parce qu'ils attirent leurs proies",
-        "Parce que leurs coquilles naturelles se raréfient"
-      ],
-      "reponse": 3,
-      "explication": "La pollution marine raréfie les coquilles naturelles qui servent habituellement de refuge à ces animaux.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261216-au-br%C3%A9sil-cette-minuscule-pieuvre-prend-les-d%C3%A9chets-plastiques-pour-maison",
-      "image": "https://s.france24.com/media/display/a2b823cc-f968-11f1-a2f9-93f4f5b28d02/w:1024/p:16x9/Photo-vignette-pieuvre.png"
-    },
-    {
-      "id": "43d655af61",
-      "date": "2026-12-16",
-      "type": "actu",
-      "question": "Quel pays est cité comme le 'bon élève' européen en matière de cybersécurité ?",
-      "choix": [
-        "La France",
-        "L'Estonie",
-        "L'Allemagne",
-        "La Suède"
-      ],
-      "reponse": 1,
-      "explication": "L'article souligne que l'Estonie se distingue par sa maturité et sa sérénité face aux menaces informatiques.",
-      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/reportage-je-n-ai-jamais-vraiment-subi-de-cyberattaques-l-estonie-le-bon-eleve-de-l-europe-en-matiere-de-cybersecurite_8330079.html#xtor=RSS-3-%5Bmonde%5D",
-      "image": "https://www.franceinfo.fr/pictures/qYhUOnicLqlyOWGFmf9kLxQOSTc/0x120:1280x840/432x243/filters:format(jpg)/2026/12/16/6b22b7210f9f7068390314.jpeg"
-    },
-    {
-      "id": "ba6b572c43",
-      "date": "2026-12-16",
-      "type": "actu",
-      "question": "Qui réalise le troisième et ultime volet de la saga 'Dune' ?",
-      "choix": [
-        "Denis Villeneuve",
-        "Christopher Nolan",
-        "Ridley Scott",
-        "Steven Spielberg"
-      ],
-      "reponse": 0,
-      "explication": "Le résumé précise que le film est réalisé par Denis Villeneuve.",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261216-timoth%C3%A9e-chalamet-en-tyran-et-zendaya-en-rebelle-trahie-dans-le-troisi%C3%A8me-et-ultime-volet-de-dune",
-      "image": "https://s.france24.com/media/display/d22d66aa-f95c-11f1-abfd-93f4f5b28d02/w:1024/p:16x9/capture-aecefbef.jpg"
-    },
-    {
-      "id": "888bbc2885",
-      "date": "2026-12-16",
-      "type": "culture",
-      "question": "Quelle est la fonction principale du nerf vague dans le corps humain ?",
-      "choix": [
-        "Accélérer le rythme cardiaque",
-        "Ralentir les fonctions de l'organisme",
-        "Contrôler les mouvements musculaires complexes",
-        "Stimuler le système nerveux sympathique"
-      ],
-      "reponse": 1,
-      "explication": "Le nerf vague est la voie principale du système nerveux parasympathique, dont la mission est de ralentir les fonctions de l'organisme.",
-      "lien": "",
-      "image": ""
-    },
-    {
-      "id": "07e97cc843",
-      "date": "2026-12-16",
-      "type": "culture",
-      "question": "Qu'est-ce que le 'coût d'opportunité' dans une décision économique ?",
-      "choix": [
-        "La taxe prélevée par l'État sur un choix",
-        "Le prix total des matières premières",
-        "La valeur de la meilleure alternative à laquelle on renonce",
-        "Le bénéfice immédiat d'un investissement"
+        "Apple",
+        "Meta",
+        "Google",
+        "Microsoft"
       ],
       "reponse": 2,
-      "explication": "Le coût d'opportunité désigne la valeur de la meilleure option abandonnée lors d'un choix.",
-      "lien": "",
-      "image": ""
+      "explication": "Google a trouvé un accord à un milliard de dollars avec l'agence américaine de protection des consommateurs pour avoir activé par défaut ses outils d'IA auprès des élèves.",
+      "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261216-google-paie-un-milliard-de-dollars-solder-poursuites-ftc-ia-jeunes-ecoles-eleves",
+      "image": "https://s.france24.com/media/display/9b61a184-b5ca-11f1-9736-1d61c7110e09/w:1024/p:16x9/AP26264428506639.jpg"
+    },
+    {
+      "id": "9245571caa",
+      "date": "2026-12-17",
+      "type": "actu",
+      "question": "Dans le cadre de son accord avec les autorités américaines, quelles fonctionnalités Google s'est-il engagé à retirer des versions scolaires ?",
+      "choix": [
+        "AI Overviews et AI Mode",
+        "Search Generative et Lens",
+        "Google Classroom et Meet",
+        "Google Scholar et Bard"
+      ],
+      "reponse": 0,
+      "explication": "L'accord prévoit qu'une version exempte des fonctionnalités « AI Overviews » et « AI Mode » sera mise à disposition des écoles et des parents.",
+      "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261216-google-paie-un-milliard-de-dollars-solder-poursuites-ftc-ia-jeunes-ecoles-eleves",
+      "image": "https://s.france24.com/media/display/9b61a184-b5ca-11f1-9736-1d61c7110e09/w:1024/p:16x9/AP26264428506639.jpg"
+    },
+    {
+      "id": "3f8554db80",
+      "date": "2026-12-17",
+      "type": "actu",
+      "question": "Quel pays a été impliqué par les services de renseignement canadiens dans des tirs contre des synagogues et le consulat américain à Toronto ?",
+      "choix": [
+        "La Russie",
+        "L'Iran",
+        "La Syrie",
+        "La Chine"
+      ],
+      "reponse": 1,
+      "explication": "Le renseignement canadien a indiqué que des fusillades visant la communauté juive et le consulat américain à Toronto portaient la marque de modes d'action iraniens.",
+      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261216-canada-implique-iran-tirs-contre-communaute-juive-un-consulat-americain",
+      "image": "https://s.france24.com/media/display/85ca9f18-f9a6-11f1-87f2-c96e65c7c051/w:1024/p:16x9/AP26350685492834.jpg"
+    },
+    {
+      "id": "819cb24197",
+      "date": "2026-12-17",
+      "type": "actu",
+      "question": "Pourquoi la Région Île-de-France a-t-elle suspendu une subvention de 100 000 euros accordée à la commune de Saint-Denis ?",
+      "choix": [
+        "Un manquement aux règles de passation de marchés publics",
+        "Un retard important dans la construction d'un nouveau lycée",
+        "Des propos du maire jugés comme semblant légitimer la violence",
+        "Le refus de la mairie d'accueillir des épreuves sportives"
+      ],
+      "reponse": 2,
+      "explication": "La majorité régionale a suspendu la subvention à la suite de déclarations du maire Bally Bagayoko pendant une mobilisation lycéenne, estimant qu'elles semblaient légitimer la violence.",
+      "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/la-region-ile-de-france-suspend-une-subvention-de-100-000-euros-a-la-commune-de-saint-denis-apres-des-propos-du-maire-lfi-bally-bagayoko-pendant-la-mobilisation-lyceenne_8332635.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/40_wOFe7Sm5PTT1c9mOOq79yaok/0x94:5071x2947/432x243/filters:format(jpg)/2026/12/16/6b23174f36902390194932.jpg"
     }
   ]
 }

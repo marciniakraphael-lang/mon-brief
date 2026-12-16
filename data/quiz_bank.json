@@ -1,66 +1,6 @@
 {
   "questions": [
     {
-      "id": "cff2aea983",
-      "date": "2026-10-29",
-      "type": "culture",
-      "question": "En cuisine, entre quels éléments la réaction de Maillard se produit-elle principalement ?",
-      "choix": [
-        "Entre des acides aminés et des sucres réducteurs",
-        "Entre des acides gras et des sels minéraux",
-        "Entre de l'eau et de l'amidon",
-        "Entre des lipides et des vitamines"
-      ],
-      "reponse": 0,
-      "explication": "La réaction de Maillard est une transformation chimique entre des acides aminés et des sucres réducteurs, donnant saveurs et couleur dorée à partir d'environ 140 °C.",
-      "lien": ""
-    },
-    {
-      "id": "2788197f9b",
-      "date": "2026-10-29",
-      "type": "culture",
-      "question": "En quoi consiste le sommeil unisphérique pratiqué par les dauphins ?",
-      "choix": [
-        "Seule une moitié de leur cerveau s'endort à la fois",
-        "Ils cessent complètement de respirer pendant le repos",
-        "Leurs deux yeux restent fermés en permanence",
-        "Ils dorment immobiles tout au fond de l'eau"
-      ],
-      "reponse": 0,
-      "explication": "Le sommeil unisphérique permet au dauphin de faire dormir un seul hémisphère cérébral à la fois afin de continuer à respirer et surveiller les prédateurs.",
-      "lien": ""
-    },
-    {
-      "id": "1d0831957e",
-      "date": "2026-10-29",
-      "type": "actu",
-      "question": "Quelle mesure financière le gouvernement maltais a-t-il proposée pour tenter de désengorger ses routes ?",
-      "choix": [
-        "Une prime de 5 000 euros pour l'achat d'un vélo électrique",
-        "La gratuité totale du carburant pour les adeptes du covoiturage",
-        "Une exonération fiscale complète pour les usagers des transports publics",
-        "Une aide de 25 000 euros en échange de l'abandon du permis de conduire pendant au moins cinq ans"
-      ],
-      "reponse": 3,
-      "explication": "Le gouvernement de Malte propose 25 000 euros aux automobilistes qui renoncent à leur permis de conduire pour une durée minimale de cinq ans.",
-      "lien": "https://www.franceinfo.fr/economie/automobile/malte-des-automobilistes-payes-pour-abandonner-leur-permis-de-conduire_8259485.html#xtor=RSS-3-%5Bgeneral%5D"
-    },
-    {
-      "id": "31273785cd",
-      "date": "2026-10-29",
-      "type": "actu",
-      "question": "En Turquie, quel phénomène a provoqué l'effondrement meurtrier d'une cheminée de fées en Cappadoce ?",
-      "choix": [
-        "Un coup de vent violent",
-        "Une secousse sismique",
-        "De fortes pluies",
-        "Une explosion de gaz souterraine"
-      ],
-      "reponse": 2,
-      "explication": "Selon les explications fournies sur place, ce sont de fortes pluies qui ont provoqué l'éboulement et l'effondrement de la cheminée de fées.",
-      "lien": "https://www.franceinfo.fr/monde/turquie/eboulement-mortel-sur-un-celebre-site-de-turquie-c-est-la-pluie-explique-un-guide-a-propos-de-l-effondrement-d-une-cheminee-de-fees-en-cappadoce_8259518.html#xtor=RSS-3-%5Bgeneral%5D"
-    },
-    {
       "id": "31a083dfdb",
       "date": "2026-10-29",
       "type": "actu",
@@ -9422,6 +9362,70 @@
       "explication": "Le coût d'opportunité désigne la valeur de la meilleure option abandonnée lors d'un choix.",
       "lien": "",
       "image": ""
+    },
+    {
+      "id": "04d166cfa3",
+      "date": "2026-12-17",
+      "type": "actu",
+      "question": "Quel géant de la tech a accepté de verser un milliard de dollars aux États-Unis pour clore des poursuites sur l'IA déployée auprès des élèves ?",
+      "choix": [
+        "Apple",
+        "Meta",
+        "Google",
+        "Microsoft"
+      ],
+      "reponse": 2,
+      "explication": "Google a trouvé un accord à un milliard de dollars avec l'agence américaine de protection des consommateurs pour avoir activé par défaut ses outils d'IA auprès des élèves.",
+      "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261216-google-paie-un-milliard-de-dollars-solder-poursuites-ftc-ia-jeunes-ecoles-eleves",
+      "image": "https://s.france24.com/media/display/9b61a184-b5ca-11f1-9736-1d61c7110e09/w:1024/p:16x9/AP26264428506639.jpg"
+    },
+    {
+      "id": "9245571caa",
+      "date": "2026-12-17",
+      "type": "actu",
+      "question": "Dans le cadre de son accord avec les autorités américaines, quelles fonctionnalités Google s'est-il engagé à retirer des versions scolaires ?",
+      "choix": [
+        "AI Overviews et AI Mode",
+        "Search Generative et Lens",
+        "Google Classroom et Meet",
+        "Google Scholar et Bard"
+      ],
+      "reponse": 0,
+      "explication": "L'accord prévoit qu'une version exempte des fonctionnalités « AI Overviews » et « AI Mode » sera mise à disposition des écoles et des parents.",
+      "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261216-google-paie-un-milliard-de-dollars-solder-poursuites-ftc-ia-jeunes-ecoles-eleves",
+      "image": "https://s.france24.com/media/display/9b61a184-b5ca-11f1-9736-1d61c7110e09/w:1024/p:16x9/AP26264428506639.jpg"
+    },
+    {
+      "id": "3f8554db80",
+      "date": "2026-12-17",
+      "type": "actu",
+      "question": "Quel pays a été impliqué par les services de renseignement canadiens dans des tirs contre des synagogues et le consulat américain à Toronto ?",
+      "choix": [
+        "La Russie",
+        "L'Iran",
+        "La Syrie",
+        "La Chine"
+      ],
+      "reponse": 1,
+      "explication": "Le renseignement canadien a indiqué que des fusillades visant la communauté juive et le consulat américain à Toronto portaient la marque de modes d'action iraniens.",
+      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261216-canada-implique-iran-tirs-contre-communaute-juive-un-consulat-americain",
+      "image": "https://s.france24.com/media/display/85ca9f18-f9a6-11f1-87f2-c96e65c7c051/w:1024/p:16x9/AP26350685492834.jpg"
+    },
+    {
+      "id": "819cb24197",
+      "date": "2026-12-17",
+      "type": "actu",
+      "question": "Pourquoi la Région Île-de-France a-t-elle suspendu une subvention de 100 000 euros accordée à la commune de Saint-Denis ?",
+      "choix": [
+        "Un manquement aux règles de passation de marchés publics",
+        "Un retard important dans la construction d'un nouveau lycée",
+        "Des propos du maire jugés comme semblant légitimer la violence",
+        "Le refus de la mairie d'accueillir des épreuves sportives"
+      ],
+      "reponse": 2,
+      "explication": "La majorité régionale a suspendu la subvention à la suite de déclarations du maire Bally Bagayoko pendant une mobilisation lycéenne, estimant qu'elles semblaient légitimer la violence.",
+      "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/la-region-ile-de-france-suspend-une-subvention-de-100-000-euros-a-la-commune-de-saint-denis-apres-des-propos-du-maire-lfi-bally-bagayoko-pendant-la-mobilisation-lyceenne_8332635.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/40_wOFe7Sm5PTT1c9mOOq79yaok/0x94:5071x2947/432x243/filters:format(jpg)/2026/12/16/6b23174f36902390194932.jpg"
     }
   ]
 }
