@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
-  "mode": "morning",
-  "updated": "2026-12-16T15:40:17.621157+01:00",
+  "mode": "evening",
+  "updated": "2026-12-16T17:38:48.866463+01:00",
   "deja_presente": [
     {
       "titre": "EN DIRECT, G20 de Miami : plusieurs dirigeants soulignent l’impératif de réguler la croissance de l’IA",
@@ -43,76 +43,112 @@
   "depuis_hier": [],
   "aujourdhui": [
     {
-      "titre": "Budget 2027 : le projet de loi de finances adopté en nouvelle lecture à l'Assemblée après l'échec de deux nouvelles motions de censure",
-      "lien": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-le-premier-ministre-sebastien-lecornu-fait-face-a-quatre-nouvelles-motions-de-censure-mercredi_8331321.html#xtor=RSS-3-[lestitres]",
+      "titre": "Le ministère de la Culture veut exclure les œuvres créées par IA des aides publiques",
+      "lien": "https://www.franceinfo.fr/culture/le-ministere-de-la-culture-veut-exclure-les-uvres-creees-par-ia-des-aides-publiques_8332026.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-16T15:28:52+01:00",
-      "resume": "Le projet de loi de finances 2027 a été adopté en nouvelle lecture à l'Assemblée nationale après le rejet de deux motions de censure. Le texte, qui a nécessité le recours au 49.3 par le ministre Sébastien Lecornu, doit être définitivement approuvé ce vendredi après son passage au Sénat.",
-      "contexte": "L'utilisation fréquente de l'article 49.3 de la Constitution permet au gouvernement de faire adopter un texte sans vote, faute de majorité absolue. Cette procédure est souvent source de tensions politiques et reflète les difficultés du gouvernement à faire valider son budget dans un contexte parlementaire fragmenté.",
-      "image": "https://www.franceinfo.fr/pictures/3mRyuwahIYxnYIjSu_ZtcL48vro/0x62:1200x737/432x243/filters:format(jpg)/2026/12/16/6b22776866f4c477390592.jpg"
+      "date": "2026-12-16T17:25:37+01:00",
+      "resume": "Le ministère de la Culture français souhaite exclure les œuvres créées par intelligence artificielle des aides publiques. Les demandeurs devront fournir une déclaration sur l'honneur ainsi qu'une note d'intention précisant le degré d'usage de l'IA. Cependant, la mesure repose pour l'instant sur un principe déclaratif.",
+      "contexte": "Cette décision s'inscrit dans les débats actuels sur la protection de la création humaine face à l'essor des contenus générés par l'intelligence artificielle. L'objectif est généralement de préserver la rémunération et la valeur du travail des artistes traditionnels, bien que l'efficacité d'un système purement déclaratif fasse l'objet de discussions dans le milieu culturel.",
+      "image": "https://www.franceinfo.fr/pictures/_YnZ8-aqUGtr0CcAhUJreFeqQZQ/0x0:7680x4320/432x243/filters:format(jpg)/2026/12/16/6b22b2b05b770774327059.jpg"
     },
     {
-      "titre": "L’influenceuse Lou Suco, placée en garde à vue pour « menaces de mort » contre Rodolphe Saadé, comparaîtra en mars 2027",
-      "lien": "https://www.lemonde.fr/pixels/article/2026/12/16/l-influenceuse-lou-suco-placee-en-garde-a-vue-pour-menaces-de-mort-contre-rodolphe-saade-comparaitra-en-mars-2027_6822206_4408996.html",
-      "source": "Le Monde",
-      "date": "2026-12-16T15:23:31+01:00",
-      "resume": "L'influenceuse Lou Suco a été placée en garde à vue pour des menaces de mort visant le milliardaire Rodolphe Saadé. Elle devra comparaître devant la justice en mars 2027 après avoir publié sur Instagram un portrait de l'homme d'affaires accompagné d'un émoji pistolet et du slogan « kill the rich ».",
-      "contexte": "La justice française sanctionne régulièrement les menaces et appels à la violence proférés sur les réseaux sociaux, même lorsqu'ils sont formulés sous forme de slogans politiques. Ce cas illustre la difficulté croissante pour les autorités de réguler les contenus haineux diffusés par des influenceurs suivis par de larges communautés.",
-      "image": "https://img.lemde.fr/2025/10/03/250/0/3000/1500/644/322/60/0/7c1ddb1_upload-1-viminvtfe4y1-papier-399.jpg"
-    },
-    {
-      "titre": "Le militant d’extrême droite britannique Tommy Robinson condamné à un an de prison avec sursis pour avoir harcelé des journalistes",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/16/le-militant-d-extreme-droite-britannique-tommy-robinson-condamne-a-un-an-de-prison-avec-sursis-pour-avoir-harcele-des-journalistes_6822205_3210.html",
-      "source": "Le Monde",
-      "date": "2026-12-16T15:22:02+01:00",
-      "resume": "Le militant d'extrême droite britannique Tommy Robinson, de son vrai nom Stephen Yaxley-Lennon, a été condamné à un an de prison avec sursis. Il était poursuivi pour le harcèlement de journalistes, quelques années après avoir été identifié comme l'un des instigateurs des émeutes islamophobes d'août 2024 au Royaume-Uni.",
-      "contexte": "Tommy Robinson est une figure polarisante au Royaume-Uni, souvent associé à des mouvements anti-immigration. Sa condamnation s'inscrit dans un contexte de lutte accrue des autorités britanniques contre les discours de haine et les actions d'intimidation visant les médias et les minorités.",
-      "image": "https://img.lemde.fr/2026/12/16/483/0/5000/2500/644/322/60/0/ee39e57_upload-1-h8cs0hgufg35-afp-20261216-e2nu6xq-v1-highres-britainpoliticscrimemedia.jpg"
-    },
-    {
-      "titre": "Guerre en Ukraine : le premier intercepteur antibalistique ukraino-européen sera testé \"au début de l'année 2027\", annonce Emmanuel Macron",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html#xtor=RSS-3-[lestitres]",
+      "titre": "Un chasseur tué par un sanglier lors d'une battue dans les Pyrénées-Atlantiques",
+      "lien": "https://www.franceinfo.fr/environnement/biodiversite/chasse-et-braconnage/un-chasseur-tue-par-un-sanglier-lors-d-une-battue-dans-les-pyrenees-atlantiques_8332221.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-16T15:12:10+01:00",
-      "resume": "Emmanuel Macron a annoncé que le premier intercepteur antibalistique issu d'une coopération ukraino-européenne sera testé début 2027. Ce projet, baptisé Freyja, vise à développer une capacité de défense aérienne alternative au système américain Patriot pour protéger l'Ukraine.",
-      "contexte": "Face à la menace constante des missiles russes, l'Ukraine cherche à renforcer son autonomie militaire en s'appuyant sur des partenariats technologiques européens. L'objectif est de réduire la dépendance aux livraisons d'équipements étrangers et de sécuriser durablement l'espace aérien ukrainien.",
-      "image": "https://www.franceinfo.fr/pictures/6Y4bI5d1g2EQgX7q5lpruExcCrA/0x282:2721x1813/432x243/filters:format(jpg)/2026/12/16/6b227e8028194075497399.jpg"
+      "date": "2026-12-16T17:25:25+01:00",
+      "resume": "Un chasseur a été mortellement blessé par un sanglier lors d'une battue organisée dans les Pyrénées-Atlantiques. L'animal, qu'il avait blessé dans un premier temps, s'est retourné contre lui et l'a chargé.",
+      "contexte": "Ce type d'accident relance régulièrement les débats sur la sécurité lors des parties de chasse en milieu rural. Les associations de protection de la nature et de sécurité publique rappellent souvent l'importance du respect strict des consignes de sécurité, tandis que les fédérations de chasse soulignent les risques inhérents à la gestion de la faune sauvage.",
+      "image": "https://www.franceinfo.fr/pictures/I4Sh8xtxtnMjkM_QK4VVhNTketg/432x243/filters:format(jpg)/2026/08/21/6a87d7e9bfbda486819326.jpg"
     },
     {
-      "titre": "\"Un message important aux Français\" : le Sénat approuve en première lecture le projet de loi contre le racisme et l'antisémitisme",
-      "lien": "https://www.franceinfo.fr/societe/racisme/un-message-important-aux-francais-le-senat-approuve-en-premiere-lecture-le-projet-de-loi-contre-le-racisme-et-l-antisemitisme_8331936.html#xtor=RSS-3-[lestitres]",
+      "titre": "L'Union européenne et l'Inde signent un accord commercial \"historique\" établissant une zone de libre-échange reliant deux milliards d'habitants",
+      "lien": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-et-l-inde-signent-un-accord-commercial-historique-etablissant-une-zone-de-libre-echange-reliant-deux-milliards-d-habitants_8332182.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-16T15:11:36+01:00",
-      "resume": "Le Sénat a approuvé en première lecture un projet de loi visant à renforcer la lutte contre le racisme et l'antisémitisme. Si le gouvernement salue un front commun contre la haine, plusieurs élus de gauche critiquent un texte qu'ils jugent insuffisant, regrettant l'absence de mesures concrètes sur l'éducation ou les moyens financiers.",
-      "contexte": "Le débat sur la lutte contre les discriminations est récurrent en France, opposant souvent des approches symboliques ou législatives à des demandes d'investissements structurels. Ce texte intervient dans un contexte de recrudescence des actes à caractère haineux dans le débat public.",
-      "image": "https://www.franceinfo.fr/pictures/7W1TvRjd-SM1pMNDiXW8eaKRQHI/0x0:1024x576/432x243/filters:format(jpg)/2026/12/16/6b229c0a5ec4c840846693.jpg"
+      "date": "2026-12-16T17:24:25+01:00",
+      "resume": "L'Union européenne et l'Inde ont signé à Bruxelles un accord commercial qualifié d'historique par le Premier ministre indien Narendra Modi. Cet accord établit une vaste zone de libre-échange reliant environ deux milliards d'habitants.",
+      "contexte": "Ce partenariat vise à renforcer les liens économiques et géopolitiques entre l'Europe et l'une des plus grandes économies en développement du monde. Dans un contexte international marqué par des tensions commerciales, ce rapprochement cherche à diversifier les marchés et à sécuriser les chaînes d'approvisionnement pour les deux parties.",
+      "image": "https://www.franceinfo.fr/pictures/DX3ExFzGFBQ3gr0ALwk1trmmuYw/0x0:1200x675/432x243/filters:format(jpg)/2026/12/16/6b22ba88abdeb456232372.jpg"
     },
     {
-      "titre": "Les nouveaux réseaux russes de recrutement de soldats en Afrique",
-      "lien": "https://www.lemonde.fr/afrique/article/2026/12/16/les-nouveaux-reseaux-russes-de-recrutement-de-soldats-en-afrique_6822203_3212.html",
-      "source": "Le Monde",
-      "date": "2026-12-16T15:00:03+01:00",
-      "resume": "L'armée russe intensifie ses efforts pour recruter des soldats en Afrique, alors que plusieurs pays comme le Kenya, le Ghana et l'Afrique du Sud ont bloqué ces voies d'enrôlement. Depuis 2022, environ 5 500 Africains auraient été recrutés sous de fausses promesses d'emploi.",
-      "contexte": "La Russie cherche des effectifs supplémentaires pour soutenir son effort de guerre en Ukraine. L'utilisation de recruteurs dans des pays en développement, en jouant sur la précarité économique, est une stratégie documentée pour compenser les pertes humaines sur le front.",
-      "image": "https://img.lemde.fr/2026/12/15/486/0/5287/2643/644/322/60/0/a691245_upload-1-c4ewd61lmra0-afp-20260911-c7zq8cr-v3-highres-russiaukraineconflict.jpg"
+      "titre": "\"S'il y a un pays qui veut la paix, c'est l'Ukraine\", répond Emmanuel Macron à Donald Trump",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-repond-emmanuel-macron-a-donald-trump_8331897.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-16T17:22:24+01:00",
+      "resume": "Le président français Emmanuel France-Macron a répondu aux déclarations de Donald Trump en affirmant que l'Ukraine était le pays qui souhaitait la paix. La veille, le président américain avait estimé que Vladimir Poutine cherchait à conclure un accord, contrairement à Volodymyr Zelensky.",
+      "contexte": "Ces échanges illustrent les divergences persistantes entre les alliés occidentaux concernant la stratégie à adopter pour mettre fin au conflit en Ukraine. Les discussions sur les conditions d'une éventuelle négociation de paix impliquent des visions contrastées sur la posture de la Russie et les garanties à apporter à Kiev.",
+      "image": "https://www.franceinfo.fr/pictures/xhTyx4IfmbJocqnSDMC9rLp7pRw/0x0:1200x675/432x243/filters:format(jpg)/2026/12/16/6b2294223a0af867752645.jpg"
     },
     {
-      "titre": "Italie : les organisations ont subi en moyenne 25 % de cyberattaques de plus que la moyenne mondiale",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261216-italie-les-organisations-ont-subi-en-moyenne-25-de-cyberattaques-de-plus-que-la-moyenne-mondiale",
+      "titre": "PSG-Mamelodi Sundowns : Paris impose déjà sa supériorité, les Sud-Africains résistent... Suivez la finale de la Coupe intercontinentale",
+      "lien": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-16T17:21:16+01:00",
+      "resume": "Le Paris Saint-Germain dispute mercredi la finale de la Coupe intercontinentale face au club sud-africain des Mamelodi Sundowns. Les Parisiens, déjà vainqueurs de l'édition 2025 face à Flamengo, tentent de s'imposer à nouveau dans cette compétition.",
+      "contexte": "La Coupe intercontinentale offre une vitrine internationale aux clubs de différents continents et permet de confronter les styles de football européens et sud-africains. Pour le PSG, l'enjeu est de confirmer son statut de grande puissance sur la scène mondiale après ses récents succès.",
+      "image": "https://www.franceinfo.fr/pictures/oTBS86w2XGZKsLMdoBqkSJ4yR5M/0x0:4196x2360/432x243/filters:format(jpg)/2026/12/16/6b226d7836910949036323.jpg"
+    },
+    {
+      "titre": "Au Brésil, cette minuscule pieuvre prend les déchets plastiques pour maison",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261216-au-br%C3%A9sil-cette-minuscule-pieuvre-prend-les-d%C3%A9chets-plastiques-pour-maison",
       "source": "France 24",
-      "date": "2026-12-16T14:59:59+01:00",
-      "resume": "L'Europe fait face à une augmentation des menaces hybrides, incluant des cyberattaques et des campagnes d'influence attribuées à la Russie. En France, la nouvelle « loi résilience » impose désormais des sanctions financières aux entités qui ne respectent pas leurs obligations en cybersécurité, tandis qu'en Italie, des alertes à la bombe fictives ont perturbé le fonctionnement de nombreuses écoles.",
-      "contexte": "La guerre hybride regroupe des tactiques clandestines visant à déstabiliser les sociétés occidentales sans entrer en conflit ouvert. Ces actions, qui vont du sabotage aux cyberattaques massives, visent à affaiblir la cohésion sociale et la confiance des citoyens envers leurs institutions.",
-      "image": "https://s.france24.com/media/display/4dfe1502-f94b-11f1-b75a-c96e65c7c051/w:1024/p:16x9/FR-20261216-091228-091446-CS-01.jpg"
+      "date": "2026-12-16T17:20:20+01:00",
+      "resume": "Au Brésil, des minuscules pieuvres naines ont été observées en train d'utiliser des déchets plastiques comme habitat. Ce comportement est la conséquence de la pollution marine, qui raréfie les coquilles naturelles servant habituellement de refuge à ces animaux.",
+      "contexte": "Cette situation met en lumière l'impact direct et souvent invisible de la pollution plastique sur les écosystèmes marins. Si la faune s'adapte parfois à la présence des déchets humains, cela témoigne de la dégradation profonde de leur habitat naturel.",
+      "image": "https://s.france24.com/media/display/a2b823cc-f968-11f1-a2f9-93f4f5b28d02/w:1024/p:16x9/Photo-vignette-pieuvre.png"
     },
     {
-      "titre": "Un indice pour mieux évaluer les soins et la santé en Afrique",
-      "lien": "https://www.france24.com/fr/afrique/20261216-comment-mieux-evaluer-soins-sante-afrique-indice-rwanda",
+      "titre": "En Syrie, deux Casques bleus népalais tués dans une frappe \"accidentelle\" israélienne",
+      "lien": "https://www.france24.com/fr/moyen-orient/20261216-en-syrie-deux-casques-bleus-n%C3%A9palais-tu%C3%A9s-dans-une-frappe-accidentelle-isra%C3%A9lienne",
       "source": "France 24",
-      "date": "2026-12-16T14:59:31+01:00",
-      "resume": "Un nouvel indice de santé a été créé par des chercheurs africains pour évaluer la couverture médicale sur le continent de manière transversale. Le constat est que 609 millions d'Africains ne bénéficient toujours pas d'une couverture de santé complète, cet outil visant à aider les gouvernements à mieux cibler les blocages.",
-      "contexte": "L'accès aux soins reste un défi majeur en Afrique, entravé par des infrastructures inégales et des financements insuffisants. Le développement d'outils d'évaluation locaux est une étape vers une meilleure gestion des politiques publiques de santé et une réduction des inégalités sanitaires.",
-      "image": "https://s.france24.com/media/display/c792233c-f931-11f1-9712-216aed18483f/w:1024/p:16x9/AP26343511237738.jpg"
+      "date": "2026-12-16T17:20:05+01:00",
+      "resume": "Deux Casques bleus népalais de l'ONU ont été tués mercredi en Syrie dans une frappe israélienne qualifiée d'accidentelle qui a touché une installation des Nations unies dans le sud du pays. Le Premier ministre israélien Gadi Eisenkot a exprimé ses profonds regrets, et l'armée israélienne a ouvert une enquête.",
+      "contexte": "Ce type d'incident dramatique survient dans un contexte de tensions régionales accrues où les forces de maintien de la paix de l'ONU se trouvent souvent exposées. Les enquêtes visent à déterminer les responsabilités exactes et à éviter de nouvelles atteintes au personnel international.",
+      "image": "https://s.france24.com/media/display/3e3ca394-f96a-11f1-8e91-216aed18483f/w:1024/p:16x9/AP26314637376492.jpg"
+    },
+    {
+      "titre": "Marine Le Pen se dit prête à mener sa campagne présidentielle \"avec un boulet au pied\" pour \"sauver\" la France",
+      "lien": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-se-dit-prete-a-mener-sa-campagne-presidentielle-avec-un-boulet-au-pied-pour-sauver-la-france_8332059.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-16T17:17:28+01:00",
+      "resume": "Marine Le Pen a déclaré qu'elle était prête à mener sa campagne présidentielle \"avec un boulet au pied\" pour \"sauver\" la France, alors qu'elle attend la décision sur son pourvoi en cassation dans l'affaire des assistants des eurodéputés FN. La candidate du Rassemblement national a estimé qu'une éventuelle peine d'un an sous bracelet électronique scandaliserait les Français.",
+      "contexte": "Cette affaire judiciaire intervient à l'approche d'échéances électorales majeures, plaçant la question de l'inéligibilité ou des sanctions pénales au cœur du débat politique. La défense cherche à mobiliser son electorat en présentant ces procédures comme un obstacle politique, tandis que les opposants rappellent le principe d'égalité devant la loi.",
+      "image": "https://www.franceinfo.fr/pictures/0kehZhSuIag_eb7mq-SpApGBDbw/0x110:1200x785/432x243/filters:format(jpg)/2026/12/16/6b22b0a820858978393969.jpg"
+    },
+    {
+      "titre": "REPORTAGE. \"Je n'ai jamais vraiment subi de cyberattaques\" : l'Estonie, le bon élève de l'Europe en matière de cybersécurité",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/reportage-je-n-ai-jamais-vraiment-subi-de-cyberattaques-l-estonie-le-bon-eleve-de-l-europe-en-matiere-de-cybersecurite_8330079.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-16T17:10:04+01:00",
+      "resume": "L'Estonie se distingue en Europe par sa maturité en matière de cybersécurité grâce à des citoyens sensibilisés, des entreprises vigilantes et la sauvegarde de ses données publiques à l'étranger. Face à l'intensification des menaces informatiques sur le continent, le pays affiche une relative sérénité.",
+      "contexte": "Pionnière dans la digitalisation de ses services étatiques, l'Estonie a développé une culture robuste de la sécurité numérique à la suite d'attaques majeures subies par le passé. Ce modèle est souvent pris en exemple par les autres pays européens pour renforcer leur propre résilience face aux cyberattaques.",
+      "image": "https://www.franceinfo.fr/pictures/qYhUOnicLqlyOWGFmf9kLxQOSTc/0x120:1280x840/432x243/filters:format(jpg)/2026/12/16/6b22b7210f9f7068390314.jpeg"
+    },
+    {
+      "titre": "Les handballeuses françaises remplissent leur part du contrat face aux Croates mais ne sont pas encore qualifiées pour les demi-finales de l'Euro",
+      "lien": "https://www.franceinfo.fr/sports/handball/les-handballeuses-francaises-remplissent-leur-part-du-contrat-mais-ne-sont-pas-encore-qualifiees-pour-les-demi-finales-de-l-euro_8332128.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-16T17:05:09+01:00",
+      "resume": "L'équipe de France féminine de handball s'est nettement imposée face à la Croatie (24-15) mercredi lors de l'Euro, mais doit attendre le résultat du match entre l'Allemagne et les Pays-Bas pour savoir si elle est qualifiée pour les demi-finales.",
+      "contexte": "Dans les tournois internationaux majeurs, le format de la compétition oblige souvent les équipes à conjuguer victoires et calculs de résultats selon les confrontations directes des concurrents de poule. Les handballeuses françaises espèrent ainsi atteindre le dernier carré pour continuer à viser le titre.",
+      "image": "https://www.franceinfo.fr/pictures/TPjzw_SqKtTP3TcePvUqT2OgBTM/0x0:3042x1711/432x243/filters:format(jpg)/2026/12/16/6b22bcd4c28dd843119896.jpg"
+    },
+    {
+      "titre": "Timothée Chalamet en tyran et Zendaya en rebelle trahie dans le troisième et ultime volet de \"Dune\"",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261216-timoth%C3%A9e-chalamet-en-tyran-et-zendaya-en-rebelle-trahie-dans-le-troisi%C3%A8me-et-ultime-volet-de-dune",
+      "source": "France 24",
+      "date": "2026-12-16T17:04:26+01:00",
+      "resume": "Le troisième et ultime volet de la saga \"Dune\", réalisé par Denis Villeneuve, met en scène Timothée Chalamet dans le rôle d'un messie devenu tyran et Zendaya en rebelle trahie. Ce film a été présenté lors de la dernière émission cinéma de l'année aux côtés d'autres œuvres.",
+      "contexte": "Cette trilogie cinématographique adaptée des œuvres de Frank Herbert s'impose comme l'une des franchises de science-fiction majeures de ces dernières années. Le succès critique et public de ces films témoigne de la vitalité du cinéma de grand spectacle auteuriste.",
+      "image": "https://s.france24.com/media/display/d22d66aa-f95c-11f1-abfd-93f4f5b28d02/w:1024/p:16x9/capture-aecefbef.jpg"
+    },
+    {
+      "titre": "Après le 17 octobre, une hausse inédite des surveillances administratives calquée sur un modèle de lutte contre le terrorisme",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/16/apres-le-17-octobre-une-hausse-inedite-des-surveillances-administratives-calquee-sur-un-modele-de-lutte-contre-le-terrorisme_6822233_3224.html",
+      "source": "Le Monde",
+      "date": "2026-12-16T17:00:20+01:00",
+      "resume": "Après les événements du 17 octobre, les services secrets français ont enregistré un niveau inhabituellement élevé de demandes d'urgence pour des placements sous surveillance administrative. Le gendarme des renseignements a veillé à ce que ces requêtes respectent le cadre légal.",
+      "contexte": "Ce recours accru aux surveillances administratives illustre la volonté des autorités de renforcer le contrôle sécuritaire face à des risques de troubles à l'ordre public. L'utilisation de méthodes inspirées de la lutte antiterroriste soulève régulièrement des questions sur l'équilibre entre sécurité publique et respect des libertés individuelles.",
+      "image": "https://img.lemde.fr/2026/12/15/367/0/4785/2392/644/322/60/0/256ff9a_ftp-1-b8r96cpjjacf-afp-d8j44cq.jpg"
     }
   ],
   "culture": [
@@ -138,5 +174,118 @@
       "image": ""
     }
   ],
-  "quiz_jour": []
+  "quiz_jour": [
+    {
+      "id": "3ee9c5304c",
+      "date": "2026-12-16",
+      "type": "actu",
+      "question": "Comment le ministère de la Culture compte-t-il contrôler l'usage de l'IA pour les aides publiques ?",
+      "choix": [
+        "En interdisant totalement les outils d'IA",
+        "Par un principe déclaratif avec note d'intention",
+        "Par un logiciel de détection automatique",
+        "Par un audit obligatoire de chaque œuvre"
+      ],
+      "reponse": 1,
+      "explication": "Le ministère repose sur un principe déclaratif où les demandeurs fournissent une déclaration sur l'honneur et une note d'intention.",
+      "lien": "https://www.franceinfo.fr/culture/le-ministere-de-la-culture-veut-exclure-les-uvres-creees-par-ia-des-aides-publiques_8332026.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/_YnZ8-aqUGtr0CcAhUJreFeqQZQ/0x0:7680x4320/432x243/filters:format(jpg)/2026/12/16/6b22b2b05b770774327059.jpg"
+    },
+    {
+      "id": "770b038db3",
+      "date": "2026-12-16",
+      "type": "actu",
+      "question": "Quel est l'objectif principal de l'accord signé entre l'Union européenne et l'Inde ?",
+      "choix": [
+        "La création d'une monnaie commune",
+        "L'unification des systèmes judiciaires",
+        "La signature d'un pacte de défense mutuelle",
+        "L'établissement d'une zone de libre-échange"
+      ],
+      "reponse": 3,
+      "explication": "L'accord établit une vaste zone de libre-échange reliant environ deux milliards d'habitants.",
+      "lien": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-et-l-inde-signent-un-accord-commercial-historique-etablissant-une-zone-de-libre-echange-reliant-deux-milliards-d-habitants_8332182.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/DX3ExFzGFBQ3gr0ALwk1trmmuYw/0x0:1200x675/432x243/filters:format(jpg)/2026/12/16/6b22ba88abdeb456232372.jpg"
+    },
+    {
+      "id": "cf9e1c0118",
+      "date": "2026-12-16",
+      "type": "actu",
+      "question": "Pourquoi les pieuvres naines au Brésil utilisent-elles des déchets plastiques ?",
+      "choix": [
+        "Pour faciliter leur reproduction",
+        "Pour se protéger des prédateurs terrestres",
+        "Parce qu'ils attirent leurs proies",
+        "Parce que leurs coquilles naturelles se raréfient"
+      ],
+      "reponse": 3,
+      "explication": "La pollution marine raréfie les coquilles naturelles qui servent habituellement de refuge à ces animaux.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261216-au-br%C3%A9sil-cette-minuscule-pieuvre-prend-les-d%C3%A9chets-plastiques-pour-maison",
+      "image": "https://s.france24.com/media/display/a2b823cc-f968-11f1-a2f9-93f4f5b28d02/w:1024/p:16x9/Photo-vignette-pieuvre.png"
+    },
+    {
+      "id": "43d655af61",
+      "date": "2026-12-16",
+      "type": "actu",
+      "question": "Quel pays est cité comme le 'bon élève' européen en matière de cybersécurité ?",
+      "choix": [
+        "La France",
+        "L'Estonie",
+        "L'Allemagne",
+        "La Suède"
+      ],
+      "reponse": 1,
+      "explication": "L'article souligne que l'Estonie se distingue par sa maturité et sa sérénité face aux menaces informatiques.",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/reportage-je-n-ai-jamais-vraiment-subi-de-cyberattaques-l-estonie-le-bon-eleve-de-l-europe-en-matiere-de-cybersecurite_8330079.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/qYhUOnicLqlyOWGFmf9kLxQOSTc/0x120:1280x840/432x243/filters:format(jpg)/2026/12/16/6b22b7210f9f7068390314.jpeg"
+    },
+    {
+      "id": "ba6b572c43",
+      "date": "2026-12-16",
+      "type": "actu",
+      "question": "Qui réalise le troisième et ultime volet de la saga 'Dune' ?",
+      "choix": [
+        "Denis Villeneuve",
+        "Christopher Nolan",
+        "Ridley Scott",
+        "Steven Spielberg"
+      ],
+      "reponse": 0,
+      "explication": "Le résumé précise que le film est réalisé par Denis Villeneuve.",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261216-timoth%C3%A9e-chalamet-en-tyran-et-zendaya-en-rebelle-trahie-dans-le-troisi%C3%A8me-et-ultime-volet-de-dune",
+      "image": "https://s.france24.com/media/display/d22d66aa-f95c-11f1-abfd-93f4f5b28d02/w:1024/p:16x9/capture-aecefbef.jpg"
+    },
+    {
+      "id": "888bbc2885",
+      "date": "2026-12-16",
+      "type": "culture",
+      "question": "Quelle est la fonction principale du nerf vague dans le corps humain ?",
+      "choix": [
+        "Accélérer le rythme cardiaque",
+        "Ralentir les fonctions de l'organisme",
+        "Contrôler les mouvements musculaires complexes",
+        "Stimuler le système nerveux sympathique"
+      ],
+      "reponse": 1,
+      "explication": "Le nerf vague est la voie principale du système nerveux parasympathique, dont la mission est de ralentir les fonctions de l'organisme.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "07e97cc843",
+      "date": "2026-12-16",
+      "type": "culture",
+      "question": "Qu'est-ce que le 'coût d'opportunité' dans une décision économique ?",
+      "choix": [
+        "La taxe prélevée par l'État sur un choix",
+        "Le prix total des matières premières",
+        "La valeur de la meilleure alternative à laquelle on renonce",
+        "Le bénéfice immédiat d'un investissement"
+      ],
+      "reponse": 2,
+      "explication": "Le coût d'opportunité désigne la valeur de la meilleure option abandonnée lors d'un choix.",
+      "lien": "",
+      "image": ""
+    }
+  ]
 }

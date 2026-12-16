@@ -1,111 +1,6 @@
 {
   "questions": [
     {
-      "id": "b239a73211",
-      "date": "2026-10-29",
-      "type": "culture",
-      "question": "En cuisine, à partir d'environ quelle température la réaction de Maillard commence-t-elle à se déclencher ?",
-      "choix": [
-        "100 °C",
-        "60 °C",
-        "200 °C",
-        "140 °C"
-      ],
-      "reponse": 3,
-      "explication": "La réaction de Maillard, qui provoque le brunissement et développe les arômes des aliments rôtis ou cuits, démarre généralement autour de 140 °C.",
-      "lien": ""
-    },
-    {
-      "id": "959f8e9fcf",
-      "date": "2026-10-29",
-      "type": "culture",
-      "question": "En quoi consiste la particularité du « sommeil unisphérique » pratiqué par les dauphins ?",
-      "choix": [
-        "Leur cœur s'arrête de battre brièvement pendant le repos",
-        "Ils dorment uniquement la tête émergée",
-        "Une seule moitié du cerveau dort à la fois",
-        "Ils dorment exclusivement en groupe compact"
-      ],
-      "reponse": 2,
-      "explication": "Le sommeil unisphérique permet à un seul hémisphère cérébral de dormir à la fois, assurant au dauphin de continuer à respirer et à surveiller son environnement.",
-      "lien": ""
-    },
-    {
-      "id": "e1646f798e",
-      "date": "2026-10-29",
-      "type": "actu",
-      "question": "Quel est le titre du livre du député Raphaël Arnault au cœur de la conférence annulée à Lyon ?",
-      "choix": [
-        "Le combat militant",
-        "Résistance populaire",
-        "Antifasciste",
-        "La France insoumise"
-      ],
-      "reponse": 2,
-      "explication": "La conférence, annulée pour des motifs de sécurité, devait être l'occasion d'échanger autour de l'ouvrage de Raphaël Arnault intitulé « Antifasciste ».",
-      "lien": "https://www.lemonde.fr/politique/article/2026/10/29/lyon-annulation-d-une-conference-du-depute-lfi-raphael-arnault-pour-raisons-de-securite-decidee-par-une-mairie-d-arrondissement_6802385_823448.html"
-    },
-    {
-      "id": "6f82f66b6a",
-      "date": "2026-10-29",
-      "type": "actu",
-      "question": "Dans quel pays un hélicoptère militaire de la Force européenne s'est-il écrasé lors d'une opération de routine ?",
-      "choix": [
-        "En Espagne",
-        "En Grèce",
-        "En Bosnie-Herzégovine",
-        "En Italie"
-      ],
-      "reponse": 2,
-      "explication": "L'accident d'hélicoptère militaire italien de la Force européenne s'est déroulé en Bosnie-Herzégovine, faisant au moins quatre morts.",
-      "lien": "https://www.franceinfo.fr/faits-divers/accident/un-helicoptere-de-la-force-europeenne-militaire-s-ecrase-en-bosnie-au-moins-quatre-morts_8259398.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "73a980a17f",
-      "date": "2026-10-29",
-      "type": "actu",
-      "question": "Quel hôtel particulier parisien l'État prévoit-il de vendre d'ici à 2027 pour générer des recettes immobilières ?",
-      "choix": [
-        "L'hôtel de Brienne",
-        "L'hôtel Matignon",
-        "L'hôtel Beistegui",
-        "L'hôtel de Roquelaure"
-      ],
-      "reponse": 2,
-      "explication": "L'hôtel Beistegui, qui accueille le Haut-Commissariat à la stratégie et au plan, doit être vendu par l'État dans le cadre d'un plan de cessions immobilières.",
-      "lien": "https://www.lemonde.fr/politique/article/2026/10/29/matignon-s-apprete-a-vendre-l-hotel-particulier-du-haut-commissariat-a-la-strategie-et-au-plan_6802384_823448.html"
-    },
-    {
-      "id": "1a338cb731",
-      "date": "2026-10-29",
-      "type": "actu",
-      "question": "Combien de policiers et gendarmes ont été annoncés pour sécuriser les manifestations du 31 octobre en France ?",
-      "choix": [
-        "25 000",
-        "70 000",
-        "50 000",
-        "100 000"
-      ],
-      "reponse": 1,
-      "explication": "Le ministre de l'Intérieur a fait part de la mobilisation de 70 000 membres des forces de l'ordre sur le territoire national pour la journée du 31 octobre.",
-      "lien": "https://www.franceinfo.fr/societe/manifestations/manifestations-du-31-octobre-70-000-policiers-et-gendarmes-seront-mobilises-un-dispositif-exceptionnel-similaire-au-24-octobre-annonce-laurent-nunez_8259305.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "b2ceb3d035",
-      "date": "2026-10-29",
-      "type": "actu",
-      "question": "Sous la présidence de quel dirigeant les stérilisations forcées ont-elles été infligées à des femmes autochtones au Pérou ?",
-      "choix": [
-        "Alberto Fujimori",
-        "Pedro Castillo",
-        "Alan García",
-        "Alejandro Toledo"
-      ],
-      "reponse": 0,
-      "explication": "Les stérilisations forcées au Pérou ont été pratiquées sous le mandat présidentiel d'Alberto Fujimori.",
-      "lien": "https://www.lemonde.fr/international/article/2026/10/29/sterilisations-forcees-au-perou-apres-le-classement-de-l-enquete-les-victimes-estiment-que-la-recherche-de-justice-n-est-pas-terminee_6802381_3210.html"
-    },
-    {
       "id": "cff2aea983",
       "date": "2026-10-29",
       "type": "culture",
@@ -9413,6 +9308,118 @@
       ],
       "reponse": 2,
       "explication": "Le délai de rétractation accorde généralement au consommateur une période de quatorze jours calendaires pour changer d'avis.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "3ee9c5304c",
+      "date": "2026-12-16",
+      "type": "actu",
+      "question": "Comment le ministère de la Culture compte-t-il contrôler l'usage de l'IA pour les aides publiques ?",
+      "choix": [
+        "En interdisant totalement les outils d'IA",
+        "Par un principe déclaratif avec note d'intention",
+        "Par un logiciel de détection automatique",
+        "Par un audit obligatoire de chaque œuvre"
+      ],
+      "reponse": 1,
+      "explication": "Le ministère repose sur un principe déclaratif où les demandeurs fournissent une déclaration sur l'honneur et une note d'intention.",
+      "lien": "https://www.franceinfo.fr/culture/le-ministere-de-la-culture-veut-exclure-les-uvres-creees-par-ia-des-aides-publiques_8332026.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/_YnZ8-aqUGtr0CcAhUJreFeqQZQ/0x0:7680x4320/432x243/filters:format(jpg)/2026/12/16/6b22b2b05b770774327059.jpg"
+    },
+    {
+      "id": "770b038db3",
+      "date": "2026-12-16",
+      "type": "actu",
+      "question": "Quel est l'objectif principal de l'accord signé entre l'Union européenne et l'Inde ?",
+      "choix": [
+        "La création d'une monnaie commune",
+        "L'unification des systèmes judiciaires",
+        "La signature d'un pacte de défense mutuelle",
+        "L'établissement d'une zone de libre-échange"
+      ],
+      "reponse": 3,
+      "explication": "L'accord établit une vaste zone de libre-échange reliant environ deux milliards d'habitants.",
+      "lien": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-et-l-inde-signent-un-accord-commercial-historique-etablissant-une-zone-de-libre-echange-reliant-deux-milliards-d-habitants_8332182.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/DX3ExFzGFBQ3gr0ALwk1trmmuYw/0x0:1200x675/432x243/filters:format(jpg)/2026/12/16/6b22ba88abdeb456232372.jpg"
+    },
+    {
+      "id": "cf9e1c0118",
+      "date": "2026-12-16",
+      "type": "actu",
+      "question": "Pourquoi les pieuvres naines au Brésil utilisent-elles des déchets plastiques ?",
+      "choix": [
+        "Pour faciliter leur reproduction",
+        "Pour se protéger des prédateurs terrestres",
+        "Parce qu'ils attirent leurs proies",
+        "Parce que leurs coquilles naturelles se raréfient"
+      ],
+      "reponse": 3,
+      "explication": "La pollution marine raréfie les coquilles naturelles qui servent habituellement de refuge à ces animaux.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261216-au-br%C3%A9sil-cette-minuscule-pieuvre-prend-les-d%C3%A9chets-plastiques-pour-maison",
+      "image": "https://s.france24.com/media/display/a2b823cc-f968-11f1-a2f9-93f4f5b28d02/w:1024/p:16x9/Photo-vignette-pieuvre.png"
+    },
+    {
+      "id": "43d655af61",
+      "date": "2026-12-16",
+      "type": "actu",
+      "question": "Quel pays est cité comme le 'bon élève' européen en matière de cybersécurité ?",
+      "choix": [
+        "La France",
+        "L'Estonie",
+        "L'Allemagne",
+        "La Suède"
+      ],
+      "reponse": 1,
+      "explication": "L'article souligne que l'Estonie se distingue par sa maturité et sa sérénité face aux menaces informatiques.",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/reportage-je-n-ai-jamais-vraiment-subi-de-cyberattaques-l-estonie-le-bon-eleve-de-l-europe-en-matiere-de-cybersecurite_8330079.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/qYhUOnicLqlyOWGFmf9kLxQOSTc/0x120:1280x840/432x243/filters:format(jpg)/2026/12/16/6b22b7210f9f7068390314.jpeg"
+    },
+    {
+      "id": "ba6b572c43",
+      "date": "2026-12-16",
+      "type": "actu",
+      "question": "Qui réalise le troisième et ultime volet de la saga 'Dune' ?",
+      "choix": [
+        "Denis Villeneuve",
+        "Christopher Nolan",
+        "Ridley Scott",
+        "Steven Spielberg"
+      ],
+      "reponse": 0,
+      "explication": "Le résumé précise que le film est réalisé par Denis Villeneuve.",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261216-timoth%C3%A9e-chalamet-en-tyran-et-zendaya-en-rebelle-trahie-dans-le-troisi%C3%A8me-et-ultime-volet-de-dune",
+      "image": "https://s.france24.com/media/display/d22d66aa-f95c-11f1-abfd-93f4f5b28d02/w:1024/p:16x9/capture-aecefbef.jpg"
+    },
+    {
+      "id": "888bbc2885",
+      "date": "2026-12-16",
+      "type": "culture",
+      "question": "Quelle est la fonction principale du nerf vague dans le corps humain ?",
+      "choix": [
+        "Accélérer le rythme cardiaque",
+        "Ralentir les fonctions de l'organisme",
+        "Contrôler les mouvements musculaires complexes",
+        "Stimuler le système nerveux sympathique"
+      ],
+      "reponse": 1,
+      "explication": "Le nerf vague est la voie principale du système nerveux parasympathique, dont la mission est de ralentir les fonctions de l'organisme.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "07e97cc843",
+      "date": "2026-12-16",
+      "type": "culture",
+      "question": "Qu'est-ce que le 'coût d'opportunité' dans une décision économique ?",
+      "choix": [
+        "La taxe prélevée par l'État sur un choix",
+        "Le prix total des matières premières",
+        "La valeur de la meilleure alternative à laquelle on renonce",
+        "Le bénéfice immédiat d'un investissement"
+      ],
+      "reponse": 2,
+      "explication": "Le coût d'opportunité désigne la valeur de la meilleure option abandonnée lors d'un choix.",
       "lien": "",
       "image": ""
     }
