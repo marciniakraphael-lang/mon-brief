@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
-  "mode": "morning",
-  "updated": "2026-12-16T02:51:24.130994+01:00",
+  "mode": "evening",
+  "updated": "2026-12-16T09:23:39.453909+01:00",
   "deja_presente": [
     {
       "titre": "EN DIRECT, G20 de Miami : plusieurs dirigeants soulignent l’impératif de réguler la croissance de l’IA",
@@ -98,85 +98,103 @@
   ],
   "aujourdhui": [
     {
-      "titre": "Avant Noël, Cuba annonce une grâce présidentielle pour plus de 700 prisonniers",
-      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261216-cuba-annonce-grace-presidentielle-700-prisonniers",
-      "source": "France 24",
-      "date": "2026-12-16T02:34:33+01:00",
-      "resume": "Le gouvernement cubain a annoncé mardi une grâce présidentielle accordant la remise en liberté anticipée à 709 condamnés à l'occasion des fêtes de Noël. Il s'agit de la troisième vague de libérations de ce type organisée par La Havane depuis le début de l'année. Cette décision intervient dans un climat de forte pression diplomatique et économique des États-Unis, marquée par un blocus pétrolier visant l'île.",
-      "contexte": "Cuba traverse l'une des pires crises économiques et énergétiques de son histoire récente, aggravée par les sanctions américaines qui pèsent lourdement sur les approvisionnements de base. L'objectif d'une telle mesure de clémence est généralement double : relâcher la tension sociale dans les prisons tout en envoyant un signal d'apaisement à la communauté internationale et à Washington dans l'espoir d'obtenir un assouplissement des sanctions.",
-      "image": "https://s.france24.com/media/display/9642374a-f8f0-11f1-a703-93f4f5b28d02/w:1024/p:16x9/AP26322655954348.jpg"
-    },
-    {
-      "titre": "Papillomavirus humains : l’Académie de médecine plaide pour la vaccination obligatoire chez les jeunes de 11 à 14 ans",
-      "lien": "https://www.lemonde.fr/sante/article/2026/12/16/papillomavirus-humains-l-academie-de-medecine-plaide-pour-la-vaccination-obligatoire-chez-les-jeunes-de-11-a-14-ans_6821995_1651302.html",
-      "source": "Le Monde",
-      "date": "2026-12-16T02:22:40+01:00",
-      "resume": "L'Académie nationale de médecine s'est prononcée en faveur de l'obligation vaccinale contre les papillomavirus humains (HPV) pour les jeunes âgés de 11 à 14 ans. L'institution alerte sur le fait que la simple recommandation laisse la protection dépendre excessivement du milieu social et géographique, ne permettant d'atteindre que 55 % de vaccinés à l'âge de 15 ans. Ce niveau reste très en deçà de la cible nationale fixée à 80 % d'ici 2030.",
-      "contexte": "Les infections à HPV sont responsables de milliers de cancers chaque année, en particulier celui du col de l'utérus, mais aussi de la gorge ou de la région anale chez les deux sexes. Malgré les campagnes de vaccination déployées dans les collèges français, la couverture vaccinale progresse lentement en raison de réticences persistantes et de disparités d'accès à l'information médicale.",
-      "image": "https://img.lemde.fr/2026/12/16/0/0/8256/4128/644/322/60/0/a8abc02_upload-1-yfrl37ekr5dj-afp-20231009-33xn334-v1-highres-francehealthvaccinationhpvpapillomaviruseducati.jpg"
-    },
-    {
-      "titre": "Boxe : Imane Khelif réussit son retour sur les rings deux ans après la polémique",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261216-boxe-imane-khelif-r%C3%A9ussit-son-retour-sur-les-rings-deux-ans-apr%C3%A8s-la-pol%C3%A9mique",
-      "source": "France 24",
-      "date": "2026-12-16T02:02:44+01:00",
-      "resume": "Deux ans après son titre olympique à Paris, la boxeuse algérienne Imane Khelif a réussi ses débuts chez les professionnels en s'imposant mardi face à la Française Elsa Hemat. Le combat s'est conclu par un arrêt de l'arbitre à moins d'une minute de la fin du sixième et dernier round, sous les yeux d'environ un millier de spectateurs à Paris. Cette décision arbitrale a été contestée par son adversaire sur le ring.",
-      "contexte": "Cette victoire marque le retour à la compétition d'Imane Khelif, dont le parcours aux Jeux olympiques de 2024 avait été émaillé d'une vive controverse internationale et de campagnes de désinformation sur son genre. En franchissant le pas du circuit professionnel, l'athlète cherche à relancer sa carrière sportive et à dépasser les polémiques extrasportives qui avaient polarisé l'attention médiatique mondiale.",
-      "image": "https://s.france24.com/media/display/b8b2756e-f8e7-11f1-a3e5-b345180e84f4/w:1024/p:16x9/FR-20261216-011218-011413-CS.jpg"
-    },
-    {
-      "titre": "L’université de Nantes condamne l’agression de sa présidente, Carine Bernault, par un « individu masqué »",
-      "lien": "https://www.lemonde.fr/societe/article/2026/12/16/l-universite-de-nantes-condamne-l-agression-de-sa-presidente-carine-bernault-par-un-individu-masque_6821962_3224.html",
-      "source": "Le Monde",
-      "date": "2026-12-16T01:23:40+01:00",
-      "resume": "L'université de Nantes a fermement condamné l'agression de sa présidente, Carine Bernault, prise pour cible par un individu masqué. À la suite de cette attaque, la responsable universitaire a déposé une plainte contre X pour tenter d'identifier l'auteur des faits. L'établissement a rappelé dans son communiqué qu'aucune revendication ni désaccord ne peut justifier de violences ou d'intimidations.",
-      "contexte": "Les violences ciblant les équipes de direction et les personnels universitaires suscitent une inquiétude grandissante au sein de l'enseignement supérieur. Dans un climat de tensions récurrentes liées aux mouvements sociaux, aux réformes ou à la vie des campus, les présidences d'université appellent régulièrement au respect du cadre démocratique et à la sanctuarisation des établissements.",
-      "image": "https://img.lemde.fr/2026/07/28/250/0/3000/1500/644/322/60/0/cc91c7c_upload-1-d9e5kbxfmzr2-frame-1184.jpg"
-    },
-    {
-      "titre": "Allemagne : le dirigeant de Saxe-Anhalt s'engage à appliquer sa politique anti-immigration",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261215-allemagne-le-dirigeant-de-saxe-anhalt-s-engage-%C3%A0-appliquer-sa-politique-anti-immigration",
-      "source": "France 24",
-      "date": "2026-12-16T01:22:54+01:00",
-      "resume": "Une semaine après l'accession au pouvoir d'Ulrich Siegmund en Saxe-Anhalt, le Parlement régional a commencé à examiner les premières propositions de l'AfD, dont l'accélération des expulsions de clandestins et la sortie des accords sur l'audiovisuel public. S'exprimant mardi pour la première fois devant les élus, le ministre-président a réaffirmé son intention d'encourager les départs volontaires et d'intensifier les renvois. Ne disposant pas de la majorité absolue, le parti d'extrême droite devra convaincre d'autres groupes parlementaires pour faire voter ces mesures.",
-      "contexte": "L'arrivée au pouvoir de l'AfD dans un Land constitue un tournant politique majeur en Allemagne, rompant avec le « cordon sanitaire » traditionnellement appliqué par les partis modérés contre l'extrême droite. Ces initiatives servent de test pour le parti, qui cherche à prouver sa capacité de gestion tout en imposant ses priorités sur l'immigration et les médias. Les débats parlementaires locaux illustrent la recomposition profonde du paysage politique allemand et les tiraillements de la droite traditionnelle face à cette nouvelle donne.",
-      "image": "https://s.france24.com/media/display/a4afe0c6-f8cc-11f1-9ca0-dda51d11c6f2/w:1024/p:16x9/FR-20261215-190136-190426-CS.jpg"
-    },
-    {
-      "titre": "Le Sénat adopte à l’unanimité le projet de loi contre le racisme et l’antisémitisme, malgré des réserves sur sa portée",
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/16/le-senat-adopte-a-l-unanimite-le-projet-de-loi-contre-le-racisme-et-l-antisemitisme-malgre-des-reserves-sur-sa-portee_6821929_823448.html",
-      "source": "Le Monde",
-      "date": "2026-12-16T00:46:06+01:00",
-      "resume": "Le Sénat a adopté à l'unanimité le projet de loi porté par le gouvernement pour lutter contre le racisme et l'antisémitisme, malgré certaines réserves formulées quant à sa portée réelle. L'exécutif a conçu ce texte pour apporter une réponse juridique à la hausse marquée des actes de haine recensés sur le territoire. Le calendrier prévoit désormais l'examen du dispositif par l'Assemblée nationale à la mi-janvier.",
-      "contexte": "Ce vote intervient dans un climat de fortes tensions sociétales en France, où les signalements d'actes à caractère antisémite et raciste ont connu une hausse significative ces derniers mois. L'enjeu est de renforcer l'arsenal pénal et les sanctions, bien que les discussions à l'Assemblée nationale s'annoncent plus divisées quant à l'équilibre à trouver entre fermeté répressive et préservation des libertés publiques.",
-      "image": "https://img.lemde.fr/2026/11/20/125/0/1500/750/644/322/60/0/70a2ca1_upload-1-gqoyjotdhlht-frame-1538.jpg"
-    },
-    {
-      "titre": "Harry Potter sur HBO : Pourquoi la magie ne s'arrête jamais ?",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261215-harry-potter-sur-hbo-pourquoi-la-magie-ne-s-arr%C3%AAte-jamais",
-      "source": "France 24",
-      "date": "2026-12-16T00:34:57+01:00",
-      "resume": "L'avant-première mondiale de la nouvelle série télévisée adaptée de la saga Harry Potter se déroule ce mercredi à Londres, avant son lancement officiel prévu sur la plateforme HBO Max le 25 décembre. Cette adaptation télévisuelle revisite l'univers de l'apprenti sorcier imaginé par J.K. Rowling plusieurs années après la fin de la série de longs métrages au cinéma.",
-      "contexte": "Harry Potter constitue l'une des franchises les plus lucratives de l'histoire du divertissement mondial. En adaptant les romans sous forme de série pluriannuelle, les géants du streaming cherchent à exploiter la puissance des marques établies pour fidéliser les abonnés dans un secteur audiovisuel hautement concurrentiel.",
-      "image": "https://s.france24.com/media/display/8870be56-f8dd-11f1-a859-c96e65c7c051/w:1024/p:16x9/DL00026490-VOD-00064239-CS2340.jpg"
-    },
-    {
-      "titre": "REPLAY - Donald Trump clôt le G20 avec une conférence de presse finale",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261215-replay-donald-trump-cl%C3%B4t-le-g20-avec-une-conf%C3%A9rence-de-presse-finale",
-      "source": "France 24 · Le Monde",
-      "date": "2026-12-16T00:29:28+01:00",
-      "resume": "Donald Trump a clôturé le sommet du G20 à Miami lors d'une conférence de presse finale, présentant les conclusions arrêtées dans le texte final baptisé la « Déclaration de Doral ». Ce document a été signé par l'ensemble des membres à l'exception notable du Brésil, plusieurs pays ayant également émis des réserves sur la terminologie américaine concernant l'intelligence artificielle. En parallèle, les dirigeants de l'Union européenne ont profité de l'événement pour afficher leur unité face à Vladimir Poutine, intervenu à distance, et pour réaffirmer leur soutien à l'Ukraine.",
-      "contexte": "Ce sommet marque une étape clé pour la diplomatie américaine, qui cherchait à imposer ses priorités économiques et technologiques à l'agenda international. Les désaccords observés, notamment avec le Brésil et sur le vocabulaire entourant les nouvelles technologies, traduisent les tensions persistantes sur la gouvernance mondiale. Pour les Européens, l'enjeu était de maintenir un front uni et d'empêcher une marginalisation du dossier ukrainien dans les négociations multilatérales.",
-      "image": "https://s.france24.com/media/display/98824c1a-f8d8-11f1-8130-dda51d11c6f2/w:1024/p:16x9/FR-20261215-225250-231029-CS-01.jpg"
-    },
-    {
-      "titre": "Le député RN Julien Odoul associe la gauche à une \"idéologie pédophile\", les députés PS réclament des sanctions",
-      "lien": "https://www.franceinfo.fr/politique/front-national/le-depute-rn-julien-odoul-associe-la-gauche-a-une-ideologie-pedophile-les-deputes-ps-reclament-des-sanctions_8330940.html#xtor=RSS-3-[lestitres]",
+      "titre": "En marge du G20, le Brésilien Lula reproche à Donald Trump de ne pas avoir reconnu sa victoire à la présidentielle",
+      "lien": "https://www.franceinfo.fr/monde/bresil/en-marge-du-g20-le-chef-d-etat-bresilien-lula-reproche-a-donald-trump-de-ne-pas-avoir-reconnu-sa-victoire-a-la-presidentielle_8331288.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-16T00:22:33+01:00",
-      "resume": "Le député Julien Odoul a suscité une vive controverse en établissant un lien entre la gauche parlementaire et une « idéologie pédophile ». L'élu du Rassemblement national a appuyé son propos sur le refus de la gauche de voter la réclusion criminelle à perpétuité pour les viols en série sur mineurs et sur de récentes affaires de violences sexuelles dans des écoles parisiennes. En réaction, les députés du Parti socialiste ont officiellement réclamé des sanctions disciplinaires à son encontre.",
-      "contexte": "Ces déclarations s'inscrivent dans une stratégie de durcissement des débats parlementaires sur les questions judiciaires et sociétales. Les accusations formulées dans l'hémicycle ou dans les médias font l'objet d'un encadrement strict par le règlement de l'Assemblée nationale, qui prévoit des sanctions graduées pouvant aller du rappel à l'ordre à la censure avec privation temporaire d'indemnité.",
-      "image": "https://www.franceinfo.fr/pictures/NJCEK_ciksZq2ArAsGGqSEUYV7U/0x0:1024x576/432x243/filters:format(jpg)/2026/12/15/6b21b1ae1a51e769958808.jpg"
+      "date": "2026-12-16T09:10:14+01:00",
+      "resume": "En marge du sommet du G20, le président brésilien Lula a reproché à Donald Trump de ne pas avoir reconnu sa victoire à la présidentielle. Il a également qualifié d'\"erreur politique\" l'accueil et la fuite aux États-Unis du sénateur Flavio Bolsonaro par son homologue américain.",
+      "contexte": "Ces déclarations illustrent les tensions diplomatiques persistantes entre le Brésil et les États-Unis, notamment en raison des divergences politiques et des relations complexes entre leurs dirigeants respectifs. Ce type de critique publique met en lumière les désaccords sur la souveraineté et la gestion de figures politiques controversées réfugiées à l'étranger.",
+      "image": "https://www.franceinfo.fr/pictures/hY5HM4FYTTzbpW-eqn5EhLul7m4/0x81:4343x2524/432x243/filters:format(jpg)/2026/12/16/6b223b99a5bfb932793675.jpg"
+    },
+    {
+      "titre": "Hommage à Ginette Kolinka : \"Il faut respecter les volontés de la famille\", estime Gérard Larcher au sujet de la présence du RN",
+      "lien": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-il-faut-respecter-les-volontes-de-la-famille-estime-gerard-larcher-au-sujet-de-la-presence-du-rn_8331501.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-16T09:03:20+01:00",
+      "resume": "Le président du Sénat Gérard Larcher et le grand rabbin de France Haïm Korsia ont tous deux appelé publiquement le Rassemblement national à faire marche arrière et à renoncer à sa participation à l'hommage national rendu à Ginette Kolinka. Cette demande fait suite au refus exprimé par la famille de la défunte de voir le parti assister à la cérémonie.",
+      "contexte": "Cette polémique pose la question du respect des volontés des familles lors d'hommages officiels à des personnalités historiques ou mémorielles, en particulier des survivants de la Shoah. Les figures politiques et religieuses cherchent ainsi à préserver la neutralité et la dignité de ces moments de recueillement face aux récupérations ou aux clivages partisans.",
+      "image": "https://www.franceinfo.fr/pictures/S1PZathCXjUreDTAkqPLksCNecs/54x0:974x518/432x243/filters:format(jpg)/2026/12/16/6b22449d275c4467262083.png"
+    },
+    {
+      "titre": "Olivier Sisti, l’homme qui déjoue la « malamorte » du banditisme corse, survit à un énième guet-apens",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/16/olivier-sisti-l-homme-qui-dejoue-la-malamorte-du-banditisme-corse-survit-a-un-enieme-guet-apens_6822161_3224.html",
+      "source": "Le Monde",
+      "date": "2026-12-16T09:00:03+01:00",
+      "resume": "Olivier Sisti, un quinquagénaire soupçonné d'être lié au banditisme corse, a été blessé par balle ainsi que sa compagne lors d'un guet-apens survenu lundi 14 décembre. L'article relève qu'il s'agit de la huitième tentative d'assassinat dont il réchappe depuis 2010, et la cinquième où il est blessé.",
+      "contexte": "Ce type d'événement met en lumière la persistance de règlements de comptes et de violences endémiques liés au grand banditisme dans certaines régions. La récurrence de ces attaques sur une même personne illustre les difficultés des autorités à neutraliser les réseaux criminels et à assurer la sécurité face à la criminalité organisée.",
+      "image": "https://img.lemde.fr/2026/09/07/366/0/3000/1500/644/322/60/0/ba1083f_upload-1-9iex3evhy2nl-frame-1276-1.jpg"
+    },
+    {
+      "titre": "Un narcotraficant de premier plan relâché à la suite d’une erreur de délai judiciaire",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/16/un-narcotraficant-de-premier-plan-relache-a-la-suite-d-une-erreur-de-delai-judiciaire_6822160_3224.html",
+      "source": "Le Monde",
+      "date": "2026-12-16T08:58:29+01:00",
+      "resume": "Mouez Kattoursi, un narcotraficant de 47 ans incarcéré dans un quartier de lutte contre la criminalité organisée, a été remis en liberté le 10 décembre. Cette libération fait suite à un dépassement de deux jours du délai légal par la justice pour se prononcer sur sa demande, un dysfonctionnement reconnu par l'entourage du ministre de la justice qui a ordonné une enquête.",
+      "contexte": "Ce genre d'incident procédural met en relief les difficultés et les failles administratives ou logistiques au sein du système judiciaire, en particulier dans la gestion des dossiers de criminalité de haute envergure. Ces erreurs peuvent entraîner la libération prématurée de détenus dangereux, suscitant des interrogations sur les moyens et l'efficacité des tribunaux.",
+      "image": "https://img.lemde.fr/2026/12/16/464/0/5568/2784/644/322/60/0/e4dd5b3_upload-1-zsqbrmv5b98l-afp-20251014-78t82we-v1-highres-franceprisonjustice.jpg"
+    },
+    {
+      "titre": "\"Ce budget ne nous convient pas\" : le président du Sénat dénonce une \"rupture de confiance\" avec le gouvernement",
+      "lien": "https://www.franceinfo.fr/economie/budget/budget-le-president-du-senat-denonce-une-rupture-de-confiance-avec-le-gouvernement-ce-budget-ne-nous-convient-pas_8331498.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-16T08:57:18+01:00",
+      "resume": "Le président du Sénat Gérard Larcher a dénoncé une \"rupture de confiance\" avec le gouvernement, affirmant que le Sénat n'avait pas été suffisamment écouté lors de l'adoption du budget 2027 et de l'examen de quatre motions de censure.",
+      "contexte": "Cette prise de position témoigne des frictions institutionnelles régulières entre le Parlement et l'exécutif, en particulier lors des votes budgétaires sensibles où le Sénat cherche à affirmer son rôle de contre-pouvoir. Les désaccords sur les arbitrages financiers reflètent les difficultés politiques à trouver des compromis durables au sein de l'Assemblée et du Sénat.",
+      "image": "https://www.franceinfo.fr/pictures/HloPSsdE5DFFTbjNa9ybjO_jkYw/56x0:972x515/432x243/filters:format(jpg)/2026/12/16/6b22428fe7313488838192.png"
+    },
+    {
+      "titre": "IA : Donald Trump veut réguler seul ou avec « les véritables leaders » comme la Chine",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/16/ia-donald-trump-veut-reguler-seul-ou-avec-les-veritables-leaders-comme-la-chine_6822158_3234.html",
+      "source": "Le Monde",
+      "date": "2026-12-16T08:55:42+01:00",
+      "resume": "L'administration de Donald Trump a fait savoir qu'elle refusait toute négociation sur la régulation de l'intelligence artificielle avec les Européens et les Britanniques, qu'elle accuse d'entraver l'innovation et le commerce des géants technologiques américains. Le président américain privilégie une approche solitaire ou menée avec d'autres grands acteurs comme la Chine.",
+      "contexte": "Cette divergence illustre le fossé transatlantique en matière de gouvernance du numérique : d'un côté, l'Union européenne privilégie un cadre réglementaire strict pour protéger les citoyens, tandis que les États-Unis favorisent la liberté d'innovation de leurs entreprises technologiques. Cette situation pourrait compliquer la mise en place de standards internationaux communs pour l'intelligence artificielle.",
+      "image": "https://img.lemde.fr/2026/12/15/448/0/5392/2696/644/322/60/0/96f254a_ftp-1-titw8h26vk58-afp-e2mb6re.jpg"
+    },
+    {
+      "titre": "Exportations d'armes : comment la guerre en Ukraine fait évoluer la neutralité suisse",
+      "lien": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/exportations-d-armes-comment-la-guerre-en-ukraine-fait-evoluer-la-neutralite-suisse_8310282.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-16T08:50:56+01:00",
+      "resume": "Les citoyens suisses ont approuvé par référendum une réforme permettant à leur pays d'exporter plus facilement du matériel militaire. Soutenue par le gouvernement et les milieux économiques, cette modification législative intervient dans le contexte de la guerre en Ukraine et relance les débats historiques sur la neutralité helvétique.",
+      "contexte": "Cette décision marque une évolution notable pour la Suisse, dont la neutralité stricte interdisait traditionnellement toute contribution indirecte à des conflits armés par la vente d'armes. La pression économique et géopolitique liée aux crises internationales récentes pousse de plus en plus de pays neutres à adapter leurs doctrines stratégiques.",
+      "image": "https://www.franceinfo.fr/pictures/8N8ZeveCenBhNsMFZlC76n6y5j4/0x5:1024x581/432x243/filters:format(jpg)/2026/11/12/6af5755dea1a1921551249.jpg"
+    },
+    {
+      "titre": "Les lignes de production \"sont en train d'être remontées près de Béziers\", annonce le repreneur de la marque Cachou Lajaunie",
+      "lien": "https://www.franceinfo.fr/economie/entreprises/les-lignes-de-production-sont-en-train-d-etre-remontees-pres-de-beziers-annonce-le-repreneur-de-la-marque-cachou-lajaunie_8331477.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-16T08:41:57+01:00",
+      "resume": "Rémy Groussard, le repreneur de la marque de bonbons Cachou Lajaunie, a annoncé le déplacement des lignes de production près de Béziers, alors que la fabrication était totalement à l'arrêt depuis 2024.",
+      "contexte": "Le rachat et la relocalisation d'marques patrimoniales répondent souvent à une volonté de valoriser le terroir et de relancer des produits traditionnels appréciés des consommateurs. Cette relance s'inscrit dans une dynamique de redynamisation industrielle locale pour des marques historiques en difficulté.",
+      "image": "https://www.franceinfo.fr/pictures/JoupMjymE1KKazmT--BgW3LE9K0/0x224:4300x2643/432x243/filters:format(jpg)/2026/12/16/6b224135a3c5a237176972.jpg"
+    },
+    {
+      "titre": "Au G20, Donald Trump estime que Vladimir Poutine \"veut un accord\", mais doute de Volodymyr Zelensky",
+      "lien": "https://www.franceinfo.fr/monde/g20/au-g20-donald-trump-estime-que-vladimir-poutine-veut-un-accord-mais-doute-de-volodymyr-zelensky_8331474.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-16T08:34:22+01:00",
+      "resume": "À l'issue du sommet du G20 en Floride, dominé par la question ukrainienne, Donald Trump a déclaré penser que Vladimir Poutine souhaite un accord concernant l'Ukraine. En revanche, il a exprimé des doutes quant à la volonté de Volodymyr Zelensky d'y parvenir.",
+      "contexte": "Ces déclarations s'inscrivent dans la diplomatie personnelle et souvent imprévisible de Donald Trump vis-à-vis du conflit en Ukraine, cherchant à se positionner comme un médiateur potentiel. Les relations complexes entre Washington et Kiev, ainsi que la perception des intentions russes, influencent fortement les perspectives d'une éventuelle issue négociée au conflit.",
+      "image": "https://www.franceinfo.fr/pictures/RFSVZN3zp2yiAJ2k6jglFfpxhaE/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/16/6b223edb1a1fa603511613.png"
+    },
+    {
+      "titre": "L’alimentation bio au cours de la période de diversification du nourrisson réduirait le risque d’obésité infantile",
+      "lien": "https://www.lemonde.fr/sciences/article/2026/12/16/l-alimentation-bio-au-cours-de-la-periode-de-diversification-du-nourrisson-reduirait-le-risque-d-obesite-infantile_6822157_1650684.html",
+      "source": "Le Monde",
+      "date": "2026-12-16T08:30:03+01:00",
+      "resume": "Une étude menée sur une cohorte d'enfants français suggère qu'une alimentation biologique durant la période de diversification du nourrisson, entre 3 et 10 mois, contribuerait à réduire le risque d'obésité infantile. Les observations montrent un lien direct avec la baisse de l'indice de masse corporelle jusqu'à l'âge de 10 ans.",
+      "contexte": "Ces travaux s'inscrivent dans les recherches croissantes sur l'impact de l'alimentation et des résidus de pesticides sur la santé métabolique dès le plus jeune âge. Bien que ces corrulations encouragent la consommation de produits bio, la prudence reste de mise quant aux causes exactes et aux facteurs socio-économiques associés.",
+      "image": "https://img.lemde.fr/2026/12/15/500/0/6000/3000/644/322/60/0/31caddc_upload-1-9jnesdysdfpt-afp-20230708-33n84pz-v1-highres-franceagriculturefoodorganicconsumption.jpg"
+    },
+    {
+      "titre": "Papillomavirus : \"On est un très mauvais élève dans le pays de Pasteur\", regrette le président d'Unicancer, qui plaide pour une vaccination obligatoire",
+      "lien": "https://www.franceinfo.fr/sante/papillomavirus-on-est-un-tres-mauvais-eleve-dans-le-pays-de-pasteur-regrette-le-president-d-unicancer-qui-plaide-pour-une-vaccination-obligatoire_8331453.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-16T08:17:32+01:00",
+      "resume": "Le président d'Unicancer, Jean-Yves Blay, a regretté le retard de la France en matière de vaccination contre le papillomavirus, la qualifiant de « très mauvais élève dans le pays de Pasteur ». Il plaide pour une vaccination obligatoire, rappelant qu'environ 7 000 nouveaux cas de cancers liés à ce virus sont recensés chaque année.",
+      "contexte": "Le papillomavirus humain (HPV) est responsable de plusieurs types de cancers, notamment du col de l'utérus et de la gorge, et la prévention par la vaccination est jugée cruciale par les autorités de santé publique. Malgré les recommandations, la couverture vaccinale française reste souvent en deçà des objectifs fixés par l'Organisation mondiale de la santé, ce qui alimente les appels à des mesures plus contraignantes.",
+      "image": "https://www.franceinfo.fr/pictures/E4w939k0HIW2Hae1mRrBvvaW6aQ/0x592:6000x3967/432x243/filters:format(jpg)/2026/12/16/6b2239ee3cfa0553241744.jpg"
     }
   ],
   "culture": [
@@ -202,5 +220,118 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Dode_zee.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     }
   ],
-  "quiz_jour": []
+  "quiz_jour": [
+    {
+      "id": "feff8d2499",
+      "date": "2026-12-16",
+      "type": "actu",
+      "question": "Quel dirigeant le président brésilien Lula a-t-il critiqué en marge du sommet du G20 concernant la reconnaissance de sa victoire électorale ?",
+      "choix": [
+        "Volodymyr Zelensky",
+        "Donald Trump",
+        "Vladimir Poutine",
+        "Emmanuel Macron"
+      ],
+      "reponse": 1,
+      "explication": "En marge du G20, Lula a reproché à Donald Trump de ne pas avoir reconnu sa victoire à la présidentielle.",
+      "lien": "https://www.franceinfo.fr/monde/bresil/en-marge-du-g20-le-chef-d-etat-bresilien-lula-reproche-a-donald-trump-de-ne-pas-avoir-reconnu-sa-victoire-a-la-presidentielle_8331288.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/hY5HM4FYTTzbpW-eqn5EhLul7m4/0x81:4343x2524/432x243/filters:format(jpg)/2026/12/16/6b223b99a5bfb932793675.jpg"
+    },
+    {
+      "id": "909ea3eb41",
+      "date": "2026-12-16",
+      "type": "actu",
+      "question": "Combien de tentatives d'assassinat Olivier Sisti, lié au banditisme corse, a-t-il réchappé depuis 2010 ?",
+      "choix": [
+        "Huit",
+        "Dix",
+        "Trois",
+        "Cinq"
+      ],
+      "reponse": 0,
+      "explication": "L'article relève qu'il s'agit de la huitième tentative d'assassinat dont Olivier Sisti réchappe depuis 2010.",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/16/olivier-sisti-l-homme-qui-dejoue-la-malamorte-du-banditisme-corse-survit-a-un-enieme-guet-apens_6822161_3224.html",
+      "image": "https://img.lemde.fr/2026/09/07/366/0/3000/1500/644/322/60/0/ba1083f_upload-1-9iex3evhy2nl-frame-1276-1.jpg"
+    },
+    {
+      "id": "50f6ae3614",
+      "date": "2026-12-16",
+      "type": "actu",
+      "question": "Quelle mesure concernant le matériel militaire les citoyens suisses ont-ils approuvée par référendum ?",
+      "choix": [
+        "La nationalisation des usines d'armement",
+        "Une réforme facilitant l'exportation de matériel militaire",
+        "L'interdiction totale de toute production d'armes",
+        "L'obligation de fournir gratuitement des armes à l'Ukraine"
+      ],
+      "reponse": 1,
+      "explication": "Les citoyens suisses ont approuvé par référendum une réforme permettant à leur pays d'exporter plus facilement du matériel militaire.",
+      "lien": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/exportations-d-armes-comment-la-guerre-en-ukraine-fait-evoluer-la-neutralite-suisse_8310282.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/8N8ZeveCenBhNsMFZlC76n6y5j4/0x5:1024x581/432x243/filters:format(jpg)/2026/11/12/6af5755dea1a1921551249.jpg"
+    },
+    {
+      "id": "d5d9668717",
+      "date": "2026-12-16",
+      "type": "actu",
+      "question": "Près de quelle ville française les lignes de production des bonbons Cachou Lajaunie sont-elles en train d'être remontées ?",
+      "choix": [
+        "Marseille",
+        "Toulouse",
+        "Bordeaux",
+        "Béziers"
+      ],
+      "reponse": 3,
+      "explication": "Le repreneur a annoncé le déplacement des lignes de production près de Béziers.",
+      "lien": "https://www.franceinfo.fr/economie/entreprises/les-lignes-de-production-sont-en-train-d-etre-remontees-pres-de-beziers-annonce-le-repreneur-de-la-marque-cachou-lajaunie_8331477.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/JoupMjymE1KKazmT--BgW3LE9K0/0x224:4300x2643/432x243/filters:format(jpg)/2026/12/16/6b224135a3c5a237176972.jpg"
+    },
+    {
+      "id": "81dcf6e2a0",
+      "date": "2026-12-16",
+      "type": "actu",
+      "question": "Quel organisme ou institution le président d'Unicancer, Jean-Yves Blay, représente-t-il lorsqu'il plaide pour une vaccination obligatoire contre le papillomavirus ?",
+      "choix": [
+        "Unicancer",
+        "L'Institut Pasteur",
+        "L'Ordre des médecins",
+        "L'Organisation mondiale de la santé"
+      ],
+      "reponse": 0,
+      "explication": "Jean-Yves Blay est le président d'Unicancer.",
+      "lien": "https://www.franceinfo.fr/sante/papillomavirus-on-est-un-tres-mauvais-eleve-dans-le-pays-de-pasteur-regrette-le-president-d-unicancer-qui-plaide-pour-une-vaccination-obligatoire_8331453.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/E4w939k0HIW2Hae1mRrBvvaW6aQ/0x592:6000x3967/432x243/filters:format(jpg)/2026/12/16/6b2239ee3cfa0553241744.jpg"
+    },
+    {
+      "id": "6bb5a6dfd8",
+      "date": "2026-12-16",
+      "type": "culture",
+      "question": "Quel nom porte l'état de léthargie avancée qui permet au tardigrade de résister à des conditions extrêmes ?",
+      "choix": [
+        "La dormance cellulaire",
+        "La cryptobiose",
+        "L'anabiose totale",
+        "L'hibernation"
+      ],
+      "reponse": 1,
+      "explication": "Pour survivre à la déshydratation ou au gel, le tardigrade entre dans un état de léthargie appelé cryptobiose.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "16f2f800a4",
+      "date": "2026-12-16",
+      "type": "culture",
+      "question": "Quelle est la durée générale du délai de rétractation dans le droit de la consommation européen pour un achat à distance ?",
+      "choix": [
+        "30 jours calendaires",
+        "7 jours calendaires",
+        "14 jours calendaires",
+        "48 heures"
+      ],
+      "reponse": 2,
+      "explication": "Le délai de rétractation accorde généralement au consommateur une période de quatorze jours calendaires pour changer d'avis.",
+      "lien": "",
+      "image": ""
+    }
+  ]
 }

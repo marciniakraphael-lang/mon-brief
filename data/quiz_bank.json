@@ -1,111 +1,6 @@
 {
   "questions": [
     {
-      "id": "19cf762524",
-      "date": "2026-10-28",
-      "type": "culture",
-      "question": "Pour quelle raison Léonard de Vinci écrivait-il ses carnets de droite à gauche ?",
-      "choix": [
-        "C'était un code secret destiné à ses rivaux",
-        "Il s'agissait d'une coutume artistique de son époque",
-        "Étant gaucher, cela lui évitait d'étaler l'encre fraîche",
-        "C'était une obligation imposée par l'Église"
-      ],
-      "reponse": 2,
-      "explication": "Cette écriture spéculaire était une habitude pratique pour un homme gaucher afin d'éviter d'étaler l'encre fraîche en écrivant.",
-      "lien": ""
-    },
-    {
-      "id": "722a6dda0d",
-      "date": "2026-10-28",
-      "type": "culture",
-      "question": "Pourquoi les pages du journal britannique Financial Times sont-elles traditionnellement de couleur rose saumon ?",
-      "choix": [
-        "C'était pour se démarquer des tabloïds politiques",
-        "C'était à l'origine le papier le moins coûteux à fabriquer",
-        "C'était une exigence du gouvernement britannique",
-        "C'était la couleur préférée du fondateur"
-      ],
-      "reponse": 1,
-      "explication": "À l'origine, au tournant du vingtième siècle, le journal était imprimé sur du papier rose car il était moins coûteux à fabriquer que le papier blanc.",
-      "lien": ""
-    },
-    {
-      "id": "2e01648473",
-      "date": "2026-10-29",
-      "type": "actu",
-      "question": "Qui a été élu à l'unanimité à la présidence du comité d'organisation des Jeux olympiques d'hiver Alpes 2030 ?",
-      "choix": [
-        "Edgar Grospiron",
-        "Tony Estanguet",
-        "Martin Fourcade",
-        "Geoffroy Roux de Bézieux"
-      ],
-      "reponse": 3,
-      "explication": "Geoffroy Roux de Bézieux, ancien président du Medef, succède à Edgar Grospiron à la tête du comité d'organisation des JO d'hiver 2030.",
-      "lien": "https://www.franceinfo.fr/les-jeux-olympiques/alpes-francaises-2030/geoffroy-roux-de-bezieux-succede-a-edgar-grospiron-et-devient-le-nouveau-president-du-cojop-des-alpes-2030_8255530.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "e5ac29c314",
-      "date": "2026-10-29",
-      "type": "actu",
-      "question": "De quelle institution Christine Lagarde a-t-elle annoncé quitter la présidence de manière anticipée en février 2027 ?",
-      "choix": [
-        "La Commission européenne",
-        "Le Fonds monétaire international",
-        "La Banque centrale européenne",
-        "La Banque mondiale"
-      ],
-      "reponse": 2,
-      "explication": "Christine Lagarde a annoncé qu'elle quitterait ses fonctions de présidente de la Banque centrale européenne (BCE) de façon anticipée en février 2027.",
-      "lien": "https://www.franceinfo.fr/monde/europe/christine-lagarde-annonce-son-depart-anticipe-de-la-banque-centrale-europeenne-en-fevrier-2027_8258633.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "a129a82863",
-      "date": "2026-10-29",
-      "type": "actu",
-      "question": "Quel montant d'amende la CNIL a-t-elle infligé au groupe Fnac Darty pour des manquements relatifs aux données personnelles ?",
-      "choix": [
-        "2 millions d'euros",
-        "50 millions d'euros",
-        "15 millions d'euros",
-        "7 millions d'euros"
-      ],
-      "reponse": 3,
-      "explication": "La CNIL a sanctionné Fnac Darty d'une amende de 7 millions d'euros, notamment en raison de sa gestion non conforme des cookies.",
-      "lien": "https://www.lemonde.fr/economie/article/2026/10/29/fnac-darty-sanctionne-d-une-amende-de-7-millions-d-euros-par-la-cnil-pour-non-respect-de-la-legislations-sur-les-donnees-personnelles_6802316_3234.html"
-    },
-    {
-      "id": "79cefd6239",
-      "date": "2026-10-29",
-      "type": "actu",
-      "question": "Dans quel domaine la figure militante américaine Dolores Huerta s'est-elle particulièrement illustrée dans les années 1960 et 1970 ?",
-      "choix": [
-        "L'industrie aérospatiale",
-        "La diplomatie auprès des Nations unies",
-        "La lutte syndicale des ouvriers agricoles latinos",
-        "L'essor de l'industrie cinématographique"
-      ],
-      "reponse": 2,
-      "explication": "Dolores Huerta était une figure majeure du syndicalisme américain, reconnue pour avoir organisé la lutte des ouvriers agricoles latinos en Californie.",
-      "lien": "https://www.lemonde.fr/disparitions/article/2026/10/29/dolores-huerta-legende-du-syndicalisme-et-de-la-gauche-aux-etats-unis-est-morte_6802318_3382.html"
-    },
-    {
-      "id": "2f610c0ca0",
-      "date": "2026-10-29",
-      "type": "actu",
-      "question": "Quel métier artistique exerce Bobby Pulido, candidat démocrate au Congrès américain dans une circonscription du Texas ?",
-      "choix": [
-        "Acteur de cinéma",
-        "Peintre",
-        "Chanteur",
-        "Romancier"
-      ],
-      "reponse": 2,
-      "explication": "Bobby Pulido est un chanteur populaire aux allures de cow-boy qui tente de remporter un siège pour le parti démocrate au Congrès.",
-      "lien": "https://www.franceinfo.fr/culture/musique/au-texas-un-chanteur-aux-allures-de-cow-boy-bobby-pulido-tente-de-reconquerir-un-siege-democrate-au-congres_8258594.html#xtor=RSS-3-[lestitres]"
-    },
-    {
       "id": "b239a73211",
       "date": "2026-10-29",
       "type": "culture",
@@ -9406,6 +9301,118 @@
       ],
       "reponse": 0,
       "explication": "Le 14 décembre 1911, l'équipe du Norvégien Roald Amundsen devient la première de l'histoire à atteindre le pôle Sud.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "feff8d2499",
+      "date": "2026-12-16",
+      "type": "actu",
+      "question": "Quel dirigeant le président brésilien Lula a-t-il critiqué en marge du sommet du G20 concernant la reconnaissance de sa victoire électorale ?",
+      "choix": [
+        "Volodymyr Zelensky",
+        "Donald Trump",
+        "Vladimir Poutine",
+        "Emmanuel Macron"
+      ],
+      "reponse": 1,
+      "explication": "En marge du G20, Lula a reproché à Donald Trump de ne pas avoir reconnu sa victoire à la présidentielle.",
+      "lien": "https://www.franceinfo.fr/monde/bresil/en-marge-du-g20-le-chef-d-etat-bresilien-lula-reproche-a-donald-trump-de-ne-pas-avoir-reconnu-sa-victoire-a-la-presidentielle_8331288.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/hY5HM4FYTTzbpW-eqn5EhLul7m4/0x81:4343x2524/432x243/filters:format(jpg)/2026/12/16/6b223b99a5bfb932793675.jpg"
+    },
+    {
+      "id": "909ea3eb41",
+      "date": "2026-12-16",
+      "type": "actu",
+      "question": "Combien de tentatives d'assassinat Olivier Sisti, lié au banditisme corse, a-t-il réchappé depuis 2010 ?",
+      "choix": [
+        "Huit",
+        "Dix",
+        "Trois",
+        "Cinq"
+      ],
+      "reponse": 0,
+      "explication": "L'article relève qu'il s'agit de la huitième tentative d'assassinat dont Olivier Sisti réchappe depuis 2010.",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/16/olivier-sisti-l-homme-qui-dejoue-la-malamorte-du-banditisme-corse-survit-a-un-enieme-guet-apens_6822161_3224.html",
+      "image": "https://img.lemde.fr/2026/09/07/366/0/3000/1500/644/322/60/0/ba1083f_upload-1-9iex3evhy2nl-frame-1276-1.jpg"
+    },
+    {
+      "id": "50f6ae3614",
+      "date": "2026-12-16",
+      "type": "actu",
+      "question": "Quelle mesure concernant le matériel militaire les citoyens suisses ont-ils approuvée par référendum ?",
+      "choix": [
+        "La nationalisation des usines d'armement",
+        "Une réforme facilitant l'exportation de matériel militaire",
+        "L'interdiction totale de toute production d'armes",
+        "L'obligation de fournir gratuitement des armes à l'Ukraine"
+      ],
+      "reponse": 1,
+      "explication": "Les citoyens suisses ont approuvé par référendum une réforme permettant à leur pays d'exporter plus facilement du matériel militaire.",
+      "lien": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/exportations-d-armes-comment-la-guerre-en-ukraine-fait-evoluer-la-neutralite-suisse_8310282.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/8N8ZeveCenBhNsMFZlC76n6y5j4/0x5:1024x581/432x243/filters:format(jpg)/2026/11/12/6af5755dea1a1921551249.jpg"
+    },
+    {
+      "id": "d5d9668717",
+      "date": "2026-12-16",
+      "type": "actu",
+      "question": "Près de quelle ville française les lignes de production des bonbons Cachou Lajaunie sont-elles en train d'être remontées ?",
+      "choix": [
+        "Marseille",
+        "Toulouse",
+        "Bordeaux",
+        "Béziers"
+      ],
+      "reponse": 3,
+      "explication": "Le repreneur a annoncé le déplacement des lignes de production près de Béziers.",
+      "lien": "https://www.franceinfo.fr/economie/entreprises/les-lignes-de-production-sont-en-train-d-etre-remontees-pres-de-beziers-annonce-le-repreneur-de-la-marque-cachou-lajaunie_8331477.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/JoupMjymE1KKazmT--BgW3LE9K0/0x224:4300x2643/432x243/filters:format(jpg)/2026/12/16/6b224135a3c5a237176972.jpg"
+    },
+    {
+      "id": "81dcf6e2a0",
+      "date": "2026-12-16",
+      "type": "actu",
+      "question": "Quel organisme ou institution le président d'Unicancer, Jean-Yves Blay, représente-t-il lorsqu'il plaide pour une vaccination obligatoire contre le papillomavirus ?",
+      "choix": [
+        "Unicancer",
+        "L'Institut Pasteur",
+        "L'Ordre des médecins",
+        "L'Organisation mondiale de la santé"
+      ],
+      "reponse": 0,
+      "explication": "Jean-Yves Blay est le président d'Unicancer.",
+      "lien": "https://www.franceinfo.fr/sante/papillomavirus-on-est-un-tres-mauvais-eleve-dans-le-pays-de-pasteur-regrette-le-president-d-unicancer-qui-plaide-pour-une-vaccination-obligatoire_8331453.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/E4w939k0HIW2Hae1mRrBvvaW6aQ/0x592:6000x3967/432x243/filters:format(jpg)/2026/12/16/6b2239ee3cfa0553241744.jpg"
+    },
+    {
+      "id": "6bb5a6dfd8",
+      "date": "2026-12-16",
+      "type": "culture",
+      "question": "Quel nom porte l'état de léthargie avancée qui permet au tardigrade de résister à des conditions extrêmes ?",
+      "choix": [
+        "La dormance cellulaire",
+        "La cryptobiose",
+        "L'anabiose totale",
+        "L'hibernation"
+      ],
+      "reponse": 1,
+      "explication": "Pour survivre à la déshydratation ou au gel, le tardigrade entre dans un état de léthargie appelé cryptobiose.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "16f2f800a4",
+      "date": "2026-12-16",
+      "type": "culture",
+      "question": "Quelle est la durée générale du délai de rétractation dans le droit de la consommation européen pour un achat à distance ?",
+      "choix": [
+        "30 jours calendaires",
+        "7 jours calendaires",
+        "14 jours calendaires",
+        "48 heures"
+      ],
+      "reponse": 2,
+      "explication": "Le délai de rétractation accorde généralement au consommateur une période de quatorze jours calendaires pour changer d'avis.",
       "lien": "",
       "image": ""
     }
