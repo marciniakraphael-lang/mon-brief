@@ -1,82 +1,5 @@
 {
   "days": {
-    "2026-11-01": {
-      "morning_run": "2026-11-01T11:40:33.329904+01:00",
-      "morning_items": [
-        {
-          "titre": "La plateforme de cryptomonnaies Binance annonce une reprise des retraits après avoir perdu plus de six milliards de dollars dans un piratage",
-          "lien": "https://www.franceinfo.fr/economie/bitcoin/la-plateforme-de-cryptomonnaies-binance-annonce-une-reprise-des-retraits-apres-un-piratage-commis-par-des-hackers-de-coree-du-nord-selon-les-accusations-du-fbi_8262545.html#xtor=RSS-3-[lestitres]",
-          "source": "franceinfo",
-          "date": "2026-11-01T11:31:36+01:00",
-          "resume": "La plateforme de cryptomonnaies Binance a annoncé la reprise des retraits après avoir subi une perte de plus de six milliards de dollars lors d'un piratage. Le FBI a attribué cette attaque à des hackers nord-coréens, bien que le président américain Donald Trump ait émis des doutes sur l'implication du régime de Kim Jong-un.",
-          "contexte": "La sécurité des plateformes d'échange de cryptomonnaies constitue un défi majeur face à la sophistication croissante des cyberattaques, parfois attribuées à des acteurs étatiques cherchant à contourner les sanctions internationales. Ces incidents majeurs entraînent souvent une suspension temporaire des services pour évaluer les dégâts et sécuriser les infrastructures."
-        },
-        {
-          "titre": "Au Liban, les dépenses du quotidien pèsent de plus en plus lourd",
-          "lien": "https://www.france24.com/fr/moyen-orient/20261101-au-liban-les-d%C3%A9penses-du-quotidien-p%C3%A8sent-de-plus-en-plus-lourd",
-          "source": "France 24",
-          "date": "2026-11-01T11:29:55+01:00",
-          "resume": "Au Liban, les dépenses du quotidien pèsent de plus en plus lourd pour les ménages qui peinent à faire face au coût de la vie. Cette situation intervient alors que le Fonds monétaire international (FMI) réclame de nouvelles réformes économiques et bancaires, dont la mise en œuvre soulève des interrogations et des risques pour la population.",
-          "contexte": "Le Liban traverse une crise économique et financière profonde depuis plusieurs années, caractérisée par une inflation galopante et la dévaluation de sa monnaie. Les exigences du FMI visent à assainir l'économie, mais leurs conséquences sociales font craindre une précarisation accrue des citoyens."
-        },
-        {
-          "titre": "Mobilisation sociale : 20 commerces ont été dégradés le 31 octobre, un chiffre en baisse par rapport aux précédents week-ends de manifestations",
-          "lien": "https://www.franceinfo.fr/economie/greve/direct-mobilisation-sociale-la-jeunesse-ne-lache-pas-declare-la-porte-parole-de-l-union-etudiante-au-lendemain-des-manifestations-du-31-octobre_8262449.html#xtor=RSS-3-[lestitres]",
-          "source": "franceinfo",
-          "date": "2026-11-01T11:27:23+01:00",
-          "resume": "Vingt commerces ont été dégradés le 31 octobre lors de la dernière journée de mobilisation sociale, un chiffre en baisse par rapport aux précédents week-ends de manifestations. Alors que la participation globale a connu une légère baisse, de nouveaux rendez-vous sont prévus, avec en point culminant une grève nationale annoncée pour le 5 novembre.",
-          "contexte": "Les mouvements de contestation sociale en France s'accompagnent régulièrement d'incidents matériels en marge des cortèges, mobilisant les forces de l'ordre. La multiplication des appels à la grève témoigne de la persistance des revendications professionnelles et salariales."
-        },
-        {
-          "titre": "\"Les familles se confient à moi, me racontent leur histoire\" : gardien de cimetière, Sébastien se sent utile aux autres",
-          "lien": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/isere/grenoble/portrait-les-familles-se-confient-a-moi-me-racontent-leur-histoire-gardien-de-cimetiere-sebastien-se-sent-utile-aux-autres-3440661.html#xtor=RSS-3-[lestitres]",
-          "source": "franceinfo",
-          "date": "2026-11-01T11:24:50+01:00",
-          "resume": "À l'occasion de la Toussaint célébrée ce dimanche 1er novembre, de nombreuses familles se rendent dans les cimetières pour rendre hommage à leurs défunts. À Grenoble, le gardien de cimetière Sébastien Roca témoigne de son rôle auprès des visiteurs pour réconforter les personnes endeuillées.",
-          "contexte": "La Toussaint est un moment de recueillement traditionnel en France, marqué par une affluence importante dans les lieux de sépulture. Le travail des agents funéraires et des gardiens prend alors une dimension particulièrement humaine pour accompagner le deuil."
-        },
-        {
-          "titre": "Comment la proximité avec le Canada pourrait influencer les midterms au Michigan",
-          "lien": "https://www.france24.com/fr/vid%C3%A9o/20261101-comment-proximit%C3%A9-avec-canada-pourrait-influencer-midterms-au-michigan-d%C3%A9troit-%C3%A9tats-unis-%C3%A9lections-mi-mandat-donald-trump",
-          "source": "France 24",
-          "date": "2026-11-01T11:23:28+01:00",
-          "resume": "La ville de Detroit, située au Michigan à proximité immédiate du Canada, fait face à des enjeux économiques particuliers en lien avec les élections de mi-mandat (midterms). Les relations transfrontalières ont été affectées par la politique douanière et la guerre commerciale menées par le président Donald Trump contre le voisin canadien.",
-          "contexte": "Les politiques protectionnistes et les différends commerciaux ont un impact direct sur les économies des États frontaliers aux États-Unis, influençant potentiellement le vote des électeurs lors des scrutins intermédiaires. Les candidats doivent composer avec ces préoccupations locales liées aux échanges internationaux."
-        },
-        {
-          "titre": "LIVE. Départ Route du Rhum. Les 115 bateaux prennent la mer au large de Saint-Malo, suivez le grand départ !",
-          "lien": "https://france3-regions.franceinfo.fr/bretagne/ille-et-vilaine/saint-malo/live-route-du-rhum-2026-les-115-bateaux-engages-prennent-la-mer-direction-la-guadeloupe-suivez-le-grand-depart-3437001.html#xtor=RSS-3-[lestitres]",
-          "source": "franceinfo · France 24",
-          "date": "2026-11-01T11:22:24+01:00",
-          "resume": "La 13e édition de la légendaire Route du Rhum - Destination Guadeloupe a débuté dimanche à 13h02, avec le départ de 115 bateaux solitaires au large de Saint-Malo. Le marin Sam Goodchild a pris la relève à bord de l'ancien bateau de Charlie Dalin pour cette course transatlantique que les plus rapides espèrent accomplir en six jours.",
-          "contexte": "La Route du Rhum est l'une des courses au large en solitaire les plus prestigieuses de la voile française, attirant un public considérable et une flotte diversifiée de multicoques et monocoques. Les conditions météorologiques au départ de Saint-Malo jouent un rôle déterminant dans la stratégie initiale des skippers."
-        },
-        {
-          "titre": "Championne WNBA et inspiration pour toute une génération : Gabby Williams, taille patronne du basket français",
-          "lien": "https://www.franceinfo.fr/sports/basket/wnba/portrait-finaliste-wnba-et-inspiration-pour-toute-une-generation-gabby-williams-taille-patronne-du-basket-francais_8240452.html#xtor=RSS-3-[lestitres]",
-          "source": "franceinfo",
-          "date": "2026-11-01T11:21:05+01:00",
-          "resume": "La basketteuse française Gabby Williams a mené sa franchise des Golden State Valkyries à la finale puis au titre WNBA samedi, en inscrivant 30 points lors du match décisif contre l'Atlanta Dream.",
-          "contexte": "La performance de Gabby Williams dans le championnat nord-américain de basketball féminin (WNBA) confirme son statut de joueuse majeure sur la scène internationale. Ce succès individuel et collectif met en lumière l'influence croissante des talents français dans le sport de haut niveau mondial."
-        },
-        {
-          "titre": "L'évacuation de la ville d'Olechky, un exemple réussi mais encore isolé de cessez-le-feu humanitaire entre l'Ukraine et la Russie",
-          "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-evacuation-de-la-ville-d-olechky-un-exemple-reussi-mais-encore-isole-de-cessez-le-feu-humanitaire-entre-l-ukraine-et-la-russie_8261840.html#xtor=RSS-3-[lestitres]",
-          "source": "franceinfo · Le Monde",
-          "date": "2026-11-01T11:18:17+01:00",
-          "resume": "La ville d'Olechky, située en territoire ukrainien sous occupation russe, a connu une opération d'évacuation permettant à plus d'une centaine, voire plus de 200 habitants, de rejoindre le territoire ukrainien à travers un cessez-le-feu humanitaire rare. Parallèlement, le site pétrolier de Kstovo, une grande raffinerie russe dans la région de Nijni Novgorod, a été la cible d'une attaque massive de drones dans la nuit et dimanche matin, tandis que Kiev affirme avoir abattu ou neutralisé 371 drones russes.",
-          "contexte": "Le conflit en Ukraine continue d'engendrer des crises humanitaires complexes où les corridors d'évacuation restent exceptionnels et fragiles. En parallèle, la stratégie militaire des deux camps inclut des frappes de drones ciblées sur les infrastructures énergétiques et logistiques pour affaiblir l'adversaire."
-        },
-        {
-          "titre": "Les ventes de voitures neuves progressent de 7% en octobre grâce au marché de l'électrique",
-          "lien": "https://www.franceinfo.fr/economie/automobile/les-ventes-de-voitures-neuves-progressent-en-octobre-en-france-grace-au-marche-de-l-electrique-domine-par-tesla-et-le-groupe-stellantis_8262515.html#xtor=RSS-3-[lestitres]",
-          "source": "franceinfo",
-          "date": "2026-11-01T10:49:05+01:00",
-          "resume": "Les ventes de voitures neuves ont progressé de 7 % en octobre, portées principalement par le dynamisme du marché des véhicules électriques. Près de 150 000 immatriculations ont été enregistrées le mois dernier selon l'organisation professionnelle du secteur.",
-          "contexte": "Le marché automobile français et européen est marqué par une transition progressive vers l'électrique, soutenue par des réglementations environnementales strictes et des incitations financières. Ces chiffres traduisent l'adaptation des consommateurs et des constructeurs aux nouvelles exigences énergétiques."
-        }
-      ]
-    },
     "2026-11-02": {
       "morning_run": "2026-11-02T12:29:38.590804+01:00",
       "morning_items": [
@@ -3149,6 +3072,101 @@
           "image": "https://s.france24.com/media/display/c792233c-f931-11f1-9712-216aed18483f/w:1024/p:16x9/AP26343511237738.jpg"
         }
       ]
+    },
+    "2026-12-17": {
+      "morning_run": "2026-12-17T11:14:01.858595+01:00",
+      "morning_items": [
+        {
+          "titre": "L'Argentine suspend les primaires pour la présidentielle de 2027, comme voulu par Javier Milei",
+          "lien": "https://www.franceinfo.fr/monde/argentine/l-argentine-suspend-les-primaires-pour-la-presidentielle-de-2027-comme-voulu-par-javier-milei_8332914.html#xtor=RSS-3-%5Bmonde%5D",
+          "source": "franceinfo Monde",
+          "date": "2026-12-17T11:09:14+01:00",
+          "resume": "L'Argentine a acté la suspension exceptionnelle des primaires obligatoires pour les élections prévues en 2027, une décision portée et voulue par le président Javier Milei. Cette dérogation est strictement limitée au scrutin présidentiel de 2027 et au renouvellement partiel du Parlement qui s'y déroulera. Le système des primaires ouvertes et obligatoires encadrait jusqu'ici la désignation des candidats de tous les partis.",
+          "contexte": "Le gouvernement Milei justifie couramment la suppression ou la suspension de ces scrutins préliminaires par la volonté de réduire les dépenses publiques de l'État. Sur le plan électoral, cela modifie les rapports de force internes aux coalitions en éliminant une étape de sélection démocratique directe par les électeurs.",
+          "image": "https://www.franceinfo.fr/pictures/69T1YaKK9cZwpKl-CG9s0zCKDdE/0x142:3124x1899/432x243/filters:format(jpg)/2026/12/17/6b23b22da2196795848795.jpg"
+        },
+        {
+          "titre": "Avec la Côte d'Opale et les pavés au programme, le Tour de France femmes 2028 débutera dans les Hauts-de-France",
+          "lien": "https://www.franceinfo.fr/tour-de-france/femmes/avec-la-cote-d-opale-et-les-paves-au-programme-le-tour-de-france-femmes-2028-debutera-dans-les-hauts-de-france_8332248.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-17T11:05:12+01:00",
+          "resume": "La directrice du Tour de France femmes, Marion Rousse, a officiellement présenté ce jeudi le tracé des deux premières étapes de l'édition 2028. L'épreuve cycliste s'élancera de la région des Hauts-de-France, avec un parcours comprenant des secteurs pavés ainsi qu'un passage le long de la Côte d'Opale. Les détails du reste de la compétition seront annoncés ultérieurement.",
+          "contexte": "L'intégration de routes pavées et de portions côtières exposées au vent est souvent privilégiée pour créer du spectacle et favoriser des écarts dès le début d'une course par étapes. Cette annonce poursuit le développement médiatique et l'ancrage territorial de l'épreuve féminine recréée ces dernières années.",
+          "image": "https://www.franceinfo.fr/pictures/2bmZQU4iIbrHm6YcH3F0JqLtEvQ/0x198:2751x1745/432x243/filters:format(jpg)/2026/12/16/6b22c3a58609c814090784.jpg"
+        },
+        {
+          "titre": "La guerre au Moyen-Orient porte la consommation de charbon à un nouveau sommet en 2026",
+          "lien": "https://www.franceinfo.fr/environnement/energie/energies-fossiles/la-guerre-au-moyen-orient-porte-la-consommation-de-charbon-a-un-nouveau-sommet-en-2026_8333100.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-17T11:01:39+01:00",
+          "resume": "La consommation mondiale de charbon devrait atteindre un niveau historique de 8,9 milliards de tonnes en 2026, enregistrant une progression d'environ 0,7 %. Selon les données disponibles, cette hausse est notamment alimentée par les conséquences économiques et énergétiques des conflits au Moyen-Orient. Ce combustible fossile demeure très sollicité pour répondre à la demande globale d'électricité.",
+          "contexte": "Les tensions géopolitiques au Moyen-Orient perturbent régulièrement les flux et les cours des hydrocarbures, incitant plusieurs grands pays industriels à sécuriser leur production d'énergie avec le charbon. Cette dynamique complique les trajectoires de décarbonation mondiale et le respect des engagements climatiques de réduction des gaz à effet de serre.",
+          "image": "https://www.franceinfo.fr/pictures/_S3F5hIO7HNet0fB2MAvO8oehRE/0x466:8056x4997/432x243/filters:format(jpg)/2026/12/17/6b23ab0de1ed3071944575.jpg"
+        },
+        {
+          "titre": "La banque LCL sanctionnée par une amende de 7 millions d’euros de l’AMF pour des manquements dans la gestion sous mandat",
+          "lien": "https://www.lemonde.fr/economie/article/2026/12/17/la-banque-lcl-sanctionnee-par-une-amende-de-7-millions-d-euros-de-l-amf-pour-des-manquements-dans-la-gestion-sous-mandat_6822525_3234.html",
+          "source": "Le Monde",
+          "date": "2026-12-17T10:56:25+01:00",
+          "resume": "La Commission des sanctions de l'Autorité des marchés financiers a infligé une amende de 7 millions d'euros à la banque LCL pour des manquements dans ses activités de gestion sous mandat. L'autorité reproche à l'établissement d'avoir sélectionné pour ses clients des fonds plus coûteux alors qu'il existait des alternatives moins chères. LCL a également été sanctionné pour ne pas avoir reversé certaines rétrocessions de commissions dues aux souscripteurs.",
+          "contexte": "Les règles de protection des investisseurs imposent aux gestionnaires d'agir au mieux des intérêts de leurs clients, notamment en évitant les conflits d'intérêts et les frais injustifiés. Cette amende rappelle la sévérité accrue des régulateurs face aux pratiques tarifaires des grands réseaux bancaires dans le conseil et la gestion de patrimoine.",
+          "image": "https://img.lemde.fr/2026/11/19/500/0/6000/3000/644/322/60/0/0be24f5_ftp-1-zbscqlqrszsz-2026-11-19t140401z-144609859-rc2o3z9i9kqk-rtrmadp-3-amundi-outlook.JPG"
+        },
+        {
+          "titre": "Au lendemain du G20, Emmanuel Macron affiche son soutien à l'Ukraine",
+          "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-lendemain-du-g20-emmanuel-macron-affiche-son-soutien-a-l-ukraine_8332563.html#xtor=RSS-3-%5Bmonde%5D",
+          "source": "franceinfo Monde · franceinfo",
+          "date": "2026-12-17T10:52:18+01:00",
+          "resume": "Non convié au sommet du G20 organisé aux États-Unis, le président ukrainien Volodymyr Zelensky a reçu un soutien marqué de ses alliés européens lors de son déplacement à Paris le 16 décembre. Emmanuel Macron a notamment exhorté tous les États en capacité de le faire à fournir des intercepteurs de missiles à Kyiv, confirmant des tests d'engins ukraino-européens début 2027. Parallèlement, les Vingt-Sept ont franchi une étape supplémentaire dans le processus d'adhésion de l'Ukraine à l'Union européenne.",
+          "contexte": "Cette mobilisation diplomatique et militaire intervient alors que Donald Trump affirme que Moscou souhaite la paix, alimentant les craintes d'un désengagement américain. Pour les Européens, l'objectif est d'ancrer durablement l'Ukraine dans le bloc occidental et de lui garantir une défense aérienne suffisante face aux frappes russes, malgré l'absence d'avancée concrète sur le front des négociations.",
+          "image": "https://www.franceinfo.fr/pictures/-J1PU7GfLkft2EPjBHRQ6OGcdw0/0x0:1486x835/432x243/filters:format(jpg)/2026/12/16/6b22f3c7dd16f420237707.jpg"
+        },
+        {
+          "titre": "En Corée du Sud, le quotidien des habitants devient une attraction touristique",
+          "lien": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/en-coree-du-sud-le-quotidien-des-habitants-devient-une-attraction-touristique_8311956.html#xtor=RSS-3-%5Bmonde%5D",
+          "source": "franceinfo Monde",
+          "date": "2026-12-17T10:48:42+01:00",
+          "resume": "En Corée du Sud, les habitudes de la vie quotidienne locale deviennent une attraction touristique majeure pour les visiteurs internationaux. De plus en plus de voyageurs délaissent les monuments historiques et les palais pour faire l'expérience d'activités ordinaires, comme consommer des nouilles instantanées dans les supérettes de quartier. Les séjours sont ainsi orientés vers une immersion dans la routine des habitants.",
+          "contexte": "Ce phénomène découle en grande partie de la diffusion mondiale de la culture populaire sud-coréenne à travers les séries et les réseaux sociaux, qui mettent en valeur le mode de vie urbain. Il illustre également une transformation du tourisme international vers des expériences perçues comme plus authentiques et immersives.",
+          "image": "https://www.franceinfo.fr/pictures/Rt5TUHYq0HMCUXQPPkmtEXP4sRg/0x0:1200x675/432x243/filters:format(jpg)/2026/12/17/6b23ae3ddfcd1601943158.jpg"
+        },
+        {
+          "titre": "Deux des quatre policiers municipaux impliqués dans l'affaire de la vidéo raciste à Carcassonne ont été radiés",
+          "lien": "https://www.franceinfo.fr/faits-divers/police/deux-des-quatre-policiers-impliques-dans-l-affaire-de-la-video-raciste-a-carcassonne-radies_8333226.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-17T10:48:26+01:00",
+          "resume": "Deux policiers municipaux de Carcassonne ont été révoqués de leurs fonctions, a-t-on appris ce jeudi. Quatre agents avaient été initialement suspendus en septembre par le parquet à la suite de la diffusion d'une vidéo dans laquelle ils tenaient des propos racistes et misogynes. La procédure disciplinaire a pour l'heure abouti à ces deux radiations effectives.",
+          "contexte": "Ces exclusions administratives illustrent la volonté de fermeté des municipalités face aux dérives déontologiques de leurs forces de sécurité locale. La diffusion d'enregistrements montrant des fonctionnaires en faute accélère généralement les mesures de sanction interne afin de préserver la confiance du public envers l'institution policière.",
+          "image": "https://www.franceinfo.fr/pictures/YvUjy1ZpfCZ9KzWzfEYtPeK0A-4/0x109:6048x3511/432x243/filters:format(jpg)/2026/12/17/6b23af1cc5a56465204998.jpg"
+        },
+        {
+          "titre": "Les réseaux sociaux interdits aux moins de 15 ans dès avril 2027 ? Le nouveau projet de loi présenté en Conseil des ministres ce jeudi",
+          "lien": "https://www.franceinfo.fr/internet/reseaux-sociaux/les-reseaux-sociaux-interdits-aux-moins-de-15-ans-des-avril-2027-le-nouveau-projet-de-loi-presente-en-conseil-des-ministres-ce-jeudi_8333223.html#xtor=RSS-3-%5Bmonde%5D",
+          "source": "franceinfo Monde",
+          "date": "2026-12-17T10:47:09+01:00",
+          "resume": "Un projet de loi visant à interdire l'accès aux réseaux sociaux aux mineurs de moins de 15 ans a été présenté ce jeudi en Conseil des ministres. Le calendrier gouvernemental prévoit un débat à l'Assemblée nationale dès la mi-janvier, avec un objectif d'entrée en vigueur fixé à avril 2027. Le dispositif entend restreindre l'inscription des adolescents sur ces plateformes sans autorisation parentale vérifiée.",
+          "contexte": "Cette initiative législative répond aux inquiétudes croissantes de la communauté médicale et éducative concernant l'impact des écrans sur le sommeil, la santé mentale et le cyberharcèlement chez les jeunes. Le défi majeur d'une telle mesure réside dans la mise en œuvre technique d'un contrôle d'âge fiable respectant la vie privée des utilisateurs.",
+          "image": "https://www.franceinfo.fr/pictures/A7Bb6xptcJZPYuL_yCXelIEsqdI/43x0:1231x668/432x243/filters:format(jpg)/2026/12/17/6b23af831dad2578064197.jpg"
+        },
+        {
+          "titre": "Hommage national à Ginette Kolinka : suivez la cérémonie consacrée à la survivante de la Shoah à partir de 11h30 aux Invalides",
+          "lien": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/direct-hommage-national-a-ginette-kolinka-suivez-la-ceremonie-consacree-a-la-survivante-de-la-shoah-a-partir-de-11h30-aux-invalides_8331504.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-17T10:44:27+01:00",
+          "resume": "Un hommage national est rendu ce jeudi aux Invalides à Ginette Kolinka, rescapée de la Shoah, lors d'une cérémonie présidée par Emmanuel Macron en présence de sa famille. La participation annoncée de Marine Le Pen et d'élus du Rassemblement national a suscité de vives critiques, les proches de la défunte y étant opposés. La cheffe de file du RN a toutefois maintenu sa présence, estimant qu'un retrait constituerait un aveu d'illégitimité républicaine pour sa formation.",
+          "contexte": "La présence du Rassemblement national à des commémorations mémorielles liées à la Seconde Guerre mondiale reste hautement sensible en raison des origines historiques du Front national. Pour Marine Le Pen, refuser l'exclusion des cérémonies républicaines vise généralement à normaliser son parti sur la scène institutionnelle, au risque de heurter les organisations mémorielles et les familles de déportés.",
+          "image": "https://www.franceinfo.fr/pictures/EvT3AKXmjpXEWd3-7BfWK1mrpWs/0x90:2835x1684/432x243/filters:format(jpg)/2026/12/16/6b224b352ddc7138997702.jpg"
+        },
+        {
+          "titre": "Pimkie : les secrets d’une vente ou comment la famille Mulliez s’est séparée de la marque",
+          "lien": "https://www.franceinfo.fr/replay-magazine/france-2/cash-investigation/video-pimkie-les-secrets-d-une-vente-ou-comment-la-famille-mulliez-s-est-separee-de-la-marque_8324034.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-17T10:41:57+01:00",
+          "resume": "Une enquête diffusée par l'émission « Cash Investigation » détaille les modalités confidentielles de la cession de l'enseigne Pimkie par l'Association familiale Mulliez en 2023. Les révélations décrivent une transaction réalisée « à prix négatif », où les cédants ont versé plusieurs centaines de millions d'euros aux repreneurs pour qu'ils reprennent l'entreprise en difficulté. L'opération visait à solder la gestion d'un actif déficitaire.",
+          "contexte": "Les ventes à prix négatif surviennent lorsqu'un groupe souhaite se séparer rapidement d'une filiale en crise pour éviter des coûts de restructuration ou de faillite encore plus lourds. Ce procédé financier permet aux anciens propriétaires de déléguer la restructuration sociale et commerciale tout en apportant une soulte financière pour éponger une partie du passif.",
+          "image": "https://www.franceinfo.fr/pictures/MIcpagaMuGViK_F2dt6lob7LZ80/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/11/6b1bec1f3f829683948121.jpg"
+        }
+      ]
     }
   },
   "culture_seen": [
@@ -3313,6 +3331,9 @@
     "La mer Morte, étendue sous le niveau de la mer",
     "Le nerf vague, chef d'orchestre du repos",
     "L'effet photoélectrique et la lumière quantique",
-    "Le coût d'opportunité, le prix de nos choix"
+    "Le coût d'opportunité, le prix de nos choix",
+    "La chute de Constantinople",
+    "Le daltonisme",
+    "L'ornithorynque, un mammifère hors norme"
   ]
 }

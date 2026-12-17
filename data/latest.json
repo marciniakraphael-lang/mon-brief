@@ -1,103 +1,242 @@
 {
   "date": "2026-12-17",
-  "mode": "evening",
-  "updated": "2026-12-17T00:49:18.556005+01:00",
-  "deja_presente": [],
-  "depuis_hier": [],
-  "aujourdhui": [
+  "mode": "morning",
+  "updated": "2026-12-17T11:14:01.858595+01:00",
+  "deja_presente": [
     {
-      "titre": "Google paie un milliard de dollars pour solder les poursuites sur l'IA destinée aux jeunes",
-      "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261216-google-paie-un-milliard-de-dollars-solder-poursuites-ftc-ia-jeunes-ecoles-eleves",
-      "source": "France 24",
-      "date": "2026-12-17T00:41:38+01:00",
-      "resume": "Google a accepté de verser un milliard de dollars afin de mettre fin aux poursuites engagées par l'agence américaine de protection des consommateurs. L'autorité reprochait au géant de la tech d'avoir activé par défaut des outils d'intelligence artificielle sur son moteur de recherche à destination des élèves aux États-Unis. Dans le cadre de cet accord, une version exempte des fonctionnalités « AI Overviews » et « AI Mode » sera mise à disposition des écoles et des parents.",
-      "contexte": "Le déploiement rapide de l'intelligence artificielle générative auprès des mineurs suscite des inquiétudes croissantes concernant la fiabilité des réponses et la protection des données personnelles. Les régulateurs cherchent de plus en plus à encadrer les pratiques des grandes entreprises technologiques dans le milieu scolaire. Cet accord pourrait inciter d'autres acteurs du secteur à proposer des interfaces adaptées et sans IA par défaut pour les jeunes publics.",
-      "image": "https://s.france24.com/media/display/9b61a184-b5ca-11f1-9736-1d61c7110e09/w:1024/p:16x9/AP26264428506639.jpg"
-    },
-    {
-      "titre": "Le Canada implique l'Iran dans des tirs contre la communauté juive et un consulat américain",
-      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261216-canada-implique-iran-tirs-contre-communaute-juive-un-consulat-americain",
-      "source": "France 24",
-      "date": "2026-12-17T00:15:29+01:00",
-      "resume": "Les services de renseignement canadiens ont affirmé que plusieurs fusillades perpétrées depuis des véhicules contre des commerces juifs, des synagogues et le consulat américain à Toronto portent la marque de modes d'action iraniens. Les autorités ont également indiqué que des projets d'attaques meurtrières attribués à Téhéran avaient été déjoués au cours de l'année. Ces déclarations lient directement des actes hostiles commis sur le sol canadien à des réseaux d'influence étrangers.",
-      "contexte": "Ces accusations s'inscrivent dans un contexte de vives tensions diplomatiques et sécuritaires internationales autour de l'Iran. Les agences de sécurité occidentales dénoncent régulièrement le recours présumé de puissances étrangères à des intermédiaires ou au crime organisé pour mener des intimidations à l'étranger. Si ces liens sont formellement établis, ils pourraient entraîner un durcissement des mesures de sécurité pour les sites sensibles et aggraver les relations entre Ottawa et Téhéran.",
-      "image": "https://s.france24.com/media/display/85ca9f18-f9a6-11f1-87f2-c96e65c7c051/w:1024/p:16x9/AP26350685492834.jpg"
-    },
-    {
-      "titre": "La Région Île-de-France suspend une subvention de 100 000 euros à la commune de Saint-Denis après des propos du maire Bally Bagayoko pendant la mobilisation lycéenne",
-      "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/la-region-ile-de-france-suspend-une-subvention-de-100-000-euros-a-la-commune-de-saint-denis-apres-des-propos-du-maire-lfi-bally-bagayoko-pendant-la-mobilisation-lyceenne_8332635.html#xtor=RSS-3-[lestitres]",
+      "titre": "Budget 2027 : le projet de loi de finances adopté en nouvelle lecture à l'Assemblée après l'échec de deux nouvelles motions de censure",
+      "lien": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-le-premier-ministre-sebastien-lecornu-fait-face-a-quatre-nouvelles-motions-de-censure-mercredi_8331321.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-17T00:06:19+01:00",
-      "resume": "La Région Île-de-France a décidé de suspendre le versement d'une subvention de 100 000 euros destinée à la commune de Saint-Denis. La majorité régionale de droite motive cette décision par des déclarations du maire Bally Bagayoko, issu de La France insoumise, tenues durant une mobilisation lycéenne. L'exécutif régional estime que ces propos semblaient légitimer la violence, ce que l'élu conteste.",
-      "contexte": "Les tensions entre collectivités de bords politiques opposés se traduisent parfois par des arbitrages budgétaires sur des aides facultatives. Ce type de mesure de rétorsion financière est généralement utilisé pour marquer une rupture politique face à des prises de position jugées inacceptables par une majorité. Cette décision illustre la polarisation croissante autour de la gestion des mouvements sociaux et des violences urbaines en milieu scolaire.",
-      "image": "https://www.franceinfo.fr/pictures/40_wOFe7Sm5PTT1c9mOOq79yaok/0x94:5071x2947/432x243/filters:format(jpg)/2026/12/16/6b23174f36902390194932.jpg"
+      "date": "2026-12-16T15:28:52+01:00",
+      "resume": "Le projet de loi de finances 2027 a été adopté en nouvelle lecture à l'Assemblée nationale après le rejet de deux motions de censure. Le texte, qui a nécessité le recours au 49.3 par le ministre Sébastien Lecornu, doit être définitivement approuvé ce vendredi après son passage au Sénat.",
+      "contexte": "L'utilisation fréquente de l'article 49.3 de la Constitution permet au gouvernement de faire adopter un texte sans vote, faute de majorité absolue. Cette procédure est souvent source de tensions politiques et reflète les difficultés du gouvernement à faire valider son budget dans un contexte parlementaire fragmenté.",
+      "image": "https://www.franceinfo.fr/pictures/3mRyuwahIYxnYIjSu_ZtcL48vro/0x62:1200x737/432x243/filters:format(jpg)/2026/12/16/6b22776866f4c477390592.jpg"
+    },
+    {
+      "titre": "L’influenceuse Lou Suco, placée en garde à vue pour « menaces de mort » contre Rodolphe Saadé, comparaîtra en mars 2027",
+      "lien": "https://www.lemonde.fr/pixels/article/2026/12/16/l-influenceuse-lou-suco-placee-en-garde-a-vue-pour-menaces-de-mort-contre-rodolphe-saade-comparaitra-en-mars-2027_6822206_4408996.html",
+      "source": "Le Monde",
+      "date": "2026-12-16T15:23:31+01:00",
+      "resume": "L'influenceuse Lou Suco a été placée en garde à vue pour des menaces de mort visant le milliardaire Rodolphe Saadé. Elle devra comparaître devant la justice en mars 2027 après avoir publié sur Instagram un portrait de l'homme d'affaires accompagné d'un émoji pistolet et du slogan « kill the rich ».",
+      "contexte": "La justice française sanctionne régulièrement les menaces et appels à la violence proférés sur les réseaux sociaux, même lorsqu'ils sont formulés sous forme de slogans politiques. Ce cas illustre la difficulté croissante pour les autorités de réguler les contenus haineux diffusés par des influenceurs suivis par de larges communautés.",
+      "image": "https://img.lemde.fr/2025/10/03/250/0/3000/1500/644/322/60/0/7c1ddb1_upload-1-viminvtfe4y1-papier-399.jpg"
+    },
+    {
+      "titre": "Le militant d’extrême droite britannique Tommy Robinson condamné à un an de prison avec sursis pour avoir harcelé des journalistes",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/16/le-militant-d-extreme-droite-britannique-tommy-robinson-condamne-a-un-an-de-prison-avec-sursis-pour-avoir-harcele-des-journalistes_6822205_3210.html",
+      "source": "Le Monde",
+      "date": "2026-12-16T15:22:02+01:00",
+      "resume": "Le militant d'extrême droite britannique Tommy Robinson, de son vrai nom Stephen Yaxley-Lennon, a été condamné à un an de prison avec sursis. Il était poursuivi pour le harcèlement de journalistes, quelques années après avoir été identifié comme l'un des instigateurs des émeutes islamophobes d'août 2024 au Royaume-Uni.",
+      "contexte": "Tommy Robinson est une figure polarisante au Royaume-Uni, souvent associé à des mouvements anti-immigration. Sa condamnation s'inscrit dans un contexte de lutte accrue des autorités britanniques contre les discours de haine et les actions d'intimidation visant les médias et les minorités.",
+      "image": "https://img.lemde.fr/2026/12/16/483/0/5000/2500/644/322/60/0/ee39e57_upload-1-h8cs0hgufg35-afp-20261216-e2nu6xq-v1-highres-britainpoliticscrimemedia.jpg"
+    },
+    {
+      "titre": "Guerre en Ukraine : le premier intercepteur antibalistique ukraino-européen sera testé \"au début de l'année 2027\", annonce Emmanuel Macron",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-16T15:12:10+01:00",
+      "resume": "Emmanuel Macron a annoncé que le premier intercepteur antibalistique issu d'une coopération ukraino-européenne sera testé début 2027. Ce projet, baptisé Freyja, vise à développer une capacité de défense aérienne alternative au système américain Patriot pour protéger l'Ukraine.",
+      "contexte": "Face à la menace constante des missiles russes, l'Ukraine cherche à renforcer son autonomie militaire en s'appuyant sur des partenariats technologiques européens. L'objectif est de réduire la dépendance aux livraisons d'équipements étrangers et de sécuriser durablement l'espace aérien ukrainien.",
+      "image": "https://www.franceinfo.fr/pictures/6Y4bI5d1g2EQgX7q5lpruExcCrA/0x282:2721x1813/432x243/filters:format(jpg)/2026/12/16/6b227e8028194075497399.jpg"
+    },
+    {
+      "titre": "\"Un message important aux Français\" : le Sénat approuve en première lecture le projet de loi contre le racisme et l'antisémitisme",
+      "lien": "https://www.franceinfo.fr/societe/racisme/un-message-important-aux-francais-le-senat-approuve-en-premiere-lecture-le-projet-de-loi-contre-le-racisme-et-l-antisemitisme_8331936.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-16T15:11:36+01:00",
+      "resume": "Le Sénat a approuvé en première lecture un projet de loi visant à renforcer la lutte contre le racisme et l'antisémitisme. Si le gouvernement salue un front commun contre la haine, plusieurs élus de gauche critiquent un texte qu'ils jugent insuffisant, regrettant l'absence de mesures concrètes sur l'éducation ou les moyens financiers.",
+      "contexte": "Le débat sur la lutte contre les discriminations est récurrent en France, opposant souvent des approches symboliques ou législatives à des demandes d'investissements structurels. Ce texte intervient dans un contexte de recrudescence des actes à caractère haineux dans le débat public.",
+      "image": "https://www.franceinfo.fr/pictures/7W1TvRjd-SM1pMNDiXW8eaKRQHI/0x0:1024x576/432x243/filters:format(jpg)/2026/12/16/6b229c0a5ec4c840846693.jpg"
+    },
+    {
+      "titre": "Les nouveaux réseaux russes de recrutement de soldats en Afrique",
+      "lien": "https://www.lemonde.fr/afrique/article/2026/12/16/les-nouveaux-reseaux-russes-de-recrutement-de-soldats-en-afrique_6822203_3212.html",
+      "source": "Le Monde",
+      "date": "2026-12-16T15:00:03+01:00",
+      "resume": "L'armée russe intensifie ses efforts pour recruter des soldats en Afrique, alors que plusieurs pays comme le Kenya, le Ghana et l'Afrique du Sud ont bloqué ces voies d'enrôlement. Depuis 2022, environ 5 500 Africains auraient été recrutés sous de fausses promesses d'emploi.",
+      "contexte": "La Russie cherche des effectifs supplémentaires pour soutenir son effort de guerre en Ukraine. L'utilisation de recruteurs dans des pays en développement, en jouant sur la précarité économique, est une stratégie documentée pour compenser les pertes humaines sur le front.",
+      "image": "https://img.lemde.fr/2026/12/15/486/0/5287/2643/644/322/60/0/a691245_upload-1-c4ewd61lmra0-afp-20260911-c7zq8cr-v3-highres-russiaukraineconflict.jpg"
+    },
+    {
+      "titre": "Italie : les organisations ont subi en moyenne 25 % de cyberattaques de plus que la moyenne mondiale",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261216-italie-les-organisations-ont-subi-en-moyenne-25-de-cyberattaques-de-plus-que-la-moyenne-mondiale",
+      "source": "France 24",
+      "date": "2026-12-16T14:59:59+01:00",
+      "resume": "L'Europe fait face à une augmentation des menaces hybrides, incluant des cyberattaques et des campagnes d'influence attribuées à la Russie. En France, la nouvelle « loi résilience » impose désormais des sanctions financières aux entités qui ne respectent pas leurs obligations en cybersécurité, tandis qu'en Italie, des alertes à la bombe fictives ont perturbé le fonctionnement de nombreuses écoles.",
+      "contexte": "La guerre hybride regroupe des tactiques clandestines visant à déstabiliser les sociétés occidentales sans entrer en conflit ouvert. Ces actions, qui vont du sabotage aux cyberattaques massives, visent à affaiblir la cohésion sociale et la confiance des citoyens envers leurs institutions.",
+      "image": "https://s.france24.com/media/display/4dfe1502-f94b-11f1-b75a-c96e65c7c051/w:1024/p:16x9/FR-20261216-091228-091446-CS-01.jpg"
+    },
+    {
+      "titre": "Un indice pour mieux évaluer les soins et la santé en Afrique",
+      "lien": "https://www.france24.com/fr/afrique/20261216-comment-mieux-evaluer-soins-sante-afrique-indice-rwanda",
+      "source": "France 24",
+      "date": "2026-12-16T14:59:31+01:00",
+      "resume": "Un nouvel indice de santé a été créé par des chercheurs africains pour évaluer la couverture médicale sur le continent de manière transversale. Le constat est que 609 millions d'Africains ne bénéficient toujours pas d'une couverture de santé complète, cet outil visant à aider les gouvernements à mieux cibler les blocages.",
+      "contexte": "L'accès aux soins reste un défi majeur en Afrique, entravé par des infrastructures inégales et des financements insuffisants. Le développement d'outils d'évaluation locaux est une étape vers une meilleure gestion des politiques publiques de santé et une réduction des inégalités sanitaires.",
+      "image": "https://s.france24.com/media/display/c792233c-f931-11f1-9712-216aed18483f/w:1024/p:16x9/AP26343511237738.jpg"
     }
   ],
-  "culture": [],
-  "quiz_jour": [
+  "depuis_hier": [
     {
-      "id": "04d166cfa3",
-      "date": "2026-12-17",
-      "type": "actu",
-      "question": "Quel géant de la tech a accepté de verser un milliard de dollars aux États-Unis pour clore des poursuites sur l'IA déployée auprès des élèves ?",
-      "choix": [
-        "Apple",
-        "Meta",
-        "Google",
-        "Microsoft"
-      ],
-      "reponse": 2,
-      "explication": "Google a trouvé un accord à un milliard de dollars avec l'agence américaine de protection des consommateurs pour avoir activé par défaut ses outils d'IA auprès des élèves.",
-      "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261216-google-paie-un-milliard-de-dollars-solder-poursuites-ftc-ia-jeunes-ecoles-eleves",
-      "image": "https://s.france24.com/media/display/9b61a184-b5ca-11f1-9736-1d61c7110e09/w:1024/p:16x9/AP26264428506639.jpg"
+      "titre": "Crise inédite à l’ONU, faute de successeur désigné à Antonio Guterres",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/16/l-onu-face-a-une-crise-inedite-faute-de-successeur-designe-a-antonio-guterres_6822281_3210.html",
+      "source": "Le Monde",
+      "date": "2026-12-16T23:00:06+01:00",
+      "resume": "Le Conseil de sécurité des Nations unies a échoué, pour la onzième fois depuis le mois de juillet, à désigner un nouveau secrétaire général de l'ONU. Cet échec diplomatique plonge l'organisation dans une crise inédite, alors que le mandat de l'actuel dirigeant Antonio Guterres s'achève le 31 décembre. Aucun compromis n'a pour l'instant pu être trouvé parmi les membres permanents disposant d'un droit de veto.",
+      "contexte": "Le choix du chef de l'ONU requiert l'accord ou l'abstention des cinq membres permanents du Conseil de sécurité, souvent divisés sur la gouvernance mondiale. L'absence de consensus traduit une paralysie croissante de l'institution dans un contexte de fortes tensions géopolitiques internationales, menaçant de laisser l'organisation sans direction claire au 1er janvier.",
+      "image": "https://img.lemde.fr/2026/10/16/171/0/1024/512/644/322/60/0/d4416a3_ftp-1-ukasww5yqf7g-afp-d3jt6t6-1024.jpg"
     },
     {
-      "id": "9245571caa",
-      "date": "2026-12-17",
-      "type": "actu",
-      "question": "Dans le cadre de son accord avec les autorités américaines, quelles fonctionnalités Google s'est-il engagé à retirer des versions scolaires ?",
-      "choix": [
-        "AI Overviews et AI Mode",
-        "Search Generative et Lens",
-        "Google Classroom et Meet",
-        "Google Scholar et Bard"
-      ],
-      "reponse": 0,
-      "explication": "L'accord prévoit qu'une version exempte des fonctionnalités « AI Overviews » et « AI Mode » sera mise à disposition des écoles et des parents.",
-      "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261216-google-paie-un-milliard-de-dollars-solder-poursuites-ftc-ia-jeunes-ecoles-eleves",
-      "image": "https://s.france24.com/media/display/9b61a184-b5ca-11f1-9736-1d61c7110e09/w:1024/p:16x9/AP26264428506639.jpg"
+      "titre": "En Chine, les marques de luxe françaises en perte de vitesse",
+      "lien": "https://www.franceinfo.fr/monde/chine/en-chine-les-marques-de-luxe-francaises-en-perte-de-vitesse_8332599.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-16T22:58:24+01:00",
+      "resume": "En Chine, les grandes maisons de luxe françaises font face à un recul de leurs ventes, concurrencées par l'émergence des marques locales. À Shanghai comme dans d'autres métropoles, les consommateurs chinois se tournent davantage vers des produits nationaux dans les secteurs des cosmétiques, de la maroquinerie et du prêt-à-porter. Les griffes tricolores voient ainsi s'éroder leur attractivité traditionnelle.",
+      "contexte": "Ce changement d'attitude des consommateurs s'explique souvent par un sentiment de fierté nationale accru et une amélioration constante de la qualité des marques chinoises. La Chine constituant l'un des principaux moteurs de croissance du luxe mondial, ce ralentissement représente un enjeu économique majeur pour les géants français du secteur.",
+      "image": "https://www.franceinfo.fr/pictures/_xr6WGFtC7nf6OKAaTi8uhWiO7c/0x90:1368x859/432x243/filters:format(jpg)/2026/12/16/6b22fc4db0382795116438.png"
     },
     {
-      "id": "3f8554db80",
-      "date": "2026-12-17",
-      "type": "actu",
-      "question": "Quel pays a été impliqué par les services de renseignement canadiens dans des tirs contre des synagogues et le consulat américain à Toronto ?",
-      "choix": [
-        "La Russie",
-        "L'Iran",
-        "La Syrie",
-        "La Chine"
-      ],
-      "reponse": 1,
-      "explication": "Le renseignement canadien a indiqué que des fusillades visant la communauté juive et le consulat américain à Toronto portaient la marque de modes d'action iraniens.",
-      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261216-canada-implique-iran-tirs-contre-communaute-juive-un-consulat-americain",
-      "image": "https://s.france24.com/media/display/85ca9f18-f9a6-11f1-87f2-c96e65c7c051/w:1024/p:16x9/AP26350685492834.jpg"
+      "titre": "Sébastien Lecornu active deux derniers 49.3 sur le budget de l'Etat et le budget de la Sécu pour 2027, leur adoption définitive attendue vendredi",
+      "lien": "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-active-deux-derniers-49-3-sur-le-budget-de-l-etat-et-le-budget-de-la-secu-pour-2027-leur-adoption-definitive-attendue-vendredi_8332641.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-16T22:52:36+01:00",
+      "resume": "Le Premier ministre Sébastien Lecornu a engagé deux nouveaux recours à l'article 49 alinéa 3 de la Constitution pour faire passer sans vote le budget de l'État et celui de la Sécurité sociale pour 2027. Les oppositions de gauche ont annoncé le dépôt de nouvelles motions de censure pour tenter de renverser le gouvernement. L'adoption définitive de ces textes budgétaires est attendue pour ce vendredi, sous réserve du rejet des motions.",
+      "contexte": "Faute de majorité absolue à l'Assemblée nationale, l'exécutif est contraint d'utiliser de manière répétée cette arme institutionnelle pour clore l'examen budgétaire dans les délais impartis. Si les motions de censure échouent comme lors des précédentes lectures, les budgets seront validés, garantissant le financement des services publics et des prestations sociales pour l'année à venir.",
+      "image": "https://www.franceinfo.fr/pictures/jgK941_CJHHodYdN690RRNqjJtU/0x292:5616x3451/432x243/filters:format(jpg)/2026/12/16/6b23079a8b4ef496869490.jpg"
     },
     {
-      "id": "819cb24197",
-      "date": "2026-12-17",
-      "type": "actu",
-      "question": "Pourquoi la Région Île-de-France a-t-elle suspendu une subvention de 100 000 euros accordée à la commune de Saint-Denis ?",
-      "choix": [
-        "Un manquement aux règles de passation de marchés publics",
-        "Un retard important dans la construction d'un nouveau lycée",
-        "Des propos du maire jugés comme semblant légitimer la violence",
-        "Le refus de la mairie d'accueillir des épreuves sportives"
-      ],
-      "reponse": 2,
-      "explication": "La majorité régionale a suspendu la subvention à la suite de déclarations du maire Bally Bagayoko pendant une mobilisation lycéenne, estimant qu'elles semblaient légitimer la violence.",
-      "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/la-region-ile-de-france-suspend-une-subvention-de-100-000-euros-a-la-commune-de-saint-denis-apres-des-propos-du-maire-lfi-bally-bagayoko-pendant-la-mobilisation-lyceenne_8332635.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/40_wOFe7Sm5PTT1c9mOOq79yaok/0x94:5071x2947/432x243/filters:format(jpg)/2026/12/16/6b23174f36902390194932.jpg"
+      "titre": "Est-ce l’heure de la réconciliation au Venezuela ?",
+      "lien": "https://www.franceinfo.fr/monde/venezuela/est-ce-l-heure-de-la-reconciliation-au-venezuela_8332464.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-16T22:00:02+01:00",
+      "resume": "Au Venezuela, la présidente par intérim Delcy Rodriguez a ordonné la libération de plusieurs centaines de prisonniers, parmi lesquels figurent d'anciens militaires et des opposants politiques. Cette décision a été prise sous le regard attentif des États-Unis, qui suivent de près l'évolution du climat intérieur vénézuélien. Les motifs précis et l'ampleur exacte des grâces accordées n'ont pas fait l'objet de détails supplémentaires.",
+      "contexte": "Ces remises en liberté interviennent dans un contexte de fortes pressions internationales et de sanctions économiques pesant sur le pays. De telles mesures sont généralement destinées à envoyer des gages d'apaisement diplomatique à Washington et à l'opposition, en vue d'ouvrir d'éventuelles négociations ou d'obtenir un allègement des sanctions financières.",
+      "image": "https://www.franceinfo.fr/pictures/WlTz9CWUk_EJVEziUxlIPnZxuUg/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/16/6b22d7ec5f077028272313.jpg"
+    },
+    {
+      "titre": "Affaire des assistants d'eurodéputés du FN : le pourvoi de Marine Le Pen sera examiné le 4 mars, la Cour de cassation ayant décidé de ne pas transmettre de QPC au Conseil constitutionnel",
+      "lien": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/tout-comprendre-au-proces-des-assistants-parlementaires-fn/affaire-des-assistants-d-eurodeputes-du-fn-le-pourvoi-de-marine-le-pen-sera-examine-le-4-mars-la-cour-de-cassation-ayant-decide-de-ne-pas-transmettre-de-qpc-au-conseil-constitutionnel_8330304.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-16T21:37:53+01:00",
+      "resume": "La Cour de cassation a rejeté les questions prioritaires de constitutionnalité déposées par Marine Le Pen dans le cadre du dossier des assistants parlementaires européens du Front national. En conséquence, la haute juridiction examinera sur le fond le pourvoi de la responsable politique le 4 mars prochain. Cette étape fait suite à sa condamnation en appel pour détournement de fonds publics européens, prononcée en juillet.",
+      "contexte": "Le recours en cassation est la dernière voie de recours interne pour contester une décision judiciaire sur le respect du droit. L'issue de cette procédure est déterminante pour l'avenir politique de Marine Le Pen, les sanctions prononcées pouvant emporter des peines d'inéligibilité susceptibles d'impacter ses futures candidatures électorales.",
+      "image": "https://www.franceinfo.fr/pictures/fSpjEXE2WM4TorThC9JwDWo5nvo/0x122:6506x3781/432x243/filters:format(jpg)/2026/12/15/6b214f817ac06329716591.jpg"
     }
-  ]
+  ],
+  "aujourdhui": [
+    {
+      "titre": "L'Argentine suspend les primaires pour la présidentielle de 2027, comme voulu par Javier Milei",
+      "lien": "https://www.franceinfo.fr/monde/argentine/l-argentine-suspend-les-primaires-pour-la-presidentielle-de-2027-comme-voulu-par-javier-milei_8332914.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-17T11:09:14+01:00",
+      "resume": "L'Argentine a acté la suspension exceptionnelle des primaires obligatoires pour les élections prévues en 2027, une décision portée et voulue par le président Javier Milei. Cette dérogation est strictement limitée au scrutin présidentiel de 2027 et au renouvellement partiel du Parlement qui s'y déroulera. Le système des primaires ouvertes et obligatoires encadrait jusqu'ici la désignation des candidats de tous les partis.",
+      "contexte": "Le gouvernement Milei justifie couramment la suppression ou la suspension de ces scrutins préliminaires par la volonté de réduire les dépenses publiques de l'État. Sur le plan électoral, cela modifie les rapports de force internes aux coalitions en éliminant une étape de sélection démocratique directe par les électeurs.",
+      "image": "https://www.franceinfo.fr/pictures/69T1YaKK9cZwpKl-CG9s0zCKDdE/0x142:3124x1899/432x243/filters:format(jpg)/2026/12/17/6b23b22da2196795848795.jpg"
+    },
+    {
+      "titre": "Avec la Côte d'Opale et les pavés au programme, le Tour de France femmes 2028 débutera dans les Hauts-de-France",
+      "lien": "https://www.franceinfo.fr/tour-de-france/femmes/avec-la-cote-d-opale-et-les-paves-au-programme-le-tour-de-france-femmes-2028-debutera-dans-les-hauts-de-france_8332248.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-17T11:05:12+01:00",
+      "resume": "La directrice du Tour de France femmes, Marion Rousse, a officiellement présenté ce jeudi le tracé des deux premières étapes de l'édition 2028. L'épreuve cycliste s'élancera de la région des Hauts-de-France, avec un parcours comprenant des secteurs pavés ainsi qu'un passage le long de la Côte d'Opale. Les détails du reste de la compétition seront annoncés ultérieurement.",
+      "contexte": "L'intégration de routes pavées et de portions côtières exposées au vent est souvent privilégiée pour créer du spectacle et favoriser des écarts dès le début d'une course par étapes. Cette annonce poursuit le développement médiatique et l'ancrage territorial de l'épreuve féminine recréée ces dernières années.",
+      "image": "https://www.franceinfo.fr/pictures/2bmZQU4iIbrHm6YcH3F0JqLtEvQ/0x198:2751x1745/432x243/filters:format(jpg)/2026/12/16/6b22c3a58609c814090784.jpg"
+    },
+    {
+      "titre": "La guerre au Moyen-Orient porte la consommation de charbon à un nouveau sommet en 2026",
+      "lien": "https://www.franceinfo.fr/environnement/energie/energies-fossiles/la-guerre-au-moyen-orient-porte-la-consommation-de-charbon-a-un-nouveau-sommet-en-2026_8333100.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-17T11:01:39+01:00",
+      "resume": "La consommation mondiale de charbon devrait atteindre un niveau historique de 8,9 milliards de tonnes en 2026, enregistrant une progression d'environ 0,7 %. Selon les données disponibles, cette hausse est notamment alimentée par les conséquences économiques et énergétiques des conflits au Moyen-Orient. Ce combustible fossile demeure très sollicité pour répondre à la demande globale d'électricité.",
+      "contexte": "Les tensions géopolitiques au Moyen-Orient perturbent régulièrement les flux et les cours des hydrocarbures, incitant plusieurs grands pays industriels à sécuriser leur production d'énergie avec le charbon. Cette dynamique complique les trajectoires de décarbonation mondiale et le respect des engagements climatiques de réduction des gaz à effet de serre.",
+      "image": "https://www.franceinfo.fr/pictures/_S3F5hIO7HNet0fB2MAvO8oehRE/0x466:8056x4997/432x243/filters:format(jpg)/2026/12/17/6b23ab0de1ed3071944575.jpg"
+    },
+    {
+      "titre": "La banque LCL sanctionnée par une amende de 7 millions d’euros de l’AMF pour des manquements dans la gestion sous mandat",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/17/la-banque-lcl-sanctionnee-par-une-amende-de-7-millions-d-euros-de-l-amf-pour-des-manquements-dans-la-gestion-sous-mandat_6822525_3234.html",
+      "source": "Le Monde",
+      "date": "2026-12-17T10:56:25+01:00",
+      "resume": "La Commission des sanctions de l'Autorité des marchés financiers a infligé une amende de 7 millions d'euros à la banque LCL pour des manquements dans ses activités de gestion sous mandat. L'autorité reproche à l'établissement d'avoir sélectionné pour ses clients des fonds plus coûteux alors qu'il existait des alternatives moins chères. LCL a également été sanctionné pour ne pas avoir reversé certaines rétrocessions de commissions dues aux souscripteurs.",
+      "contexte": "Les règles de protection des investisseurs imposent aux gestionnaires d'agir au mieux des intérêts de leurs clients, notamment en évitant les conflits d'intérêts et les frais injustifiés. Cette amende rappelle la sévérité accrue des régulateurs face aux pratiques tarifaires des grands réseaux bancaires dans le conseil et la gestion de patrimoine.",
+      "image": "https://img.lemde.fr/2026/11/19/500/0/6000/3000/644/322/60/0/0be24f5_ftp-1-zbscqlqrszsz-2026-11-19t140401z-144609859-rc2o3z9i9kqk-rtrmadp-3-amundi-outlook.JPG"
+    },
+    {
+      "titre": "Au lendemain du G20, Emmanuel Macron affiche son soutien à l'Ukraine",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-lendemain-du-g20-emmanuel-macron-affiche-son-soutien-a-l-ukraine_8332563.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde · franceinfo",
+      "date": "2026-12-17T10:52:18+01:00",
+      "resume": "Non convié au sommet du G20 organisé aux États-Unis, le président ukrainien Volodymyr Zelensky a reçu un soutien marqué de ses alliés européens lors de son déplacement à Paris le 16 décembre. Emmanuel Macron a notamment exhorté tous les États en capacité de le faire à fournir des intercepteurs de missiles à Kyiv, confirmant des tests d'engins ukraino-européens début 2027. Parallèlement, les Vingt-Sept ont franchi une étape supplémentaire dans le processus d'adhésion de l'Ukraine à l'Union européenne.",
+      "contexte": "Cette mobilisation diplomatique et militaire intervient alors que Donald Trump affirme que Moscou souhaite la paix, alimentant les craintes d'un désengagement américain. Pour les Européens, l'objectif est d'ancrer durablement l'Ukraine dans le bloc occidental et de lui garantir une défense aérienne suffisante face aux frappes russes, malgré l'absence d'avancée concrète sur le front des négociations.",
+      "image": "https://www.franceinfo.fr/pictures/-J1PU7GfLkft2EPjBHRQ6OGcdw0/0x0:1486x835/432x243/filters:format(jpg)/2026/12/16/6b22f3c7dd16f420237707.jpg"
+    },
+    {
+      "titre": "En Corée du Sud, le quotidien des habitants devient une attraction touristique",
+      "lien": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/en-coree-du-sud-le-quotidien-des-habitants-devient-une-attraction-touristique_8311956.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-17T10:48:42+01:00",
+      "resume": "En Corée du Sud, les habitudes de la vie quotidienne locale deviennent une attraction touristique majeure pour les visiteurs internationaux. De plus en plus de voyageurs délaissent les monuments historiques et les palais pour faire l'expérience d'activités ordinaires, comme consommer des nouilles instantanées dans les supérettes de quartier. Les séjours sont ainsi orientés vers une immersion dans la routine des habitants.",
+      "contexte": "Ce phénomène découle en grande partie de la diffusion mondiale de la culture populaire sud-coréenne à travers les séries et les réseaux sociaux, qui mettent en valeur le mode de vie urbain. Il illustre également une transformation du tourisme international vers des expériences perçues comme plus authentiques et immersives.",
+      "image": "https://www.franceinfo.fr/pictures/Rt5TUHYq0HMCUXQPPkmtEXP4sRg/0x0:1200x675/432x243/filters:format(jpg)/2026/12/17/6b23ae3ddfcd1601943158.jpg"
+    },
+    {
+      "titre": "Deux des quatre policiers municipaux impliqués dans l'affaire de la vidéo raciste à Carcassonne ont été radiés",
+      "lien": "https://www.franceinfo.fr/faits-divers/police/deux-des-quatre-policiers-impliques-dans-l-affaire-de-la-video-raciste-a-carcassonne-radies_8333226.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-17T10:48:26+01:00",
+      "resume": "Deux policiers municipaux de Carcassonne ont été révoqués de leurs fonctions, a-t-on appris ce jeudi. Quatre agents avaient été initialement suspendus en septembre par le parquet à la suite de la diffusion d'une vidéo dans laquelle ils tenaient des propos racistes et misogynes. La procédure disciplinaire a pour l'heure abouti à ces deux radiations effectives.",
+      "contexte": "Ces exclusions administratives illustrent la volonté de fermeté des municipalités face aux dérives déontologiques de leurs forces de sécurité locale. La diffusion d'enregistrements montrant des fonctionnaires en faute accélère généralement les mesures de sanction interne afin de préserver la confiance du public envers l'institution policière.",
+      "image": "https://www.franceinfo.fr/pictures/YvUjy1ZpfCZ9KzWzfEYtPeK0A-4/0x109:6048x3511/432x243/filters:format(jpg)/2026/12/17/6b23af1cc5a56465204998.jpg"
+    },
+    {
+      "titre": "Les réseaux sociaux interdits aux moins de 15 ans dès avril 2027 ? Le nouveau projet de loi présenté en Conseil des ministres ce jeudi",
+      "lien": "https://www.franceinfo.fr/internet/reseaux-sociaux/les-reseaux-sociaux-interdits-aux-moins-de-15-ans-des-avril-2027-le-nouveau-projet-de-loi-presente-en-conseil-des-ministres-ce-jeudi_8333223.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-17T10:47:09+01:00",
+      "resume": "Un projet de loi visant à interdire l'accès aux réseaux sociaux aux mineurs de moins de 15 ans a été présenté ce jeudi en Conseil des ministres. Le calendrier gouvernemental prévoit un débat à l'Assemblée nationale dès la mi-janvier, avec un objectif d'entrée en vigueur fixé à avril 2027. Le dispositif entend restreindre l'inscription des adolescents sur ces plateformes sans autorisation parentale vérifiée.",
+      "contexte": "Cette initiative législative répond aux inquiétudes croissantes de la communauté médicale et éducative concernant l'impact des écrans sur le sommeil, la santé mentale et le cyberharcèlement chez les jeunes. Le défi majeur d'une telle mesure réside dans la mise en œuvre technique d'un contrôle d'âge fiable respectant la vie privée des utilisateurs.",
+      "image": "https://www.franceinfo.fr/pictures/A7Bb6xptcJZPYuL_yCXelIEsqdI/43x0:1231x668/432x243/filters:format(jpg)/2026/12/17/6b23af831dad2578064197.jpg"
+    },
+    {
+      "titre": "Hommage national à Ginette Kolinka : suivez la cérémonie consacrée à la survivante de la Shoah à partir de 11h30 aux Invalides",
+      "lien": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/direct-hommage-national-a-ginette-kolinka-suivez-la-ceremonie-consacree-a-la-survivante-de-la-shoah-a-partir-de-11h30-aux-invalides_8331504.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-17T10:44:27+01:00",
+      "resume": "Un hommage national est rendu ce jeudi aux Invalides à Ginette Kolinka, rescapée de la Shoah, lors d'une cérémonie présidée par Emmanuel Macron en présence de sa famille. La participation annoncée de Marine Le Pen et d'élus du Rassemblement national a suscité de vives critiques, les proches de la défunte y étant opposés. La cheffe de file du RN a toutefois maintenu sa présence, estimant qu'un retrait constituerait un aveu d'illégitimité républicaine pour sa formation.",
+      "contexte": "La présence du Rassemblement national à des commémorations mémorielles liées à la Seconde Guerre mondiale reste hautement sensible en raison des origines historiques du Front national. Pour Marine Le Pen, refuser l'exclusion des cérémonies républicaines vise généralement à normaliser son parti sur la scène institutionnelle, au risque de heurter les organisations mémorielles et les familles de déportés.",
+      "image": "https://www.franceinfo.fr/pictures/EvT3AKXmjpXEWd3-7BfWK1mrpWs/0x90:2835x1684/432x243/filters:format(jpg)/2026/12/16/6b224b352ddc7138997702.jpg"
+    },
+    {
+      "titre": "Pimkie : les secrets d’une vente ou comment la famille Mulliez s’est séparée de la marque",
+      "lien": "https://www.franceinfo.fr/replay-magazine/france-2/cash-investigation/video-pimkie-les-secrets-d-une-vente-ou-comment-la-famille-mulliez-s-est-separee-de-la-marque_8324034.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-17T10:41:57+01:00",
+      "resume": "Une enquête diffusée par l'émission « Cash Investigation » détaille les modalités confidentielles de la cession de l'enseigne Pimkie par l'Association familiale Mulliez en 2023. Les révélations décrivent une transaction réalisée « à prix négatif », où les cédants ont versé plusieurs centaines de millions d'euros aux repreneurs pour qu'ils reprennent l'entreprise en difficulté. L'opération visait à solder la gestion d'un actif déficitaire.",
+      "contexte": "Les ventes à prix négatif surviennent lorsqu'un groupe souhaite se séparer rapidement d'une filiale en crise pour éviter des coûts de restructuration ou de faillite encore plus lourds. Ce procédé financier permet aux anciens propriétaires de déléguer la restructuration sociale et commerciale tout en apportant une soulte financière pour éponger une partie du passif.",
+      "image": "https://www.franceinfo.fr/pictures/MIcpagaMuGViK_F2dt6lob7LZ80/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/11/6b1bec1f3f829683948121.jpg"
+    }
+  ],
+  "culture": [
+    {
+      "theme": "histoire",
+      "titre": "La chute de Constantinople",
+      "texte": "En 1453, le sultan ottoman Mehmed II entreprend le siège de Constantinople, capitale millénaire de l'Empire byzantin. Malgré les puissants remparts de la cité qui avaient résisté à de multiples invasions au fil des siècles, les assaillants finissent par ouvrir une brèche grâce à leur artillerie moderne. Le dernier empereur byzantin, Constantin XI, meurt au combat lors de l'assaut final mené le 29 mai. Cet événement marque l'effondrement définitif de l'Empire romain d'Orient, qui subsistait depuis plus de mille ans. Pour beaucoup d'historiens, cet événement majeur symbolise également la fin du Moyen Âge et le basculement vers l'époque moderne.",
+      "a_retenir": "La prise de Constantinople par les troupes ottomanes en 1453 met un terme à l'Empire byzantin et marque un tournant historique vers la Renaissance.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Benjamin-Constant-The_Entry_of_Mahomet_II_into_Constantinople-1876.jpg/960px-Benjamin-Constant-The_Entry_of_Mahomet_II_into_Constantinople-1876.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "theme": "santé et corps humain",
+      "titre": "Le daltonisme",
+      "texte": "Le daltonisme est une anomalie de la vision qui perturbe la perception normale des couleurs. Cette particularité est le plus souvent d'origine génétique et héréditaire, transmise par une mutation portée sur le chromosome X. Elle résulte d'une défaillance ou de l'absence totale de certains cônes, les cellules photoréceptrices de la rétine chargées de capter la lumière rouge, verte ou bleue. La forme la plus fréquente empêche de distinguer nettement les nuances entre le rouge et le vert. Cette condition doit son nom au chimiste britannique John Dalton, qui fut le premier à étudier scientifiquement son propre trouble à la fin du XVIIIe siècle.",
+      "a_retenir": "Le daltonisme est une anomalie génétique de la rétine qui altère la distinction de certaines couleurs, le plus souvent le rouge et le vert.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Braeburn_GrannySmith_dichromat_sim.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "theme": "nature et animaux",
+      "titre": "L'ornithorynque, un mammifère hors norme",
+      "texte": "Endémique de l'est de l'Australie, l'ornithorynque est l'un des animaux les plus singuliers du règne vivant. Il fait partie des monotrèmes, un groupe rarissime de mammifères qui ne mettent pas bas mais pondent des œufs. Bien que dépourvue de tétines, la femelle nourrit ses petits grâce à du lait sécrété directement à travers les pores de son abdomen. Sous l'eau, l'animal ferme les yeux et repère ses proies en captant leurs signaux électriques grâce à son bec très sensible. De plus, les mâles possèdent aux pattes arrière un éperon venimeux capable d'infliger de vives douleurs.",
+      "a_retenir": "L'ornithorynque combine des traits surprenants en étant un mammifère qui pond des œufs, détecte l'électricité et produit du venin.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Ornithorhynchus.jpg/960px-Ornithorhynchus.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    }
+  ],
+  "quiz_jour": []
 }
