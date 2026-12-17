@@ -1,96 +1,6 @@
 {
   "questions": [
     {
-      "id": "31a083dfdb",
-      "date": "2026-10-29",
-      "type": "actu",
-      "question": "Dans le cadre d'une enquête pour détournement de fonds publics, quel statut judiciaire a obtenu Édouard Philippe ?",
-      "choix": [
-        "Partie civile",
-        "Témoin assisté",
-        "Mis en examen",
-        "Condamné avec sursis"
-      ],
-      "reponse": 1,
-      "explication": "Édouard Philippe a été placé sous le statut de témoin assisté par les juges d'instruction, une qualification moins lourde qu'une mise en examen.",
-      "lien": "https://www.franceinfo.fr/politique/edouard-philippe/edouard-philippe-place-sous-le-statut-de-temoin-assiste-dans-une-affaire-de-detournement-de-fonds-publics-son-avocat-salue-une-decision-favorable_8259449.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "80f0870a25",
-      "date": "2026-10-29",
-      "type": "actu",
-      "question": "À quel montant s'élèvent environ les bénéfices records enregistrés par TotalEnergies au troisième trimestre ?",
-      "choix": [
-        "Près de 5 milliards d'euros",
-        "Près de 2,5 milliards d'euros",
-        "Près de 7,5 milliards d'euros",
-        "Près de 12 milliards d'euros"
-      ],
-      "reponse": 2,
-      "explication": "TotalEnergies a dévoilé un résultat record de près de 7,5 milliards d'euros pour le troisième trimestre, soit le double par rapport à l'année précédente.",
-      "lien": "https://www.franceinfo.fr/environnement/energie/energies-fossiles/totalenergies/crise-des-carburants-comment-expliquer-les-benefices-records-de-totalenergies_8259500.html#xtor=RSS-3-%5Bgeneral%5D"
-    },
-    {
-      "id": "b2746f862e",
-      "date": "2026-10-29",
-      "type": "actu",
-      "question": "À proximité de quelle ville espagnole s'est produite la collision dramatique entre deux trains ?",
-      "choix": [
-        "Saragosse",
-        "Tolède",
-        "Séville",
-        "Barcelone"
-      ],
-      "reponse": 1,
-      "explication": "L'accident ferroviaire a eu lieu à Urda, une commune située près de Tolède en Espagne.",
-      "lien": "https://www.franceinfo.fr/monde/espagne/accident-de-trains-pres-de-tolede/sept-francais-portes-disparus-apres-la-collision-meurtriere-entre-deux-trains-en-espagne_8259401.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "5850598ade",
-      "date": "2026-10-29",
-      "type": "culture",
-      "question": "À quel moment un écran à encre électronique consomme-t-il de l'énergie ?",
-      "choix": [
-        "Uniquement au moment du changement ou rafraîchissement de page",
-        "Dès que l'utilisateur touche la surface de l'écran",
-        "Seulement lorsqu'il est exposé en plein soleil",
-        "En continu pour maintenir le rétroéclairage actif"
-      ],
-      "reponse": 0,
-      "explication": "L'encre électronique ne requiert un apport électrique que pour déplacer les pigments lors des transitions de pages, ce qui lui confère une très grande autonomie.",
-      "lien": ""
-    },
-    {
-      "id": "4ce2574cca",
-      "date": "2026-10-29",
-      "type": "culture",
-      "question": "Pourquoi les dauphins dorment-ils en ne mettant au repos qu'un seul hémisphère cérébral à la fois ?",
-      "choix": [
-        "Pour continuer à respirer consciemment et guetter les prédateurs",
-        "Pour éviter d'être emportés par de puissants courants marins",
-        "Pour réguler leur température corporelle en continu",
-        "Pour communiquer en permanence avec les autres membres du groupe"
-      ],
-      "reponse": 0,
-      "explication": "Le sommeil unisphérique permet au dauphin de garder un hémisphère éveillé pour remonter volontairement respirer à la surface et surveiller son environnement.",
-      "lien": ""
-    },
-    {
-      "id": "3b9e52c432",
-      "date": "2026-10-30",
-      "type": "actu",
-      "question": "Quel organisme a ordonné le retrait de millions de préservatifs non conformes sur le marché européen ?",
-      "choix": [
-        "La police sanitaire internationale",
-        "L'Agence européenne des médicaments",
-        "L'Organisation mondiale de la santé",
-        "La DGCCRF (Répression des fraudes)"
-      ],
-      "reponse": 3,
-      "explication": "C'est la Répression des fraudes (DGCCRF) qui a ordonné le rappel des préservatifs fabriqués par un industriel malaisien.",
-      "lien": "https://www.franceinfo.fr/sante/vente-de-preservatifs-non-conformes-15-references-retirees-et-rappelees-sur-le-marche-europeen-apres-une-enquete-de-la-dgccrf_8260220.html#xtor=RSS-3-[lestitres]"
-    },
-    {
       "id": "630e05cf8c",
       "date": "2026-10-30",
       "type": "actu",
@@ -9426,6 +9336,102 @@
       "explication": "La majorité régionale a suspendu la subvention à la suite de déclarations du maire Bally Bagayoko pendant une mobilisation lycéenne, estimant qu'elles semblaient légitimer la violence.",
       "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/la-region-ile-de-france-suspend-une-subvention-de-100-000-euros-a-la-commune-de-saint-denis-apres-des-propos-du-maire-lfi-bally-bagayoko-pendant-la-mobilisation-lyceenne_8332635.html#xtor=RSS-3-[lestitres]",
       "image": "https://www.franceinfo.fr/pictures/40_wOFe7Sm5PTT1c9mOOq79yaok/0x94:5071x2947/432x243/filters:format(jpg)/2026/12/16/6b23174f36902390194932.jpg"
+    },
+    {
+      "id": "88a5270b24",
+      "date": "2026-12-17",
+      "type": "actu",
+      "question": "Quel manquement a été mis en évidence par l'affaire Lyhanna au Sénat ?",
+      "choix": [
+        "Le manque de prisons pour mineurs",
+        "L'absence totale de lois sur le viol",
+        "Le fait que le suspect n'avait jamais été interpellé ni auditionné malgré de multiples alertes",
+        "La démission du ministre de la Justice"
+      ],
+      "reponse": 2,
+      "explication": "Le Sénat a souligné que le principal suspect n'avait jamais été inquiété malgré de nombreuses plaintes pour violences sexuelles.",
+      "lien": "https://www.franceinfo.fr/faits-divers/disparition-de-lyhanna-dans-le-gers/meilleure-coordination-plus-de-moyens-apres-l-affaire-lyhanna-le-senat-formule-plusieurs-recommandations-concernant-la-politique-penale_8333307.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/uomgFXW5JKFp2P0hfeIva2ThVKI/0x430:8256x5074/432x243/filters:format(jpg)/2026/12/17/6b23b69ef20b3453949112.jpg"
+    },
+    {
+      "id": "0ec905823e",
+      "date": "2026-12-17",
+      "type": "actu",
+      "question": "Quelle ville est officiellement devenue la troisième ville de France selon l'Insee ?",
+      "choix": [
+        "Lyon",
+        "Bordeaux",
+        "Marseille",
+        "Toulouse"
+      ],
+      "reponse": 3,
+      "explication": "Selon les chiffres de l'Insee arrêtés au 1er janvier 2025, Toulouse a devancé Lyon pour devenir la troisième ville la plus peuplée de France.",
+      "lien": "https://www.franceinfo.fr/france/toulouse-depasse-lyon-et-devient-officiellement-la-troisieme-ville-de-france-selon-l-insee_8333484.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/wMooz8iZPzUV5os6qOLVDcSSWmU/0x547:5315x3537/432x243/filters:format(jpg)/2026/12/17/6b23c3fd2a86a217521005.jpg"
+    },
+    {
+      "id": "2c3018ba06",
+      "date": "2026-12-17",
+      "type": "actu",
+      "question": "Quel parti politique espagnol a vu son siège perquisitionné par le parquet européen ?",
+      "choix": [
+        "Podemos",
+        "Vox",
+        "Le PSOE",
+        "Le Parti populaire"
+      ],
+      "reponse": 1,
+      "explication": "Le parquet européen a perquisitionné le siège du parti d'extrême droite Vox dans le cadre d'investigations pour des soupçons de fraude.",
+      "lien": "https://www.franceinfo.fr/monde/espagne/le-parquet-europeen-ordonne-une-perquisition-au-siege-du-parti-d-extreme-droite-vox-en-pleines-negociations-pour-entrer-au-gouvernement-espagnol_8332881.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/NsWNJAFEtCgOEmkbzN2pZSMgFGY/0x0:5197x2923/432x243/filters:format(jpg)/2026/12/17/6b23c0bd31014314399342.jpg"
+    },
+    {
+      "id": "67409d97a7",
+      "date": "2026-12-17",
+      "type": "actu",
+      "question": "Pour quel motif la Commission européenne a-t-elle infligé une amende record de 1,91 milliard d'euros à TikTok ?",
+      "choix": [
+        "Pour non-paiement de taxes européennes",
+        "Pour sa « conception addictive » néfaste pour le bien-être des utilisateurs",
+        "Pour censure de contenus journalistiques",
+        "Pour des transferts illégaux de données personnelles"
+      ],
+      "reponse": 1,
+      "explication": "L'amende sanctionne la « conception addictive » de la plateforme et ses impacts sur la santé mentale des mineurs et des personnes vulnérables.",
+      "lien": "https://www.lemonde.fr/pixels/article/2026/12/17/la-commission-europeenne-inflige-a-tiktok-une-amende-record-de-1-91-milliard-d-euros_6822530_4408996.html",
+      "image": "https://img.lemde.fr/2024/12/09/1283/0/7686/3843/644/322/60/0/ef95e83_2024-12-09t143221z-680956707-rc2plbakw8e2-rtrmadp-3-usa-tiktok.JPG"
+    },
+    {
+      "id": "d682b76e1d",
+      "date": "2026-12-17",
+      "type": "culture",
+      "question": "En quelle année s'est produite la chute de Constantinople, marquant la fin de l'Empire romain d'Orient ?",
+      "choix": [
+        "1515",
+        "1348",
+        "1610",
+        "1453"
+      ],
+      "reponse": 3,
+      "explication": "Le siège mené par Mehmed II s'est achevé le 29 mai 1453 avec la prise de la ville et la mort de l'empereur Constantin XI.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "49e09a4114",
+      "date": "2026-12-17",
+      "type": "culture",
+      "question": "À quel groupe d'animaux appartient l'ornithorynque, qui se caractérise notamment par le fait de pondre des œufs ?",
+      "choix": [
+        "Les cétacés",
+        "Les marsupiaux",
+        "Les monotrèmes",
+        "Les chiroptères"
+      ],
+      "reponse": 2,
+      "explication": "L'ornithorynque fait partie des monotrèmes, un groupe rarissime de mammifères qui pondent des œufs au lieu de mettre bas.",
+      "lien": "",
+      "image": ""
     }
   ]
 }
