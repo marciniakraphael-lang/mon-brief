@@ -1,111 +1,6 @@
 {
   "questions": [
     {
-      "id": "1cde4debd4",
-      "date": "2026-10-30",
-      "type": "culture",
-      "question": "Quelle contrainte formelle majeure Georges Perec s'est-il imposée pour écrire son roman 'La Disparition' ?",
-      "choix": [
-        "Écrire entièrement en vers alexandrins",
-        "Utiliser uniquement des phrases de moins de cinq mots",
-        "Ne pas utiliser la lettre 'e'",
-        "Interdire l'usage de tout pronom personnel"
-      ],
-      "reponse": 2,
-      "explication": "Le roman 'La Disparition' est un lipogramme rédigé sans employer une seule fois la lettre 'e'.",
-      "lien": ""
-    },
-    {
-      "id": "e674aebb3b",
-      "date": "2026-10-30",
-      "type": "actu",
-      "question": "Quel sénateur républicain a redouté une défaite de son parti au Texas à l'approche des élections de mi-mandat aux États-Unis ?",
-      "choix": [
-        "Marco Rubio",
-        "Ted Cruz",
-        "Donald Trump",
-        "Mitch McConnell"
-      ],
-      "reponse": 1,
-      "explication": "Le sénateur républicain Ted Cruz a exprimé ses craintes concernant une potentielle défaite de son parti au Texas.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261030-maga-pourquoi-le-camp-de-trump-se-fracture-d%C3%A9cryptage-disponible-sur-youtube"
-    },
-    {
-      "id": "5c496a8b0c",
-      "date": "2026-10-30",
-      "type": "actu",
-      "question": "Quel ministre de l'Intérieur français a mobilisé environ 70 000 membres des forces de l'ordre en prévision des manifestations du 31 octobre ?",
-      "choix": [
-        "Laurent Nuñez",
-        "Christophe Castaner",
-        "Gérald Darmanin",
-        "Bruno Retailleau"
-      ],
-      "reponse": 0,
-      "explication": "Face aux risques de débordements lors des manifestations du 31 octobre, le ministre de l'Intérieur Laurent Nuñez a mobilisé près de 70 000 membres des forces de l'ordre.",
-      "lien": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-du-31-octobre-le-parcours-du-defile-parisien-objet-d-un-bras-de-fer-entre-les-syndicats-et-les-autorites_8259785.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "83a61aab7e",
-      "date": "2026-10-30",
-      "type": "actu",
-      "question": "À la suite de frappes de missiles russes ayant fait 20 morts parmi des civils, quelle ville n'a PAS été mentionnée parmi les cibles dans le rapport ?",
-      "choix": [
-        "Dnipro",
-        "Krementchouk",
-        "Kharkiv",
-        "Tchernihiv"
-      ],
-      "reponse": 2,
-      "explication": "Les villes touchées par ces frappes et mentionnées dans l'article sont Dnipro, Tchernihiv et Krementchouk.",
-      "lien": "https://www.lemonde.fr/international/live/2026/10/30/en-direct-guerre-en-ukraine-kiev-demande-une-reunion-d-urgence-du-conseil-de-securite-de-l-onu_6799896_3210.html"
-    },
-    {
-      "id": "ae95d85eac",
-      "date": "2026-10-30",
-      "type": "actu",
-      "question": "Dans quelle ville des Yvelines un rassemblement contre le racisme et l'islamophobie a-t-il eu lieu à la suite d'un attentat raciste ?",
-      "choix": [
-        "Trappes",
-        "Mantes-la-Jolie",
-        "Poissy",
-        "Saint-Germain-en-Laye"
-      ],
-      "reponse": 0,
-      "explication": "Le maire de Trappes a pris la parole lors de ce rassemblement pour accuser le Rassemblement national.",
-      "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/direct-attentat-raciste-dans-les-yvelines-un-grand-rassemblement-organise-par-la-municipalite-de-trappes-prevu-a-18-heures-plusieurs-milliers-de-personnes-attendues_8259788.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "a5f84c67fb",
-      "date": "2026-10-30",
-      "type": "actu",
-      "question": "Quel type d'exécution ratée a suscité un débat aux États-Unis, selon le témoignage de Christa Pike ?",
-      "choix": [
-        "La pendaison",
-        "La chaise électrique",
-        "L'injection létale",
-        "Le peloton d'exécution"
-      ],
-      "reponse": 2,
-      "explication": "Le témoignage de Christa Pike fait suite à une exécution ratée par injection létale aux États-Unis.",
-      "lien": "https://www.franceinfo.fr/monde/usa/il-n-y-a-pas-eu-un-seul-moment-depuis-cette-nuit-la-ou-je-n-ai-pas-souffert-temoigne-christa-pike-apres-avoir-survecu-a-son-execution-aux-etats-unis_8260529.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "a0a35be008",
-      "date": "2026-10-30",
-      "type": "culture",
-      "question": "Quel état d'endormissement ou de stase extrême permet au tardigrade de survivre à des environnements hostiles ?",
-      "choix": [
-        "La cryptobiose",
-        "La catatonie",
-        "L'hibernation",
-        "L'anabiose"
-      ],
-      "reponse": 0,
-      "explication": "Le tardigrade entre en cryptobiose en expulsant la quasi-totalité de l'eau de son corps pour résister au gel ou aux radiations.",
-      "lien": ""
-    },
-    {
       "id": "3c47aa4e1d",
       "date": "2026-10-30",
       "type": "culture",
@@ -9435,6 +9330,118 @@
       ],
       "reponse": 0,
       "explication": "L'ornithorynque fait partie des monotrèmes, un groupe rarissime de mammifères qui ne mettent pas bas mais pondent des œufs.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "1d63935d90",
+      "date": "2026-12-17",
+      "type": "actu",
+      "question": "Que prévoit le projet de réforme présenté par le Premier ministre britannique Andy Burnham concernant la Chambre des lords ?",
+      "choix": [
+        "La fusionner avec la Chambre des communes",
+        "La remplacer par un Sénat entièrement élu",
+        "Y introduire des citoyens tirés au sort",
+        "Réduire de moitié le nombre de ses membres"
+      ],
+      "reponse": 1,
+      "explication": "Le projet d'Andy Burnham vise à abolir la Chambre des lords pour instaurer à la place un Sénat entièrement élu.",
+      "lien": "https://www.france24.com/fr/ce-qu-il-faut-savoir-sur-chambre-lords-premier-ministre-britannique-veut-abolir",
+      "image": "https://s.france24.com/media/display/9414c6ae-fa58-11f1-83a8-dda51d11c6f2/w:1024/p:16x9/AP24289479339834.jpg"
+    },
+    {
+      "id": "f20c317e51",
+      "date": "2026-12-17",
+      "type": "actu",
+      "question": "Quelle émission de débat politique le journaliste Serge Moati a-t-il animée pendant de nombreuses années ?",
+      "choix": [
+        "Mots croisés",
+        "Des paroles et des actes",
+        "Ripostes",
+        "L'Événement"
+      ],
+      "reponse": 2,
+      "explication": "Serge Moati était particulièrement réputé pour avoir présenté l'émission de débat politique « Ripostes ».",
+      "lien": "https://www.franceinfo.fr/economie/medias/le-journaliste-et-documentariste-serge-moati-presentateur-de-l-emission-politique-ripostes-est-mort-a-l-age-de-80-ans_8333943.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/297vf3w-sTlIikWwEE-Gtc569Ng/0x0:6446x3625/432x243/filters:format(jpg)/2026/12/17/6b241013dbce3252066379.jpg"
+    },
+    {
+      "id": "5d9df9fe6e",
+      "date": "2026-12-17",
+      "type": "actu",
+      "question": "En Côte d'Ivoire, l'élection de Tidjane Thiam à la présidence de quelle organisation politique a été invalidée par la justice ?",
+      "choix": [
+        "Le Front populaire ivoirien (FPI)",
+        "Le Parti démocratique de Côte d'Ivoire (PDCI)",
+        "L'Union pour la démocratie et la paix en Côte d'Ivoire (UDPCI)",
+        "Le Rassemblement des républicains (RDR)"
+      ],
+      "reponse": 1,
+      "explication": "Le tribunal a annulé l'élection de Tidjane Thiam à la tête du Parti démocratique de Côte d'Ivoire (PDCI), la principale formation d'opposition.",
+      "lien": "https://www.france24.com/fr/afrique/20261217-c%C3%B4te-ivoire-justice-invalide-%C3%A9lection-thiam-t%C3%AAte-principal-parti-opposition",
+      "image": "https://s.france24.com/media/display/cf24f298-fa24-11f1-ba8e-93f4f5b28d02/w:1024/p:16x9/AFP-20250215-36XU7GX-v4-HighRes-IcoastPoliticsElection.jpg"
+    },
+    {
+      "id": "c4753e3ecb",
+      "date": "2026-12-17",
+      "type": "actu",
+      "question": "Quelle sanction a été infligée à l'Olympique de Marseille par la DNCG dans ses récentes décisions financières ?",
+      "choix": [
+        "Une rétrogradation provisoire en division inférieure",
+        "Un encadrement renforcé de sa masse salariale",
+        "Une interdiction de recruter des joueurs au mercato",
+        "Un retrait d'un point ferme en championnat"
+      ],
+      "reponse": 3,
+      "explication": "L'OM a été sanctionné par un retrait d'un point ferme au classement de la Ligue 1, tout en conservant le droit de recruter.",
+      "lien": "https://www.france24.com/fr/sports/20261217-ligue-1-sanctions-gendarme-financier-dncg-contre-om-ol-sont-tomb%C3%A9es",
+      "image": "https://s.france24.com/media/display/609b36aa-fa53-11f1-b22d-216aed18483f/w:1024/p:16x9/AFP-20261213-E2EH6T2-v1-HighRes-FblFraLigue1LyonMarseille.jpg"
+    },
+    {
+      "id": "29f3e471a9",
+      "date": "2026-12-17",
+      "type": "actu",
+      "question": "Quelle disposition concernant les forces de l'ordre a été validée par le Conseil constitutionnel ?",
+      "choix": [
+        "La présomption d'usage légal de leurs armes à feu",
+        "L'anonymat garanti lors de toutes les procédures judiciaires",
+        "L'immunité pénale systématique lors d'opérations de nuit",
+        "L'obligation légale de tirs de sommation préalables"
+      ],
+      "reponse": 0,
+      "explication": "Le Conseil constitutionnel a validé la loi introduisant une présomption d'usage légal de leurs armes à feu par les policiers et les gendarmes.",
+      "lien": "https://www.franceinfo.fr/faits-divers/police/le-conseil-constitutionnel-valide-la-loi-instaurant-une-presomption-d-usage-legal-des-armes-par-les-forces-de-l-ordre_8334117.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/z6VZlVDE41MUUY6jfPYqH38VQYM/0x77:1024x653/432x243/filters:format(jpg)/2026/12/17/6b2444f06a9b0630067533.jpg"
+    },
+    {
+      "id": "c71c5808e9",
+      "date": "2026-12-17",
+      "type": "culture",
+      "question": "Quel sultan ottoman a mené le siège aboutissant à la prise de Constantinople en 1453 ?",
+      "choix": [
+        "Mourad II",
+        "Mehmed II",
+        "Selim Ier",
+        "Soliman le Magnifique"
+      ],
+      "reponse": 1,
+      "explication": "Le sultan Mehmed II a dirigé le siège de Constantinople en 1453, scellant la fin définitive de l'Empire byzantin.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "2173f0c6d4",
+      "date": "2026-12-17",
+      "type": "culture",
+      "question": "À quel groupe particulier de mammifères qui pondent des œufs appartient l'ornithorynque ?",
+      "choix": [
+        "Les marsupiaux",
+        "Les placentaires",
+        "Les édentés",
+        "Les monotrèmes"
+      ],
+      "reponse": 3,
+      "explication": "L'ornithorynque appartient au groupe des monotrèmes, des mammifères rares qui se reproduisent en pondant des œufs.",
       "lien": "",
       "image": ""
     }

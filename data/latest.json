@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "mode": "evening",
-  "updated": "2026-12-17T20:29:56.684054+01:00",
+  "updated": "2026-12-17T22:51:40.265015+01:00",
   "deja_presente": [
     {
       "titre": "Budget 2027 : le projet de loi de finances adopté en nouvelle lecture à l'Assemblée après l'échec de deux nouvelles motions de censure",
@@ -125,94 +125,112 @@
   ],
   "aujourdhui": [
     {
-      "titre": "Le Congrès américain contourne à la quasi-unanimité le veto de Donald Trump, qui s'opposait à une loi visant plus de transparence dans l'affaire Epstein",
+      "titre": "Cuba dénonce une intensification des vols de reconnaissance militaire américains en 2026",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/17/cuba-denonce-une-intensification-des-vols-de-reconnaissance-militaire-americains-en-2026_6822622_3210.html",
+      "source": "Le Monde",
+      "date": "2026-12-17T22:06:38+01:00",
+      "resume": "Le chef d'état-major cubain, Roberto Legra Sotolongo, a dénoncé devant le Parlement de son pays une hausse marquée des opérations de surveillance militaire américaines. Il a affirmé qu'un niveau accru d'activités de reconnaissance visait l'île depuis février 2026. Ces incursions dénoncées par La Havane s'effectueraient notamment au moyen d'avions de renseignement et de drones.",
+      "contexte": "Les tensions entre Washington et La Havane restent structurellement vives en raison de l'embargo économique imposé à l'île et des rivalités géopolitiques dans les Caraïbes. Les missions de renseignement permettent habituellement aux forces américaines de surveiller les installations militaires et les flux maritimes de la région. Pour le gouvernement cubain, ces dénonciations publiques devant le pouvoir législatif servent à resserrer la cohésion interne et à mobiliser le soutien diplomatique international.",
+      "image": "https://img.lemde.fr/2026/12/17/752/0/6000/3000/644/322/60/0/54a4471_upload-1-c8sosulwzf94-afp-20230126-337w9at-v1-highres-usisraelmilitaryjuniperoak.jpg"
+    },
+    {
+      "titre": "Ce qu'il faut savoir sur la Chambre des Lords, que le Premier ministre britannique veut abolir",
+      "lien": "https://www.france24.com/fr/ce-qu-il-faut-savoir-sur-chambre-lords-premier-ministre-britannique-veut-abolir",
+      "source": "France 24",
+      "date": "2026-12-17T22:03:43+01:00",
+      "resume": "Le Premier ministre britannique Andy Burnham a présenté un projet de réforme visant à abolir la Chambre des lords pour la remplacer par un Sénat entièrement élu. La chambre haute actuelle du Royaume-Uni trouve ses racines dans sa forme moderne depuis 1801. Cette annonce constitue une étape majeure après plusieurs décennies de modifications partielles de l'institution.",
+      "contexte": "La Chambre des lords est depuis longtemps critiquée pour son caractère non élu, qui mêle des pairs héréditaires, des membres nommés à vie par les gouvernements successifs et des dignitaires religieux. L'objectif de la création d'un Sénat élu est souvent de renforcer la représentativité démocratique et territoriale des différentes nations du Royaume-Uni. Une telle transformation constitutionnelle nécessitera toutefois de surmonter d'importantes résistances parlementaires et juridiques.",
+      "image": "https://s.france24.com/media/display/9414c6ae-fa58-11f1-83a8-dda51d11c6f2/w:1024/p:16x9/AP24289479339834.jpg"
+    },
+    {
+      "titre": "Liban : bras de fer entre l'État et le Hezbollah",
+      "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/liban-bras-de-fer-entre-l-etat-et-le-hezbollah_8333496.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-17T22:00:01+01:00",
+      "resume": "L'État libanais a engagé des poursuites judiciaires formelles contre le Hezbollah, une démarche sans précédent dans l'histoire du pays. Cette décision suit l'arrestation de personnes affiliées au groupe chiite alors qu'elles transportaient des charges explosives. L'affaire a déclenché des manifestations et réactivé de vives tensions dans les rues du pays.",
+      "contexte": "Le statut militaire du Hezbollah, qui possède son propre arsenal distinct des forces armées officielles, est au cœur des divisions politiques et confessionnelles libanaises depuis plusieurs décennies. L'initiative du gouvernement marque une rupture avec la tolérance relative observée jusqu'ici par les institutions étatiques. Ce bras de fer met en jeu la souveraineté de l'État libanais et la difficile question d'un éventuel désarmement de la milice.",
+      "image": "https://www.franceinfo.fr/pictures/N9zWdOa43OBDCWa9uVhK1_2Ibfg/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/17/6b23c5738f997949573645.png"
+    },
+    {
+      "titre": "Le journaliste et documentariste Serge Moati, présentateur de l'émission politique \"Ripostes\", est mort à l'âge de 80 ans",
+      "lien": "https://www.franceinfo.fr/economie/medias/le-journaliste-et-documentariste-serge-moati-presentateur-de-l-emission-politique-ripostes-est-mort-a-l-age-de-80-ans_8333943.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-17T21:59:33+01:00",
+      "resume": "Le journaliste, réalisateur et documentariste Serge Moati est mort à l'âge de 80 ans à l'hôpital Ambroise-Paré. La nouvelle de son décès des suites d'un infarctus a été annoncée par ses proches dans un communiqué officiel. Il était particulièrement connu du grand public pour avoir animé pendant de nombreuses années l'émission de débat politique \"Ripostes\".",
+      "contexte": "Serge Moati a marqué le paysage audiovisuel français pendant plusieurs décennies par ses nombreux documentaires sur les coulisses de la vie politique et son rôle dans la mise en scène des grands débats publics. Proche observateur des présidences successives sous la Ve République, il incarnait un style journalistique fondé sur le récit en immersion et le dialogue direct avec les figures du pouvoir. Sa disparition clôt une époque importante du débat télévisé à la française.",
+      "image": "https://www.franceinfo.fr/pictures/297vf3w-sTlIikWwEE-Gtc569Ng/0x0:6446x3625/432x243/filters:format(jpg)/2026/12/17/6b241013dbce3252066379.jpg"
+    },
+    {
+      "titre": "Affaire Epstein : le Congrès américain contourne à la quasi-unanimité le veto de Donald Trump, qui s'opposait à une loi visant plus de transparence",
       "lien": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/le-congres-americain-contourne-a-la-quasi-unanimite-le-veto-de-donald-trump-qui-s-opposait-a-une-loi-visant-plus-de-transparence-dans-l-affaire-epstein_8334078.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo · France 24",
-      "date": "2026-12-17T20:23:40+01:00",
-      "resume": "Le Congrès américain a définitivement adopté une loi visant à rendre publics l'intégralité des documents liés à l'affaire Jeffrey Epstein, contournant ainsi le veto opposé par Donald Trump. Le président américain avait bloqué le texte juste avant son entrée en vigueur, affirmant qu'il nuirait aux victimes du criminel sexuel et jugeant la mesure anticonstitutionnelle. Le Sénat et la Chambre des représentants ont toutefois réuni les majorités nécessaires pour passer outre cette décision présidentielle. La législation pourrait contraindre à la diffusion de vidéos, de courriels et de procès-verbaux non publiés jusqu'ici.",
-      "contexte": "Le contournement d'un veto présidentiel par le Congrès est une procédure rare aux États-Unis, qui exige une majorité qualifiée des deux tiers dans chaque chambre. Cette situation illustre la pression bipartisane croissante pour faire toute la lumière sur le réseau pédocriminel de Jeffrey Epstein et ses éventuelles complicités au sein des élites économiques et politiques. Pour Donald Trump, la publication intégrale de ces dossiers sensibles représente un enjeu politique délicat en raison de ses relations passées avec l'homme d'affaires.",
+      "source": "franceinfo",
+      "date": "2026-12-17T21:50:53+01:00",
+      "resume": "Le Congrès des États-Unis a voté à la quasi-unanimité pour contourner le veto opposé par Donald Trump à une loi imposant plus de transparence sur l'affaire Jeffrey Epstein. Le président américain avait bloqué cette législation juste avant son entrée en vigueur, la qualifiant d'anticonstitutionnelle et estimant qu'elle nuirait aux victimes. Ce vote parlementaire permet l'application définitive du texte malgré le refus présidentiel.",
+      "contexte": "Le contournement d'un veto par les deux chambres du Congrès est une procédure rare qui nécessite une majorité qualifiée des deux tiers. Cette décision illustre la volonté persistante des parlementaires d'obtenir la déclassification de documents liés aux réseaux et aux complices présumés du financier décédé en prison en 2019. L'enjeu est de répondre à une forte attente publique de vérité sur cette affaire de crimes sexuels.",
       "image": "https://www.franceinfo.fr/pictures/rsvHDHtRyhN6LIPZvO4R394hCyE/0x0:4032x2268/432x243/filters:format(jpg)/2026/12/16/6b22b9abef648735879235.jpg"
     },
     {
-      "titre": "Procès Bolloré : le délibéré sera rendu le 25 mars 2027 à 10h, annonce le tribunal correctionnel de Paris",
-      "lien": "https://www.franceinfo.fr/economie/vincent-bollore/proces-bollore-le-delibere-sera-rendu-le-25-mars-2027-a-10h-annonce-le-tribunal-correctionnel-de-paris_8334084.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-17T20:17:43+01:00",
-      "resume": "Le tribunal correctionnel de Paris a annoncé que le délibéré du procès de Vincent Bolloré sera rendu le 25 mars 2027 à 10 heures. L'homme d'affaires français est jugé pour des soupçons de corruption au Togo. Cette date marque l'aboutissement d'une longue procédure judiciaire relative aux activités de son groupe sur le continent africain.",
-      "contexte": "L'affaire porte sur les conditions d'obtention de concessions portuaires en Afrique de l'Ouest, les magistrats soupçonnant l'utilisation de prestations de communication sous-évaluées pour favoriser l'élection de dirigeants locaux en échange d'avantages commerciaux. Cette décision sera très scrutée car elle illustre la sévérité accrue de la justice française dans les affaires de corruption d'agents publics étrangers par de grands groupes nationaux.",
-      "image": "https://www.franceinfo.fr/pictures/FOPpR6Hq36ZIR0hrlOvTpgeTxr4/432x243/filters:format(jpg)/2026/12/17/6b2389c330056260879670.jpg"
-    },
-    {
-      "titre": "Tunisie : 16 ans après la Révolution, les problèmes sociaux persistent",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261217-tunisie-16-ans-apr%C3%A8s-la-r%C3%A9volution-les-probl%C3%A8mes-sociaux-persistent",
+      "titre": "Côte d'Ivoire : la justice invalide l'élection de Thiam, à la tête du principal parti d'opposition",
+      "lien": "https://www.france24.com/fr/afrique/20261217-c%C3%B4te-ivoire-justice-invalide-%C3%A9lection-thiam-t%C3%AAte-principal-parti-opposition",
       "source": "France 24",
-      "date": "2026-12-17T19:56:24+01:00",
-      "resume": "Seize ans après l'immolation de Mohamed Bouazizi le 17 décembre 2010 à Sidi Bouzid, la Tunisie commémore le déclenchement du soulèvement populaire qui avait ouvert le Printemps arabe. Malgré ce tournant historique, de profondes difficultés sociales persistent à travers le pays. Les populations locales continuent de dénoncer le manque d'opportunités économiques et la détérioration des conditions de vie.",
-      "contexte": "La révolution tunisienne de 2011 avait suscité d'immenses espoirs de démocratisation et de prospérité économique. Toutefois, le pays traverse depuis plusieurs années une crise financière aiguë marquée par une inflation élevée, un chômage endémique et de fortes tensions politiques, ce qui nourrit le désenchantement d'une large partie de la jeunesse.",
-      "image": "https://s.france24.com/media/display/16a8cb92-fa4a-11f1-b09e-dda51d11c6f2/w:1024/p:16x9/Couv-TUNISIE-16e-Annif-r%C3%A9volution.jpg"
+      "date": "2026-12-17T21:41:06+01:00",
+      "resume": "La justice ivoirienne a annulé l'élection de Tidjane Thiam à la présidence du Parti démocratique de Côte d'Ivoire (PDCI), la principale formation d'opposition du pays. Le tribunal a également ordonné l'installation d'une direction par intérim. Les avocats de l'ancien banquier international ont aussitôt annoncé leur intention d'interjeter appel de ce jugement.",
+      "contexte": "Cette décision de justice intervient alors que l'opposition ivoirienne dénonce régulièrement des poursuites ciblées destinées à fragiliser ses dirigeants. Tidjane Thiam apparaissait comme l'une des figures majeures de la vie politique ivoirienne en vue des prochaines échéances électorales nationales. La mise sous direction intérimaire risque de raviver des querelles de leadership au sein de son parti.",
+      "image": "https://s.france24.com/media/display/cf24f298-fa24-11f1-ba8e-93f4f5b28d02/w:1024/p:16x9/AFP-20250215-36XU7GX-v4-HighRes-IcoastPoliticsElection.jpg"
     },
     {
-      "titre": "Un Français sur quatre se dit sceptique sur le changement climatique, selon une étude",
-      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/un-francais-sur-quatre-se-dit-sceptique-sur-le-changement-climatique-selon-une-etude_8334045.html#xtor=RSS-3-[lestitres]",
+      "titre": "Qu'est-ce que \"le répertoire de l'influence étrangère\", cette liste qui vaut à la Russe Xenia Fedorova d'être visée par une enquête pour ne pas s'y être inscrite ?",
+      "lien": "https://www.franceinfo.fr/monde/russie/qu-est-ce-que-le-repertoire-de-l-influence-etrangere-cette-liste-qui-vaut-a-la-russe-xenia-fedorova-d-etre-visee-par-une-enquete-pour-ne-pas-s-y-etre-inscrite_8334042.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-17T19:43:33+01:00",
-      "resume": "Selon une étude du think tank Terra Nova publiée jeudi, 26,5 % des Français se déclarent sceptiques face au changement climatique. L'enquête a été réalisée auprès d'un échantillon de 5 000 personnes interrogées. D'après les résultats, les sondés contestant la nécessité d'agir pour le climat se situent majoritairement à la droite et à l'extrême droite de l'échiquier politique.",
-      "contexte": "Ce niveau de scepticisme met en évidence la politisation grandissante des questions écologiques en France. Alors que le consensus scientifique mondial sur l'origine humaine du réchauffement est établi, les mesures de transition écologique font face à des réticences accrues, souvent perçues comme contraignantes ou pénalisantes pour le pouvoir d'achat.",
-      "image": "https://www.franceinfo.fr/pictures/zgRhHo3mP922l8rzECd4_oAhJIg/0x138:1920x1218/432x243/filters:format(jpg)/2026/12/17/6b242d2baaa04050792832.jpg"
+      "date": "2026-12-17T21:34:24+01:00",
+      "resume": "La ressortissante russe Xenia Fedorova fait l'objet d'une enquête judiciaire en France pour ne pas s'être inscrite sur le répertoire de l'influence étrangère. Créé en 2024, cet annuaire numérique public et accessible à tous ne comprend pour le moment que 15 inscriptions. Il recense les entités et personnes physiques menant des actions d'influence publique sur le territoire national pour le compte d'intérêts étrangers.",
+      "contexte": "Ce registre a été mis en place par le législateur français dans le sillage de lois similaires aux États-Unis ou en Australie, afin de contrer les campagnes de désinformation et les ingérences d'États tiers. L'obligation déclarative vise à obliger les relais d'opinion et lobbyistes à dévoiler leurs financements et leurs mandataires. Les premières poursuites judiciaires servent d'avertissement pour assurer le respect de ce nouveau dispositif légal.",
+      "image": "https://www.franceinfo.fr/pictures/wrrn13cqsW1CplBPPxD_3EpCPjo/0x315:6048x3717/432x243/filters:format(jpg)/2026/12/17/6b24443055ddd490837819.jpg"
     },
     {
-      "titre": "EN DIRECT, guerre en Ukraine : la Russie est « prête » à se défendre contre toute attaque, répète Vladimir Poutine",
-      "lien": "https://www.lemonde.fr/international/live/2026/12/17/en-direct-guerre-en-ukraine-la-russie-est-prete-a-se-defendre-contre-toute-attaque-repete-vladimir-poutine_6821338_3210.html",
-      "source": "Le Monde",
-      "date": "2026-12-17T19:26:49+01:00",
-      "resume": "Lors de la réunion annuelle des responsables du ministère russe de la Défense ce jeudi, Vladimir Poutine a répété que la Russie est prête à repousser toute agression. Le président russe a une nouvelle fois mis en avant les capacités de l'arsenal militaire de son pays. Il a affirmé que les forces armées russes disposent des moyens nécessaires pour se défendre contre n'importe quelle attaque.",
-      "contexte": "Ces déclarations martiales s'inscrivent dans un contexte de tensions persistantes entre Moscou et les pays occidentaux autour du conflit en Ukraine. En vantant régulièrement la puissance de son armement, le Kremlin cherche généralement à dissuader l'OTAN d'accroître son soutien militaire direct à Kiev et à rassurer son opinion publique interne sur sa supériorité militaire.",
-      "image": "https://img.lemde.fr/2026/12/17/753/0/7904/3952/644/322/60/0/b9a2dca_ftp-1-ubl2bd7fewsd-2026-12-17t153748z-596469635-rc2r9pa1cro4-rtrmadp-3-ukraine-crisis-putin-drills.JPG"
-    },
-    {
-      "titre": "La mairie de Vierzon, d’extrême droite, maintient une crèche de Noël, malgré une décision de justice exigeant son retrait au nom de la laïcité",
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/17/la-mairie-d-extreme-droite-de-vierzon-maintient-une-creche-de-noel-malgre-une-decision-de-justice-exigeant-son-retrait-au-nom-de-la-laicite_6822612_823448.html",
-      "source": "Le Monde",
-      "date": "2026-12-17T19:16:05+01:00",
-      "resume": "La mairie de Vierzon, dirigée par l'extrême droite, a décidé de maintenir sa crèche de Noël malgré un jugement du tribunal administratif d'Orléans exigeant son retrait. La juridiction a estimé que cette installation méconnaît le principe de neutralité des personnes publiques garanti par la loi de 1905 sur la séparation des Églises et de l'État. La municipalité refuse pour le moment d'appliquer cette décision de justice.",
-      "contexte": "En France, la présence de symboles religieux dans les bâtiments et espaces publics est strictement encadrée par la jurisprudence du Conseil d'État, qui autorise les crèches uniquement si elles présentent un caractère culturel ou festif sans prosélytisme. L'installation de crèches de Noël fait régulièrement l'objet de contentieux judiciaires et d'affrontements politiques entre partisans d'une laïcité stricte et défenseurs des traditions locales.",
-      "image": "https://img.lemde.fr/2025/11/27/250/0/3000/1500/644/322/60/0/699d21c_upload-1-xfeuinluw1um-frame-1067.jpg"
-    },
-    {
-      "titre": "Le Conseil constitutionnel valide la loi pour une présomption de légitime défense pour les forces de l’ordre, avec des réserves minimes",
-      "lien": "https://www.lemonde.fr/societe/article/2026/12/17/le-conseil-constitutionnel-valide-la-loi-pour-une-presomption-de-legitime-defense-pour-les-forces-de-l-ordre-avec-des-reserves-minimes_6822611_3224.html",
-      "source": "Le Monde",
-      "date": "2026-12-17T19:15:05+01:00",
-      "resume": "Le Conseil constitutionnel a validé la loi instaurant une présomption de légitime défense pour les forces de l'ordre, n'émettant que des réserves minimes. Le texte avait été adopté le 20 novembre à l'initiative d'un député Les Républicains, avec l'appui du gouvernement. Les députés et sénateurs de gauche, qui avaient saisi l'institution pour contester cette disposition, ont vu leur recours rejeté.",
-      "contexte": "La question des règles d'engagement et de l'usage des armes par les forces de l'ordre fait l'objet d'intenses débats en France depuis plusieurs années. Portée par les syndicats policiers et la droite, cette mesure vise à renforcer la protection juridique des agents lors de leurs interventions, tandis que ses opposants craignent un affaiblissement du contrôle judiciaire en cas de violences illégitimes.",
-      "image": "https://img.lemde.fr/2026/12/17/0/0/5310/2655/644/322/60/0/40b532d_upload-1-koxteughbyus-afp-20260920-c8tv9yx-v1-highres-francepolicejusticedemo.jpg"
-    },
-    {
-      "titre": "Un Français de 21 ans porté disparu depuis six jours en Allemagne, une information judiciaire ouverte contre X pour enlèvement et séquestration",
-      "lien": "https://www.franceinfo.fr/faits-divers/enlevements/un-francais-de-21-ans-porte-disparu-depuis-six-jours-en-allemagne-une-information-judiciaire-ouverte-contre-x-pour-enlevement-et-sequestration_8334027.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-17T19:09:26+01:00",
-      "resume": "Une information judiciaire contre X pour enlèvement et séquestration a été ouverte après la disparition d'un Français de 21 ans originaire de Dieffenthal, dans le Bas-Rhin. Le jeune homme n'a plus donné de signe de vie depuis une sortie nocturne dans une ville allemande frontalière avec Strasbourg, dans la nuit du 11 au 12 décembre. Les investigations se poursuivent pour faire la lumière sur cette disparition prolongée de six jours.",
-      "contexte": "L'ouverture d'une information judiciaire sous cette qualification criminelle permet aux autorités d'engager d'importants moyens d'enquête transfrontaliers. La coopération policière et judiciaire entre la France et l'Allemagne est essentielle dans cette zone pour vérifier les données de téléphonie, exploiter la vidéosurveillance et entendre d'éventuels témoins.",
-      "image": "https://www.franceinfo.fr/pictures/SxBHR7sMIZSr1vpnWs9gxMcXK0I/0x0:4999x2811/432x243/filters:format(jpg)/2026/12/17/6b2424ae51eb0220908811.jpg"
-    },
-    {
-      "titre": "Promouvoir les musiciens réfugiés",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261217-promouvoir-les-musiciens-r%C3%A9fugi%C3%A9s",
+      "titre": "Ligue 1 : les sanctions du gendarme financier contre l'OM et l'OL sont tombées",
+      "lien": "https://www.france24.com/fr/sports/20261217-ligue-1-sanctions-gendarme-financier-dncg-contre-om-ol-sont-tomb%C3%A9es",
       "source": "France 24",
-      "date": "2026-12-17T19:01:38+01:00",
-      "resume": "L'association française Pax Musica développe un programme d'accompagnement destiné aux musiciens contraints à l'exil pour leur permettre de poursuivre leur pratique artistique. La fondatrice Hélène Daccord et la violoniste et altiste ukrainienne Uliana Bondarets ont exposé les actions menées pour intégrer ces artistes. Le projet a pour but de créer des passerelles entre les cultures et de leur offrir une visibilité sur la scène musicale en France.",
-      "contexte": "Les artistes réfugiés sont souvent confrontés à l'interruption brutale de leur carrière et à la perte de leur réseau professionnel lors de leur arrivée en exil. Ce type d'initiative vise à faciliter leur intégration socio-professionnelle tout en enrichissant le paysage culturel local par le partage de répertoires musicaux variés.",
-      "image": "https://s.france24.com/media/display/3e67edaa-fa42-11f1-b2a2-b345180e84f4/w:1024/p:16x9/FR-20261217-181333-182646-CS.jpg"
+      "date": "2026-12-17T21:25:26+01:00",
+      "resume": "La Direction nationale du contrôle de gestion (DNCG) a rendu publiques ses sanctions financières contre l'Olympique Lyonnais et l'Olympique de Marseille. L'OL se voit imposer un encadrement strict de sa masse salariale ainsi qu'une interdiction formelle de recruter. L'OM est sanctionné par un retrait d'un point ferme au classement de la Ligue 1, mais conserve le droit d'engager des joueurs lors du marché des transferts hivernal.",
+      "contexte": "Le gendarme financier du football français intervient régulièrement en cours de saison pour contraindre les clubs très endettés à assainir leurs comptes et préserver l'équité sportive. La perte d'un point ferme pénalise directement la course aux places européennes de l'OM, tandis que le gel des recrutements limite les capacités d'ajustement tactique de l'OL. Ces mesures illustrent la fragilité économique persistante de certains grands clubs de l'élite hexagonale.",
+      "image": "https://s.france24.com/media/display/609b36aa-fa53-11f1-b22d-216aed18483f/w:1024/p:16x9/AFP-20261213-E2EH6T2-v1-HighRes-FblFraLigue1LyonMarseille.jpg"
     },
     {
-      "titre": "Un « Lac des Cygnes » tout en échappées frémissantes au Grand-Théâtre de Bordeaux",
-      "lien": "https://www.lemonde.fr/culture/article/2026/12/17/un-lac-des-cygnes-tout-en-echappees-fremissantes-au-grand-theatre-de-bordeaux_6822608_3246.html",
+      "titre": "Le Conseil constitutionnel valide la loi instaurant une présomption d'usage légal des armes par les forces de l'ordre",
+      "lien": "https://www.franceinfo.fr/faits-divers/police/le-conseil-constitutionnel-valide-la-loi-instaurant-une-presomption-d-usage-legal-des-armes-par-les-forces-de-l-ordre_8334117.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-17T21:25:19+01:00",
+      "resume": "Le Conseil constitutionnel a validé la loi instaurant une présomption d'usage légal de leurs armes à feu par les policiers et les gendarmes, tout en émettant deux réserves d'interprétation. Le texte de loi avait été adopté définitivement par le Parlement le 20 novembre dernier. Il avait été immédiatement déféré devant les Sages par des députés et sénateurs de gauche contestant sa constitutionnalité.",
+      "contexte": "Ce dispositif répond à une revendication récurrente des syndicats des forces de l'ordre, qui souhaitaient un cadre de protection juridique renforcé lors des interventions armées. Les réserves formulées par le Conseil constitutionnel visent généralement à garantir que la légitime défense reste strictement encadrée par les principes de proportionnalité et de nécessité. L'opposition et certaines ONG craignent de leur côté un recul de la responsabilité des agents en cas de bavure.",
+      "image": "https://www.franceinfo.fr/pictures/z6VZlVDE41MUUY6jfPYqH38VQYM/0x77:1024x653/432x243/filters:format(jpg)/2026/12/17/6b2444f06a9b0630067533.jpg"
+    },
+    {
+      "titre": "Présidentielle 2027 : Natacha Polony défend un \"projet gaulliste\" et \"l'indépendance de la nation par la production\", déclare-t-elle dans une interview sur franceinfo",
+      "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-jean-luc-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-de-marine-le-pen-apres-le-rejet-des-qpc-par-la-cour-de-cassation_8332929.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-17T21:12:29+01:00",
+      "resume": "Natacha Polony a officialisé ses orientations de campagne pour l'élection présidentielle de 2027 lors d'un entretien diffusé sur franceinfo. Elle y a affirmé porter un projet se réclamant du gaullisme, axé prioritairement sur l'indépendance de la France grâce au renouveau de sa production intérieure. L'essayiste a présenté ses propositions face aux journalistes sur le canal 16 de la TNT.",
+      "contexte": "La référence explicite au général de Gaulle permet traditionnellement de défendre une doctrine associant souveraineté nationale, intervention stratégique de l'État et indépendance vis-à-vis des blocs géopolitiques. En plaçant l'autonomie productive au cœur de ses prises de parole, cette démarche s'adresse aux électeurs attachés au patriotisme économique et à la souveraineté industrielle. Cela enrichit l'offre politique souverainiste pour la prochaine compétition présidentielle.",
+      "image": "https://www.franceinfo.fr/pictures/hz0LZGKIfchDesqqG5eJhmxH6Fg/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/17/6b2442067f6e6207364459.jpg"
+    },
+    {
+      "titre": "ISRAËL : des citoyens arabes pris pour cible",
+      "lien": "https://www.franceinfo.fr/monde/israel/israel-des-citoyens-arabes-pris-pour-cible_8333988.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-17T21:00:02+01:00",
+      "resume": "En Israël, des citoyens arabes sont la cible d'une vague d'agressions physiques et verbales menées par des groupes d'extrême droite. Le nouveau Premier ministre Gadi Eisenkot a condamné ces violences et affirmé son engagement à assurer la sécurité de l'ensemble de la population, qu'elle soit juive ou arabe. Les agressions continuent néanmoins de susciter une vive inquiétude au sein de la minorité arabe.",
+      "contexte": "Les Arabes israéliens représentent environ un cinquième de la population de l'État hébreu et subissent régulièrement des tensions sécuritaires et communautaires accrues lors des crises politiques. La condamnation officielle du nouveau chef du gouvernement tranche avec les positions plus dures de l'aile nationaliste, mais l'efficacité de la protection policière reste un défi majeur sur le terrain. L'enjeu est de prévenir une dégradation des relations intercommunautaires à l'intérieur du pays.",
+      "image": "https://www.franceinfo.fr/pictures/IW-ux3EmB-meV5z8_WTXD3oH53c/0x1:251x448/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/17/6b241a85f20b7321690655.jpg"
+    },
+    {
+      "titre": "Présidentielle 2027 : Raphaël Glucksmann en « activiste de la réindustrialisation » à Florange, avant un ralliement de Bernard Cazeneuve",
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/17/presidentielle-2027-raphael-glucksmann-en-activiste-de-la-reindustrialisation-a-florange-avant-un-ralliement-de-bernard-cazeneuve_6822618_823448.html",
       "source": "Le Monde",
-      "date": "2026-12-17T19:00:24+01:00",
-      "resume": "Le Grand-Théâtre de Bordeaux présente une nouvelle lecture du ballet \"Le Lac des Cygnes\", réglée par la chorégraphe néerlandaise Rachel Beaujean. La troupe bordelaise s'est illustrée dans cette reprise du classique composé par Tchaïkovski. Les représentations mettent en valeur des partis pris chorégraphiques salués pour leur dynamisme.",
-      "contexte": "Chef-d'œuvre du répertoire classique créé à la fin du XIXe siècle, \"Le Lac des Cygnes\" fait régulièrement l'objet de réinterprétations par les compagnies nationales et internationales. Ces nouvelles versions permettent aux corps de ballet de moderniser la dramaturgie tout en valorisant la virtuosité technique de leurs danseurs.",
-      "image": "https://img.lemde.fr/2026/12/16/999/0/5992/2996/644/322/60/0/6385a57_upload-1-bhztmvaz6mwn-20261207-lacdescygnes-c-agathepoupeney-88.jpg"
+      "date": "2026-12-17T20:53:04+01:00",
+      "resume": "Raphaël Glucksmann, candidat déclaré à l'élection présidentielle de 2027 pour Place publique et le Parti socialiste, s'est rendu en Moselle sur le site de Florange. Il y a mis en avant un programme axé sur la réindustrialisation de la France. Les équipes de campagne ont également annoncé la tenue d'une conférence de presse conjointe avec l'ancien Premier ministre Bernard Cazeneuve afin de sceller leur alliance.",
+      "contexte": "Le déplacement sur le site sidérurgique de Florange, lieu hautement symbolique des luttes ouvrières et des promesses politiques du passé, vise à crédibiliser le discours économique de la gauche pro-européenne. Le rapprochement avec Bernard Cazeneuve traduit une stratégie de rassemblement des courants sociaux-démocrates et républicains modérés. Cette démarche a pour but de créer un pôle unifié face aux autres sensibilités de gauche et du centre en vue de 2027.",
+      "image": "https://img.lemde.fr/2026/12/17/0/0/6526/3263/644/322/60/0/3919e6e_ftp-1-13dz2x456oxi-afp-e2tj724.jpg"
     }
   ],
   "culture": [
@@ -240,82 +258,114 @@
   ],
   "quiz_jour": [
     {
-      "id": "4ec6fc7efb",
+      "id": "1d63935d90",
       "date": "2026-12-17",
       "type": "actu",
-      "question": "Comment le Congrès américain a-t-il réussi à faire passer la loi sur l'affaire Jeffrey Epstein malgré l'opposition de Donald Trump ?",
+      "question": "Que prévoit le projet de réforme présenté par le Premier ministre britannique Andy Burnham concernant la Chambre des lords ?",
       "choix": [
-        "En attendant la fin du mandat présidentiel",
-        "En contournant le veto présidentiel par un vote majoritaire",
-        "En modifiant le texte pour satisfaire les exigences du président",
-        "En saisissant la Cour suprême pour annuler le veto"
+        "La fusionner avec la Chambre des communes",
+        "La remplacer par un Sénat entièrement élu",
+        "Y introduire des citoyens tirés au sort",
+        "Réduire de moitié le nombre de ses membres"
       ],
       "reponse": 1,
-      "explication": "Le Congrès a réuni les majorités nécessaires pour passer outre le veto opposé par Donald Trump.",
-      "lien": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/le-congres-americain-contourne-a-la-quasi-unanimite-le-veto-de-donald-trump-qui-s-opposait-a-une-loi-visant-plus-de-transparence-dans-l-affaire-epstein_8334078.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/rsvHDHtRyhN6LIPZvO4R394hCyE/0x0:4032x2268/432x243/filters:format(jpg)/2026/12/16/6b22b9abef648735879235.jpg"
+      "explication": "Le projet d'Andy Burnham vise à abolir la Chambre des lords pour instaurer à la place un Sénat entièrement élu.",
+      "lien": "https://www.france24.com/fr/ce-qu-il-faut-savoir-sur-chambre-lords-premier-ministre-britannique-veut-abolir",
+      "image": "https://s.france24.com/media/display/9414c6ae-fa58-11f1-83a8-dda51d11c6f2/w:1024/p:16x9/AP24289479339834.jpg"
     },
     {
-      "id": "4d9d24bfae",
+      "id": "f20c317e51",
       "date": "2026-12-17",
       "type": "actu",
-      "question": "Selon l'étude de Terra Nova, quel est le profil politique dominant parmi les Français sceptiques face au changement climatique ?",
+      "question": "Quelle émission de débat politique le journaliste Serge Moati a-t-il animée pendant de nombreuses années ?",
       "choix": [
-        "Sans orientation politique marquée",
-        "Majoritairement à droite et à l'extrême droite",
-        "Plutôt au centre",
-        "Majoritairement à gauche"
+        "Mots croisés",
+        "Des paroles et des actes",
+        "Ripostes",
+        "L'Événement"
       ],
-      "reponse": 1,
-      "explication": "L'étude indique que les sondés contestant la nécessité d'agir pour le climat se situent majoritairement à droite et à l'extrême droite.",
-      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/un-francais-sur-quatre-se-dit-sceptique-sur-le-changement-climatique-selon-une-etude_8334045.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/zgRhHo3mP922l8rzECd4_oAhJIg/0x138:1920x1218/432x243/filters:format(jpg)/2026/12/17/6b242d2baaa04050792832.jpg"
+      "reponse": 2,
+      "explication": "Serge Moati était particulièrement réputé pour avoir présenté l'émission de débat politique « Ripostes ».",
+      "lien": "https://www.franceinfo.fr/economie/medias/le-journaliste-et-documentariste-serge-moati-presentateur-de-l-emission-politique-ripostes-est-mort-a-l-age-de-80-ans_8333943.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/297vf3w-sTlIikWwEE-Gtc569Ng/0x0:6446x3625/432x243/filters:format(jpg)/2026/12/17/6b241013dbce3252066379.jpg"
     },
     {
-      "id": "a2e85f370a",
+      "id": "5d9df9fe6e",
       "date": "2026-12-17",
       "type": "actu",
-      "question": "Pourquoi la mairie de Vierzon a-t-elle été sommée de retirer sa crèche de Noël ?",
+      "question": "En Côte d'Ivoire, l'élection de Tidjane Thiam à la présidence de quelle organisation politique a été invalidée par la justice ?",
       "choix": [
-        "Pour des raisons de sécurité incendie",
-        "En raison du principe de neutralité des personnes publiques",
-        "Parce qu'elle bloquait l'accès à la mairie",
-        "À cause de son coût excessif pour les contribuables"
+        "Le Front populaire ivoirien (FPI)",
+        "Le Parti démocratique de Côte d'Ivoire (PDCI)",
+        "L'Union pour la démocratie et la paix en Côte d'Ivoire (UDPCI)",
+        "Le Rassemblement des républicains (RDR)"
       ],
       "reponse": 1,
-      "explication": "Le tribunal administratif a estimé que l'installation méconnaissait le principe de neutralité garanti par la loi de 1905.",
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/17/la-mairie-d-extreme-droite-de-vierzon-maintient-une-creche-de-noel-malgre-une-decision-de-justice-exigeant-son-retrait-au-nom-de-la-laicite_6822612_823448.html",
-      "image": "https://img.lemde.fr/2025/11/27/250/0/3000/1500/644/322/60/0/699d21c_upload-1-xfeuinluw1um-frame-1067.jpg"
+      "explication": "Le tribunal a annulé l'élection de Tidjane Thiam à la tête du Parti démocratique de Côte d'Ivoire (PDCI), la principale formation d'opposition.",
+      "lien": "https://www.france24.com/fr/afrique/20261217-c%C3%B4te-ivoire-justice-invalide-%C3%A9lection-thiam-t%C3%AAte-principal-parti-opposition",
+      "image": "https://s.france24.com/media/display/cf24f298-fa24-11f1-ba8e-93f4f5b28d02/w:1024/p:16x9/AFP-20250215-36XU7GX-v4-HighRes-IcoastPoliticsElection.jpg"
     },
     {
-      "id": "af863cefb1",
+      "id": "c4753e3ecb",
       "date": "2026-12-17",
-      "type": "culture",
-      "question": "Quel événement est traditionnellement considéré par les historiens comme marquant la fin du Moyen Âge ?",
+      "type": "actu",
+      "question": "Quelle sanction a été infligée à l'Olympique de Marseille par la DNCG dans ses récentes décisions financières ?",
       "choix": [
-        "La chute de Constantinople en 1453",
-        "La fin de la guerre de Cent Ans",
-        "La signature de la Magna Carta",
-        "La découverte de l'Amérique"
+        "Une rétrogradation provisoire en division inférieure",
+        "Un encadrement renforcé de sa masse salariale",
+        "Une interdiction de recruter des joueurs au mercato",
+        "Un retrait d'un point ferme en championnat"
+      ],
+      "reponse": 3,
+      "explication": "L'OM a été sanctionné par un retrait d'un point ferme au classement de la Ligue 1, tout en conservant le droit de recruter.",
+      "lien": "https://www.france24.com/fr/sports/20261217-ligue-1-sanctions-gendarme-financier-dncg-contre-om-ol-sont-tomb%C3%A9es",
+      "image": "https://s.france24.com/media/display/609b36aa-fa53-11f1-b22d-216aed18483f/w:1024/p:16x9/AFP-20261213-E2EH6T2-v1-HighRes-FblFraLigue1LyonMarseille.jpg"
+    },
+    {
+      "id": "29f3e471a9",
+      "date": "2026-12-17",
+      "type": "actu",
+      "question": "Quelle disposition concernant les forces de l'ordre a été validée par le Conseil constitutionnel ?",
+      "choix": [
+        "La présomption d'usage légal de leurs armes à feu",
+        "L'anonymat garanti lors de toutes les procédures judiciaires",
+        "L'immunité pénale systématique lors d'opérations de nuit",
+        "L'obligation légale de tirs de sommation préalables"
       ],
       "reponse": 0,
-      "explication": "La chute de Constantinople, capitale de l'Empire byzantin, est un événement majeur marquant le basculement vers l'époque moderne.",
+      "explication": "Le Conseil constitutionnel a validé la loi introduisant une présomption d'usage légal de leurs armes à feu par les policiers et les gendarmes.",
+      "lien": "https://www.franceinfo.fr/faits-divers/police/le-conseil-constitutionnel-valide-la-loi-instaurant-une-presomption-d-usage-legal-des-armes-par-les-forces-de-l-ordre_8334117.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/z6VZlVDE41MUUY6jfPYqH38VQYM/0x77:1024x653/432x243/filters:format(jpg)/2026/12/17/6b2444f06a9b0630067533.jpg"
+    },
+    {
+      "id": "c71c5808e9",
+      "date": "2026-12-17",
+      "type": "culture",
+      "question": "Quel sultan ottoman a mené le siège aboutissant à la prise de Constantinople en 1453 ?",
+      "choix": [
+        "Mourad II",
+        "Mehmed II",
+        "Selim Ier",
+        "Soliman le Magnifique"
+      ],
+      "reponse": 1,
+      "explication": "Le sultan Mehmed II a dirigé le siège de Constantinople en 1453, scellant la fin définitive de l'Empire byzantin.",
       "lien": "",
       "image": ""
     },
     {
-      "id": "910111fc4d",
+      "id": "2173f0c6d4",
       "date": "2026-12-17",
       "type": "culture",
-      "question": "Quelle particularité biologique distingue l'ornithorynque des autres mammifères ?",
+      "question": "À quel groupe particulier de mammifères qui pondent des œufs appartient l'ornithorynque ?",
       "choix": [
-        "Il appartient aux monotrèmes et pond des œufs",
-        "Il ne possède pas de système nerveux central",
-        "Il ne mange que des végétaux",
-        "Il est incapable de vivre dans l'eau"
+        "Les marsupiaux",
+        "Les placentaires",
+        "Les édentés",
+        "Les monotrèmes"
       ],
-      "reponse": 0,
-      "explication": "L'ornithorynque fait partie des monotrèmes, un groupe rarissime de mammifères qui ne mettent pas bas mais pondent des œufs.",
+      "reponse": 3,
+      "explication": "L'ornithorynque appartient au groupe des monotrèmes, des mammifères rares qui se reproduisent en pondant des œufs.",
       "lien": "",
       "image": ""
     }
