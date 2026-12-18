@@ -1,111 +1,6 @@
 {
   "questions": [
     {
-      "id": "3c47aa4e1d",
-      "date": "2026-10-30",
-      "type": "culture",
-      "question": "Quelle contrainte formelle majeure l'écrivain Georges Perec s'est-il imposée pour rédiger son roman « La Disparition » en 1969 ?",
-      "choix": [
-        "Écrire sans utiliser la lettre 'e'",
-        "Utiliser uniquement des monosyllabes",
-        "Ne pas employer de verbes au passé",
-        "Rédiger sans aucun signe de ponctuation"
-      ],
-      "reponse": 0,
-      "explication": "« La Disparition » est un lipogramme célèbre écrit entièrement sans la lettre 'e', la plus fréquente de la langue française.",
-      "lien": ""
-    },
-    {
-      "id": "69eef063a8",
-      "date": "2026-10-30",
-      "type": "actu",
-      "question": "Où s'est tenue la COP17 au cours de laquelle des textes pour la biodiversité ont été adoptés ?",
-      "choix": [
-        "À Nicosie à Chypre",
-        "À Tbilissi en Géorgie",
-        "À Bakou en Azerbaïdjan",
-        "À Erevan en Arménie"
-      ],
-      "reponse": 3,
-      "explication": "Près de 200 États membres ont adopté des textes majeurs pour la biodiversité à l'issue de la COP17 organisée à Erevan, en Arménie.",
-      "lien": "https://www.france24.com/fr/plan%C3%A8te/20261030-cop17-textes-cl%C3%A9s-adopt%C3%A9s-protection-terres-oc%C3%A9ans-lutte-contre-pollution-biodiversit%C3%A9-arm%C3%A9nie-erevan"
-    },
-    {
-      "id": "3135068101",
-      "date": "2026-10-30",
-      "type": "actu",
-      "question": "Quelle décision a récemment prise la Confédération africaine de football (CAF) concernant la Coupe d'Afrique des nations (CAN) ?",
-      "choix": [
-        "L'organiser conjointement avec l'Asie",
-        "La remplacer définitivement par la Ligue des nations",
-        "La faire disputer tous les quatre ans",
-        "Maintenir son organisation tous les deux ans"
-      ],
-      "reponse": 3,
-      "explication": "La CAF a fait machine arrière et a voté à l'unanimité pour le maintien de la compétition tous les deux ans, renonçant au passage à un rythme quadriennal.",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/caf%C3%A9-des-sports/20261030-caf-r%C3%A9trop%C3%A9dale-can-se-jouera-de-nouveau-tous-deux-ans"
-    },
-    {
-      "id": "d32c0d95a3",
-      "date": "2026-10-30",
-      "type": "actu",
-      "question": "Quel événement dramatique a provoqué de vives inquiétudes et des dizaines de disparitions en Espagne ?",
-      "choix": [
-        "Un glissement de terrain majeur",
-        "Un déraillement de train",
-        "Une collision ferroviaire",
-        "L'effondrement d'un viaduc routier"
-      ],
-      "reponse": 2,
-      "explication": "Le drame en Espagne a été causé par une collision ferroviaire qui a laissé 67 personnes portées disparues.",
-      "lien": "https://www.franceinfo.fr/monde/espagne/accident-de-trains-pres-de-tolede/en-espagne-les-familles-entre-la-colere-et-le-desespoir-apres-la-tragedie_8261027.html#xtor=RSS-3-%5Bgeneral%5D"
-    },
-    {
-      "id": "3067e3562d",
-      "date": "2026-10-30",
-      "type": "actu",
-      "question": "En Pologne, l'éviction de quel haut responsable a entraîné le déploiement de la police antiémeute à Varsovie ?",
-      "choix": [
-        "Le procureur général de la République",
-        "Le président du Tribunal constitutionnel",
-        "Le ministre de l'Intérieur",
-        "Le président de la Cour suprême"
-      ],
-      "reponse": 1,
-      "explication": "L'éviction du président du Tribunal constitutionnel polonais a provoqué de fortes tensions et le blocage de l'accès à la juridiction par les forces de l'ordre.",
-      "lien": "https://www.lemonde.fr/international/article/2026/10/30/en-pologne-le-president-du-tribunal-constitutionnel-ecarte-la-police-deployee-a-varsovie_6803134_3210.html"
-    },
-    {
-      "id": "38b0b36175",
-      "date": "2026-10-30",
-      "type": "actu",
-      "question": "Combien de stations de métro parisiennes ont été fermées le 31 octobre en raison des manifestations ?",
-      "choix": [
-        "L'intégralité du réseau métropolitain",
-        "Plus de 40 stations",
-        "Environ 25 stations",
-        "Moins d'une dizaine"
-      ],
-      "reponse": 1,
-      "explication": "Plus de 40 stations de métro ont été fermées par mesure de sécurité à Paris lors de cette journée de mobilisation.",
-      "lien": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-du-31-octobre-le-parcours-du-defile-parisien-objet-d-un-bras-de-fer-entre-les-syndicats-et-les-autorites_8259785.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "72ca7c48d1",
-      "date": "2026-10-30",
-      "type": "culture",
-      "question": "Comment nomme-t-on l'état d'inactivité métabolique quasi totale dans lequel plonge le tardigrade pour résister à des conditions extrêmes ?",
-      "choix": [
-        "La cryptobiose",
-        "La catalepsie",
-        "La parthénogenèse",
-        "L'estivation"
-      ],
-      "reponse": 0,
-      "explication": "Face à des environnements hostiles, le tardigrade entre en cryptobiose : il vide son corps de son eau et suspend presque totalement son métabolisme.",
-      "lien": ""
-    },
-    {
       "id": "099128c792",
       "date": "2026-10-30",
       "type": "culture",
@@ -9442,6 +9337,118 @@
       ],
       "reponse": 3,
       "explication": "L'ornithorynque appartient au groupe des monotrèmes, des mammifères rares qui se reproduisent en pondant des œufs.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "df80ae2c1a",
+      "date": "2026-12-18",
+      "type": "actu",
+      "question": "Quel effectif de policiers et gendarmes le gouvernement français a-t-il prévu de mobiliser pour la journée du 19 décembre ?",
+      "choix": [
+        "50 000",
+        "70 000",
+        "100 000",
+        "35 000"
+      ],
+      "reponse": 1,
+      "explication": "Le gouvernement a reconduit un dispositif massif prévoyant 70 000 policiers et gendarmes sur l'ensemble du territoire pour cette journée classée à « haut risque ».",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-mobilisation-du-19-d%C3%A9cembre-un-syst%C3%A8me-de-s%C3%A9curit%C3%A9-massif-incompris-des-syndicats",
+      "image": "https://s.france24.com/media/display/bff30a1c-fac4-11f1-8190-93f4f5b28d02/w:1024/p:16x9/FR-20261218-090159-090353-CS.jpg"
+    },
+    {
+      "id": "ae5b17ce59",
+      "date": "2026-12-18",
+      "type": "actu",
+      "question": "Quel monument parisien accueille l'exposition « Le Musée Imaginaire d'Oli » ?",
+      "choix": [
+        "Le Grand Palais",
+        "Le Centre Pompidou",
+        "Le Palais de Tokyo",
+        "Le musée d'Orsay"
+      ],
+      "reponse": 0,
+      "explication": "L'exposition « Le Musée Imaginaire d'Oli », conçue par le rappeur Olivio Laurentino Ordoñez et Jérôme Sans, se tient au Grand Palais.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-le-mus%C3%A9e-d-oli-je-voulais-rendre-hommage-%C3%A0-mes-d%C3%A9buts-%C3%A0-l-ordinaire-%C3%A0-la-famille",
+      "image": "https://s.france24.com/media/display/27c3cade-fac8-11f1-aaea-dda51d11c6f2/w:1024/p:16x9/FR-20261218-090727-091415-CS.jpg"
+    },
+    {
+      "id": "d8e6043d2a",
+      "date": "2026-12-18",
+      "type": "actu",
+      "question": "Quelle institution britannique le plan d'action « Hope for Britain » propose-t-il de supprimer ?",
+      "choix": [
+        "La Chambre des Lords",
+        "La Chambre des communes",
+        "Le Conseil privé",
+        "La Cour suprême du Royaume-Uni"
+      ],
+      "reponse": 0,
+      "explication": "Le plan « Hope for Britain » prévoit de supprimer la Chambre des Lords pour la remplacer par une assemblée représentative des territoires.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-royaume-uni-andy-burnham-propose-d-en-finir-avec-la-chambre-des-lords",
+      "image": "https://s.france24.com/media/display/685d2c42-fac9-11f1-bce6-93f4f5b28d02/w:1024/p:16x9/FR-20261218-100652-101101-CS.jpg"
+    },
+    {
+      "id": "e448f51645",
+      "date": "2026-12-18",
+      "type": "actu",
+      "question": "En Côte d'Ivoire, à quelle institution revient désormais l'organisation matérielle des scrutins après la refonte électorale ?",
+      "choix": [
+        "Au ministère de l'Intérieur",
+        "À la Commission électorale indépendante",
+        "Au Conseil constitutionnel",
+        "Au ministère de la Justice"
+      ],
+      "reponse": 0,
+      "explication": "Le nouveau texte présenté en Conseil des ministres confie l'organisation matérielle des élections au ministère de l'Intérieur.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-c%C3%B4te-d-ivoire-un-nouveau-dispositif-%C3%A9lectoral-pr%C3%A9sent%C3%A9-en-conseil-des-ministres",
+      "image": "https://s.france24.com/media/display/2b42e3e8-facd-11f1-8afc-b345180e84f4/w:1024/p:16x9/FR-20261217-214309-214425-CS.jpg"
+    },
+    {
+      "id": "7f865a7d36",
+      "date": "2026-12-18",
+      "type": "actu",
+      "question": "Pourquoi le ministère de l'Éducation nationale français a-t-il ouvert une enquête administrative après des révélations de « Disclose » ?",
+      "choix": [
+        "Pour l'organisation illégale de collectes de fonds à l'école",
+        "Pour des violences scolaires répétées dans des lycées privés",
+        "Pour la participation d'élèves à une journée de volontariat sur une base militaire en Israël",
+        "Pour des soupçons de fraude aux examens nationaux"
+      ],
+      "reponse": 2,
+      "explication": "L'enquête a été ouverte pour vérifier des informations selon lesquelles environ 150 lycéens français auraient participé à une « journée de volontariat » sur une base militaire en Israël.",
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/18/des-eleves-francais-participent-a-une-journee-de-volontariat-sur-une-base-militaire-en-israel-selon-disclose-le-ministere-de-l-education-ouvre-une-enquete_6822815_823448.html",
+      "image": "https://img.lemde.fr/2026/12/17/0/0/5863/2931/644/322/60/0/090dadc_ftp-1-hetywdrkx66z-afp-e2t67jb.jpg"
+    },
+    {
+      "id": "4cea1d4cc5",
+      "date": "2026-12-18",
+      "type": "culture",
+      "question": "À quel économiste britannique du début du XIXe siècle doit-on la théorie de l'avantage comparatif ?",
+      "choix": [
+        "John Maynard Keynes",
+        "David Ricardo",
+        "Thomas Malthus",
+        "Adam Smith"
+      ],
+      "reponse": 1,
+      "explication": "La théorie de l'avantage comparatif a été formulée au début du XIXe siècle par l'économiste britannique David Ricardo pour défendre le libre-échange.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "93565afd5e",
+      "date": "2026-12-18",
+      "type": "culture",
+      "question": "Quel type de récipients James Naismith a-t-il utilisé comme cibles lors de la toute première partie de basket-ball en 1891 ?",
+      "choix": [
+        "Des corbeilles à papier en métal",
+        "Des seaux à charbon",
+        "Des caisses en bois de pommes",
+        "Des paniers de pêches"
+      ],
+      "reponse": 3,
+      "explication": "Lors de la création du sport en décembre 1891, James Naismith a fixé deux paniers de pêches aux balustrades du gymnase pour servir d'objectifs de tir.",
       "lien": "",
       "image": ""
     }
