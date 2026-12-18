@@ -1,111 +1,6 @@
 {
   "questions": [
     {
-      "id": "16f3c8de97",
-      "date": "2026-10-31",
-      "type": "culture",
-      "question": "À l'origine, dans l'Antiquité romaine, que désignait le mot 'podium' ?",
-      "choix": [
-        "Un siège réservé à l'empereur",
-        "Une estrade pour les vainqueurs de courses",
-        "Une statue de gladiateur",
-        "Le mur ou l'estrade protégeant les spectateurs dans les arènes"
-      ],
-      "reponse": 3,
-      "explication": "La fiche précise que le terme désignait le mur ou l'estrade protégeant les spectateurs des arènes lors des jeux du cirque.",
-      "lien": ""
-    },
-    {
-      "id": "d03e4802ed",
-      "date": "2026-10-31",
-      "type": "actu",
-      "question": "Quel a été le nombre de manifestants recensé par le ministère de l'Intérieur lors de la mobilisation du 31 octobre en France ?",
-      "choix": [
-        "1 million de personnes",
-        "320 000 personnes",
-        "150 000 personnes",
-        "Près d'un demi-million de personnes"
-      ],
-      "reponse": 1,
-      "explication": "Le ministère de l'Intérieur a dénombré 320 000 manifestants, tandis que l'intersyndicale en revendiquait près d'un demi-million.",
-      "lien": "https://www.franceinfo.fr/economie/greve/direct-mobilisation-du-31-octobre-suivez-cette-troisieme-journee-de-manifestations-pour-laquelle-le-gouvernement-prevoit-un-dispositif-de-securite-exceptionnel_8260562.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "3163226471",
-      "date": "2026-10-31",
-      "type": "actu",
-      "question": "Quel pilote français a été écarté par l'écurie Haas pour le reste du Grand Prix du Mexique en Formule 1 ?",
-      "choix": [
-        "Esteban Ocon",
-        "Charles Leclerc",
-        "Pierre Gasly",
-        "Théo Pourchaire"
-      ],
-      "reponse": 0,
-      "explication": "C'est le Français Esteban Ocon, en difficulté cette saison, qui a été écarté par Haas au profit de Ryo Hirakawa.",
-      "lien": "https://www.franceinfo.fr/sports/auto-moto/formule-1/f1-le-francais-esteban-ocon-ecarte-par-haas-pour-le-grand-prix-du-mexique_8261984.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "75132f277c",
-      "date": "2026-10-31",
-      "type": "actu",
-      "question": "Combien de victimes ont perdu la vie lors de la collision de trains survenue en Espagne ?",
-      "choix": [
-        "120 morts",
-        "12 morts",
-        "69 morts",
-        "45 morts"
-      ],
-      "reponse": 2,
-      "explication": "Le ministère des Affaires étrangères a confirmé que la collision de trains en Espagne a fait 69 morts, parmi lesquels figure une ressortissante française.",
-      "lien": "https://www.franceinfo.fr/monde/espagne/accident-de-trains-pres-de-tolede/une-francaise-figure-parmi-les-victimes-de-la-collision-de-trains-en-espagne-qui-a-fait-69-morts-annonce-le-ministere-des-affaires-etrangeres_8261951.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "0dc93174ad",
-      "date": "2026-10-31",
-      "type": "actu",
-      "question": "Dans quelle ville italienne se déroule chaque année une course de fromage médiévale avec une meule de pecorino ?",
-      "choix": [
-        "Florence",
-        "Volterra",
-        "Sienne",
-        "Pise"
-      ],
-      "reponse": 1,
-      "explication": "La ville de Volterra, située en Toscane, accueille chaque année cette course traditionnelle de fromages.",
-      "lien": "https://www.franceinfo.fr/monde/italie/c-est-magnifique-en-italie-une-course-de-fromages-medievale-fait-vibrer-les-rues-de-volterra-en-toscane_8261921.html#xtor=RSS-3-%5Bgeneral%5D"
-    },
-    {
-      "id": "06882592e9",
-      "date": "2026-10-31",
-      "type": "actu",
-      "question": "Quel dirigeant politique polonais est en désaccord avec le Premier ministre Donald Tusk au Tribunal constitutionnel de Varsovie ?",
-      "choix": [
-        "Andrzej Duda",
-        "Jaroslaw Kaczynski",
-        "Mateusz Morawiecki",
-        "Karol Nawrocki"
-      ],
-      "reponse": 3,
-      "explication": "La crise politique au Tribunal constitutionnel oppose le Premier ministre Donald Tusk au président Karol Nawrocki.",
-      "lien": "https://www.franceinfo.fr/monde/europe/pologne-une-crise-politique-eclate-au-tribunal-constitutionnel-de-varsovie-le-premier-ministre-donald-tusk-defie-par-le-president-karol-nawrocki_8261876.html#xtor=RSS-3-%5Bgeneral%5D"
-    },
-    {
-      "id": "5924f8ac5f",
-      "date": "2026-10-31",
-      "type": "culture",
-      "question": "Quel est le nom de la technologie de transport qui utilise la lévitation magnétique pour supprimer les frottements avec les rails ?",
-      "choix": [
-        "Le Hyperloop",
-        "Le TGV",
-        "Le Shinkansen",
-        "Le Maglev"
-      ],
-      "reponse": 3,
-      "explication": "Le Maglev est un train à grande vitesse utilisant la lévitation magnétique pour éliminer les frictions mécaniques.",
-      "lien": ""
-    },
-    {
       "id": "ecb8c814b7",
       "date": "2026-10-31",
       "type": "culture",
@@ -9456,6 +9351,118 @@
       ],
       "reponse": 0,
       "explication": "En décembre 1891, James Naismith avait accroché deux paniers de pêches aux balustrades de son gymnase pour créer les premières cibles du basket-ball.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "6666bc12fb",
+      "date": "2026-12-18",
+      "type": "actu",
+      "question": "Quel pays l'équipe de France féminine de handball affrontera-t-elle en finale de l'Euro après sa victoire contre la Norvège ?",
+      "choix": [
+        "Le Danemark",
+        "La Suède",
+        "L'Allemagne",
+        "L'Espagne"
+      ],
+      "reponse": 2,
+      "explication": "Après avoir éliminé la Norvège sur le score de 33 à 32, les Françaises sont qualifiées pour la finale face à l'Allemagne.",
+      "lien": "https://www.franceinfo.fr/sports/handball/euro-de-handball-les-bleues-realisent-l-exploit-en-eliminant-la-norvege-33-32-meilleure-nation-mondiale-et-se-qualifient-pour-la-finale_8335812.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/7aRJWW36DSUIJHBgl8-y8Oi_s_c/0x0:1200x675/432x243/filters:format(jpg)/2026/12/18/6b25a3b711f99738322840.jpg"
+    },
+    {
+      "id": "8ed0e00670",
+      "date": "2026-12-18",
+      "type": "actu",
+      "question": "Dans le cadre de l'affaire Epstein, quelle institution américaine les victimes peuvent-elles désormais poursuivre grâce à une nouvelle loi ?",
+      "choix": [
+        "Le FBI",
+        "Le ministère de la Justice",
+        "La Réserve fédérale",
+        "La Cour suprême"
+      ],
+      "reponse": 1,
+      "explication": "La loi sur la transparence adoptée par le Congrès permet désormais de poursuivre le ministère de la Justice en cas d'entrave à la publication du dossier d'enquête.",
+      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261218-affaire-epstein-victimes-peuvent-d%C3%A9sormais-poursuivre-minist%C3%A8re-justice-%C3%A9tats-unis",
+      "image": "https://s.france24.com/media/display/caf4bb38-faef-11f1-981f-93f4f5b28d02/w:1024/p:16x9/AFP-20261217-E2UQ7YU-v1-HighRes-776608724.jpg"
+    },
+    {
+      "id": "c7846a534e",
+      "date": "2026-12-18",
+      "type": "actu",
+      "question": "À quel pourcentage du PIB le budget 2027 adopté par le Parlement français vise-t-il à ramener le déficit public ?",
+      "choix": [
+        "6%",
+        "4%",
+        "3%",
+        "5%"
+      ],
+      "reponse": 3,
+      "explication": "Le ministre de l'Économie a salué un budget visant à réduire le déficit public à 5% du PIB.",
+      "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-en-meeting-en-guadeloupe-jean-luc-melenchon-s-inquiete-de-la-bonne-tenue-de-l-election-menacee-selon-lui-de-chaos_8334453.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/0RRQ2mwX_a1AdmsISxZwbgW8vTk/0x428:8192x5036/432x243/filters:format(jpg)/2026/12/18/6b25a221ad1f1720340948.jpg"
+    },
+    {
+      "id": "a28183972f",
+      "date": "2026-12-18",
+      "type": "actu",
+      "question": "Combien d'essais nucléaires menés par la France dans le Sahara dans les années 1960 le président algérien Abdelmadjid Tebboune a-t-il évoqués ?",
+      "choix": [
+        "25",
+        "12",
+        "8",
+        "17"
+      ],
+      "reponse": 3,
+      "explication": "Le président algérien a réclamé des indemnisations pour les 17 essais nucléaires effectués par la France dans les années 1960 au Sahara.",
+      "lien": "https://www.franceinfo.fr/monde/afrique/algerie/le-president-algerien-relance-la-france-sur-l-indemnisation-des-victimes-des-essais-nucleaires_8335791.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/mE5nLGWlLn1NQrhpyjjn1N_6AKU/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/18/6b2596f3c8b66120100850.jpg"
+    },
+    {
+      "id": "da2e966a57",
+      "date": "2026-12-18",
+      "type": "actu",
+      "question": "Contre quel club l'Olympique de Marseille jouait-il lors des incidents en tribunes sanctionnés par l'UEFA ?",
+      "choix": [
+        "Le CSKA Sofia",
+        "Le Panathinaïkos",
+        "L'Étoile Rouge de Belgrade",
+        "Le Levski Sofia"
+      ],
+      "reponse": 3,
+      "explication": "La sanction de l'UEFA est survenue après des affrontements en tribunes lors du match contre le club bulgare du Levski Sofia.",
+      "lien": "https://www.franceinfo.fr/sports/foot/om/le-president-de-l-olympique-de-marseille-se-dit-extremement-choque-par-la-sanction-de-l-uefa-apres-les-affrontements-en-tribunes-contre-le-levski-sofia_8335773.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/W5KmPquhx3yE757MOL_0y1px4cU/0x178:1799x1189/432x243/filters:format(jpg)/2026/12/18/6b2594dad4b5a947706078.jpg"
+    },
+    {
+      "id": "c4d6cabb34",
+      "date": "2026-12-18",
+      "type": "culture",
+      "question": "Quel économiste britannique du début du XIXe siècle a formulé la théorie de l'avantage comparatif ?",
+      "choix": [
+        "Adam Smith",
+        "David Ricardo",
+        "Thomas Malthus",
+        "John Maynard Keynes"
+      ],
+      "reponse": 1,
+      "explication": "David Ricardo a formulé la théorie de l'avantage comparatif au début du XIXe siècle pour démontrer les bénéfices du commerce international et de la spécialisation.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "ae99c3059f",
+      "date": "2026-12-18",
+      "type": "culture",
+      "question": "Quels objets James Naismith a-t-il utilisés comme cibles lors de la toute première partie de basket-ball en 1891 ?",
+      "choix": [
+        "Des cageots de pommes",
+        "Des cerceaux de tonneau",
+        "Des seaux en métal",
+        "Des paniers de pêches"
+      ],
+      "reponse": 3,
+      "explication": "Pour inventer ce nouveau sport d'intérieur, James Naismith a accroché deux paniers de pêches aux balustrades du gymnase.",
       "lien": "",
       "image": ""
     }
