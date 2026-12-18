@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "mode": "evening",
-  "updated": "2026-12-18T12:55:46.619092+01:00",
+  "updated": "2026-12-18T18:22:58.998639+01:00",
   "deja_presente": [
     {
       "titre": "L'Argentine suspend les primaires pour la présidentielle de 2027, comme voulu par Javier Milei",
@@ -179,85 +179,94 @@
   ],
   "aujourdhui": [
     {
-      "titre": "Mobilisation du 19 décembre : un système de sécurité massif incompris des syndicats",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-mobilisation-du-19-d%C3%A9cembre-un-syst%C3%A8me-de-s%C3%A9curit%C3%A9-massif-incompris-des-syndicats",
+      "titre": "En Europe, la crainte d'une inflation persistante malgré la baisse des cours du pétrole",
+      "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261218-en-europe-la-crainte-d-une-inflation-persistante-malgr%C3%A9-la-baisse-des-cours-du-p%C3%A9trole",
       "source": "France 24",
-      "date": "2026-12-18T12:42:07+01:00",
-      "resume": "La coordination des gilets jaunes, des organisations de jeunesse ainsi que les syndicats Solidaires et la CGT Paris appellent à manifester ce samedi 19 décembre en France. Face à cet appel, le gouvernement a classé cette journée comme étant à « haut risque ». Un dispositif de sécurité massif mobilisant 70 000 policiers et gendarmes sera ainsi reconduit sur l'ensemble du territoire national. Cette ampleur policière suscite toutefois l'incompréhension des organisations syndicales mobilisées.",
-      "contexte": "Le maintien de l'ordre lors des grands rassemblements sociaux constitue un enjeu sensible pour les autorités, qui cherchent à prévenir d'éventuels débordements ou dégradations. Les syndicats dénoncent quant à eux régulièrement ces déploiements massifs, qu'ils perçoivent comme une tentative de dissuader la contestation populaire. Cette tension illustre la difficulté persistante à concilier le droit fondamental de manifester et la sécurisation de l'espace public.",
-      "image": "https://s.france24.com/media/display/bff30a1c-fac4-11f1-8190-93f4f5b28d02/w:1024/p:16x9/FR-20261218-090159-090353-CS.jpg"
+      "date": "2026-12-18T18:22:12+01:00",
+      "resume": "La Banque centrale européenne (BCE) a annoncé jeudi une hausse de ses taux directeurs à 2,75 %, marquant ainsi son troisième relèvement consécutif en 2026. L'institution monétaire justifie cette décision par la crainte d'un rebond de l'inflation plus fort que prévu au cours de l'année prochaine. Cette mesure intervient dans un contexte économique particulier, alors même que les cours du pétrole ont récemment entamé une décrue.",
+      "contexte": "Pour freiner la hausse des prix, les banques centrales utilisent couramment l'augmentation des taux d'intérêt, ce qui renchérit le coût du crédit pour les ménages et les entreprises afin de ralentir la demande. Même si la baisse des prix de l'énergie soulage en partie l'économie, des tensions persistantes sur les salaires ou le secteur des services peuvent maintenir une inflation sous-jacente élevée. Ce durcissement monétaire risque toutefois de freiner l'investissement et la croissance économique globale au sein de la zone euro.",
+      "image": "https://s.france24.com/media/display/402723aa-faf5-11f1-a31f-b345180e84f4/w:1024/p:16x9/AFP-20261217-E2U37BG-v1-HighRes-GermanyEuEcbEconomyBankingEurozoneInflationRate.jpg"
     },
     {
-      "titre": "EN DIRECT, guerre en Ukraine : reprise du trafic ferroviaire sur le pont de Crimée",
-      "lien": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-reprise-du-trafic-ferroviaire-sur-le-pont-de-crimee_6821338_3210.html",
-      "source": "Le Monde",
-      "date": "2026-12-18T12:35:32+01:00",
-      "resume": "Les autorités d’occupation russes ont confirmé qu'une nouvelle attaque ukrainienne a visé le pont de Crimée ce vendredi. Malgré cette frappe, des photographies ont montré que l’arche ferroviaire de l'infrastructure est restée debout. Le trafic ferroviaire a ainsi pu reprendre sur cet axe stratégique après l'incident.",
-      "contexte": "Le pont de Crimée, inauguré par Moscou après l'annexion de la péninsule en 2014, représente une voie d'approvisionnement logistique et militaire cruciale pour les troupes russes. L'armée ukrainienne en fait régulièrement une cible prioritaire afin de perturber le ravitaillement des forces d'occupation dans le sud du pays. Frapper cet ouvrage revêt également une forte portée symbolique dans le conflit entre les deux nations.",
-      "image": "https://img.lemde.fr/2026/12/18/335/0/9700/4850/644/322/60/0/b70907f_upload-1-nv8eo65ix32f-afp-20261119-d82b9cu-v1-highres-ukrainerussiaconflictwarcrimea.jpg"
-    },
-    {
-      "titre": "Le musée d'Oli : \"je voulais rendre hommage à mes débuts, à l'ordinaire, à la famille\"",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-le-mus%C3%A9e-d-oli-je-voulais-rendre-hommage-%C3%A0-mes-d%C3%A9buts-%C3%A0-l-ordinaire-%C3%A0-la-famille",
+      "titre": "Des faux portraits des suspects du meurtre de Valentin Rey relayés en masse par l’extrême droite",
+      "lien": "https://www.france24.com/fr/france/20261218-faux-portraits-suspects-meurtre-valentin-rey-relay%C3%A9s-en-masse-par-extr%C3%AAme-droite",
       "source": "France 24",
-      "date": "2026-12-18T12:34:32+01:00",
-      "resume": "Le Grand Palais accueille « Le Musée Imaginaire d’Oli », un projet conçu par l'artiste et rappeur Olivio Laurentino Ordoñez en collaboration avec Jérôme Sans. L'exposition propose un parcours à travers différentes salles conçues pour explorer les états d'âme qui nourrissent la création artistique. L'accès à cet événement culturel est proposé à des tarifs compris entre 17 et 22 euros.",
-      "contexte": "Les grandes institutions muséales collaborent de plus en plus fréquemment avec des figures de la culture populaire et des musiques actuelles pour attirer un public diversifié. Ce type d'initiative permet aux artistes d'investir de nouveaux modes d'expression scénographique au-delà de la scène musicale. Le Grand Palais réaffirme ainsi sa volonté d'accueillir des formats d'expositions immersifs et pluridisciplinaires.",
-      "image": "https://s.france24.com/media/display/27c3cade-fac8-11f1-aaea-dda51d11c6f2/w:1024/p:16x9/FR-20261218-090727-091415-CS.jpg"
+      "date": "2026-12-18T18:16:04+01:00",
+      "resume": "Depuis le 12 décembre, une image générée par une intelligence artificielle circule massivement sur les réseaux sociaux et sur des sites d'extrême droite. Ce visuel prétend dévoiler les visages et les identités des deux suspects liés au meurtre de Valentin Rey, survenu une semaine auparavant à Nîmes. Hormis les prénoms mentionnés, l'ensemble des informations et représentations figurant sur ce document s'avère totalement infondé.",
+      "contexte": "La manipulation d'affaires judiciaires et criminelles par le biais de contenus synthétiques illustre les dérives croissantes de la désinformation en ligne. Les outils d'intelligence artificielle générative permettent désormais de concevoir très rapidement des images réalistes susceptibles de tromper l'opinion publique. Ces pratiques visent souvent à alimenter des tensions politiques ou identitaires autour de faits divers tragiques avant même que les enquêtes officielles n'aient établi les faits.",
+      "image": "https://s.france24.com/media/display/df641be6-faf8-11f1-8c46-dda51d11c6f2/w:1024/p:16x9/Design-sans-titre-copie-3-1.jpg"
     },
     {
-      "titre": "Royaume-Uni : Andy Burnham propose d'en finir avec la Chambre des Lords",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-royaume-uni-andy-burnham-propose-d-en-finir-avec-la-chambre-des-lords",
+      "titre": "Nathalie Loiseau : \"Nous ne sommes pas en guerre, mais nous ne sommes plus en paix !\"",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/ici-l-europe/20261218-nathalie-loiseau-nous-ne-sommes-pas-en-guerre-mais-nous-ne-sommes-plus-en-paix",
       "source": "France 24",
-      "date": "2026-12-18T12:30:28+01:00",
-      "resume": "Le Premier ministre britannique Andy Burnham a présenté le 17 décembre « Hope for Britain », un plan d'action sur dix ans destiné à fixer une direction politique à long terme pour le Royaume-Uni. Parmi les réformes institutionnelles annoncées figure la suppression de la Chambre des Lords. Le projet prévoit de remplacer cette chambre haute non élue par une assemblée représentative des différents territoires du pays.",
-      "contexte": "La composition de la Chambre des Lords, constituée de pairs nommés ou héréditaires, fait l'objet de contestations récurrentes quant à son manque de légitimité démocratique. Les projets de réforme territoriale visent souvent à rééquilibrer le pouvoir politique en accordant une voix accrue aux différentes nations et régions en dehors de Londres. Une telle refonte constitutionnelle nécessite toutefois d'importants consensus législatifs pour être menée à bien.",
-      "image": "https://s.france24.com/media/display/685d2c42-fac9-11f1-bce6-93f4f5b28d02/w:1024/p:16x9/FR-20261218-100652-101101-CS.jpg"
+      "date": "2026-12-18T18:05:36+01:00",
+      "resume": "Reçue par Caroline de Camaret au Parlement européen de Strasbourg, l'eurodéputée Nathalie Loiseau a déclaré que l'Europe « n'est plus en paix » sans pour autant être en guerre. La présidente de la commission spéciale sur le bouclier démocratique européen a alerté sur les menaces hybrides, l'impact de l'intelligence artificielle et des plateformes dans la désinformation. Elle s'est également prononcée en faveur de l'utilisation des avoirs russes gelés pour soutenir l'Ukraine et pour un dialogue avec le gouvernement israélien.",
+      "contexte": "Face aux cyberattaques, aux campagnes de manipulation de l'information et à la guerre en Ukraine, les institutions européennes intensifient leurs efforts pour bâtir une défense commune plus robuste. La commission dédiée au bouclier démocratique travaille notamment à prémunir les processus électoraux et les démocraties occidentales contre les ingérences étrangères. La question de l'utilisation légale des fonds souverains russes immobilisés pour financer la reconstruction ou l'aide militaire à l'Ukraine reste par ailleurs au cœur des discussions entre alliés.",
+      "image": "https://s.france24.com/media/display/55681b7e-fae7-11f1-94b0-216aed18483f/w:1024/p:16x9/PHOTO-NATHALIE-LOISEAU1.png"
     },
     {
-      "titre": "Israël : des manifestations pro-Netanyahu à Tel Aviv et Jérusalem",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-isra%C3%ABl-des-manifestations-pro-netanyahu-%C3%A0-tel-aviv-et-j%C3%A9rusalem",
-      "source": "France 24",
-      "date": "2026-12-18T12:26:43+01:00",
-      "resume": "La police israélienne a procédé à l'arrestation de 18 personnes le 17 décembre pour l'agression de passants arabes dans deux villes du nord du pays. Ces violences sont survenues lors de manifestations de partisans de l'ancien Premier ministre Benjamin Netanyahu, qui contestent le nouveau gouvernement dirigé par Gadi Eisenkot. Face à ces incidents, Benjamin Netanyahu a publié un communiqué appelant à la cessation immédiate des violences commises en marge des rassemblements.",
-      "contexte": "La vie politique israélienne reste profondément polarisée entre les soutiens de Benjamin Netanyahu et la coalition actuellement aux commandes. Les tensions communautaires et les rivalités partisanes s'expriment régulièrement par des mobilisations de rue virulentes. La gestion de ces débordements constitue un test majeur de stabilité et de maintien de l'ordre pour le nouvel exécutif.",
-      "image": "https://s.france24.com/media/display/c32bfc24-faca-11f1-add4-c96e65c7c051/w:1024/p:16x9/FR-20261218-101138-101335-CS.jpg"
-    },
-    {
-      "titre": "Côte d'Ivoire : un nouveau dispositif électoral présenté en Conseil des ministres",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-c%C3%B4te-d-ivoire-un-nouveau-dispositif-%C3%A9lectoral-pr%C3%A9sent%C3%A9-en-conseil-des-ministres",
-      "source": "France 24",
-      "date": "2026-12-18T12:19:29+01:00",
-      "resume": "Le gouvernement ivoirien a dévoilé en Conseil des ministres une refonte de son cadre électoral, marquant la fin définitive de la Commission électorale indépendante dissoute en mai dernier. Le nouveau texte attribue la responsabilité de l’organisation matérielle des scrutins au ministère de l’Intérieur. De son côté, la centralisation et le recensement des votes seront désormais confiés à une commission placée sous la présidence de magistrats.",
-      "contexte": "En Côte d'Ivoire, la composition des organes de gestion des élections a longtemps été au cœur de vives controverses et de crises politiques entre le pouvoir et l'opposition. Le transfert de l'organisation matérielle à l'administration centrale suscite généralement des débats sur les garanties d'impartialité du processus électoral. La présence de magistrats vise habituellement à renforcer la crédibilité juridique et la légitimité des résultats proclamés.",
-      "image": "https://s.france24.com/media/display/2b42e3e8-facd-11f1-8afc-b345180e84f4/w:1024/p:16x9/FR-20261217-214309-214425-CS.jpg"
-    },
-    {
-      "titre": "Affaire Nvidia : le ministre étasunien Lutnick se dédouane de toute responsabilité face au Sénat",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-affaire-nvidia-le-ministre-%C3%A9tasunien-lutnick-se-d%C3%A9douane-de-toute-responsabilit%C3%A9-face-au-s%C3%A9nat",
-      "source": "France 24",
-      "date": "2026-12-18T12:13:20+01:00",
-      "resume": "Le ministre américain du Commerce, Howard Lutnick, a été auditionné le 17 décembre par la commission bancaire du Sénat américain. Pressé de questions, il a rejeté sur l'entreprise Nvidia et sur d'autres membres de l'administration la responsabilité du contrôle des exportations de semi-conducteurs vers la Chine. Le ministre a également nié toute responsabilité dans le retard de l'inscription de la société singapourienne Megaspeed sur la liste des entités sanctionnées.",
-      "contexte": "Les États-Unis mènent une politique stricte de restriction des exportations de puces électroniques de pointe afin de freiner les capacités technologiques et militaires de Pékin. Les entreprises technologiques américaines comme Nvidia cherchent néanmoins à préserver leurs débouchés commerciaux tout en respectant un cadre réglementaire complexe. Les auditions parlementaires permettent au Congrès de contrôler l'efficacité et la rigueur de l'application de ces sanctions par l'exécutif.",
-      "image": "https://s.france24.com/media/display/809bff72-face-11f1-8842-216aed18483f/w:1024/p:16x9/FR-20261218-110358-110602-CS.jpg"
-    },
-    {
-      "titre": "Des élèves français participent à une « journée de volontariat » sur une base militaire en Israël, selon « Disclose » ; le ministère de l’éducation ouvre une enquête",
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/18/des-eleves-francais-participent-a-une-journee-de-volontariat-sur-une-base-militaire-en-israel-selon-disclose-le-ministere-de-l-education-ouvre-une-enquete_6822815_823448.html",
-      "source": "Le Monde",
-      "date": "2026-12-18T12:13:01+01:00",
-      "resume": "Le ministère de l’Éducation nationale français a ouvert une enquête administrative après des révélations du média d'investigation Disclose. Les inspecteurs généraux ont été mandatés pour vérifier des informations selon lesquelles environ 150 élèves de lycées privés sous contrat auraient participé à une « journée de volontariat » sur une base militaire en Israël lors de voyages scolaires. Le ministre a indiqué que la mission aura pour but d'établir précisément la réalité des faits.",
-      "contexte": "Les établissements privés sous contrat sont soumis aux règles et aux principes de neutralité de l'enseignement républicain français. La participation présumée de mineurs à des activités sur des sites militaires étrangers soulève d'importantes questions déontologiques et juridiques pour l'État. Cette affaire intervient par ailleurs dans un climat de forte sensibilité politique internationale autour des actions de l'armée israélienne.",
-      "image": "https://img.lemde.fr/2026/12/17/0/0/5863/2931/644/322/60/0/090dadc_ftp-1-hetywdrkx66z-afp-e2t67jb.jpg"
-    },
-    {
-      "titre": "\"Une bulle de réconfort et un geste de dignité\" : l'opération \"Noël pour tous\" permet d'offrir des cadeaux à des enfants placés",
-      "lien": "https://www.franceinfo.fr/decouverte/noel/reportage-une-bulle-de-reconfort-et-un-geste-de-dignite-l-operation-noel-pour-tous-permet-d-offrir-des-cadeaux-a-des-enfants-places_8333994.html#xtor=RSS-3-[lestitres]",
+      "titre": "La mairie de Paris vote une forte hausse des tarifs de stationnement dans la rue pour les non-résidents",
+      "lien": "https://www.franceinfo.fr/economie/automobile/la-mairie-de-paris-vote-une-forte-hausse-des-tarifs-de-stationnement-en-surface-pour-les-visiteurs_8335425.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-18T12:12:23+01:00",
-      "resume": "L'association Dons solidaires organise l'opération « Noël pour tous » afin de distribuer des cadeaux aux enfants protégés par l'aide sociale à l'approche des fêtes. Dans ce cadre, des adolescents accueillis à la Maison d'enfants à caractère social de Tournan-en-Brie, en Seine-et-Marne, ont pu recevoir leurs présents par anticipation. L'initiative vise à apporter un moment festif et d'attention à des jeunes souvent éloignés de leur cercle familial.",
-      "contexte": "Les Maisons d'enfants à caractère social prennent en charge des mineurs placés sur décision judiciaire ou administrative pour des motifs de protection. Durant la période de fin d'année, les associations caritatives redoublent d'efforts pour lutter contre le sentiment d'isolement des publics vulnérables. Les dons matériels collectés auprès d'entreprises partenaires jouent un rôle central dans la concrétisation de ces actions de solidarité.",
-      "image": "https://www.franceinfo.fr/pictures/gJ72Vgm_V_3HPae1cgvTJESr4ec/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/17/6b24216fc2d87965751566.png"
+      "date": "2026-12-18T18:01:14+01:00",
+      "resume": "La mairie de Paris a voté une forte augmentation des tarifs de stationnement en voirie pour les automobilistes non-résidents. À partir d'avril 2027, le coût du stationnement pour les véhicules de type SUV pourra s'élever jusqu'à 225 euros dans la capitale. Par cette décision, la municipalité souhaite inciter les conducteurs à privilégier les parkings souterrains, souvent peu remplis et plus abordables, dans le but de libérer de l'espace dans les rues.",
+      "contexte": "Depuis plusieurs années, la capitale française met en œuvre des politiques de mobilité destinées à réduire la place des véhicules individuels au profit des transports en commun et des mobilités douces. Les SUV et véhicules lourds sont particulièrement visés en raison de leur encombrement et de leur impact environnemental plus important. Cette mesure vise à dissuader les trajets de transit ou de loisir en surface, tout en optimisant l'usage des infrastructures existantes en sous-sol.",
+      "image": "https://www.franceinfo.fr/pictures/TBsUv0XBoT5ZsfUCwgqajYci0ns/0x0:4300x2418/432x243/filters:format(jpg)/2026/12/18/6b2563dcdb75b530218720.jpg"
+    },
+    {
+      "titre": "Banques, achats en ligne, réseaux sociaux… l'UE lutte contre les arnaques",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/ici-l-europe/20261218-banques-achats-en-ligne-r%C3%A9seaux-sociaux-l-ue-lutte-contre-les-arnaques",
+      "source": "France 24",
+      "date": "2026-12-18T18:00:37+01:00",
+      "resume": "Le Parlement européen et la Commission européenne renforcent leur mobilisation contre les arnaques numériques à l'approche de la période des achats de fin d'année. Ces mesures concernent directement les 345 millions d'Européens adeptes du commerce en ligne, un contingent qui a progressé de 20 % en l'espace de quinze ans. Bruxelles prévoit d'imposer de nouvelles obligations aux plateformes de vente en ligne afin de mieux protéger les consommateurs.",
+      "contexte": "L'expansion rapide des transactions sur Internet a entraîné une recrudescence des fraudes bancaires, des contrefaçons et des fausses annonces commerciales. Les institutions de l'Union européenne cherchent à adapter les normes pour obliger les places de marché virtuelles à vérifier l'identité des marchands et la fiabilité de leurs produits. Ce cadre juridique vise à instaurer une plus grande sécurité juridique et financière dans un secteur économique devenu essentiel pour les ménages européens.",
+      "image": "https://s.france24.com/media/display/0cb7d502-f882-11f1-b105-5f8a868ba42f/w:1024/p:16x9/ICI-L-EUROPE-5.png"
+    },
+    {
+      "titre": "Oleg Orlov, dissident en exil : « Bien qu’opposant à Poutine, en tant que citoyen russe, j’ai ma part de responsabilité dans la guerre atroce contre l’Ukraine »",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/18/oleg-orlov-dissident-en-exil-bien-qu-opposant-a-poutine-en-tant-que-citoyen-russe-j-ai-ma-part-de-responsabilite-dans-la-guerre-atroce-contre-l-ukraine_6822865_3210.html",
+      "source": "Le Monde",
+      "date": "2026-12-18T18:00:04+01:00",
+      "resume": "Dans un entretien accordé au quotidien « Le Monde », l'opposant russe en exil Oleg Orlov a estimé que le régime de Vladimir Poutine est la dictature d'« un seul homme ». Selon le dissident, ce pouvoir ne pourrait être fragilisé que par une fracture au sein de l'élite dirigeante russe. Tout en affirmant partager la responsabilité de ses concitoyens dans la guerre contre l'Ukraine, il s'oppose à toute levée des sanctions économiques et appelle à aider Kiev au maximum.",
+      "contexte": "Les voix dissidentes russes qui s'expriment depuis l'étranger tentent de maintenir une pression diplomatique et morale face à la répression sévère qui interdit toute opposition en Russie. Les débats portent fréquemment sur l'efficacité des sanctions occidentales et la possibilité de voir les cercles proches du Kremlin se fissurer face aux conséquences économiques du conflit. Le positionnement d'Orlov rappelle également les dilemmes éthiques au sein des mouvements démocratiques quant à la responsabilité collective de la population russe.",
+      "image": "https://img.lemde.fr/2024/02/16/0/0/7000/3500/644/322/60/0/901fb73_d0508c4112ce4bad8d3e6ba2ce8adc8c-0-e6c4d67cfbcb40ae8d29e253cab7b8e2.jpg"
+    },
+    {
+      "titre": "L'UE inflige une amende de près de 2 milliards d'euros à TikTok",
+      "lien": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-ue-inflige-une-amende-de-pres-de-2-milliards-d-euros-a-tiktok_8335131.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-18T18:00:03+01:00",
+      "resume": "L'Union européenne a infligé, jeudi 17 décembre, une amende de près de 2 milliards d'euros au réseau social TikTok. Bruxelles reproche à la plateforme chinoise d'avoir porté atteinte au bien-être de ses utilisateurs par le biais de fonctionnalités considérées comme addictives. En réponse à cette sanction, l'entreprise a annoncé son intention de contester la décision devant les juridictions de l'Union européenne.",
+      "contexte": "Cette sanction s'inscrit dans le cadre du renforcement des réglementations européennes visant les géants du numérique, comme le Règlement sur les services numériques (DSA). L'objectif des autorités est généralement de mieux encadrer les mécanismes algorithmiques incitant à une utilisation compulsive des écrans, en particulier chez les plus jeunes. Si l'amende venait à être confirmée en justice, elle pourrait contraindre les grandes plateformes à modifier en profondeur la conception de leurs applications pour le marché européen.",
+      "image": "https://www.franceinfo.fr/pictures/1fMnR0bb43Vmy193iHhXZ2TJXvg/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/18/6b2532f969e85258544943.jpg"
+    },
+    {
+      "titre": "Niger : chassés de leur pays, des nomades arabes trouvent un accueil incertain au Nigeria",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-niger-chass%C3%A9s-de-leur-pays-des-nomades-arabes-trouvent-un-accueil-incertain-au-nigeria",
+      "source": "France 24",
+      "date": "2026-12-18T17:52:04+01:00",
+      "resume": "Des nomades appartenant à la minorité arabe mahamid sont arrivés au Nigeria voisin après avoir été chassés du Niger par le régime militaire au cours du mois de novembre. Les autorités nigériennes de Niamey les accusent de soutenir des groupes jihadistes, en particulier la secte Boko Haram. Installées depuis des décennies dans le sud-est nigérien, ces populations ont vu leurs habitations confisquées et détruites, et se retrouvent désormais démunies à leur arrivée en territoire nigérian.",
+      "contexte": "Le Sahel et la région du lac Tchad sont confrontés depuis plusieurs années à une insécurité chronique liée aux insurrections islamistes armées. Dans ce climat de tension, les régimes militaires de la région ciblent régulièrement certaines communautés nomades ou minoritaires, souvent suspectées de complicité avec les groupes armés. Ces expulsions forcées aggravent les crises humanitaires locales et risquent de fragiliser davantage la stabilité des zones frontalières entre le Niger et le Nigeria.",
+      "image": "https://s.france24.com/media/display/57d52166-faf8-11f1-8d5b-b345180e84f4/w:1024/p:16x9/FR-20261218-144241-144424-CS.jpg"
+    },
+    {
+      "titre": "France : dans l'attente de l'adoption définitive du budget de l'État",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-france-dans-l-attente-de-l-adoption-d%C3%A9finitive-du-budget-de-l-%C3%A9tat",
+      "source": "France 24",
+      "date": "2026-12-18T17:49:25+01:00",
+      "resume": "L'Assemblée nationale s'apprête à procéder à l'adoption définitive du budget de l'État pour 2027, attendue dans la soirée du vendredi 18 décembre. Dès 16 h 00, les députés doivent examiner quatre ultimes motions de censure, déposées respectivement par les socialistes ainsi que par Les Écologistes, les Insoumis et les communistes. Le rejet probable de ces motions mettra un terme à un cycle parlementaire marqué par sept recours à l'article 49.3 en moins de deux semaines.",
+      "contexte": "L'usage répété de l'article 49 alinéa 3 de la Constitution permet au gouvernement de faire adopter un texte sans vote, faute de majorité absolue pour le soutenir à l'Assemblée. Cette procédure expose toutefois directement l'exécutif au risque d'être renversé si une motion de censure recueille la majorité absolue des députés. L'adoption finale de la loi de finances est indispensable pour doter l'État d'un budget exécutoire avant le début de l'année civile.",
+      "image": "https://s.france24.com/media/display/6913a1b4-faf8-11f1-aa1e-c96e65c7c051/w:1024/p:16x9/FR-20261218-140254-141102-CS-01.jpg"
+    },
+    {
+      "titre": "Hôpitaux publics : le Sénat vote la gratuité des parkings, mais pas pour tous les usagers",
+      "lien": "https://www.franceinfo.fr/sante/hopitaux-publics-le-senat-vote-la-gratuite-des-parkings-mais-pas-pour-tous-les-usagers_8335149.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-18T17:46:59+01:00",
+      "resume": "Le Sénat a adopté jeudi une proposition de loi prévoyant la gratuité des parkings des hôpitaux publics pour certaines catégories de patients et leurs accompagnants. Les élus ont en revanche refusé d'accorder une gratuité générale de deux heures à l'ensemble des visiteurs. Ils ont préféré opter pour un encadrement des prix via un plafonnement tarifaire.",
+      "contexte": "Le coût du stationnement dans les établissements de santé fait l'objet de vives critiques de la part des usagers, qui dénoncent une charge financière disproportionnée lors des soins ou des visites de proches hospitalisés. Les sénateurs ont cherché un équilibre entre le soulagement financier des patients en longue maladie et les besoins de financement des hôpitaux, dont certains parkings sont gérés par des délégations privées. Le texte devra encore poursuivre son parcours parlementaire pour être définitivement entériné.",
+      "image": "https://www.franceinfo.fr/pictures/1pitv1fzLYUXnPVcDsegFfWrlFM/0x0:4298x2416/432x243/filters:format(jpg)/2025/02/27/parking-hopital-67c0cc4b7c421761241596.jpg"
     }
   ],
   "culture": [
@@ -285,114 +294,114 @@
   ],
   "quiz_jour": [
     {
-      "id": "df80ae2c1a",
+      "id": "401cd72ef0",
       "date": "2026-12-18",
       "type": "actu",
-      "question": "Quel effectif de policiers et gendarmes le gouvernement français a-t-il prévu de mobiliser pour la journée du 19 décembre ?",
+      "question": "Quelle mesure monétaire la Banque centrale européenne a-t-elle prise en 2026 malgré la décrue des prix du pétrole ?",
       "choix": [
-        "50 000",
-        "70 000",
-        "100 000",
-        "35 000"
+        "La fin anticipée du rachat d'obligations d'État",
+        "Un troisième relèvement consécutif de ses taux directeurs à 2,75 %",
+        "Le gel indéfini de tous ses taux d'intérêt",
+        "Une réduction historique de ses taux directeurs à 0,5 %"
       ],
       "reponse": 1,
-      "explication": "Le gouvernement a reconduit un dispositif massif prévoyant 70 000 policiers et gendarmes sur l'ensemble du territoire pour cette journée classée à « haut risque ».",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-mobilisation-du-19-d%C3%A9cembre-un-syst%C3%A8me-de-s%C3%A9curit%C3%A9-massif-incompris-des-syndicats",
-      "image": "https://s.france24.com/media/display/bff30a1c-fac4-11f1-8190-93f4f5b28d02/w:1024/p:16x9/FR-20261218-090159-090353-CS.jpg"
+      "explication": "La BCE a relevé ses taux directeurs à 2,75 % pour la troisième fois d'affilée en 2026, redoutant un rebond plus fort que prévu de l'inflation.",
+      "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261218-en-europe-la-crainte-d-une-inflation-persistante-malgr%C3%A9-la-baisse-des-cours-du-p%C3%A9trole",
+      "image": "https://s.france24.com/media/display/402723aa-faf5-11f1-a31f-b345180e84f4/w:1024/p:16x9/AFP-20261217-E2U37BG-v1-HighRes-GermanyEuEcbEconomyBankingEurozoneInflationRate.jpg"
     },
     {
-      "id": "ae5b17ce59",
+      "id": "e5306a7b65",
       "date": "2026-12-18",
       "type": "actu",
-      "question": "Quel monument parisien accueille l'exposition « Le Musée Imaginaire d'Oli » ?",
+      "question": "Pourquoi la mairie de Paris a-t-elle décidé d'augmenter fortement le prix du stationnement en surface pour les non-résidents ?",
       "choix": [
-        "Le Grand Palais",
-        "Le Centre Pompidou",
-        "Le Palais de Tokyo",
-        "Le musée d'Orsay"
+        "Pour indemniser les commerçants du centre-ville",
+        "Pour financer la gratuité des transports en commun en Île-de-France",
+        "Pour contraindre les constructeurs à stopper la vente de SUV",
+        "Pour inciter les automobilistes à privilégier les parkings souterrains"
+      ],
+      "reponse": 3,
+      "explication": "La municipalité souhaite orienter les conducteurs vers les parkings souterrains, souvent sous-utilisés et plus abordables, afin de libérer de l'espace dans les rues.",
+      "lien": "https://www.franceinfo.fr/economie/automobile/la-mairie-de-paris-vote-une-forte-hausse-des-tarifs-de-stationnement-en-surface-pour-les-visiteurs_8335425.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/TBsUv0XBoT5ZsfUCwgqajYci0ns/0x0:4300x2418/432x243/filters:format(jpg)/2026/12/18/6b2563dcdb75b530218720.jpg"
+    },
+    {
+      "id": "a0f04d4d0d",
+      "date": "2026-12-18",
+      "type": "actu",
+      "question": "Pour quel motif principal l'Union européenne a-t-elle infligé une amende de près de 2 milliards d'euros à TikTok ?",
+      "choix": [
+        "Des fonctionnalités jugées addictives nuisant au bien-être des usagers",
+        "Une diffusion non autorisée d'œuvres musicales européennes",
+        "Une faille massive de sécurité ayant exposé des données bancaires",
+        "Le refus de bloquer les comptes de personnalités politiques sanctionnées"
       ],
       "reponse": 0,
-      "explication": "L'exposition « Le Musée Imaginaire d'Oli », conçue par le rappeur Olivio Laurentino Ordoñez et Jérôme Sans, se tient au Grand Palais.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-le-mus%C3%A9e-d-oli-je-voulais-rendre-hommage-%C3%A0-mes-d%C3%A9buts-%C3%A0-l-ordinaire-%C3%A0-la-famille",
-      "image": "https://s.france24.com/media/display/27c3cade-fac8-11f1-aaea-dda51d11c6f2/w:1024/p:16x9/FR-20261218-090727-091415-CS.jpg"
+      "explication": "Bruxelles accuse le réseau social d'avoir porté atteinte au bien-être de ses utilisateurs en raison de fonctionnalités conçues pour être addictives.",
+      "lien": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-ue-inflige-une-amende-de-pres-de-2-milliards-d-euros-a-tiktok_8335131.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/1fMnR0bb43Vmy193iHhXZ2TJXvg/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/18/6b2532f969e85258544943.jpg"
     },
     {
-      "id": "d8e6043d2a",
+      "id": "0f787cb6b2",
       "date": "2026-12-18",
       "type": "actu",
-      "question": "Quelle institution britannique le plan d'action « Hope for Britain » propose-t-il de supprimer ?",
+      "question": "De quoi le pouvoir militaire nigérien accuse-t-il les nomades mahamid qu'il a expulsés vers le Nigeria ?",
       "choix": [
-        "La Chambre des Lords",
-        "La Chambre des communes",
-        "Le Conseil privé",
-        "La Cour suprême du Royaume-Uni"
+        "De refuser de s'acquitter des impôts locaux",
+        "De soutenir des groupes jihadistes, notamment Boko Haram",
+        "D'organiser des traversées clandestines vers l'Europe",
+        "De se livrer au pillage des réserves de pétrole"
       ],
-      "reponse": 0,
-      "explication": "Le plan « Hope for Britain » prévoit de supprimer la Chambre des Lords pour la remplacer par une assemblée représentative des territoires.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-royaume-uni-andy-burnham-propose-d-en-finir-avec-la-chambre-des-lords",
-      "image": "https://s.france24.com/media/display/685d2c42-fac9-11f1-bce6-93f4f5b28d02/w:1024/p:16x9/FR-20261218-100652-101101-CS.jpg"
+      "reponse": 1,
+      "explication": "Le régime de Niamey justifie l'expulsion de cette minorité arabe nomade en affirmant qu'elle apporterait son soutien à des groupes armés comme Boko Haram.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-niger-chass%C3%A9s-de-leur-pays-des-nomades-arabes-trouvent-un-accueil-incertain-au-nigeria",
+      "image": "https://s.france24.com/media/display/57d52166-faf8-11f1-8d5b-b345180e84f4/w:1024/p:16x9/FR-20261218-144241-144424-CS.jpg"
     },
     {
-      "id": "e448f51645",
+      "id": "49975acdb0",
       "date": "2026-12-18",
       "type": "actu",
-      "question": "En Côte d'Ivoire, à quelle institution revient désormais l'organisation matérielle des scrutins après la refonte électorale ?",
+      "question": "Quel outil constitutionnel a été activé à sept reprises en moins de deux semaines lors des débats budgétaires français pour 2027 ?",
       "choix": [
-        "Au ministère de l'Intérieur",
-        "À la Commission électorale indépendante",
-        "Au Conseil constitutionnel",
-        "Au ministère de la Justice"
+        "Le droit de message du président au Parlement",
+        "Le référendum d'initiative partagée",
+        "L'article 16 accordant les pleins pouvoirs",
+        "L'article 49.3 de la Constitution"
       ],
-      "reponse": 0,
-      "explication": "Le nouveau texte présenté en Conseil des ministres confie l'organisation matérielle des élections au ministère de l'Intérieur.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-c%C3%B4te-d-ivoire-un-nouveau-dispositif-%C3%A9lectoral-pr%C3%A9sent%C3%A9-en-conseil-des-ministres",
-      "image": "https://s.france24.com/media/display/2b42e3e8-facd-11f1-8afc-b345180e84f4/w:1024/p:16x9/FR-20261217-214309-214425-CS.jpg"
+      "reponse": 3,
+      "explication": "L'examen du budget de l'État pour 2027 à l'Assemblée nationale a été marqué par le déclenchement de sept recours successifs à l'article 49.3.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-france-dans-l-attente-de-l-adoption-d%C3%A9finitive-du-budget-de-l-%C3%A9tat",
+      "image": "https://s.france24.com/media/display/6913a1b4-faf8-11f1-aa1e-c96e65c7c051/w:1024/p:16x9/FR-20261218-140254-141102-CS-01.jpg"
     },
     {
-      "id": "7f865a7d36",
-      "date": "2026-12-18",
-      "type": "actu",
-      "question": "Pourquoi le ministère de l'Éducation nationale français a-t-il ouvert une enquête administrative après des révélations de « Disclose » ?",
-      "choix": [
-        "Pour l'organisation illégale de collectes de fonds à l'école",
-        "Pour des violences scolaires répétées dans des lycées privés",
-        "Pour la participation d'élèves à une journée de volontariat sur une base militaire en Israël",
-        "Pour des soupçons de fraude aux examens nationaux"
-      ],
-      "reponse": 2,
-      "explication": "L'enquête a été ouverte pour vérifier des informations selon lesquelles environ 150 lycéens français auraient participé à une « journée de volontariat » sur une base militaire en Israël.",
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/18/des-eleves-francais-participent-a-une-journee-de-volontariat-sur-une-base-militaire-en-israel-selon-disclose-le-ministere-de-l-education-ouvre-une-enquete_6822815_823448.html",
-      "image": "https://img.lemde.fr/2026/12/17/0/0/5863/2931/644/322/60/0/090dadc_ftp-1-hetywdrkx66z-afp-e2t67jb.jpg"
-    },
-    {
-      "id": "4cea1d4cc5",
+      "id": "53ab1a3718",
       "date": "2026-12-18",
       "type": "culture",
-      "question": "À quel économiste britannique du début du XIXe siècle doit-on la théorie de l'avantage comparatif ?",
+      "question": "Selon la théorie économique de l'avantage comparatif de David Ricardo, dans quelles productions un pays a-t-il intérêt à se spécialiser ?",
       "choix": [
-        "John Maynard Keynes",
-        "David Ricardo",
-        "Thomas Malthus",
-        "Adam Smith"
+        "Celles où son efficacité relative est la plus élevée ou son désavantage le plus faible",
+        "Exclusivement dans l'extraction de matières premières et l'agriculture",
+        "Uniquement celles pour lesquelles il est le leader mondial incontesté",
+        "Celles qui requièrent le moins d'échanges commerciaux avec l'étranger"
       ],
-      "reponse": 1,
-      "explication": "La théorie de l'avantage comparatif a été formulée au début du XIXe siècle par l'économiste britannique David Ricardo pour défendre le libre-échange.",
+      "reponse": 0,
+      "explication": "David Ricardo démontre que chaque pays gagne à se concentrer là où son efficacité relative est la plus forte, maximisant ainsi la richesse globale par le libre-échange.",
       "lien": "",
       "image": ""
     },
     {
-      "id": "93565afd5e",
+      "id": "d9cea34eb7",
       "date": "2026-12-18",
       "type": "culture",
-      "question": "Quel type de récipients James Naismith a-t-il utilisé comme cibles lors de la toute première partie de basket-ball en 1891 ?",
+      "question": "Quels récipients ont été utilisés comme paniers lors de la toute première partie de basket-ball imaginée par James Naismith en 1891 ?",
       "choix": [
-        "Des corbeilles à papier en métal",
-        "Des seaux à charbon",
-        "Des caisses en bois de pommes",
-        "Des paniers de pêches"
+        "Des paniers de pêches",
+        "Des cageots à poissons",
+        "Des seaux de mineurs en métal",
+        "Des tonneaux de vin découpés"
       ],
-      "reponse": 3,
-      "explication": "Lors de la création du sport en décembre 1891, James Naismith a fixé deux paniers de pêches aux balustrades du gymnase pour servir d'objectifs de tir.",
+      "reponse": 0,
+      "explication": "En décembre 1891, James Naismith avait accroché deux paniers de pêches aux balustrades de son gymnase pour créer les premières cibles du basket-ball.",
       "lien": "",
       "image": ""
     }

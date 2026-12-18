@@ -1,111 +1,6 @@
 {
   "questions": [
     {
-      "id": "099128c792",
-      "date": "2026-10-30",
-      "type": "culture",
-      "question": "Quelle contrainte littéraire Georges Perec s'est-il imposée pour écrire son célèbre roman « La Disparition » ?",
-      "choix": [
-        "Ne jamais employer la lettre « e »",
-        "Écrire entièrement l'ouvrage sous forme de lipogramme en « a »",
-        "Rédiger chaque phrase sous forme d'alexandrin",
-        "N'utiliser aucun adjectif qualificatif"
-      ],
-      "reponse": 0,
-      "explication": "« La Disparition » est un lipogramme de trois cents pages entièrement rédigé sans employer la voyelle « e », la plus courante de la langue française.",
-      "lien": ""
-    },
-    {
-      "id": "ede0a2716b",
-      "date": "2026-10-31",
-      "type": "actu",
-      "question": "Quel résultat a obtenu l'équipe de France féminine de rugby lors de sa tournée contre la Nouvelle-Zélande ?",
-      "choix": [
-        "Une victoire historique",
-        "Un match nul",
-        "Une annulation du match",
-        "Une troisième défaite consécutive"
-      ],
-      "reponse": 3,
-      "explication": "L'article précise que la défaite face aux Black Ferns marque le troisième revers d'affilée des Bleues.",
-      "lien": "https://www.franceinfo.fr/sports/rugby/xv-de-france/video-un-seul-essai-une-troisieme-defaite-d-affilee-pour-les-bleues-le-resume-de-nouvelle-zelande-france-en-women-xv-global-series_8261756.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "622014a70f",
-      "date": "2026-10-31",
-      "type": "actu",
-      "question": "Pourquoi le président de la Chambre du commerce et de l'industrie de Paris s'inquiète-t-il des manifestations ?",
-      "choix": [
-        "À cause d'une grève des transports publics",
-        "À cause de la hausse des prix des matières premières",
-        "En raison de l'impact sur le commerce traditionnel et le tourisme en fin d'année",
-        "Parce que les commerçants refusent d'ouvrir leurs boutiques"
-      ],
-      "reponse": 2,
-      "explication": "Le texte souligne que ces secteurs réalisent 40% de leur chiffre d'affaires en fin d'année et que le tourisme est en baisse.",
-      "lien": "https://www.franceinfo.fr/societe/manifestations/le-commerce-traditionnel-est-en-danger-alerte-le-president-de-la-chambre-du-commerce-et-de-l-industrie-de-paris-avant-de-nouvelles-manifestations-samedi_8261735.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "4bbdeee0a4",
-      "date": "2026-10-31",
-      "type": "actu",
-      "question": "Combien de combattants français ont participé à la guerre de Corée au sein du Bataillon français de l'ONU ?",
-      "choix": [
-        "Environ 500",
-        "Plus de 3 000",
-        "Près de 10 000",
-        "Moins de 1 000"
-      ],
-      "reponse": 1,
-      "explication": "L'article mentionne explicitement que plus de 3 000 combattants français ont pris part à ce conflit.",
-      "lien": "https://www.franceinfo.fr/monde/coree-du-sud/une-ceremonie-d-inhumation-des-cendres-d-un-veteran-francais-de-la-guerre-de-coree-s-est-tenue-a-busan-au-pays_8261660.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "84539f3fab",
-      "date": "2026-10-31",
-      "type": "actu",
-      "question": "Quels types d'engins ont été utilisés pour frapper une centrale électrique à Kiev selon Volodymyr Zelensky ?",
-      "choix": [
-        "Des obus d'artillerie",
-        "Des avions de chasse",
-        "Des drones de type Shahed",
-        "Des missiles balistiques"
-      ],
-      "reponse": 2,
-      "explication": "Selon le résumé, le président ukrainien a indiqué que des drones de type Shahed ont frappé une centrale dans la capitale.",
-      "lien": "https://www.lemonde.fr/international/live/2026/10/31/en-direct-guerre-en-ukraine-des-centaines-de-milliers-de-foyers-prives-d-electricite-dans-les-regions-de-dnipro-et-de-kiev-apres-des-bombardements-russes_6799896_3210.html"
-    },
-    {
-      "id": "7d7da9df18",
-      "date": "2026-10-31",
-      "type": "actu",
-      "question": "Quel exploit Luis Enrique a-t-il récemment accompli avec le Paris Saint-Germain ?",
-      "choix": [
-        "Il a remporté la Ligue des champions",
-        "Il a marqué un but lors du match contre Le Havre",
-        "Il a signé un contrat à vie",
-        "Il est devenu l'entraîneur le plus victorieux de l'histoire du club"
-      ],
-      "reponse": 3,
-      "explication": "L'article indique qu'il est devenu l'entraîneur ayant décroché le plus de victoires avec le PSG après le match au Havre.",
-      "lien": "https://www.franceinfo.fr/sports/foot/ligue-1/infographies-victoires-trophees-matchs-en-ligue-des-champions-les-records-de-luis-enrique-avec-le-psg_8261606.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "0f0ea9906f",
-      "date": "2026-10-31",
-      "type": "culture",
-      "question": "Quelle est l'utilisation principale de la technologie de lévitation magnétique (Maglev) aujourd'hui ?",
-      "choix": [
-        "La conservation des aliments",
-        "Le transport ferroviaire à grande vitesse",
-        "La production d'électricité propre",
-        "La propulsion de satellites"
-      ],
-      "reponse": 1,
-      "explication": "La fiche indique que cette technologie est utilisée pour les trains à grande vitesse afin de supprimer les frottements mécaniques.",
-      "lien": ""
-    },
-    {
       "id": "16f3c8de97",
       "date": "2026-10-31",
       "type": "culture",
@@ -9449,6 +9344,118 @@
       ],
       "reponse": 3,
       "explication": "Lors de la création du sport en décembre 1891, James Naismith a fixé deux paniers de pêches aux balustrades du gymnase pour servir d'objectifs de tir.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "401cd72ef0",
+      "date": "2026-12-18",
+      "type": "actu",
+      "question": "Quelle mesure monétaire la Banque centrale européenne a-t-elle prise en 2026 malgré la décrue des prix du pétrole ?",
+      "choix": [
+        "La fin anticipée du rachat d'obligations d'État",
+        "Un troisième relèvement consécutif de ses taux directeurs à 2,75 %",
+        "Le gel indéfini de tous ses taux d'intérêt",
+        "Une réduction historique de ses taux directeurs à 0,5 %"
+      ],
+      "reponse": 1,
+      "explication": "La BCE a relevé ses taux directeurs à 2,75 % pour la troisième fois d'affilée en 2026, redoutant un rebond plus fort que prévu de l'inflation.",
+      "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261218-en-europe-la-crainte-d-une-inflation-persistante-malgr%C3%A9-la-baisse-des-cours-du-p%C3%A9trole",
+      "image": "https://s.france24.com/media/display/402723aa-faf5-11f1-a31f-b345180e84f4/w:1024/p:16x9/AFP-20261217-E2U37BG-v1-HighRes-GermanyEuEcbEconomyBankingEurozoneInflationRate.jpg"
+    },
+    {
+      "id": "e5306a7b65",
+      "date": "2026-12-18",
+      "type": "actu",
+      "question": "Pourquoi la mairie de Paris a-t-elle décidé d'augmenter fortement le prix du stationnement en surface pour les non-résidents ?",
+      "choix": [
+        "Pour indemniser les commerçants du centre-ville",
+        "Pour financer la gratuité des transports en commun en Île-de-France",
+        "Pour contraindre les constructeurs à stopper la vente de SUV",
+        "Pour inciter les automobilistes à privilégier les parkings souterrains"
+      ],
+      "reponse": 3,
+      "explication": "La municipalité souhaite orienter les conducteurs vers les parkings souterrains, souvent sous-utilisés et plus abordables, afin de libérer de l'espace dans les rues.",
+      "lien": "https://www.franceinfo.fr/economie/automobile/la-mairie-de-paris-vote-une-forte-hausse-des-tarifs-de-stationnement-en-surface-pour-les-visiteurs_8335425.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/TBsUv0XBoT5ZsfUCwgqajYci0ns/0x0:4300x2418/432x243/filters:format(jpg)/2026/12/18/6b2563dcdb75b530218720.jpg"
+    },
+    {
+      "id": "a0f04d4d0d",
+      "date": "2026-12-18",
+      "type": "actu",
+      "question": "Pour quel motif principal l'Union européenne a-t-elle infligé une amende de près de 2 milliards d'euros à TikTok ?",
+      "choix": [
+        "Des fonctionnalités jugées addictives nuisant au bien-être des usagers",
+        "Une diffusion non autorisée d'œuvres musicales européennes",
+        "Une faille massive de sécurité ayant exposé des données bancaires",
+        "Le refus de bloquer les comptes de personnalités politiques sanctionnées"
+      ],
+      "reponse": 0,
+      "explication": "Bruxelles accuse le réseau social d'avoir porté atteinte au bien-être de ses utilisateurs en raison de fonctionnalités conçues pour être addictives.",
+      "lien": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-ue-inflige-une-amende-de-pres-de-2-milliards-d-euros-a-tiktok_8335131.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/1fMnR0bb43Vmy193iHhXZ2TJXvg/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/18/6b2532f969e85258544943.jpg"
+    },
+    {
+      "id": "0f787cb6b2",
+      "date": "2026-12-18",
+      "type": "actu",
+      "question": "De quoi le pouvoir militaire nigérien accuse-t-il les nomades mahamid qu'il a expulsés vers le Nigeria ?",
+      "choix": [
+        "De refuser de s'acquitter des impôts locaux",
+        "De soutenir des groupes jihadistes, notamment Boko Haram",
+        "D'organiser des traversées clandestines vers l'Europe",
+        "De se livrer au pillage des réserves de pétrole"
+      ],
+      "reponse": 1,
+      "explication": "Le régime de Niamey justifie l'expulsion de cette minorité arabe nomade en affirmant qu'elle apporterait son soutien à des groupes armés comme Boko Haram.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-niger-chass%C3%A9s-de-leur-pays-des-nomades-arabes-trouvent-un-accueil-incertain-au-nigeria",
+      "image": "https://s.france24.com/media/display/57d52166-faf8-11f1-8d5b-b345180e84f4/w:1024/p:16x9/FR-20261218-144241-144424-CS.jpg"
+    },
+    {
+      "id": "49975acdb0",
+      "date": "2026-12-18",
+      "type": "actu",
+      "question": "Quel outil constitutionnel a été activé à sept reprises en moins de deux semaines lors des débats budgétaires français pour 2027 ?",
+      "choix": [
+        "Le droit de message du président au Parlement",
+        "Le référendum d'initiative partagée",
+        "L'article 16 accordant les pleins pouvoirs",
+        "L'article 49.3 de la Constitution"
+      ],
+      "reponse": 3,
+      "explication": "L'examen du budget de l'État pour 2027 à l'Assemblée nationale a été marqué par le déclenchement de sept recours successifs à l'article 49.3.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-france-dans-l-attente-de-l-adoption-d%C3%A9finitive-du-budget-de-l-%C3%A9tat",
+      "image": "https://s.france24.com/media/display/6913a1b4-faf8-11f1-aa1e-c96e65c7c051/w:1024/p:16x9/FR-20261218-140254-141102-CS-01.jpg"
+    },
+    {
+      "id": "53ab1a3718",
+      "date": "2026-12-18",
+      "type": "culture",
+      "question": "Selon la théorie économique de l'avantage comparatif de David Ricardo, dans quelles productions un pays a-t-il intérêt à se spécialiser ?",
+      "choix": [
+        "Celles où son efficacité relative est la plus élevée ou son désavantage le plus faible",
+        "Exclusivement dans l'extraction de matières premières et l'agriculture",
+        "Uniquement celles pour lesquelles il est le leader mondial incontesté",
+        "Celles qui requièrent le moins d'échanges commerciaux avec l'étranger"
+      ],
+      "reponse": 0,
+      "explication": "David Ricardo démontre que chaque pays gagne à se concentrer là où son efficacité relative est la plus forte, maximisant ainsi la richesse globale par le libre-échange.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "d9cea34eb7",
+      "date": "2026-12-18",
+      "type": "culture",
+      "question": "Quels récipients ont été utilisés comme paniers lors de la toute première partie de basket-ball imaginée par James Naismith en 1891 ?",
+      "choix": [
+        "Des paniers de pêches",
+        "Des cageots à poissons",
+        "Des seaux de mineurs en métal",
+        "Des tonneaux de vin découpés"
+      ],
+      "reponse": 0,
+      "explication": "En décembre 1891, James Naismith avait accroché deux paniers de pêches aux balustrades de son gymnase pour créer les premières cibles du basket-ball.",
       "lien": "",
       "image": ""
     }
