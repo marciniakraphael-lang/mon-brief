@@ -1,111 +1,6 @@
 {
   "questions": [
     {
-      "id": "91a49bfb97",
-      "date": "2026-11-01",
-      "type": "culture",
-      "question": "Quels sont les deux micro-états enclavés entièrement dans le territoire italien ?",
-      "choix": [
-        "Monaco et Saint-Marin",
-        "Le Vatican et Malte",
-        "Le Vatican et Saint-Marin",
-        "Andorre et le Vatican"
-      ],
-      "reponse": 2,
-      "explication": "L'Italie abrite deux micro-états souverains enclavés : le Vatican et la République de Saint-Marin.",
-      "lien": ""
-    },
-    {
-      "id": "150c846d77",
-      "date": "2026-11-01",
-      "type": "actu",
-      "question": "Quel pays est soupçonné d'avoir versé des fonds à deux listes arabes pour l'achat présumé de voix lors des législatives en Israël ?",
-      "choix": [
-        "Les Émirats arabes unis",
-        "L'Égypte",
-        "Le Qatar",
-        "L'Arabie saoudite"
-      ],
-      "reponse": 2,
-      "explication": "Le camp de Benyamin Nétanyahou a relayé des soupçons selon lesquels deux partis arabes auraient bénéficié de fonds en provenance du Qatar.",
-      "lien": "https://www.franceinfo.fr/monde/israel/en-israel-les-soupcons-d-irregularites-lors-des-legislatives-ne-remettront-pas-en-cause-les-resultats-assure-le-president-de-la-commission-electorale_8263154.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "45a971a6dd",
-      "date": "2026-11-01",
-      "type": "actu",
-      "question": "Au large de quel pays l'armée a-t-elle secouru plus de 130 migrants se dirigeant vers les Canaries ?",
-      "choix": [
-        "Le Cap-Vert",
-        "Le Maroc",
-        "La Mauritanie",
-        "Le Sénégal"
-      ],
-      "reponse": 2,
-      "explication": "L'armée mauritanienne a annoncé avoir porté secours à une embarcation transportant plus de 130 personnes au large de ses côtes.",
-      "lien": "https://www.franceinfo.fr/monde/europe/migrants/plus-de-130-migrants-en-route-vers-les-canaries-secourus-au-large-de-la-mauritanie_8263082.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "d109c722d8",
-      "date": "2026-11-01",
-      "type": "actu",
-      "question": "Quel club Arsenal a-t-il battu à l'extérieur pour s'emparer seul de la tête de la Premier League ?",
-      "choix": [
-        "Chelsea",
-        "Manchester City",
-        "Liverpool",
-        "Tottenham"
-      ],
-      "reponse": 2,
-      "explication": "Arsenal s'est imposé sur la pelouse de Liverpool à Anfield, un stade où les Gunners n'avaient plus gagné depuis 14 ans.",
-      "lien": "https://www.franceinfo.fr/sports/foot/arsenal/vainqueur-du-choc-face-a-liverpool-arsenal-prend-seul-les-commandes-de-la-premier-league_8263145.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "441c52f7c1",
-      "date": "2026-11-01",
-      "type": "actu",
-      "question": "Près de quelle ville un sapeur-pompier a-t-il été grièvement blessé par balle lors d'une intervention ?",
-      "choix": [
-        "Lyon",
-        "Nice",
-        "Toulouse",
-        "Marseille"
-      ],
-      "reponse": 3,
-      "explication": "Le sapeur-pompier a été blessé par balle au cours d'une intervention menée près de Marseille, déclenchant l'indignation du ministre de l'Intérieur.",
-      "lien": "https://www.franceinfo.fr/faits-divers/un-sapeur-pompier-blesse-par-balle-lors-d-une-intervention-pres-de-marseille-l-assaillant-retranche_8262992.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "f50f1b5b18",
-      "date": "2026-11-01",
-      "type": "actu",
-      "question": "Dans quelle ville un incendie d'immeuble ayant fait quatre morts a-t-il entraîné l'incarcération de deux suspects ?",
-      "choix": [
-        "Limoges",
-        "Grenoble",
-        "Saint-Étienne",
-        "Clermont-Ferrand"
-      ],
-      "reponse": 3,
-      "explication": "Deux hommes ont été mis en examen et écroués après l'incendie mortel d'un immeuble survenu à Clermont-Ferrand.",
-      "lien": "https://www.franceinfo.fr/faits-divers/deux-hommes-mis-en-examen-et-ecroues-apres-l-incendie-d-un-immeuble-a-clermont-ferrand-ayant-tue-quatre-personne_8263049.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "95ef57eba4",
-      "date": "2026-11-01",
-      "type": "culture",
-      "question": "Selon la tradition grecque, quel soldat aurait couru depuis Marathon jusqu'à Athènes pour proclamer la victoire avant de mourir ?",
-      "choix": [
-        "Philippidès",
-        "Miltiade",
-        "Léonidas",
-        "Thémistocle"
-      ],
-      "reponse": 0,
-      "explication": "La légende attribue cet exploit au soldat Philippidès, ce qui a inspiré la création de la discipline du marathon pour les Jeux olympiques modernes.",
-      "lien": ""
-    },
-    {
       "id": "e06c02d3a2",
       "date": "2026-11-01",
       "type": "culture",
@@ -9477,6 +9372,118 @@
       ],
       "reponse": 0,
       "explication": "Ayant mangé des grains de grenade lors de son séjour sous terre, Perséphone reste liée au monde des morts et doit y passer une partie de l'année.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "e28e91b810",
+      "date": "2026-12-19",
+      "type": "actu",
+      "question": "Contre le nouveau gouvernement de quel dirigeant des milliers de personnes ont-elles manifesté à Tel-Aviv à l'appel de Benyamin Nétanyahou ?",
+      "choix": [
+        "Benny Gantz",
+        "Naftali Bennett",
+        "Yaïr Lapid",
+        "Gadi Eisenkot"
+      ],
+      "reponse": 3,
+      "explication": "Les manifestants se sont rassemblés à Tel-Aviv pour s'opposer au nouveau gouvernement israélien dirigé par Gadi Eisenkot.",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
+      "image": "https://img.lemde.fr/2026/12/19/500/0/6000/3000/644/322/60/0/3c9ba18_ftp-1-relgt4cu12u1-afp-e32d8gg.jpg"
+    },
+    {
+      "id": "ba446b89b4",
+      "date": "2026-12-19",
+      "type": "actu",
+      "question": "Quel pays a été accusé par la Roumanie d'être responsable d'attaques de drones contre trois navires marchands en mer Noire ?",
+      "choix": [
+        "L'Iran",
+        "L'Ukraine",
+        "La Russie",
+        "La Turquie"
+      ],
+      "reponse": 2,
+      "explication": "Le président roumain a publiquement accusé Moscou (la Russie) d'avoir mené des frappes de drones contre des navires en mer Noire.",
+      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/attaques-de-navires-en-mer-noire-le-president-roumain-accuse-moscou_8336865.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/cIYNZBHuunx3Ws9AmoPV-PHzgvk/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/19/6b26e5fee5d3a366816163.jpg"
+    },
+    {
+      "id": "f904720d7e",
+      "date": "2026-12-19",
+      "type": "actu",
+      "question": "Combien d'interpellations ont été recensées en France lors de la journée de mobilisation du 19 décembre contre la vie chère ?",
+      "choix": [
+        "185",
+        "662",
+        "340",
+        "950"
+      ],
+      "reponse": 1,
+      "explication": "Le ministre de l'Intérieur, Laurent Nuñez, a annoncé que 662 personnes ont été interpellées sur l'ensemble du territoire.",
+      "lien": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-73-000-manifestants-en-france-selon-la-police-100-000-selon-un-syndicat-etudiant_8336841.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/OKliRCQWXC4ShRt47kOezotFURU/0x255:6615x3976/432x243/filters:format(jpg)/2026/12/19/6b26c7b41c0d6644678027.jpg"
+    },
+    {
+      "id": "3fa8ebc9a3",
+      "date": "2026-12-19",
+      "type": "actu",
+      "question": "Quel pays a exigé des comptes à Israël après la mort de quatre de ses Casques bleus tués lors d'une frappe en Syrie ?",
+      "choix": [
+        "Le Bangladesh",
+        "Le Sri Lanka",
+        "Le Népal",
+        "L'Inde"
+      ],
+      "reponse": 2,
+      "explication": "Le ministre des Affaires étrangères du Népal s'est rendu à Damas pour condamner l'attaque et demander l'ouverture d'une enquête indépendante.",
+      "lien": "https://www.france24.com/fr/moyen-orient/20261219-le-n%C3%A9pal-r%C3%A9clame-des-comptes-%C3%A0-isra%C3%ABl-apr%C3%A8s-la-mort-de-quatre-casques-bleus-n%C3%A9palais-en-syrie",
+      "image": "https://s.france24.com/media/display/f2668592-fbdb-11f1-969f-216aed18483f/w:1024/p:16x9/AP26353485941375.jpg"
+    },
+    {
+      "id": "cc156c898b",
+      "date": "2026-12-19",
+      "type": "actu",
+      "question": "Quel célèbre personnage de bande dessinée, exerçant le métier d'hôtesse de l'air, a été créé par François Walthéry ?",
+      "choix": [
+        "Natacha",
+        "Laureline",
+        "Sophie",
+        "Yoko Tsuno"
+      ],
+      "reponse": 0,
+      "explication": "Le dessinateur belge François Walthéry, décédé à l'âge de 80 ans, était notamment le créateur de Natacha l'hôtesse de l'air.",
+      "lien": "https://www.franceinfo.fr/culture/bd/le-dessinateur-francois-walthery-createur-de-natacha-et-figure-majeure-de-l-histoire-du-journal-spirou-est-mort-a-l-age-de-80-ans_8336715.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/r2fGqYUgYrBMxDSLP8ZJGK6LCIw/0x0:3801x2138/432x243/filters:format(jpg)/2026/12/19/6b26d450e8299732918602.jpg"
+    },
+    {
+      "id": "ee8ab7fa77",
+      "date": "2026-12-19",
+      "type": "culture",
+      "question": "Quelle est l'une des particularités de l'organisation sociale et biologique du rat-taupe nu ?",
+      "choix": [
+        "Il vit uniquement dans les arbres des forêts tropicales humides",
+        "Il hiberne durant plus de six mois et possède une épaisse fourrure",
+        "Il vit en colonie avec une reine unique et résiste naturellement aux tumeurs",
+        "Il est strictement solitaire et craint la chaleur des profondeurs"
+      ],
+      "reponse": 2,
+      "explication": "Le rat-taupe nu vit en colonie souterraine organisée autour d'une seule reine reproductrice et présente une remarquable résistance naturelle au cancer et au vieillissement.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "8f186216da",
+      "date": "2026-12-19",
+      "type": "culture",
+      "question": "Dans la mythologie grecque, quel aliment Perséphone a-t-elle consommé aux Enfers, la contraignant à y retourner chaque année ?",
+      "choix": [
+        "Du pain d'orge",
+        "Des grains de grenade",
+        "Une figue sacrée",
+        "Une pomme d'or"
+      ],
+      "reponse": 1,
+      "explication": "Ayant mangé des grains de grenade dans le royaume d'Hadès, Perséphone reste liée au monde souterrain et doit y passer une partie de l'année.",
       "lien": "",
       "image": ""
     }
