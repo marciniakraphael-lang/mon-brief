@@ -1,111 +1,6 @@
 {
   "questions": [
     {
-      "id": "198c199697",
-      "date": "2026-10-31",
-      "type": "culture",
-      "question": "À l'origine dans l'Antiquité romaine, que désignait le mot « podium » ?",
-      "choix": [
-        "Une couronne de laurier remise aux gladiateurs victorieux",
-        "Un mur ou une estrade surélevée protégeant les spectateurs des arènes",
-        "Le trône réservé aux empereurs au sein du Sénat",
-        "Le char utilisé par le vainqueur lors des courses de cirque"
-      ],
-      "reponse": 1,
-      "explication": "Dans l'Antiquité romaine, le podium désignait un mur ou une estrade surélevée servant à protéger les spectateurs des arènes lors des jeux du cirque.",
-      "lien": ""
-    },
-    {
-      "id": "a5148646cf",
-      "date": "2026-11-01",
-      "type": "actu",
-      "question": "Quel pourcentage d'hommes afro-américains a voté pour Donald Trump en 2024 selon l'article ?",
-      "choix": [
-        "Environ 21 %",
-        "Environ 50 %",
-        "Environ 10 %",
-        "Environ 35 %"
-      ],
-      "reponse": 0,
-      "explication": "L'article indique explicitement qu'environ 21 % des hommes de la communauté afro-américaine ont voté pour Donald Trump en 2024.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261101-%C3%A9tats-unis-ces-afro-am%C3%A9ricains-s%C3%A9duits-par-donald-trump-et-ses-valeurs-conservatrices"
-    },
-    {
-      "id": "aa2c9d081f",
-      "date": "2026-11-01",
-      "type": "actu",
-      "question": "Combien de bateaux ont pris le départ de la 13e édition de la Route du Rhum ?",
-      "choix": [
-        "130 bateaux",
-        "115 bateaux",
-        "85 bateaux",
-        "102 bateaux"
-      ],
-      "reponse": 1,
-      "explication": "Le texte précise qu'un total de 115 bateaux, répartis en six catégories, a pris le départ de cette édition.",
-      "lien": "https://france3-regions.franceinfo.fr/bretagne/ille-et-vilaine/saint-malo/live-route-du-rhum-2026-les-115-bateaux-engages-prennent-la-mer-direction-la-guadeloupe-suivez-le-grand-depart-3437001.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "635382bab6",
-      "date": "2026-11-01",
-      "type": "actu",
-      "question": "Quel a été le bilan des interpellations en France lors des manifestations du 31 octobre ?",
-      "choix": [
-        "1 200 personnes",
-        "550 personnes",
-        "890 personnes",
-        "779 personnes"
-      ],
-      "reponse": 3,
-      "explication": "Selon le bilan définitif du ministère de l'Intérieur cité dans l'article, 779 personnes ont été interpellées dans tout le pays.",
-      "lien": "https://www.franceinfo.fr/economie/greve/direct-mobilisation-sociale-la-jeunesse-ne-lache-pas-declare-la-porte-parole-de-l-union-etudiante-au-lendemain-des-manifestations-du-31-octobre_8262449.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "7ba71c998b",
-      "date": "2026-11-01",
-      "type": "actu",
-      "question": "À qui l'écrivain Juan Gabriel Vasquez rend-il hommage dans son nouveau roman ?",
-      "choix": [
-        "À la peintre Frida Kahlo",
-        "À la sculptrice Feliza Bursztyn",
-        "À l'écrivaine Gabriel Mistral",
-        "À la militante politique Maria Cano"
-      ],
-      "reponse": 1,
-      "explication": "Le roman « Les Noms de Feliza » est un hommage à la sculptrice colombienne Feliza Bursztyn.",
-      "lien": "https://www.lemonde.fr/livres/article/2026/11/01/le-nouveau-roman-de-juan-gabriel-vasquez-est-un-bel-hommage-a-la-sculptrice-colombienne-feliza-bursztyn-femme-libre-et-malheureuse_6804237_3260.html"
-    },
-    {
-      "id": "3c57baa779",
-      "date": "2026-11-01",
-      "type": "actu",
-      "question": "Dans quelles villes allemandes des émeutes et pillages ont-ils été signalés lors des manifestations de la Gen Z ?",
-      "choix": [
-        "Munich",
-        "Berlin",
-        "Hambourg",
-        "Francfort"
-      ],
-      "reponse": 3,
-      "explication": "L'article précise que si des manifestations ont eu lieu dans plusieurs villes, ce sont les rassemblements à Francfort qui ont dégénéré en émeutes et pillages.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261101-en-allemagne-des-manifestations-de-la-gen-z-s-inspirant-du-mouvement-fran%C3%A7ais"
-    },
-    {
-      "id": "53ab10a4c8",
-      "date": "2026-11-01",
-      "type": "culture",
-      "question": "Pourquoi la distance du marathon moderne a-t-elle été fixée à sa longueur actuelle ?",
-      "choix": [
-        "Pour correspondre exactement à la distance parcourue par Philippidès",
-        "Pour respecter les mesures des anciennes routes romaines",
-        "Pour permettre à la famille royale britannique d'assister à l'arrivée",
-        "Par décision du comité olympique grec lors des premiers jeux"
-      ],
-      "reponse": 2,
-      "explication": "Le texte explique que la distance a été fixée lors du marathon de Londres afin que la famille royale puisse suivre l'arrivée depuis sa tribune.",
-      "lien": ""
-    },
-    {
       "id": "91a49bfb97",
       "date": "2026-11-01",
       "type": "culture",
@@ -9470,6 +9365,118 @@
       ],
       "reponse": 1,
       "explication": "Pour avoir mangé des grains de grenade offerts par Hadès, Perséphone s'est retrouvée contrainte de passer une partie de chaque année sous terre, marquant l'arrivée de la saison froide.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "11b979a8b1",
+      "date": "2026-12-19",
+      "type": "actu",
+      "question": "De quelle ville italienne les pâtisseries de Noël appelées « struffoli » et « mostaccioli » sont-elles des spécialités emblématiques ?",
+      "choix": [
+        "Rome",
+        "Venise",
+        "Florence",
+        "Naples"
+      ],
+      "reponse": 3,
+      "explication": "Les struffoli et les mostaccioli sont des douceurs artisanales traditionnellement confectionnées à Naples pour les fêtes de Noël.",
+      "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/struffoli-mostaccioli-voyage-gourmand-a-naples-pour-noel_8336574.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/dGBfv06i2DkMvj7irZHpLCN3gUg/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/19/6b26953bbcf5a249823972.jpg"
+    },
+    {
+      "id": "a95078e182",
+      "date": "2026-12-19",
+      "type": "actu",
+      "question": "À combien s'élève le préjudice financier réévalué dans le cadre de l'affaire du piratage du Crédit Mutuel Arkéa ?",
+      "choix": [
+        "220 millions d'euros",
+        "500 millions d'euros",
+        "95 millions d'euros",
+        "45 millions d'euros"
+      ],
+      "reponse": 0,
+      "explication": "Le parquet de Paris a réévalué le montant du préjudice financier causé par ce piratage à 220 millions d'euros.",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/piratage-du-credit-mutuel-arkea-neuf-personnes-mises-en-examen-pour-association-de-malfaiteurs-et-blanchiment-aggrave_8336640.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/PqoZ5xvi06LIYEZpal_QZPnWlTc/0x267:2668x1768/432x243/filters:format(jpg)/2026/12/19/6b26a726e22dd517658142.jpg"
+    },
+    {
+      "id": "8b4001e5e0",
+      "date": "2026-12-19",
+      "type": "actu",
+      "question": "Dans quelle discipline sportive la Française Romane Dicko s'est-elle résignée à passer un test de féminité en vue des JO 2028 ?",
+      "choix": [
+        "Le judo",
+        "L'haltérophilie",
+        "La lutte libre",
+        "La boxe"
+      ],
+      "reponse": 0,
+      "explication": "Romane Dicko est une athlète française de judo, soumise à cette exigence du CIO pour confirmer son éligibilité aux JO 2028.",
+      "lien": "https://www.franceinfo.fr/les-jeux-olympiques/los-angeles-2028/sous-une-semaine-je-saurai-si-je-suis-assez-femme-la-judokate-romane-dicko-s-est-resignee-a-passer-un-test-de-feminite-en-vue-des-jo-2028_8336616.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/cITQZXEX7V9QnP9XEuoqCMOfh8A/0x0:5152x2898/432x243/filters:format(jpg)/2026/12/19/6b26a248e63a3970481709.jpg"
+    },
+    {
+      "id": "b6a64ff74c",
+      "date": "2026-12-19",
+      "type": "actu",
+      "question": "Face à la tempête Diane, quel pays a placé son littoral en alerte rouge en prévoyant des vagues allant jusqu'à 18 mètres ?",
+      "choix": [
+        "Le Royaume-Uni",
+        "L'Irlande",
+        "L'Espagne",
+        "Le Portugal"
+      ],
+      "reponse": 3,
+      "explication": "Les autorités portugaises ont émis une alerte rouge pour leur littoral atlantique en raison de vagues pouvant atteindre 18 mètres de hauteur.",
+      "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/la-tempete-diane-deferle-sur-le-littoral-atlantique-des-rafales-de-100-km-h-attendues-samedi-soir-sur-l-ouest-de-la-france_8336622.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/Ur68p3df2PU0hOFvaZ-HZ6j2D-8/0x449:4300x2868/432x243/filters:format(jpg)/2026/12/19/6b26a5c1468f1841495228.jpg"
+    },
+    {
+      "id": "890d15aa3d",
+      "date": "2026-12-19",
+      "type": "actu",
+      "question": "Quel parti politique ivoirien a vu l'élection de son président Tidjane Thiam être annulée par la justice ?",
+      "choix": [
+        "Le RHDP",
+        "Le FPI",
+        "Le PDCI-RDA",
+        "Le PPA-CI"
+      ],
+      "reponse": 2,
+      "explication": "Le tribunal d'Abidjan-Plateau a invalidé l'élection de Tidjane Thiam à la tête du Parti démocratique de Côte d'Ivoire (PDCI-RDA).",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261219-c%C3%B4te-d-ivoire-l-%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-pdci-rda-annul%C3%A9e",
+      "image": "https://s.france24.com/media/display/1b86b6d6-fbbe-11f1-b447-dda51d11c6f2/w:1024/p:16x9/FR-20261218-224659-224927-CS.jpg"
+    },
+    {
+      "id": "cf6e7c6bc4",
+      "date": "2026-12-19",
+      "type": "culture",
+      "question": "Quelle particularité caractérise la reproduction au sein des colonies de rats-taupes nus ?",
+      "choix": [
+        "Une unique reine assure la reproduction pour tout le groupe",
+        "Tous les membres changent de sexe au cours de leur vie",
+        "La reproduction est collective et sans hiérarchie",
+        "Les couples reproducteurs sont strictement monogames et indépendants"
+      ],
+      "reponse": 0,
+      "explication": "Comme chez certains insectes sociaux, les colonies de rats-taupes nus s'organisent autour d'une seule femelle reproductrice, la reine.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "6063d5ac2f",
+      "date": "2026-12-19",
+      "type": "culture",
+      "question": "Dans la mythologie grecque, quel aliment Perséphone consomme-t-elle aux Enfers, la liant pour toujours au royaume d'Hadès ?",
+      "choix": [
+        "Des grains de grenade",
+        "Une grappe de raisin",
+        "Une pomme d'or",
+        "Un fruit de l'asphodèle"
+      ],
+      "reponse": 0,
+      "explication": "Ayant mangé des grains de grenade lors de son séjour sous terre, Perséphone reste liée au monde des morts et doit y passer une partie de l'année.",
       "lien": "",
       "image": ""
     }
