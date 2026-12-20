@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "mode": "evening",
-  "updated": "2026-12-20T12:34:09.237233+01:00",
+  "updated": "2026-12-20T17:45:23.652394+01:00",
   "deja_presente": [
     {
       "titre": "Un incendie en cours sur un site industriel classé Seveso seuil haut dans le Bas-Rhin, les personnes à proximité invitées à se confiner",
@@ -152,103 +152,112 @@
   ],
   "aujourdhui": [
     {
-      "titre": "Deux adolescents écroués pour avoir élaboré un projet d’attaque terroriste visant notamment le siège de La France insoumise",
-      "lien": "https://www.lemonde.fr/societe/article/2026/12/20/deux-adolescents-ecroues-pour-avoir-elabore-un-projet-d-attaque-terroriste-visant-notamment-le-siege-de-la-france-insoumise_6823737_3224.html",
+      "titre": "Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir \"à la mouvance du nihilisme violent\" et qui voulaient s'en prendre à des politiques et des médias",
+      "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-20T17:36:16+01:00",
+      "resume": "Deux adolescents de 17 et 18 ans ont été mis en examen pour \"association de malfaiteurs terroriste criminelle\". Ils sont soupçonnés d'appartenir à la mouvance du nihilisme violent. Selon les premiers éléments, les deux jeunes projetaient de s'en prendre à des personnalités politiques ainsi qu'à des médias.",
+      "contexte": "Cette affaire met en lumière la vigilance accrue des services antiterroristes face aux dérives idéologiques marginales et à la radicalisation en ligne de très jeunes profils. Contrairement aux filières djihadistes traditionnelles, ces mouvements prônant un nihilisme destructeur ciblent les institutions et le système démocratique dans son ensemble. Les poursuites judiciaires visent à neutraliser ces projets d'attaques avant tout passage à l'acte.",
+      "image": "https://www.franceinfo.fr/pictures/9W-cATAL3R9fuBnjPknDNZwklRw/432x243/filters:format(jpg)/2026/11/17/6afc2174e55b8503036691.jpg"
+    },
+    {
+      "titre": "Plus de 150 000 partisans du Hezbollah ont manifesté au Liban, une personne tuée par balle en marge du cortège",
+      "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/plus-de-150-000-partisans-du-hezbollah-manifestent-au-liban_8337654.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-20T17:29:33+01:00",
+      "resume": "Plus de 150 000 partisans du Hezbollah se sont rassemblés pour manifester au Liban afin de contester les autorités nationales. En marge du cortège, une personne a été tuée par balle. L'armée libanaise a rapidement annoncé avoir arrêté le tireur présumé.",
+      "contexte": "Le Liban traverse depuis plusieurs années une crise politique et économique profonde, accentuée par des tensions récurrentes entre les factions politiques et confessionnelles. Le Hezbollah, acteur politique et militaire majeur soutenu par l'Iran, cherche régulièrement à peser sur les décisions étatiques par des démonstrations de force dans la rue. Ce type d'incident meurtrier suscite la crainte d'un embrasement sécuritaire dans un pays déjà très fragilisé.",
+      "image": "https://www.franceinfo.fr/pictures/JCHDwEkjucdzK9megrsY5EM_1eI/0x421:8087x4970/432x243/filters:format(jpg)/2026/12/20/6b27f09574e96868595773.jpg"
+    },
+    {
+      "titre": "Noël au Venezuela : avec le chef Luis Machado, la tradition des hallacas",
+      "lien": "https://www.franceinfo.fr/replay-radio/cuisiniers-d-ailleurs/noel-au-venezuela-avec-le-chef-luis-machado-la-tradition-des-hallacas_8320182.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-20T17:20:01+01:00",
+      "resume": "À l'approche des fêtes de fin d'année, les traditions culinaires vénézuéliennes sont mises à l'honneur avec les hallacas. Le chef Luis Machado, installé dans son restaurant parisien, présente ce plat incontournable du réveillon du 24 décembre. Cette recette emblématique rythme chaque année les célébrations au Venezuela.",
+      "contexte": "Les hallacas sont un symbole fort de rassemblement familial et d'identité culturelle vénézuélienne, préparées collectivement lors des fêtes. Avec l'exil de millions de Vénézuéliens ces dernières années en raison de la situation économique et politique de leur pays, ces traditions culinaires sont aussi un moyen pour la diaspora de maintenir un lien vivant avec sa culture d'origine.",
+      "image": "https://www.franceinfo.fr/pictures/1y0DAb__OVh6xBiOVMcsyD4W3zA/0x75:4032x2343/432x243/filters:format(jpg)/2026/12/17/6b2411aab7dfe516791193.jpg"
+    },
+    {
+      "titre": "En Ukraine, le maire de Sloviansk exhorte les familles à évacuer la ville pendant la trêve de Noël entre Kiev et Moscou",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-le-maire-de-sloviansk-exhorte-les-familles-a-evacuer-la-ville-pendant-la-treve-de-noel-entre-kiev-et-moscou_8337657.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-20T17:02:08+01:00",
+      "resume": "Le maire de Sloviansk, dans l'est de l'Ukraine, appelle les familles à évacuer la localité en profitant d'une trêve de Noël annoncée entre Kiev et Moscou. Fin octobre, les autorités ukrainiennes avaient déjà ordonné l'évacuation des familles avec enfants à Sloviansk et Kramatorsk. Les responsables locaux tentent ainsi de mettre les civils à l'abri des hostilités.",
+      "contexte": "Sloviansk et Kramatorsk constituent des verrous stratégiques dans la région du Donbass, soumises à une pression militaire constante des forces russes. Les évacuations de civils ont pour but d'éviter de lourdes pertes humaines et de faciliter les opérations de défense en zone urbaine. Les trêves temporaires représentent souvent des fenêtres logistiques cruciales, bien que leur respect effectif demeure généralement précaire.",
+      "image": "https://www.franceinfo.fr/pictures/HC0l6C0v2_HQ7j064mp3GBihqaM/0x0:5000x2812/432x243/filters:format(jpg)/2026/12/20/6b27fbf41f45d741098539.jpg"
+    },
+    {
+      "titre": "Coupe de France : Sochaux crée la surprise en éliminant le Paris FC, l'OL s'en sort aux tirs au but contre Nancy, l'OM et Rennes en promenade",
+      "lien": "https://www.franceinfo.fr/sports/foot/coupe-de-france/coupe-de-france-sochaux-cree-la-surprise-en-eliminant-le-paris-fc-l-ol-s-en-sort-aux-tirs-au-but-contre-nancy-l-om-et-rennes-en-promenade_8337600.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-20T16:54:52+01:00",
+      "resume": "Les derniers matchs des 32es de finale de la Coupe de France se sont disputés dimanche. Sochaux a créé la surprise en éliminant le Paris FC, tandis que l'Olympique Lyonnais a dû attendre la séance des tirs au but pour venir à bout de Nancy. De leur côté, l'Olympique de Marseille et Rennes se sont qualifiés aisément.",
+      "contexte": "La Coupe de France est réputée pour ses confrontations directes entre clubs professionnels et divisions inférieures, propices aux exploits d'équipes modestes. Pour les clubs d'élite, franchir ces tours sans encombre est impératif pour espérer remporter un titre national et viser une qualification européenne, tandis qu'une défaite prématurée peut déstabiliser une saison sportive.",
+      "image": "https://www.franceinfo.fr/pictures/Qzn81lssecjWL93FBraC8qRbp0s/0x0:2316x1302/432x243/filters:format(jpg)/2026/12/20/6b27f2f412b5c432681817.jpg"
+    },
+    {
+      "titre": "Les causes de la mort d'un homme au commissariat de Saint-Ouen-sur-Seine ne sont \"pas encore déterminées\", selon le parquet de Bobigny",
+      "lien": "https://www.franceinfo.fr/faits-divers/police/les-causes-de-la-mort-d-un-homme-au-commissariat-de-saint-ouen-sur-seine-ne-sont-pas-encore-determinees-selon-le-parquet-de-bobigny_8337678.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-20T16:46:03+01:00",
+      "resume": "Le procureur de la République de Bobigny, Alexandre de Bosschère, a indiqué dimanche que les causes de la mort d'un homme au commissariat de Saint-Ouen-sur-Seine ne sont pas encore déterminées. Le défunt est mort fin octobre alors qu'il se trouvait en garde à vue. Le magistrat réagissait aux propos de l'avocat de la famille, qui dénonce un lynchage à caractère raciste.",
+      "contexte": "Les décès survenus lors de gardes à vue ou d'interventions policières font l'objet d'une forte sensibilité publique et de vives controverses en France. La justice cherche généralement, par le biais d'expertises médico-légales et d'enquêtes de l'IGPN, à faire la lumière exacte sur les circonstances du drame pour répondre aux accusations de violences institutionnelles et apaiser les tensions avec les familles et la société civile.",
+      "image": "https://www.franceinfo.fr/pictures/UQMf7A79BStadTjiPp90ufJmkhc/0x81:4300x2499/432x243/filters:format(jpg)/2026/12/20/6b27f836f40e1769642262.jpg"
+    },
+    {
+      "titre": "Un site gazier de Djeddah visé par une attaque des houthis, annonce la coalition dirigée par l'Arabie saoudite",
+      "lien": "https://www.franceinfo.fr/monde/moyen-orient/un-site-gazier-a-djeddah-vise-par-une-attaque-houthie-annonce-la-coalition-dirigee-par-l-arabie-saoudite_8337618.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-20T16:36:15+01:00",
+      "resume": "Un site gazier situé à Djeddah, en Arabie saoudite, a été la cible d'une attaque menée par les rebelles houthis. L'information a été communiquée par la coalition militaire dirigée par Riyad intervenant au Yémen. En réaction, la coalition a fait part de son intention d'apporter une réponse immédiate à cet incident.",
+      "contexte": "La guerre au Yémen oppose depuis des années les forces gouvernementales soutenues par la coalition arabe aux rebelles houthis alliés de Téhéran. En ciblant des infrastructures énergétiques saoudiennes, les houthis cherchent à faire pression sur le royaume et à perturber l'économie régionale. Ces frappes menacent régulièrement la stabilité du marché pétrolier mondial et compliquent les perspectives de trêve durable dans la péninsule arabique.",
+      "image": "https://www.franceinfo.fr/pictures/P9tb5CPoEj8RrDbwwKZBBARste4/2646x0:11733x5111/432x243/filters:format(jpg)/2026/12/20/6b27f437179aa399873742.jpg"
+    },
+    {
+      "titre": "\"Taxe lapin\" : faudra-t-il bientôt payer si l'on ne se rend pas à un rendez-vous médical ?",
+      "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/taxe-lapin-faudra-t-il-bientot-payer-si-l-on-ne-se-rend-pas-a-un-rendez-vous-medical_8337597.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-20T16:19:00+01:00",
+      "resume": "La mise en place d'une « taxe lapin » a refait surface lors de l'adoption du budget de la Sécurité sociale. Ce dispositif vise à pénaliser financièrement les patients qui ne se présentent pas à leurs rendez-vous médicaux sans les avoir annulés. En France, environ 27 millions de consultations ne sont pas honorées chaque année, bien que les modalités concrètes d'une éventuelle sanction restent encore floues.",
+      "contexte": "Cette proposition fait suite aux protestations récurrentes des professionnels de santé face au gaspillage de temps médical dans un pays marqué par les déserts médicaux et l'allongement des délais de consultation. Les débats portent généralement sur l'efficacité dissuasive d'une telle mesure et sur la difficulté technique ou éthique de faire payer les patients, en particulier les plus précaires ou ceux confrontés à des urgences de dernière minute.",
+      "image": "https://www.franceinfo.fr/pictures/8DEXLcTUFjJ-tEIG-IqYEWOdBUs/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/20/6b27de179b366440390354.jpg"
+    },
+    {
+      "titre": "Explosion en Serbie : la Russie pointée du doigt par le renseignement américain",
+      "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/explosion-en-serbie-la-russie-pointee-du-doigt-par-le-renseignement-americain_8337588.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-20T16:16:46+01:00",
+      "resume": "Une explosion survenue la semaine dernière dans un site d'armement en Serbie a causé la mort de 16 personnes. Selon des révélations du New York Times, le renseignement américain pointe du doigt une responsabilité de la Russie dans cette catastrophe. Les autorités n'avaient jusqu'alors pas formellement établi l'origine du sinistre.",
+      "contexte": "L'industrie serbe de l'armement joue un rôle notable sur le marché international, certains équipements ayant pu être indirectement acheminés vers des zones de conflit, notamment en Ukraine. Si l'implication de Moscou était confirmée, cet événement s'inscrirait dans une série d'actes de sabotage présumés en Europe attribués aux services russes pour perturber les chaînes d'approvisionnement militaires des pays tiers.",
+      "image": "https://www.franceinfo.fr/pictures/6GqGZETHALgVziBtBiSM3_UAF-s/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/20/6b27da701eba9242720749.jpg"
+    },
+    {
+      "titre": "\"Grâce à eux, on ne va pas baisser le rideau\" : après un cambriolage, un élan de solidarité sauve un bar-tabac du Nord",
+      "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/on-ne-va-pas-baisser-le-rideau-apres-un-cambriolage-un-elan-de-solidarite-sauve-un-bar-tabac-du-nord_8337525.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-20T16:10:10+01:00",
+      "resume": "Un couple de buralistes récemment installé dans le département du Nord a subi un cambriolage le 15 décembre. Les malfaiteurs ont emporté un préjudice total estimé à 15 000 euros de marchandises. Face à ce coup dur, une vague de solidarité s'est organisée pour leur permettre d'éviter une fermeture définitive de leur établissement.",
+      "contexte": "Les commerces de proximité, particulièrement les débits de tabac qui stockent des produits à forte valeur marchande et facilement revendables, constituent des cibles fréquentes de cambriolages. De tels préjudices mettent souvent en danger la trésorerie d'entreprises récemment créées, et le soutien financier ou matériel des habitants et clients vise à préserver le lien social et les services dans les communes concernées.",
+      "image": "https://www.franceinfo.fr/pictures/ZMEP-K4ul8PzGC2aYJVQgSJE4z4/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/20/6b27cb00063cd660516170.jpg"
+    },
+    {
+      "titre": "En visite en Israël, Jean-Noël Barrot appelle au \"retrait des forces israéliennes\" du Liban",
+      "lien": "https://www.franceinfo.fr/monde/israel/en-visite-en-israel-le-chef-de-la-diplomatie-francaise-appelle-au-retrait-des-forces-israeliennes-du-liban_8337639.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-20T16:02:09+01:00",
+      "resume": "En déplacement officiel en Israël, le ministre français des Affaires étrangères, Jean-Noël Barrot, a réclamé le retrait des forces israéliennes du Liban. Lors d'un point presse avec son homologue israélien à Jérusalem, le chef de la diplomatie a également dénoncé ce qu'il qualifie de progression effrénée de la colonisation en Cisjordanie.",
+      "contexte": "La France cherche à maintenir son rôle de médiateur traditionnel au Proche-Orient, tout particulièrement au Liban avec lequel elle conserve des liens historiques profonds. Paris tente d'éviter l'escalade régionale et réitère régulièrement son attachement au droit international ainsi qu'à la solution à deux États, ce qui engendre des frictions diplomatiques régulières avec le gouvernement israélien au sujet des colonies et des opérations militaires extérieures.",
+      "image": "https://www.franceinfo.fr/pictures/aN4OEiwJ7Q03RGpqXut_V93QMZA/0x0:6198x3486/432x243/filters:format(jpg)/2026/12/20/6b27edbe20210199958505.jpg"
+    },
+    {
+      "titre": "A La Réunion, un appel à ne plus oublier la traite négrière dans l’océan Indien",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/20/a-la-reunion-un-appel-a-ne-plus-oublier-la-traite-negriere-dans-l-ocean-indien_6823757_3224.html",
       "source": "Le Monde",
-      "date": "2026-12-20T12:27:20+01:00",
-      "resume": "Deux adolescents originaires des Yvelines et des Bouches-du-Rhône ont été mis en examen le 21 novembre pour association de malfaiteurs terroriste criminelle. Ils sont soupçonnés d'avoir planifié un projet d'attaque violente visant notamment le siège de La France insoumise. Les enquêteurs relèvent chez les suspects des motivations idéologiques confuses, oscillant entre l'ultradroite radicale et le djihadisme.",
-      "contexte": "Ce type d'affaire met en lumière la persistance de la menace terroriste portée par des individus radicalisés en ligne, souvent très jeunes. Le ciblage de permanences ou de sièges partisans illustre la porosité croissante entre différentes mouvances radicales et la violence politique. Les autorités renforcent régulièrement la surveillance de ces profils atypiques pour prévenir le passage à l'acte.",
-      "image": "https://img.lemde.fr/2026/11/24/554/0/2752/1376/644/322/60/0/ff1db29_upload-1-lcnqbh1j387z-image0-19.jpeg"
-    },
-    {
-      "titre": "À Jakarta, Noël s’affiche comme un symbole de tolérance religieuse",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261220-%C3%A0-jakarta-no%C3%ABl-s-affiche-comme-un-symbole-de-tol%C3%A9rance-religieuse",
-      "source": "France 24",
-      "date": "2026-12-20T11:54:42+01:00",
-      "resume": "À Jakarta, des marchés de Noël, des chants et des décorations ont investi les rues dans un pays où près de 90 % de la population est musulmane. Cette célébration met en avant la diversité religieuse de l'Indonésie ainsi que la coexistence des cultes officiellement reconnus. Elle rappelle également les limites de la liberté de conscience dans l'archipel, marquées par des restrictions visant notamment l'athéisme.",
-      "contexte": "L'Indonésie est officiellement un État laïque fondé sur le principe du 'Pancasila', qui garantit la tolérance entre plusieurs religions reconnues, tout en maintenant un contrôle strict sur les croyances. Les célébrations chrétiennes y sont tolérées et parfois encouragées comme vitrine de la modération religieuse, même si les minorités religieuses ou non-croyantes font face à des pressions sociales et légales.",
-      "image": "https://s.france24.com/media/display/0c0fb612-fc63-11f1-b943-93f4f5b28d02/w:1024/p:16x9/FR-20261220-110849-111012-CS.jpg"
-    },
-    {
-      "titre": "Au Bangladesh, huit morts dans des affrontements autour du retour de Sheikh Hasina",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261220-au-bangladesh-huit-morts-dans-des-affrontements-autour-du-retour-de-sheikh-hasina",
-      "source": "France 24",
-      "date": "2026-12-20T11:53:24+01:00",
-      "resume": "Au Bangladesh, des affrontements violents ont éclaté entre les forces de sécurité et des partisans de l'ancienne Première ministre Sheikh Hasina, faisant au moins huit morts et plus d'une cinquantaine de blessés. Des manifestants ont bloqué de nombreux axes routiers pour soutenir le possible retour d'exil de l'ancienne dirigeante depuis l'Inde. Face à ces tensions, des milliers de garde-frontières ont été déployés dans le pays.",
-      "contexte": "Le Bangladesh traverse une période de forte instabilité politique depuis la chute du gouvernement de Sheikh Hasina, sur fond de contestation populaire et de transition délicate. Le retour potentiel de l'ancienne cheffe du gouvernement exacerbe les polarisations entre ses partisans et ses détracteurs, faisant craindre de nouvelles escalades de violence.",
-      "image": "https://s.france24.com/media/display/a7e70fd2-fc62-11f1-ade9-dda51d11c6f2/w:1024/p:16x9/FR-20261220-110708-110831-CS.jpg"
-    },
-    {
-      "titre": "Neuf personnes exécutées en Jordanie, dont les auteurs de l'attaque contre une église",
-      "lien": "https://www.franceinfo.fr/monde/moyen-orient/neuf-personnes-executees-en-jordanie-dont-les-auteurs-de-l-attaque-d-une-eglise_8337201.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-20T11:49:42+01:00",
-      "resume": "La Jordanie a procédé à l'exécution de neuf personnes, incluant les auteurs d'une attaque perpétrée contre une église. Il s'agit de la plus importante vague d'exécutions capitale menée dans le pays depuis mars 2017, date à laquelle quinze condamnés avaient subi le même sort.",
-      "contexte": "La Jordanie applique la peine de mort pour les crimes les plus graves, notamment les actes de terrorisme menaçant la sécurité intérieure. Ce type de mesure est souvent brandi par les autorités pour afficher une fermeté absolue face à la menace terroriste et rassurer la population, malgré les critiques récurrentes des organisations internationales de défense des droits humains.",
-      "image": "https://www.franceinfo.fr/pictures/9ZNXUa_O-HDlAhbVeM8mByJRnU0/0x176:3000x1863/432x243/filters:format(jpg)/2026/12/20/6b278eb89c3f0703387514.jpg"
-    },
-    {
-      "titre": "Plus de 120 migrants découverts sur une île inhabitée en Thaïlande",
-      "lien": "https://www.france24.com/fr/asie-pacifique/20261220-plus-de-120-migrants-decouverts-sur-ile-inhabitee-en-thailande",
-      "source": "France 24 · Le Monde",
-      "date": "2026-12-20T11:46:48+01:00",
-      "resume": "Plus de 120 migrants originaires du Bangladesh et de Birmanie, dont des membres de la minorité rohingya, ont été découverts ce week-end sur une île inhabitée au large de Krabi, dans le sud de la Thaïlande. La police a ouvert une enquête pour traite d'êtres humains. Le groupe a été pris en charge par les autorités locales pour subir des examens médicaux et des entretiens d'identification.",
-      "contexte": "La Thaïlande constitue une étape majeure ou une destination pour les réseaux de passeurs qui acheminent des migrants fuyant la pauvreté ou les persécutions, comme les Rohingyas de Birmanie. Ces traversées maritimes périlleuses se soldent fréquemment par des abandons sur des îles isolées ou par l'exploitation des personnes par des organisations criminelles.",
-      "image": "https://s.france24.com/media/display/c4676d20-fc60-11f1-8eac-216aed18483f/w:1024/p:16x9/AFP-20180401-13J33X-v1-HighRes-ThailandMyanmarBangladeshRohingyaRefugee.jpg"
-    },
-    {
-      "titre": "Une manifestation pro-Nétanyahou dégénère en Israël, 43 policiers blessés",
-      "lien": "https://www.franceinfo.fr/monde/israel/une-manifestation-pro-netanyahou-degenere-en-israel-29-policiers-blesses_8337204.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-20T11:36:10+01:00",
-      "resume": "Une manifestation de soutien au Premier ministre israélien a dégénéré en violences, entraînant des blessures chez 43 policiers. Le Premier ministre Gadi Eisenkot a publiquement condamné ces incidents et appelé l'opposition à se montrer responsable.",
-      "contexte": "Le climat politique en Israël reste extrêmement polarisé autour de la figure du dirigeant et des choix gouvernementaux, alimentant des tensions parfois vives dans la rue. Les appels au calme des autorités visent à éviter que les manifestations ne se transforment en affrontements généralisés avec les forces de l'ordre.",
-      "image": "https://www.franceinfo.fr/pictures/3pJnfjBhEm19EPBOCiyKKkwQ-xw/0x540:5472x3618/432x243/filters:format(jpg)/2026/12/20/6b27744227574582476771.jpg"
-    },
-    {
-      "titre": "Funérailles de Raoni, statue en or de Trump, soldats ukrainiens libérés : la semaine en images",
-      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261220-fun%C3%A9railles-de-raoni-statue-en-or-de-trump-soldats-ukrainiens-lib%C3%A9r%C3%A9s-la-semaine-en-images",
-      "source": "France 24",
-      "date": "2026-12-20T11:33:19+01:00",
-      "resume": "Un récapitulatif en images des faits marquants de la semaine met en lumière plusieurs actualités internationales et culturelles. Parmi elles figurent les funérailles du dirigeant autochtone amazonien Raoni Metuktire, la présentation d'une statue en or de Donald Trump lors du G20 à Miami, ainsi que le retour en Ukraine de soldats libérés par la Russie.",
-      "contexte": "Ce type de sélection hebdomadaire permet de brasser des sujets mémoriels, diplomatiques et géopolitiques qui ont marqué les derniers jours. Ces événements illustrent la diversité des grands dossiers mondiaux, qu'il s'agisse des droits des peuples autochtones, des soubresauts de la diplomatie américaine ou du conflit en Ukraine.",
-      "image": "https://s.france24.com/media/display/277069d2-fac5-11f1-9a50-b345180e84f4/w:1024/p:16x9/AP26350660668675.jpg"
-    },
-    {
-      "titre": "Vie chère en France, la mobilisation s’essouffle à l’approche de Noël",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261220-vie-ch%C3%A8re-en-france-la-mobilisation-s-essouffle-%C3%A0-l-approche-de-no%C3%ABl",
-      "source": "France 24",
-      "date": "2026-12-20T11:32:58+01:00",
-      "resume": "Environ 73 000 personnes ont manifesté en France contre la vie chère, selon les chiffres officiels de la police. La mobilisation semble toutefois marquer le pas et perdre en intensité à l'approche des fêtes de fin d'année. Dans les centres-villes et les zones commerciales, les forces de l'ordre maintiennent un dispositif renforcé pour sécuriser les commerces et les clients.",
-      "contexte": "Les mouvements sociaux liés au pouvoir d'achat peinent traditionnellement à mobiliser massivement à l'approche de la période de Noël, éclipsés par les préparatifs familiaux et les vacances. Le maintien d'un encadrement policier répond à la volonté des autorités de prévenir tout débordement en zone commerciale tout en rassurant les commerçants.",
-      "image": "https://s.france24.com/media/display/b6828810-fc5c-11f1-b87a-216aed18483f/w:1024/p:16x9/FR-20261220-101217-101326-CS.jpg"
-    },
-    {
-      "titre": "Liverpool renoue avec la victoire avec un doublé de Cody Gakpo contre Tottenham",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261220-liverpool-renoue-avec-la-victoire-avec-un-doubl%C3%A9-de-cody-gakpo-contre-tottenham",
-      "source": "France 24",
-      "date": "2026-12-20T11:32:24+01:00",
-      "resume": "L'équipe de Liverpool s'est imposée face à Tottenham sur le score de 2 à 1. Cette victoire permet au club de renouer avec le succès et de retrouver la troisième place du classement. L'attaquant Cody Gakpo s'est illustré en inscrivant un doublé, ses premiers buts depuis la première journée de championnat.",
-      "contexte": "Dans les championnats européens de football, la période hivernale est souvent cruciale pour s'installer dans le haut du classement. Les performances individuelles des attaquants, comme le doublé de Cody Gakpo, sont déterminantes pour redynamiser une équipe en quête de régularité.",
-      "image": "https://s.france24.com/media/display/272add78-fc22-11f1-95b4-dda51d11c6f2/w:1024/p:16x9/J24-Liverpool-1.jpg"
-    },
-    {
-      "titre": "\"On se voit trop peu pour se prendre la tête\" : à l'approche de la présidentielle, ces Français ont décidé de ne pas parler politique à Noël",
-      "lien": "https://www.franceinfo.fr/decouverte/noel/temoignages-on-se-voit-trop-peu-pour-se-prendre-la-tete-a-l-approche-de-la-presidentielle-ces-francais-ont-decide-de-ne-pas-parler-politique-a-noel_8321700.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-20T11:29:20+01:00",
-      "resume": "À l'approche des fêtes de fin d'année et dans le contexte d'une élection présidentielle, plusieurs Français ont choisi d'éviter d'aborder les sujets politiques lors des repas de famille. Cette décision vise à prévenir les tensions et les fractures potentielles au sein des foyers. Si cette stratégie garantit des moments plus apaisés, elle témoigne également d'une lassitude ou d'une peur du conflit au sujet des clivages du pays.",
-      "contexte": "L'évitement de la politique en famille est un classique des périodes électorales, illustrant la difficulté de débattre sereinement de sujets polarisants dans la sphère intime. C'est le reflet d'une société où les opinions divergentes peuvent altérer les relations personnelles, poussant certains à privilégier l'harmonie festive.",
-      "image": "https://www.franceinfo.fr/pictures/mf-5wQZJr_yc1qsRbUvWR9-49Ik/0x580:5568x3712/432x243/filters:format(jpg)/2026/12/09/6b1976a561c34107295414.jpg"
-    },
-    {
-      "titre": "Un homme tué par balles et deux autres blessés près d'un point de deal à Lille",
-      "lien": "https://www.franceinfo.fr/societe/drogue/un-homme-tue-par-balles-et-deux-autres-blesses-pres-d-un-point-de-deal-a-lille_8337411.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-20T11:23:54+01:00",
-      "resume": "Un homme a été tué par balles et deux autres ont été blessés à proximité d'un point de deal à Lille. Une enquête criminelle a été immédiatement ouverte par la justice des chefs d'homicide et tentatives d'homicide en bande organisée, ainsi que pour association de malfaiteurs criminelle.",
-      "contexte": "Ce type de fait divers s'inscrit généralement dans la problématique des règlements de comptes liés au trafic de stupéfiants dans les zones urbaines. L'ouverture d'une enquête en bande organisée souligne l'implication présumée de réseaux criminels structurés dans ces violences armées.",
-      "image": "https://www.franceinfo.fr/pictures/KJ9VnoR6OZpIjSDfqbJKRorNCWA/0x695:6660x4442/432x243/filters:format(jpg)/2026/12/20/6b27aad779c4c914805903.jpg"
+      "date": "2026-12-20T16:00:11+01:00",
+      "resume": "À l'occasion de la commémoration de l'abolition de l'esclavage à La Réunion, survenue en 1848, des historiens et enseignants réclament une meilleure prise en compte de la mémoire locale. Ils demandent d'intégrer pleinement l'histoire de la traite négrière dans les colonies françaises de l'océan Indien, comme La Réunion et Maurice, aux programmes scolaires et au récit national.",
+      "contexte": "La mémoire de l'esclavage et de la traite en France s'est longtemps concentrée prioritairement sur le commerce triangulaire dans l'Atlantique et les Antilles. Les spécialistes de l'océan Indien militent pour combler ce décalage mémoriel, rappelant que les flux d'esclaves venus d'Afrique de l'Est et de Madagascar ont façonné de manière déterminante le peuplement, la culture et l'histoire des îles Mascareignes.",
+      "image": "https://img.lemde.fr/2026/12/16/500/0/6000/3000/644/322/60/0/b734c92_upload-1-b8cfrrmeyiss-cbi1363159.jpg"
     }
   ],
   "culture": [
@@ -276,114 +285,114 @@
   ],
   "quiz_jour": [
     {
-      "id": "649007d2c2",
+      "id": "121a3c4ac4",
       "date": "2026-12-20",
       "type": "actu",
-      "question": "Quel mouvement politique était particulièrement visé par le projet d'attaque terroriste préparé par deux adolescents arrêtés en novembre ?",
+      "question": "Quel âge ont les deux adolescents mis en examen pour projet d'attentat au nom du nihilisme violent ?",
       "choix": [
-        "Les Républicains",
-        "Le Rassemblement national",
-        "La France insoumise",
-        "Renaissance"
+        "15 et 16 ans",
+        "17 et 18 ans",
+        "19 et 20 ans",
+        "21 et 22 ans"
       ],
-      "reponse": 2,
-      "explication": "Les deux adolescents mis en examen sont soupçonnés d'avoir planifié une attaque violente ciblant notamment le siège de La France insoumise.",
-      "lien": "https://www.lemonde.fr/societe/article/2026/12/20/deux-adolescents-ecroues-pour-avoir-elabore-un-projet-d-attaque-terroriste-visant-notamment-le-siege-de-la-france-insoumise_6823737_3224.html",
-      "image": "https://img.lemde.fr/2026/11/24/554/0/2752/1376/644/322/60/0/ff1db29_upload-1-lcnqbh1j387z-image0-19.jpeg"
+      "reponse": 1,
+      "explication": "L'article indique qu'il s'agit de deux adolescents de 17 et 18 ans.",
+      "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/9W-cATAL3R9fuBnjPknDNZwklRw/432x243/filters:format(jpg)/2026/11/17/6afc2174e55b8503036691.jpg"
     },
     {
-      "id": "cd7a8e9179",
+      "id": "2a36fc0cba",
       "date": "2026-12-20",
       "type": "actu",
-      "question": "Au Bangladesh, des violences ont éclaté en raison du projet de retour d'exil de quelle personnalité politique ?",
+      "question": "Combien de partisans du Hezbollah ont manifesté au Liban selon l'article ?",
       "choix": [
-        "Tarique Rahman",
-        "Muhammad Yunus",
-        "Khaleda Zia",
-        "Sheikh Hasina"
+        "Plus de 50 000",
+        "Plus de 150 000",
+        "Plus de 100 000",
+        "Plus de 300 000"
+      ],
+      "reponse": 1,
+      "explication": "Le texte précise que plus de 150 000 partisans du Hezbollah se sont rassemblés.",
+      "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/plus-de-150-000-partisans-du-hezbollah-manifestent-au-liban_8337654.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/JCHDwEkjucdzK9megrsY5EM_1eI/0x421:8087x4970/432x243/filters:format(jpg)/2026/12/20/6b27f09574e96868595773.jpg"
+    },
+    {
+      "id": "1bb06a5b4e",
+      "date": "2026-12-20",
+      "type": "actu",
+      "question": "Comment est appelée la mesure visant à pénaliser les patients ne se rendant pas à leurs rendez-vous médicaux ?",
+      "choix": [
+        "Taxe lapin",
+        "Pénalité de consultation",
+        "Forfait absence",
+        "Amende médicale"
+      ],
+      "reponse": 0,
+      "explication": "Le dispositif évoqué pour sanctionner les rendez-vous non honorés est surnommé la « taxe lapin ».",
+      "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/taxe-lapin-faudra-t-il-bientot-payer-si-l-on-ne-se-rend-pas-a-un-rendez-vous-medical_8337597.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/8DEXLcTUFjJ-tEIG-IqYEWOdBUs/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/20/6b27de179b366440390354.jpg"
+    },
+    {
+      "id": "174996d7f6",
+      "date": "2026-12-20",
+      "type": "actu",
+      "question": "Quel pays est pointé du doigt par le renseignement américain concernant une explosion mortelle dans un site d'armement en Serbie ?",
+      "choix": [
+        "La Corée du Nord",
+        "L'Iran",
+        "La Russie",
+        "La Chine"
+      ],
+      "reponse": 2,
+      "explication": "Selon le New York Times, le renseignement américain pointe du doigt la responsabilité de la Russie.",
+      "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/explosion-en-serbie-la-russie-pointee-du-doigt-par-le-renseignement-americain_8337588.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/6GqGZETHALgVziBtBiSM3_UAF-s/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/20/6b27da701eba9242720749.jpg"
+    },
+    {
+      "id": "311d95a0f1",
+      "date": "2026-12-20",
+      "type": "actu",
+      "question": "Quel ministre français a appelé au retrait des forces israéliennes du Liban lors d'une visite officielle ?",
+      "choix": [
+        "Gérald Darmanin",
+        "Sébastien Lecornu",
+        "Bruno Le Maire",
+        "Jean-Noël Barrot"
       ],
       "reponse": 3,
-      "explication": "Des affrontements meurtriers ont eu lieu entre les forces de l'ordre et des partisans de l'ancienne Première ministre Sheikh Hasina, qui envisageait de rentrer d'Inde.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261220-au-bangladesh-huit-morts-dans-des-affrontements-autour-du-retour-de-sheikh-hasina",
-      "image": "https://s.france24.com/media/display/a7e70fd2-fc62-11f1-ade9-dda51d11c6f2/w:1024/p:16x9/FR-20261220-110708-110831-CS.jpg"
+      "explication": "Il s'agit de Jean-Noël Barrot, ministre des Affaires étrangères.",
+      "lien": "https://www.franceinfo.fr/monde/israel/en-visite-en-israel-le-chef-de-la-diplomatie-francaise-appelle-au-retrait-des-forces-israeliennes-du-liban_8337639.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/aN4OEiwJ7Q03RGpqXut_V93QMZA/0x0:6198x3486/432x243/filters:format(jpg)/2026/12/20/6b27edbe20210199958505.jpg"
     },
     {
-      "id": "7faecb26b8",
-      "date": "2026-12-20",
-      "type": "actu",
-      "question": "Combien de personnes ont été exécutées en Jordanie lors de la plus importante vague de condamnations à mort dans le pays depuis 2017 ?",
-      "choix": [
-        "Neuf",
-        "Quinze",
-        "Vingt-deux",
-        "Cinq"
-      ],
-      "reponse": 0,
-      "explication": "La Jordanie a procédé à l'exécution de neuf condamnés, dont les auteurs d'une attaque perpétrée contre une église.",
-      "lien": "https://www.franceinfo.fr/monde/moyen-orient/neuf-personnes-executees-en-jordanie-dont-les-auteurs-de-l-attaque-d-une-eglise_8337201.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/9ZNXUa_O-HDlAhbVeM8mByJRnU0/0x176:3000x1863/432x243/filters:format(jpg)/2026/12/20/6b278eb89c3f0703387514.jpg"
-    },
-    {
-      "id": "7b4b2e5469",
-      "date": "2026-12-20",
-      "type": "actu",
-      "question": "Sur une île inhabitée de quel pays plus de 120 migrants ont-ils été secourus avant l'ouverture d'une enquête pour traite d'êtres humains ?",
-      "choix": [
-        "Les Philippines",
-        "L'Indonésie",
-        "La Thaïlande",
-        "La Malaisie"
-      ],
-      "reponse": 2,
-      "explication": "Plus de 120 migrants, dont des Rohingyas, ont été retrouvés sur une île inhabitée au large de Krabi, dans le sud de la Thaïlande.",
-      "lien": "https://www.france24.com/fr/asie-pacifique/20261220-plus-de-120-migrants-decouverts-sur-ile-inhabitee-en-thailande",
-      "image": "https://s.france24.com/media/display/c4676d20-fc60-11f1-8eac-216aed18483f/w:1024/p:16x9/AFP-20180401-13J33X-v1-HighRes-ThailandMyanmarBangladeshRohingyaRefugee.jpg"
-    },
-    {
-      "id": "1365325962",
-      "date": "2026-12-20",
-      "type": "actu",
-      "question": "Quel joueur a offert la victoire à Liverpool contre Tottenham en inscrivant un doublé ?",
-      "choix": [
-        "Cody Gakpo",
-        "Mohamed Salah",
-        "Luis Díaz",
-        "Darwin Núñez"
-      ],
-      "reponse": 0,
-      "explication": "Cody Gakpo a marqué un doublé pour permettre à Liverpool de s'imposer 2-1 face à Tottenham.",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261220-liverpool-renoue-avec-la-victoire-avec-un-doubl%C3%A9-de-cody-gakpo-contre-tottenham",
-      "image": "https://s.france24.com/media/display/272add78-fc22-11f1-95b4-dda51d11c6f2/w:1024/p:16x9/J24-Liverpool-1.jpg"
-    },
-    {
-      "id": "99be259496",
+      "id": "49f886c9c0",
       "date": "2026-12-20",
       "type": "culture",
-      "question": "À quelle république soviétique le Haut-Karabagh avait-il été rattaché avec un statut d'oblast autonome dans les années 1920 ?",
+      "question": "À quelle politique de délimitation des frontières les tensions contemporaines du Haut-Karabagh sont-elles en grande partie rattachées ?",
       "choix": [
-        "La RSFS de Russie",
-        "La RSS de Géorgie",
-        "La RSS d'Arménie",
-        "La RSS d'Azerbaïdjan"
+        "Celle du pouvoir soviétique dans les années 1920",
+        "Celle de l'Empire ottoman dans les années 1910",
+        "Celle de l'Empire russe au XIXe siècle",
+        "Celle de l'ONU après la Seconde Guerre mondiale"
       ],
-      "reponse": 3,
-      "explication": "Dans les années 1920, le pouvoir soviétique a décidé d'intégrer le Haut-Karabagh, région alors majoritairement peuplée d'Arméniens, à la RSS d'Azerbaïdjan en tant qu'oblast autonome.",
+      "reponse": 0,
+      "explication": "Les tensions trouvent leur origine dans la politique de délimitation menée par le pouvoir soviétique dans les années 1920.",
       "lien": "",
       "image": ""
     },
     {
-      "id": "e5880fa501",
+      "id": "aded9134e7",
       "date": "2026-12-20",
       "type": "culture",
-      "question": "De quel système de communication Joseph Woodland s'est-il inspiré pour concevoir le premier concept de code-barres ?",
+      "question": "Quel système de communication a directement inspiré Joseph Woodland pour concevoir le code-barres ?",
       "choix": [
-        "Le sémaphore de Chappe",
-        "L'alphabet Braille",
+        "Le sémaphore",
         "Le code Morse",
-        "Le système binaire"
+        "Le pavillon maritime",
+        "Le braille"
       ],
-      "reponse": 2,
-      "explication": "Joseph Woodland a imaginé le code-barres en étirant les points et les traits du code Morse pour en faire des lignes parallèles.",
+      "reponse": 1,
+      "explication": "Joseph Woodland s'est directement inspiré du code Morse en étirant les points et les traits pour créer les lignes parallèles du code-barres.",
       "lien": "",
       "image": ""
     }
