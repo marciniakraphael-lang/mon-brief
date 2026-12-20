@@ -1,111 +1,6 @@
 {
   "questions": [
     {
-      "id": "e06c02d3a2",
-      "date": "2026-11-01",
-      "type": "culture",
-      "question": "Quels sont les deux micro-États souverains entièrement enclavés à l'intérieur du territoire de l'Italie ?",
-      "choix": [
-        "Monaco et le Vatican",
-        "Le Liechtenstein et le Vatican",
-        "Le Vatican et Saint-Marin",
-        "Saint-Marin et Andorre"
-      ],
-      "reponse": 2,
-      "explication": "L'Italie a la particularité géographique d'abriter deux enclaves souveraines sur son sol : la Cité du Vatican et la République de Saint-Marin.",
-      "lien": ""
-    },
-    {
-      "id": "89bd3715f0",
-      "date": "2026-11-01",
-      "type": "actu",
-      "question": "Quel événement dramatique s'est produit en Floride selon le ministre des Transports ?",
-      "choix": [
-        "Un carambolage impliquant plusieurs bus",
-        "Le crash d'un petit avion privé",
-        "Le déraillement d'un train de marchandises",
-        "Le naufrage d'un ferry"
-      ],
-      "reponse": 1,
-      "explication": "Un petit avion privé s'est écrasé en Floride, causant la mort de neuf personnes.",
-      "lien": "https://www.lemonde.fr/international/article/2026/11/01/le-crash-d-un-petit-avion-prive-en-floride-fait-neuf-morts-selon-le-ministre-des-transports_6804672_3210.html"
-    },
-    {
-      "id": "1e4e973928",
-      "date": "2026-11-01",
-      "type": "actu",
-      "question": "Quelle fonction Pierre-Olivier Costa a-t-il retrouvé à Marseille ?",
-      "choix": [
-        "La mairie de secteur",
-        "La direction du théâtre national",
-        "La direction générale de l'Opéra de Marseille",
-        "La présidence du Mucem"
-      ],
-      "reponse": 3,
-      "explication": "Pierre-Olivier Costa a retrouvé ses fonctions de président du Mucem à Marseille après avoir été suspendu fin juin.",
-      "lien": "https://www.lemonde.fr/societe/article/2026/11/01/pierre-olivier-costa-retrouve-la-presidence-du-mucem-apres-sa-suspension_6804671_3224.html"
-    },
-    {
-      "id": "0c680f0e9d",
-      "date": "2026-11-01",
-      "type": "actu",
-      "question": "Combien de personnes ont été interpellées en France lors des manifestations du 31 octobre ?",
-      "choix": [
-        "432 personnes",
-        "779 personnes",
-        "1205 personnes",
-        "154 personnes"
-      ],
-      "reponse": 1,
-      "explication": "Le ministère de l'Intérieur a communiqué un bilan définitif de 779 interpellations sur l'ensemble du territoire.",
-      "lien": "https://www.franceinfo.fr/economie/greve/direct-mobilisation-sociale-la-jeunesse-ne-lache-pas-declare-la-porte-parole-de-l-union-etudiante-au-lendemain-des-manifestations-du-31-octobre_8262449.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "f3ff08ffa8",
-      "date": "2026-11-01",
-      "type": "actu",
-      "question": "Lors de quelle course nautique Violette Dorange est-elle entrée en collision avec Romain Pilliard ?",
-      "choix": [
-        "La Route du Rhum",
-        "La Transat Jacques Vabre",
-        "Le Vendée Globe",
-        "La Solitaire du Figaro"
-      ],
-      "reponse": 0,
-      "explication": "L'incident a eu lieu lors de la course de la Route du Rhum lorsque la navigatrice a percuté le multicoque de Romain Pilliard.",
-      "lien": "https://www.franceinfo.fr/sports/voile/route-du-rhum/route-du-rhum-violette-dorange-entre-en-collision-avec-le-bateau-de-romain-pilliard-mais-continue-sa-route_8263178.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "c36274f130",
-      "date": "2026-11-01",
-      "type": "actu",
-      "question": "Qui a remporté l'élection présidentielle en Bulgarie selon les premiers sondages à la sortie des urnes ?",
-      "choix": [
-        "Bojidar Dimitrov",
-        "Ekaterina Zakharieva",
-        "Krassimir Karakatchanov",
-        "Iliana Iotova"
-      ],
-      "reponse": 3,
-      "explication": "Iliana Iotova est donnée gagnante de l'élection présidentielle en Bulgarie selon les sondages à la sortie des urnes.",
-      "lien": "https://www.lemonde.fr/international/article/2026/11/01/presidentielle-en-bulgarie-iliana-iotova-remporte-l-election-selon-plusieurs-sondages-a-la-sortie-des-urnes_6804603_3210.html"
-    },
-    {
-      "id": "760fe27b38",
-      "date": "2026-11-01",
-      "type": "culture",
-      "question": "Lors de quel événement la distance exacte du marathon a-t-elle été fixée à sa longueur actuelle ?",
-      "choix": [
-        "Les Jeux olympiques de Paris en 1900",
-        "La bataille de Marathon dans l'Antiquité",
-        "Les Jeux olympiques d'Athènes en 1896",
-        "Le marathon de Londres"
-      ],
-      "reponse": 3,
-      "explication": "C'est lors du marathon de Londres que la distance a été portée à sa longueur actuelle pour que la famille royale puisse assister à l'arrivée.",
-      "lien": ""
-    },
-    {
       "id": "99fa5bba7d",
       "date": "2026-11-01",
       "type": "culture",
@@ -9484,6 +9379,118 @@
       ],
       "reponse": 1,
       "explication": "Ayant mangé des grains de grenade dans le royaume d'Hadès, Perséphone reste liée au monde souterrain et doit y passer une partie de l'année.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "649007d2c2",
+      "date": "2026-12-20",
+      "type": "actu",
+      "question": "Quel mouvement politique était particulièrement visé par le projet d'attaque terroriste préparé par deux adolescents arrêtés en novembre ?",
+      "choix": [
+        "Les Républicains",
+        "Le Rassemblement national",
+        "La France insoumise",
+        "Renaissance"
+      ],
+      "reponse": 2,
+      "explication": "Les deux adolescents mis en examen sont soupçonnés d'avoir planifié une attaque violente ciblant notamment le siège de La France insoumise.",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/20/deux-adolescents-ecroues-pour-avoir-elabore-un-projet-d-attaque-terroriste-visant-notamment-le-siege-de-la-france-insoumise_6823737_3224.html",
+      "image": "https://img.lemde.fr/2026/11/24/554/0/2752/1376/644/322/60/0/ff1db29_upload-1-lcnqbh1j387z-image0-19.jpeg"
+    },
+    {
+      "id": "cd7a8e9179",
+      "date": "2026-12-20",
+      "type": "actu",
+      "question": "Au Bangladesh, des violences ont éclaté en raison du projet de retour d'exil de quelle personnalité politique ?",
+      "choix": [
+        "Tarique Rahman",
+        "Muhammad Yunus",
+        "Khaleda Zia",
+        "Sheikh Hasina"
+      ],
+      "reponse": 3,
+      "explication": "Des affrontements meurtriers ont eu lieu entre les forces de l'ordre et des partisans de l'ancienne Première ministre Sheikh Hasina, qui envisageait de rentrer d'Inde.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261220-au-bangladesh-huit-morts-dans-des-affrontements-autour-du-retour-de-sheikh-hasina",
+      "image": "https://s.france24.com/media/display/a7e70fd2-fc62-11f1-ade9-dda51d11c6f2/w:1024/p:16x9/FR-20261220-110708-110831-CS.jpg"
+    },
+    {
+      "id": "7faecb26b8",
+      "date": "2026-12-20",
+      "type": "actu",
+      "question": "Combien de personnes ont été exécutées en Jordanie lors de la plus importante vague de condamnations à mort dans le pays depuis 2017 ?",
+      "choix": [
+        "Neuf",
+        "Quinze",
+        "Vingt-deux",
+        "Cinq"
+      ],
+      "reponse": 0,
+      "explication": "La Jordanie a procédé à l'exécution de neuf condamnés, dont les auteurs d'une attaque perpétrée contre une église.",
+      "lien": "https://www.franceinfo.fr/monde/moyen-orient/neuf-personnes-executees-en-jordanie-dont-les-auteurs-de-l-attaque-d-une-eglise_8337201.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/9ZNXUa_O-HDlAhbVeM8mByJRnU0/0x176:3000x1863/432x243/filters:format(jpg)/2026/12/20/6b278eb89c3f0703387514.jpg"
+    },
+    {
+      "id": "7b4b2e5469",
+      "date": "2026-12-20",
+      "type": "actu",
+      "question": "Sur une île inhabitée de quel pays plus de 120 migrants ont-ils été secourus avant l'ouverture d'une enquête pour traite d'êtres humains ?",
+      "choix": [
+        "Les Philippines",
+        "L'Indonésie",
+        "La Thaïlande",
+        "La Malaisie"
+      ],
+      "reponse": 2,
+      "explication": "Plus de 120 migrants, dont des Rohingyas, ont été retrouvés sur une île inhabitée au large de Krabi, dans le sud de la Thaïlande.",
+      "lien": "https://www.france24.com/fr/asie-pacifique/20261220-plus-de-120-migrants-decouverts-sur-ile-inhabitee-en-thailande",
+      "image": "https://s.france24.com/media/display/c4676d20-fc60-11f1-8eac-216aed18483f/w:1024/p:16x9/AFP-20180401-13J33X-v1-HighRes-ThailandMyanmarBangladeshRohingyaRefugee.jpg"
+    },
+    {
+      "id": "1365325962",
+      "date": "2026-12-20",
+      "type": "actu",
+      "question": "Quel joueur a offert la victoire à Liverpool contre Tottenham en inscrivant un doublé ?",
+      "choix": [
+        "Cody Gakpo",
+        "Mohamed Salah",
+        "Luis Díaz",
+        "Darwin Núñez"
+      ],
+      "reponse": 0,
+      "explication": "Cody Gakpo a marqué un doublé pour permettre à Liverpool de s'imposer 2-1 face à Tottenham.",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261220-liverpool-renoue-avec-la-victoire-avec-un-doubl%C3%A9-de-cody-gakpo-contre-tottenham",
+      "image": "https://s.france24.com/media/display/272add78-fc22-11f1-95b4-dda51d11c6f2/w:1024/p:16x9/J24-Liverpool-1.jpg"
+    },
+    {
+      "id": "99be259496",
+      "date": "2026-12-20",
+      "type": "culture",
+      "question": "À quelle république soviétique le Haut-Karabagh avait-il été rattaché avec un statut d'oblast autonome dans les années 1920 ?",
+      "choix": [
+        "La RSFS de Russie",
+        "La RSS de Géorgie",
+        "La RSS d'Arménie",
+        "La RSS d'Azerbaïdjan"
+      ],
+      "reponse": 3,
+      "explication": "Dans les années 1920, le pouvoir soviétique a décidé d'intégrer le Haut-Karabagh, région alors majoritairement peuplée d'Arméniens, à la RSS d'Azerbaïdjan en tant qu'oblast autonome.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "e5880fa501",
+      "date": "2026-12-20",
+      "type": "culture",
+      "question": "De quel système de communication Joseph Woodland s'est-il inspiré pour concevoir le premier concept de code-barres ?",
+      "choix": [
+        "Le sémaphore de Chappe",
+        "L'alphabet Braille",
+        "Le code Morse",
+        "Le système binaire"
+      ],
+      "reponse": 2,
+      "explication": "Joseph Woodland a imaginé le code-barres en étirant les points et les traits du code Morse pour en faire des lignes parallèles.",
       "lien": "",
       "image": ""
     }
