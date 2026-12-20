@@ -1,391 +1,269 @@
 {
-  "date": "2026-12-19",
-  "mode": "evening",
-  "updated": "2026-12-19T21:57:01.181898+01:00",
+  "date": "2026-12-20",
+  "mode": "morning",
+  "updated": "2026-12-20T10:36:33.528768+01:00",
   "deja_presente": [
     {
-      "titre": "William Sheller, chanteur et compositeur à l’éclectisme délicat, est mort à l’âge de 80 ans",
-      "lien": "https://www.lemonde.fr/disparitions/article/2026/12/18/william-sheller-chanteur-et-compositeur-a-l-electisme-raisonne-est-mort-a-l-age-de-80-ans_6822797_3382.html",
-      "source": "Le Monde · franceinfo",
-      "date": "2026-12-18T10:33:24+01:00",
-      "resume": "Le chanteur et compositeur William Sheller est décédé à l'âge de 80 ans, a annoncé sa fille vendredi. Artiste emblématique des années 1970 et 1980, il était notamment l'auteur de titres renommés tels que « Un homme heureux », « Le Carnet à spirale » et « Les filles de l'aurore ». Le président de la République Emmanuel Macron a rendu hommage à un monument de la chanson française.",
-      "contexte": "Formé à la musique classique avant de s'orienter vers la variété, William Sheller s'était distingué par des compositions sophistiquées mêlant piano acoustique et pop symphonique. Sa disparition marque la perte d'une figure singulière de la scène musicale francophone qui a inspiré plusieurs générations d'auteurs-compositeurs. Ses œuvres demeurent des classiques du répertoire musical français contemporain.",
-      "image": "https://img.lemde.fr/2015/10/16/360/0/4320/2160/644/322/60/0/925a2ee_28480-bz7i51.jpg"
+      "titre": "Un incendie en cours sur un site industriel classé Seveso seuil haut dans le Bas-Rhin, les personnes à proximité invitées à se confiner",
+      "lien": "https://www.franceinfo.fr/faits-divers/incendie/un-incendie-en-cours-sur-un-site-industriel-classe-seveso-seuil-haut-dans-le-bas-rhin-les-personnes-a-proximite-invitees-a-se-confiner_8336301.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-19T10:21:06+01:00",
+      "resume": "Un incendie s'est déclaré sur un site industriel classé Seveso seuil haut situé dans le département du Bas-Rhin. Les forces de gendarmerie ont immédiatement mis en place un périmètre de sécurité autour de l'installation sinistrée. Les autorités ont invité les riverains et personnes se trouvant à proximité immédiate à rester confinés chez eux.",
+      "contexte": "Le statut Seveso seuil haut est attribué aux installations industrielles manipulant d'importantes quantités de produits dangereux, imposant des mesures de prévention strictes en cas d'accident. Les consignes de confinement sont généralement ordonnées par précaution pour éviter l'exposition des populations à d'éventuelles fumées toxiques. Les secours cherchent en priorité à maîtriser les flammes et à évaluer les risques chimiques dans l'environnement.",
+      "image": "https://www.franceinfo.fr/pictures/JBfyXVSeSGYUdIreDu6TP2hAc6w/0x0:5392x3033/432x243/filters:format(jpg)/2026/12/19/6b264c59838c5014623229.jpg"
     },
     {
-      "titre": "Stellantis met en pause 40 % de ses usines en Europe et aux Etats-Unis face à une demande anémique",
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/18/stellantis-met-en-pause-40-de-ses-usines-en-europe-et-aux-etats-unis-face-a-une-demande-anemique_6822796_3234.html",
+      "titre": "Bouygues Telecom, Iliad, Orange et Altice signent un \"accord engageant\" en vue de la vente de SFR, toujours soumise à autorisation",
+      "lien": "https://www.franceinfo.fr/economie/telecom/rachat-de-sfr/bouygues-telecom-iliad-orange-et-altice-signent-un-accord-engageant-en-vue-de-la-vente-de-sfr-toujours-soumise-a-autorisation_8336298.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo · Le Monde",
+      "date": "2026-12-19T10:14:55+01:00",
+      "resume": "Bouygues Telecom, Orange et Iliad (Free) ont conclu un accord définitif avec Altice pour le rachat de SFR. Cette cession de l'opérateur numéro deux en France s'élève à 20,35 milliards d'euros. La signature intervient après un compromis trouvé avec les syndicats de SFR sur le volet social au terme de six mois de négociations. L'opération reste toutefois soumise à l'autorisation des autorités compétentes.",
+      "contexte": "Cette transaction marque un tournant majeur pour le secteur des télécommunications français, qui pourrait passer de quatre à trois opérateurs principaux. Pour le groupe Altice, lourdement endetté, cette cession vise principalement à assainir ses finances. Les autorités de régulation devront désormais examiner l'impact d'un tel rapprochement sur la concurrence, les prix pour les consommateurs et le maintien de l'emploi.",
+      "image": "https://www.franceinfo.fr/pictures/jWroHoxkS4_ZMnEh1v3ElH101b4/0x30:1200x705/432x243/filters:format(jpg)/2026/12/19/6b264a50f266c927663059.jpg"
+    },
+    {
+      "titre": "\"Wikipédia fait face à de grands défis pour les années à venir\" explique le directeur exécutif de Wikimédia France.",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/wikipedia-fait-face-a-de-grands-defis-pour-les-annees-a-venir-explique-le-directeur-executif-de-wikimedia-france_8334834.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-19T10:00:02+01:00",
+      "resume": "À l'occasion des 25 ans d'existence de l'encyclopédie en ligne Wikipédia, le directeur exécutif de Wikimédia France, Remy Gerbet, s'est exprimé sur les défis futurs du site. Il a abordé les questions de la fiabilité des informations, de l'impact de l'intelligence artificielle et des pressions politiques, notamment d'extrême droite. Les thématiques de la sous-représentation des femmes parmi les contributeurs et du rôle des modérateurs ont également été évoquées.",
+      "contexte": "Wikipédia constitue l'une des plateformes de savoir collaboratif les plus consultées à l'échelle mondiale, fondée sur la gratuité et le bénévolat de ses rédacteurs. L'essor des modèles d'intelligence artificielle pose aujourd'hui un double défi : le pillage des contenus encyclopédiques pour entraîner des robots conversationnels et le risque d'inondation de la plateforme par des textes générés automatiquement. L'encyclopédie cherche à protéger la neutralité et la rigueur de ses contenus dans un climat d'infobésité.",
+      "image": "https://www.franceinfo.fr/pictures/ycolqBIK-6Zw-Ui-5PjdC79ArOc/0x0:900x1600/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/18/6b2502091f18d121606313.jpg"
+    },
+    {
+      "titre": "Washington autorise près de 7 milliards de dollars de vente d'armes à Israël",
+      "lien": "https://www.franceinfo.fr/monde/israel/washington-autorise-pres-de-7-milliards-de-dollars-de-vente-d-armes-a-israel_8336205.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-19T09:46:28+01:00",
+      "resume": "Le département d'État américain a approuvé treize ventes d'équipements militaires destinées à quatre pays alliés. Parmi ces transactions figure une autorisation de vente d'armes à Israël estimée à près de 7 milliards de dollars, selon des informations divulguées par le New York Times et une sénatrice démocrate. L'administration américaine n'a pas officialisé dans le détail les montants par pays bénéficiaire.",
+      "contexte": "Les États-Unis sont historiquement le premier bailleur d'aide militaire et fournisseur d'armes à destination d'Israël. Ces livraisons soulèvent régulièrement de vifs débats au sein de la classe politique américaine, notamment parmi l'aile gauche du Parti démocrate, concernant le respect du droit humanitaire dans les zones de conflit. Washington justifie généralement ces contrats au nom du droit d'Israël à assurer sa propre défense.",
+      "image": "https://www.franceinfo.fr/pictures/3gxij1WeNz6AVF_jytsmiaXgQoo/0x38:1200x713/432x243/filters:format(jpg)/2026/12/19/6b26437b0cb4b610982471.jpg"
+    },
+    {
+      "titre": "L’Allemagne signe l’acquisition de 50 % de KNDS et contrôle le groupe d’armement terrestre à parité avec la France",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/19/l-allemagne-signe-l-acquisition-de-50-de-knds-et-controle-le-groupe-d-armement-terrestre-a-parite-avec-la-france_6823397_3234.html",
       "source": "Le Monde",
-      "date": "2026-12-18T10:30:11+01:00",
-      "resume": "Le constructeur automobile Stellantis a annoncé la mise à l'arrêt temporaire de 40 % de ses usines situées en Europe et aux États-Unis en raison d'une demande jugée anémique. En France, les sites de production de Sochaux et de Mulhouse ferment leurs portes dès vendredi pour une durée de trois semaines, plaçant leurs salariés en chômage technique. Les installations italiennes de Fiat sont également durement frappées par cette suspension d'activité.",
-      "contexte": "L'industrie automobile occidentale subit un ralentissement marqué des ventes de véhicules neufs, aggravé par l'inflation et les incertitudes entourant la transition vers l'électrique. Face à des niveaux élevés de stocks et à des carnets de commandes en repli, les constructeurs réduisent généralement leur production pour limiter les coûts opérationnels. Cette mesure fragilise l'emploi industriel et fait peser de lourdes incertitudes sur les sous-traitants du secteur.",
-      "image": "https://img.lemde.fr/2026/11/24/518/0/6000/3000/644/322/60/0/f245869_ftp-1-sdwobilt1tkr-afp-d8hd963.jpg"
+      "date": "2026-12-19T09:40:24+01:00",
+      "resume": "L'État fédéral allemand a signé l'acquisition de 50 % du capital du groupe d'armement terrestre KNDS. L'Allemagne détient désormais cette entreprise stratégique à stricte parité avec l'État français. La ministre allemande de l'Économie a déclaré que cette entrée au capital vise à garantir sur le plan stratégique les capacités de défense du pays.",
+      "contexte": "KNDS est né du rapprochement entre le français Nexter et l'allemand Krauss-Maffei Wegmann, notamment au cœur de grands projets comme le char de combat européen du futur (MGCS). La participation directe de Berlin renforce l'assise institutionnelle de l'entreprise mais formalise un équilibre des pouvoirs souvent délicat à gérer entre les deux pays. Cela s'inscrit dans la volonté européenne de consolider son industrie de souveraineté militaire.",
+      "image": "https://img.lemde.fr/2026/12/18/684/0/8192/4096/644/322/60/0/f7e86c9_ftp-1-reb4veu43ogq-afp-e2xz9g7.jpg"
     },
     {
-      "titre": "Malgré la guerre, l'Ukraine rave encore",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/reporters/20261218-malgr%C3%A9-la-guerre-l-ukraine-rave-encore-techno",
-      "source": "France 24",
-      "date": "2026-12-18T10:27:29+01:00",
-      "resume": "Dans plusieurs villes d'Ukraine telles que Kiev et Kharkiv, la scène musicale techno continue de rassembler civils et militaires sur les pistes de danse. Malgré les bombardements, les coupures répétées d'électricité et les règles strictes de couvre-feu, la jeunesse ukrainienne maintient ces événements festifs. Ces rassemblements sont documentés comme une forme de résilience culturelle face au quotidien du conflit.",
-      "contexte": "Depuis le déclenchement de l'invasion russe en 2022, les citoyens ukrainiens cherchent des moyens d'échapper ponctuellement à la pression psychologique permanente causée par la guerre. Les initiatives artistiques et nocturnes adaptées aux contraintes de sécurité permettent de préserver un tissu social et des espaces d'expression collective. Ce phénomène souligne la volonté de la population de maintenir une vie culturelle active en dépit des hostilités.",
-      "image": "https://s.france24.com/media/display/04b51a22-fa44-11f1-af80-dda51d11c6f2/w:1024/p:16x9/rerplus-fr.png"
-    },
-    {
-      "titre": "En meeting en Guadeloupe, Jean-Luc Mélenchon s'inquiète de l'organisation de la présidentielle : \"Quand est-ce qu'on vote ? On ne sait pas\"",
-      "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-en-meeting-en-guadeloupe-jean-luc-melenchon-s-inquiete-de-la-bonne-tenue-de-l-election-menacee-selon-lui-de-chaos_8334453.html#xtor=RSS-3-[lestitres]",
+      "titre": "Au lendemain de l'adoption du budget pour 2027, Roland Lescure assure \"qu'on a rassuré les marchés et répondu aux crises\"",
+      "lien": "https://www.franceinfo.fr/economie/budget/video-au-lendemain-de-l-adoption-du-budget-pour-2027-roland-lescure-assure-qu-on-a-rassure-les-marches-et-repondu-aux-crises_8336274.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-18T10:24:03+01:00",
-      "resume": "En déplacement en Guadeloupe pour un meeting, Jean-Luc Mélenchon s'est publiquement interrogé jeudi sur les incertitudes entourant l'organisation et le calendrier de la prochaine élection présidentielle. Le candidat de La France insoumise a pointé le flou concernant les dates exactes du scrutin. Il a également lié ces interrogations aux décisions judiciaires attendues de la Cour de cassation relatives au pourvoi de Marine Le Pen.",
-      "contexte": "Le calendrier électoral français et les procédures judiciaires impliquant des responsables politiques majeurs alimentent régulièrement les discussions préélectorales. Les prises de position de l'opposition visent souvent à alerter sur la stabilité du cadre démocratique et la préparation logistique du vote. Ces interventions permettent également aux candidats déclarés de mobiliser leurs soutiens sur le terrain en amont des campagnes officielles.",
-      "image": "https://www.franceinfo.fr/pictures/-h7t8DCmWw68C1dr8E1TfUIemh8/0x0:7728x4347/432x243/filters:format(jpg)/2026/12/18/6b24c12a7f029261475250.jpg"
+      "date": "2026-12-19T09:27:42+01:00",
+      "resume": "Au lendemain du vote validant le budget de l'État pour 2027, le ministre français de l'Économie Roland Lescure a pris la parole pour défendre ce texte. Il a estimé que cette loi de finances permettait à la fois de rassurer les marchés financiers et de répondre aux crises actuelles. Le ministre a qualifié ce budget d'ambitieux et d'équilibré, affirmant que tous les acteurs contribuent à l'effort demandé.",
+      "contexte": "L'adoption des lois de finances constitue un moment politique et financier crucial, surveillé de près par les agences de notation et les investisseurs internationaux quant à la gestion de la dette publique. Face aux contraintes de déficit public en Europe, le gouvernement cherche à combiner rigueur budgétaire et maintien des investissements essentiels. Le compromis budgétaire reste souvent contesté par les oppositions qui dénoncent l'impact des mesures sur le pouvoir d'achat ou les services publics.",
+      "image": "https://www.franceinfo.fr/pictures/hffSY9akMp0Mz1py7lsT074qzyE/0x0:1089x612/432x243/filters:format(jpg)/2026/12/19/6b263f56581ca354851206.jpg"
     },
     {
-      "titre": "L'ancien champion du monde de boxe Anaclet Wamba est mort à l'âge de 66 ans",
-      "lien": "https://www.franceinfo.fr/sports/boxe/l-ancien-champion-du-monde-de-boxe-anaclet-wamba-est-mort-a-l-age-de-66-ans_8334714.html#xtor=RSS-3-[lestitres]",
+      "titre": "Emmanuel Macron a perçu près de 975 000 euros de revenus depuis mai 2022",
+      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-a-percu-pres-de-975-000-euros-de-revenus-depuis-mai-2022_8336199.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-18T10:18:45+01:00",
-      "resume": "L'ancien boxeur franco-congolais Anaclet Wamba est décédé à l'âge de 66 ans. Son corps sans vie a été découvert jeudi soir sur un chemin situé à Saint-Brieuc, dans le département des Côtes-d'Armor. Il avait acquis une renommée internationale en devenant champion du monde dans la catégorie des poids lourds-légers.",
-      "contexte": "Anaclet Wamba a marqué l'histoire de la boxe professionnelle dans les années 1990 en détenant le titre mondial WBC des lourds-légers, qu'il avait défendu victorieusement à plusieurs reprises. Établi en Bretagne depuis de nombreuses années, il était une personnalité respectée du monde des sports de combat en France comme en République du Congo. Les circonstances entourant son décès n'ont pas été détaillées.",
-      "image": "https://www.franceinfo.fr/pictures/3MihAeknkAlpgxYDpkeGB5zO4lM/0x15:2890x1641/432x243/filters:format(jpg)/2026/12/18/6b24f7481867f714191872.jpg"
+      "date": "2026-12-19T09:00:02+01:00",
+      "resume": "Selon des données publiques récemment consultables, Emmanuel Macron a perçu près de 975 000 euros de revenus au total depuis son investiture de mai 2022. L'essentiel de cette somme correspond aux indemnités associées à l'exercice de la charge présidentielle. Ces montants reflètent le traitement légal alloué au chef de l'État sur cette période.",
+      "contexte": "En France, les revenus et le patrimoine du chef de l'État font l'objet d'obligations légales strictes de déclaration gérées par la Haute Autorité pour la transparence de la vie publique (HATVP). Ces règles visent à prévenir tout conflit d'intérêts et à assurer l'honnêteté de la vie politique. Le salaire et les avantages accordés au président sont régis par un barème officiel fixé par la loi.",
+      "image": "https://www.franceinfo.fr/pictures/zBva-cBochXky2-ZwCZ_pUg7I5o/0x95:1200x770/432x243/filters:format(jpg)/2026/12/19/6b2638d499577668509149.jpg"
     },
     {
-      "titre": "L'Egypte va former la nouvelle police de Gaza, annonce le \"Conseil de paix\"",
-      "lien": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/l-egypte-va-former-la-nouvelle-police-de-gaza-annonce-le-conseil-de-paix_8334411.html#xtor=RSS-3-[lestitres]",
+      "titre": "\"Un acte de résistance à LFI\" : à Colmar, Marine Le Pen organise un banquet de Noël aux airs de Canon français",
+      "lien": "https://www.franceinfo.fr/politique/marine-le-pen/un-acte-de-resistance-a-lfi-a-colmar-marine-le-pen-organise-un-banquet-de-noel-aux-airs-de-canon-francais_8336232.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-18T10:15:55+01:00",
-      "resume": "L'Égypte prendra en charge la formation de la future force de police de la bande de Gaza, selon une annonce du « Conseil de paix » relayée par des diplomates. D'après l'émissaire américain Jared Kushner, près de 300 000 Palestiniens se sont déjà portés candidats pour intégrer cette unité sécuritaire. La création de cette institution découle des dispositions contenues dans le plan de paix porté par Donald Trump.",
-      "contexte": "La gestion de la sécurité intérieure et de l'administration civile à Gaza représente un enjeu fondamental pour tout scénario d'après-guerre et de stabilisation régionale. L'Égypte, frontalière de l'enclave palestinienne, joue un rôle traditionnel d'intermédiaire incontournable dans les questions de sécurité et de médiation politique. La mise en place d'une force de police locale encadrée par des partenaires extérieurs vise généralement à combler le vide institutionnel.",
-      "image": "https://www.franceinfo.fr/pictures/dRccY3kMYJu_Lf9XqNLW9sTGL5I/0x0:3000x1687/432x243/filters:format(jpg)/2026/12/18/6b24f9a44b3a3312436754.jpg"
-    },
-    {
-      "titre": "En Inde, au moins 42 mineurs sont morts dans un coup de grisou",
-      "lien": "https://www.france24.com/fr/asie-pacifique/20261218-inde-au-moins-42-mineurs-meurent-dans-coup-de-grisou-mine-charbon-explosion-recherches-secours",
-      "source": "France 24",
-      "date": "2026-12-18T10:15:36+01:00",
-      "resume": "Au moins 42 mineurs ont perdu la vie en Inde à la suite d'un coup de grisou survenu dans une mine de charbon, selon le bilan communiqué vendredi par les autorités locales. L'explosion, causée par une importante accumulation de gaz méthane souterrain, s'était produite dimanche dernier. Les équipes de secours poursuivent leurs opérations d'inspection dans les galeries, bien que les espoirs de retrouver des survivants soient désormais anéantis.",
-      "contexte": "Les coups de grisou constituent l'un des risques majeurs de l'exploitation houillère lorsque les systèmes de ventilation et de surveillance des gaz sont défaillants. En Inde, le charbon demeure la source principale de production d'électricité, entraînant une forte cadence d'extraction dans des infrastructures parfois vétustes. Cette catastrophe rappelle les défis persistants en matière de sécurité du travail dans le secteur extractif du pays.",
-      "image": "https://s.france24.com/media/display/a3b6d7b4-fab7-11f1-891f-93f4f5b28d02/w:1024/p:16x9/AP26351446050282.jpg"
-    },
-    {
-      "titre": "EN DIRECT, présidentielle 2027 : « Les plus de 65 ans rejettent l’offre partisane du RN, mais ils participent de la demande autoritaire qui porte le parti »",
-      "lien": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-si-marine-le-pen-prend-le-pouvoir-elle-sera-celle-qui-distribue-les-postes_6822762_823448.html",
-      "source": "Le Monde",
-      "date": "2026-12-18T10:08:19+01:00",
-      "resume": "Une enquête d'opinion menée par l'institut Verian pour Le Monde révèle que les citoyens de plus de 65 ans rejettent majoritairement l'offre partisane du Rassemblement national, tout en adhérant à une demande d'autorité. Cette publication intervient à quatre mois du scrutin présidentiel français de 2027. L'historien Nicolas Lebourg a apporté des analyses sur la sociologie de l'électorat et l'image du parti d'extrême droite.",
-      "contexte": "L'électorat âgé constitue traditionnellement l'un des segments démographiques qui vote le plus fidèlement lors des scrutins présidentiels français. Bien que sensibles aux thématiques d'ordre ou de sécurité, les retraités ont historiquement manifesté une méfiance marquée envers les partis nationalistes et leurs propositions économiques. L'évolution de ce groupe électoral représente un enjeu décisif pour l'ensemble des forces politiques en compétition.",
-      "image": "https://img.lemde.fr/2026/12/16/500/0/6000/3000/644/322/60/0/801d3a9_upload-1-aftz9yhdqe1t-cbi1363182.jpg"
-    },
-    {
-      "titre": "Ce qu'il faut savoir sur la Chambre des Lords, que le Premier ministre britannique veut abolir",
-      "lien": "https://www.france24.com/fr/ce-qu-il-faut-savoir-sur-chambre-lords-premier-ministre-britannique-veut-abolir",
-      "source": "France 24",
-      "date": "2026-12-18T09:55:28+01:00",
-      "resume": "Le Premier ministre britannique Andy Burnham a présenté jeudi un vaste plan incluant la volonté d'abolir la Chambre des lords, chambre haute du Parlement du Royaume-Uni. Son projet prévoit de la remplacer par un Sénat élu, marquant ainsi une rupture majeure pour cette institution en place sous sa forme actuelle depuis 1801. Les propositions du chef du gouvernement ont immédiatement suscité de vifs débats au sein de la classe politique et dans la presse.",
-      "contexte": "La Chambre des lords est depuis longtemps critiquée pour son caractère non élu, ses membres étant principalement nommés à vie ou issus de l'aristocratie héréditaire. Les partisans d'une réforme démocratique estiment généralement qu'une seconde chambre élue renforcerait la légitimité populaire et la représentativité territoriale. Toutefois, ce type de refonte constitutionnelle fait souvent face à de fortes résistances politiques et juridiques au Royaume-Uni.",
-      "image": "https://s.france24.com/media/display/9414c6ae-fa58-11f1-83a8-dda51d11c6f2/w:1024/p:16x9/AP24289479339834.jpg"
+      "date": "2026-12-19T08:39:55+01:00",
+      "resume": "Marine Le Pen a réuni près de 2 000 personnes vendredi soir à Colmar lors d'un banquet de Noël inspiré des traditions du Canon français. La dirigeante politique a qualifié cet événement d'acte de résistance face à La France insoumise. Les participants rassemblés autour de longues tables ont célébré à cette occasion les traditions et l'art de vivre français.",
+      "contexte": "Ce type de rassemblement festif s'inscrit dans la stratégie politique du Rassemblement national visant à valoriser les traditions régionales et chrétiennes face à ce qu'il décrit comme un recul culturel. L'opposition frontale avec la gauche de LFI reste un axe majeur de communication du parti à l'approche des échéances électorales nationales. Ces événements permettent également de mobiliser la base militante dans une atmosphère conviviale.",
+      "image": "https://www.franceinfo.fr/pictures/3GpV_JlyUnUywNYpr07CAGrGVb8/0x62:1200x737/432x243/filters:format(jpg)/2026/12/19/6b26278ac3757972452246.jpg"
     }
   ],
   "depuis_hier": [
     {
-      "titre": "Euro de handball : les Bleues réalisent l'exploit en éliminant la Norvège (33-32), meilleure nation mondiale, et se qualifient pour la finale",
-      "lien": "https://www.franceinfo.fr/sports/handball/euro-de-handball-les-bleues-realisent-l-exploit-en-eliminant-la-norvege-33-32-meilleure-nation-mondiale-et-se-qualifient-pour-la-finale_8335812.html#xtor=RSS-3-[lestitres]",
+      "titre": "Le dessinateur François Walthéry, créateur de \"Natacha\" et figure majeure de l’histoire du Journal \"Spirou\", est mort à l'âge de 80 ans",
+      "lien": "https://www.franceinfo.fr/culture/bd/le-dessinateur-francois-walthery-createur-de-natacha-et-figure-majeure-de-l-histoire-du-journal-spirou-est-mort-a-l-age-de-80-ans_8336715.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-18T23:58:44+01:00",
-      "resume": "L'équipe de France féminine de handball s'est qualifiée pour la finale du championnat d'Europe en battant la Norvège sur le score de 33 à 32. Les Bleues ont ainsi éliminé la meilleure nation mondiale, triple tenante du titre continental. Elles affronteront l'Allemagne lors de la finale pour tenter de remporter le trophée.",
-      "contexte": "La Norvège et la France dominent le handball féminin international depuis plusieurs décennies, se disputant régulièrement les titres majeurs mondiaux et olympiques. Cette victoire constitue une performance de premier plan pour les Françaises face à leur rivale historique. Une victoire en finale permettrait d'enrichir le palmarès déjà prestigieux de cette sélection nationale.",
-      "image": "https://www.franceinfo.fr/pictures/7aRJWW36DSUIJHBgl8-y8Oi_s_c/0x0:1200x675/432x243/filters:format(jpg)/2026/12/18/6b25a3b711f99738322840.jpg"
-    },
-    {
-      "titre": "La présidentielle va-t-elle gâcher les fêtes de fin d'année?",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261218-la-pr%C3%A9sidentielle-va-t-elle-g%C3%A2cher-les-f%C3%AAtes-de-fin-d-ann%C3%A9e",
-      "source": "France 24",
-      "date": "2026-12-18T23:51:14+01:00",
-      "resume": "La perspective de l'élection présidentielle française, prévue quelques mois après le réveillon, suscite des interrogations sur la sérénité des repas de famille de fin d'année. La chaîne France 24 a interrogé le sociologue Jean Viard pour comprendre comment préserver la convivialité malgré les clivages politiques actuels. L'analyse portait sur le risque de tensions entre proches à cette occasion.",
-      "contexte": "Les repas familiaux des fêtes de fin d'année sont traditionnellement vus comme des espaces où se confrontent des opinions divergentes sur fond d'actualité politique intense. Dans un paysage politique marqué par une forte polarisation, aborder les sujets électoraux peut fragiliser la cohésion familiale. Les sociologues étudient régulièrement ces interactions pour observer la pénétration des débats publics dans la sphère privée.",
-      "image": "https://s.france24.com/media/display/dd080a58-fb32-11f1-a4d5-dda51d11c6f2/w:1024/p:16x9/FR-20261218-213010-213929-CS.jpg"
-    },
-    {
-      "titre": "Mamane et Michel Gohou : le pouvoir du rire en Afrique, entre satire et solidarité",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-mamane-et-michel-gohou-le-pouvoir-du-rire-en-afrique-entre-satire-et-solidarit%C3%A9",
-      "source": "France 24",
-      "date": "2026-12-18T23:30:20+01:00",
-      "resume": "Les humoristes Michel Gohou et Mamane préparent la deuxième édition de leur spectacle caritatif « Bonne Année », prévue pour début janvier à Lomé, au Togo. Cet événement panafricain associe la scène satirique à une action humanitaire destinée à améliorer l'accès à l'oxygène médical dans les hôpitaux pédiatriques togolais. Les deux artistes ont été reçus sur France 24 pour débattre de la liberté d'expression et de l'influence sociétale du rire en Afrique.",
-      "contexte": "La satire politique et sociale joue un rôle crucial d'expression citoyenne dans plusieurs pays africains où le débat démocratique direct peut s'avérer restreint. Les humoristes de renom mettent souvent leur notoriété transnationale au service de causes de santé publique mal financées. Les réseaux sociaux ont par ailleurs démultiplié la portée de leurs créations auprès de la jeunesse du continent.",
-      "image": "https://s.france24.com/media/display/7d537c56-fb31-11f1-a794-c96e65c7c051/w:1024/p:16x9/FR-20261218-214725-215836-CS-01.jpg"
-    },
-    {
-      "titre": "\"Le fait de rencontrer le président ne donne aucun passe-droit\", affirme l'Elysée au sujet d'un éventuel stage d'Hamza \"La Douane\" dans les cuisines présidentielles",
-      "lien": "https://www.franceinfo.fr/politique/le-fait-de-rencontrer-le-president-ne-donne-aucun-passe-droit-affirme-l-elysee-au-sujet-d-un-eventuel-stage-d-hamza-la-douane-dans-les-cuisines-presidentielles_8335854.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-18T23:27:44+01:00",
-      "resume": "La présidence de la République a apporté une mise au point après les déclarations d'un collégien surnommé Hamza « La Douane », assurant qu'une rencontre avec Emmanuel Macron ne conférait aucun passe-droit. Le jeune garçon affirmait avoir obtenu un rendez-vous au palais de l'Élysée et s'être vu promettre un stage au sein des cuisines présidentielles après avoir abordé le couple présidentiel sur les Champs-Élysées. Les services de l'Élysée ont ainsi tenu à cadrer les conditions d'accès à de tels stages.",
-      "contexte": "L'obtention de stages dans des institutions prestigieuses fait régulièrement l'objet d'attentions concernant l'égalité des chances et la méritocratie. La communication des personnalités publiques lors de rencontres informelles dans la rue est parfois reprise de manière virale sur les réseaux sociaux. L'Élysée veille à rappeler que ses processus d'accueil et d'embauche respectent les procédures administratives standards.",
-      "image": "https://www.franceinfo.fr/pictures/JGdWlCcUyWcUhPuMBSzxee8IZ0c/328x0:3971x2049/432x243/filters:format(jpg)/2026/12/18/6b25afc0a5f53623226401.jpg"
-    },
-    {
-      "titre": "Sapins effacés, marchés attaqués : comment la désinformation détourne les fêtes de Noël",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261218-sapins-effac%C3%A9s-march%C3%A9s-attaqu%C3%A9s-comment-la-d%C3%A9sinformation-d%C3%A9tourne-les-f%C3%AAtes-de-fin-d-ann%C3%A9e",
-      "source": "France 24",
-      "date": "2026-12-18T23:12:23+01:00",
-      "resume": "À l'approche des fêtes de fin d'année, de nombreuses publications virales ont diffusé des rumeurs affirmant que les traditions de Noël seraient menacées ou supprimées en Occident. L'équipe d'investigation de France 24 a analysé ces affirmations, mettant en évidence des photographies sorties de leur contexte ainsi que des vidéos générées par intelligence artificielle. Ces contenus détournés alimentent des discours récurrents de désinformation.",
-      "contexte": "Les thématiques identitaires et religieuses font fréquemment l'objet d'instrumentalisations sur Internet, en particulier durant la période de Noël. L'essor récent des technologies d'intelligence artificielle générative simplifie la fabrication de fausses images réalistes pour tromper les internautes. Les médias spécialisés dans la vérification de faits s'efforcent d'analyser ces images pour freiner la diffusion de fausses polémiques.",
-      "image": "https://s.france24.com/media/display/fb456eae-fb2b-11f1-957e-216aed18483f/w:1024/p:16x9/Francais-2026-12-18T21-16-56-502Z.jpg"
-    },
-    {
-      "titre": "Huit femmes et sept enfants meurent dans un naufrage à Lampedusa",
-      "lien": "https://www.franceinfo.fr/monde/europe/naufrage-a-lampedusa/huit-femmes-et-sept-enfants-meurent-dans-un-naufrage-a-lampedusa_8335848.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-18T23:00:02+01:00",
-      "resume": "Un canot pneumatique transportant des personnes migrantes a heurté des rochers au large de l'île italienne de Lampedusa. Les corps de huit femmes et sept enfants ont été retrouvés en mer par les secours. Trente-deux passagers ont pu être sauvés lors des opérations d'assistance.",
-      "contexte": "Située entre la côte nord-africaine et la Sicile, l'île de Lampedusa est l'un des principaux points d'entrée des embarcations de fortune en Europe. La traversée de la Méditerranée centrale demeure l'une des routes migratoires maritimes les plus périlleuses au monde. Ce drame relance régulièrement les discussions sur le sauvetage en mer et la politique migratoire de l'Union européenne.",
-      "image": "https://www.franceinfo.fr/pictures/OoOCaWj8aOONg9ByA9NvEypW0RY/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/18/6b25a8c124e26458710685.jpg"
-    },
-    {
-      "titre": "Luigi Mangione condamné à 35 ans de prison pour le meurtre d'un patron d'assurance santé américain en pleine rue à New York en 2024",
-      "lien": "https://www.franceinfo.fr/faits-divers/justice-proces/luigi-mangione-condamne-a-35-ans-de-prison-pour-le-meurtre-d-un-patron-d-assurance-sante-americain-en-pleine-rue-a-new-york-en-2024_8335845.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-18T22:51:19+01:00",
-      "resume": "Aux États-Unis, Luigi Mangione a été condamné à 35 ans de prison pour le meurtre de Brian Thompson. La victime, qui dirigeait UnitedHealthcare, la plus importante compagnie d'assurance santé du pays, avait été abattue en pleine rue à Manhattan en 2024. L'auteur des faits était devenu aux yeux d'une partie du public le symbole de l'exaspération populaire face au système de santé privé américain.",
-      "contexte": "Ce fait divers avait suscité une vive controverse politique et sociale aux États-Unis, où le système d'assurance maladie repose largement sur des fonds privés souvent accusés de restreindre les remboursements de soins. L'assassinat avait exposé au grand jour la colère et la détresse de nombreux assurés face aux refus de prise en charge. Le verdict vient clore un dossier judiciaire suivi avec une grande attention par les médias et l'opinion.",
-      "image": "https://www.franceinfo.fr/pictures/opH8QWr6-MtD9CpNYRUkGW1aVrg/0x0:3281x1845/432x243/filters:format(jpg)/2026/08/14/6a7f75d86d3ed881109947.jpg"
-    },
-    {
-      "titre": "Atterrissage à haut risque au Groenland pour l’A400M français",
-      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/atterrissage-a-haut-risque-au-groenland-pour-l-a400m-francais_8335827.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-18T22:42:20+01:00",
-      "resume": "Un avion de transport militaire français A400M a réalisé une mission d'atterrissage sur un terrain difficile au Groenland en coopération avec les forces armées danoises. L'armée française a expliqué cette opération complexe par la nécessité d'entraîner ses équipages à des conditions extrêmes. Ce vol illustre le renforcement de la préparation militaire dans les zones arctiques.",
-      "contexte": "L'Arctique devient une région hautement stratégique en raison du changement climatique, de l'ouverture de nouvelles voies maritimes et de la présence accrue de puissances rivales comme la Russie et la Chine. Les pays membres de l'Otan cherchent donc à développer leur interopérabilité et leurs capacités d'intervention dans les climats polaires. La coopération entre Paris et Copenhague permet de tester le matériel de pointe face au froid extrême.",
-      "image": "https://www.franceinfo.fr/pictures/tE9iP86da2tJS8Bd2P0iTzqsU5M/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/18/6b25a628937cc849710886.jpg"
-    },
-    {
-      "titre": "Bilan de l'année 2026 au Café des Sports",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/caf%C3%A9-des-sports/20261218-bilan-de-l-ann%C3%A9e-2026-au-caf%C3%A9-des-sports",
-      "source": "France 24",
-      "date": "2026-12-18T22:30:23+01:00",
-      "resume": "L'émission « Le Café des Sports » a dressé un bilan des événements marquants de l'année 2026. La rétrospective est revenue sur la Coupe d'Afrique des nations, le tournoi de la Coupe du monde ainsi que sur les succès européens du Paris Saint-Germain. Le retour médiatique de Zinédine Zidane a également constitué l'un des points centraux de cette analyse sportive.",
-      "contexte": "Les bilans de fin d'année offrent l'opportunité aux commentateurs de synthétiser les dynamiques sportives et d'évaluer les performances des clubs et sélections phares. Les tournois majeurs comme la Coupe du monde et la CAN structurent l'économie du sport et captivent des millions de supporters à l'échelle globale. Ces rendez-vous médiatiques préparent également le public aux enjeux du calendrier sportif suivant.",
-      "image": "https://s.france24.com/media/display/1b1f561a-fb2a-11f1-b1d4-93f4f5b28d02/w:1024/p:16x9/capture-f87e89ae.jpg"
-    },
-    {
-      "titre": "Affaire Epstein : les victimes peuvent désormais poursuivre le ministère de la Justice",
-      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261218-affaire-epstein-victimes-peuvent-d%C3%A9sormais-poursuivre-minist%C3%A8re-justice-%C3%A9tats-unis",
-      "source": "France 24",
-      "date": "2026-12-18T22:23:30+01:00",
-      "resume": "Une nouvelle législation sur la transparence adoptée par le Congrès américain permet désormais aux victimes de Jeffrey Epstein d'attaquer en justice le ministère fédéral de la Justice. Deux premières plaintes ont été déposées contre l'institution et le ministre en personne, Todd Blanche, pour entrave présumée à la publication des pièces du dossier. Les plaignants dénoncent la rétention de documents liés aux enquêtes passées.",
-      "contexte": "L'affaire Epstein continue de faire des remous judiciaires et politiques aux États-Unis des années après la mort du financier accusé de multiples crimes sexuels. Les victimes et leurs avocats accusent de longue date les autorités fédérales d'avoir dissimulé l'implication de personnalités influentes et de ne pas avoir fait toute la lumière sur le réseau d'exploitation. Cette loi vise à lever le secret pour répondre à la demande de justice et de transparence.",
-      "image": "https://s.france24.com/media/display/caf4bb38-faef-11f1-981f-93f4f5b28d02/w:1024/p:16x9/AFP-20261217-E2UQ7YU-v1-HighRes-776608724.jpg"
-    }
-  ],
-  "aujourdhui": [
-    {
-      "titre": "Israël : des milliers de manifestants défilent à Tel-Aviv à l’appel de Nétanyahou contre le gouvernement Eisenkot",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
-      "source": "Le Monde · France 24",
-      "date": "2026-12-19T21:40:37+01:00",
-      "resume": "Des milliers de personnes ont manifesté à Tel-Aviv à l’appel de Benyamin Nétanyahou pour s'opposer au nouveau gouvernement israélien dirigé par Gadi Eisenkot. Le rassemblement a été marqué par une montée des tensions, des accusations de trahison et des violences visant la minorité arabe. En parallèle, l'exécutif d'Eisenkot a commencé à appliquer ses engagements, notamment la création d'une commission d'enquête sur les attaques du 7 octobre, sans que la situation militaire n'évolue pour l'instant à Gaza.",
-      "contexte": "Le départ de Benyamin Nétanyahou du pouvoir a profondément polarisé le paysage politique israélien, ses partisans contestant la légitimité de la nouvelle coalition. L'ouverture d'une enquête sur les failles sécuritaires du 7 octobre 2023 constitue un enjeu institutionnel majeur, longtemps repoussé par le précédent gouvernement. Cette instabilité politique interne complique par ailleurs les perspectives diplomatiques et la gestion de la crise humanitaire et sécuritaire dans la bande de Gaza.",
-      "image": "https://img.lemde.fr/2026/12/19/500/0/6000/3000/644/322/60/0/3c9ba18_ftp-1-relgt4cu12u1-afp-e32d8gg.jpg"
-    },
-    {
-      "titre": "Attaques de navires en mer Noire : le président roumain accuse Moscou",
-      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/attaques-de-navires-en-mer-noire-le-president-roumain-accuse-moscou_8336865.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-19T21:26:56+01:00",
-      "resume": "Le président de la Roumanie a publiquement accusé Moscou d'être responsable d'attaques de drones ayant visé trois navires marchands en mer Noire. Face à ces incidents, les autorités roumaines ont indiqué être en liaison directe avec l'OTAN. Aucun bilan humain précis ni détail sur l'état des bâtiments touchés n'ont été immédiatement divulgués.",
-      "contexte": "Depuis le déclenchement de la guerre en Ukraine, la mer Noire est devenue une zone d'affrontements stratégique pour le contrôle des routes maritimes commerciales. En tant qu'État riverain et membre de l'Alliance atlantique, la Roumanie surveille de près les actions militaires russes près de ses frontières maritimes. Ces attaques font craindre des perturbations accrues pour le transport maritime civil ainsi qu'un risque d'escalade directe entre la Russie et l'OTAN.",
-      "image": "https://www.franceinfo.fr/pictures/cIYNZBHuunx3Ws9AmoPV-PHzgvk/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/19/6b26e5fee5d3a366816163.jpg"
+      "date": "2026-12-19T23:47:17+01:00",
+      "resume": "Le dessinateur de bande dessinée François Walthéry s'est éteint à l'âge de 80 ans. Il était notamment le créateur du personnage emblématique de Natacha, hôtesse de l'air intrépide lancée il y a plus de cinquante ans. L'artiste était reconnu comme une figure majeure de l'histoire du Journal Spirou et un grand représentant de la bande dessinée franco-belge.",
+      "contexte": "Lancée en 1970, la série Natacha a marqué l'histoire du neuvième art en mettant en scène l'une des premières héroïnes indépendantes et actives dans un milieu éditorial alors largement masculin. François Walthéry, formé au sein de l'école de Marcinelle auprès de maîtres comme Peyo, a influencé plusieurs générations d'auteurs. Sa disparition marque la perte d'un des derniers grands témoins de l'âge d'or de la bande dessinée belge.",
+      "image": "https://www.franceinfo.fr/pictures/r2fGqYUgYrBMxDSLP8ZJGK6LCIw/0x0:3801x2138/432x243/filters:format(jpg)/2026/12/19/6b26d450e8299732918602.jpg"
     },
     {
       "titre": "\"Il faut qu'on résiste, c'est tout\" : Cuba, un pays asphyxié par la crise",
       "lien": "https://www.franceinfo.fr/monde/cuba/il-faut-qu-on-resiste-c-est-tout-cuba-un-pays-asphyxie-par-la-crise_8336844.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "franceinfo Monde",
-      "date": "2026-12-19T20:56:56+01:00",
-      "resume": "Cuba traverse une crise économique majeure, aggravée par un quasi-blocus pétrolier et des sanctions financières imposées par les États-Unis contre les dirigeants du pays. Face à ces pénuries, le régime comme la population locale se retrouvent à bout de souffle selon les observateurs sur place. De son côté, Donald Trump a déclaré prédire des événements « spectaculaires » à venir sur l'île.",
-      "contexte": "L'économie cubaine dépend fortement de ses importations de carburant et de denrées de base pour maintenir son réseau électrique et son approvisionnement quotidien. Les sanctions américaines, renforcées au fil des années, visent généralement à accentuer la pression sur le régime communiste pour encourager des réformes politiques. Cette asphyxie économique entraîne des coupures de courant chroniques et pousse de nombreux Cubains à quitter le pays.",
+      "date": "2026-12-19T22:35:52+01:00",
+      "resume": "Cuba traverse une crise économique et sociale majeure qui laisse le pays et ses habitants à bout de souffle. Les États-Unis appliquent depuis plusieurs mois un quasi-blocus pétrolier ainsi que des sanctions financières ciblant les dirigeants de l'île. Donald Trump a récemment déclaré prévoir des événements spectaculaires à venir sur le territoire cubain.",
+      "contexte": "L'économie cubaine souffre traditionnellement de faiblesses structurelles et dépend fortement des importations pour son énergie et son alimentation de base. Le durcissement des sanctions américaines aggrave les pénuries d'électricité, de carburant et de produits de première nécessité. Cette situation pousse une part croissante de la population à l'émigration et accentue la pression politique sur le gouvernement de La Havane.",
       "image": "https://www.franceinfo.fr/pictures/rgpiQUwYdNrRx-PDaxY4Jm0uq4M/0x45:1422x844/432x243/filters:format(jpg)/2026/12/19/6b26e00b10473052506248.png"
+    },
+    {
+      "titre": "Attaques de navires en mer Noire : le président roumain accuse Moscou",
+      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/attaques-de-navires-en-mer-noire-le-president-roumain-accuse-moscou_8336865.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-19T22:32:38+01:00",
+      "resume": "Le président roumain, Nicusor Dan, a publiquement accusé Moscou d'avoir mené des attaques de drones contre trois navires marchands en mer Noire. En réponse à ces incidents maritimes, le chef d'État a précisé qu'il se trouvait en lien direct avec l'OTAN.",
+      "contexte": "La mer Noire constitue un axe de transit crucial pour le commerce international, en particulier pour les céréales et les hydrocarbures, mais elle est devenue une zone de haute tension depuis le début du conflit en Ukraine. La Roumanie, pays membre de l'Alliance atlantique, surveille de près la sécurité de ses eaux territoriales et de ses voies maritimes. De tels incidents augmentent le risque d'escalade sécuritaire aux frontières directes de l'Alliance.",
+      "image": "https://www.franceinfo.fr/pictures/cIYNZBHuunx3Ws9AmoPV-PHzgvk/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/19/6b26e5fee5d3a366816163.jpg"
+    },
+    {
+      "titre": "Le mandat de la Monusco prolongé d’un an",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261219-le-mandat-de-la-monusco-prolong%C3%A9-d-un-an",
+      "source": "France 24",
+      "date": "2026-12-19T22:30:34+01:00",
+      "resume": "L'Organisation des Nations unies a voté le renouvellement pour une année supplémentaire du mandat de la Monusco. Cette mission de maintien de la paix maintient ainsi ses Casques bleus déployés sur le territoire de la République démocratique du Congo.",
+      "contexte": "La Monusco opère en République démocratique du Congo depuis de nombreuses années pour tenter de stabiliser l'est du pays, en proie aux attaques régulières de multiples groupes armés. Malgré les critiques récurrentes des autorités locales et des populations sur son efficacité et les demandes de retrait progressif, l'ONU juge souvent sa présence indispensable pour protéger les civils et appuyer l'aide humanitaire d'urgence.",
+      "image": "https://s.france24.com/media/display/858a4f2a-fbf0-11f1-8f86-93f4f5b28d02/w:1024/p:16x9/DL00016531-VOD-00045009-01.jpg"
+    },
+    {
+      "titre": "Les diasporas africaines peuvent-elles vraiment développer l'Afrique ?",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261219-les-diasporas-africaines-peuvent-elles-vraiment-d%C3%A9velopper-l-afrique",
+      "source": "France 24",
+      "date": "2026-12-19T22:24:02+01:00",
+      "resume": "Les transferts financiers des migrants vers l'Afrique représentent chaque année plusieurs dizaines de milliards de dollars. Pourtant, le rôle de ces diasporas comme levier direct de développement suscite le débat chez les spécialistes, à l'image de Serge Éric Menye qui questionne la réalité de ce potentiel économique. Les analyses soulignent notamment que ces fonds se dirigent rarement vers des investissements productifs locaux et interrogent la responsabilité des États.",
+      "contexte": "L'argent envoyé par les diasporas sert très majoritairement aux besoins immédiats des familles, comme la nourriture, les soins de santé ou la scolarisation. Le manque d'infrastructures bancaires adaptées, l'instabilité politique et un climat des affaires souvent incertain freinent la réorientation de cette épargne vers des projets industriels ou commerciaux durables en Afrique.",
+      "image": "https://s.france24.com/media/display/d99906aa-fbf1-11f1-8e57-216aed18483f/w:1024/p:16x9/FR-20261219-214701-215457-CS.jpg"
+    },
+    {
+      "titre": "Rami Abou Jamous : \"la population de Gaza est saturée de problèmes et épuisée\"",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261219-rami-abou-jamous-la-population-de-gaza-est-satur%C3%A9e-de-probl%C3%A8mes-et-%C3%A9puis%C3%A9e",
+      "source": "France 24",
+      "date": "2026-12-19T21:53:22+01:00",
+      "resume": "Une semaine après la prise de fonction de Gadi Eisenkot en Israël, les frappes militaires continuent de toucher la bande de Gaza sans amélioration sur le terrain. La situation humanitaire y demeure critique, avec environ trois quarts des habitants contraints de vivre sous des tentes de fortune. Les conditions de vie des civils sont encore dégradées par l'arrivée du froid, de fortes pluies et d'inondations.",
+      "contexte": "L'enclave palestinienne subit des destructions massives d'infrastructures d'eau, d'électricité et d'assainissement après de longs mois de guerre continue. Les organisations internationales peinent à acheminer et distribuer une aide alimentaire et médicale suffisante pour répondre à l'urgence. Malgré les évolutions politiques à Tel-Aviv, la stratégie militaire et les contraintes de blocus maintiennent pour l'instant la population gazaouie dans une extrême détresse.",
+      "image": "https://s.france24.com/media/display/0c3d639a-fb29-11f1-b8ba-b345180e84f4/w:1024/p:16x9/FR-20261218-191507-195647-CS.jpg"
+    },
+    {
+      "titre": "Poutine défend sa guerre au G20, hommage à Ginette Kolinka, premiers pas d'Eisenkot en Israël",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261219-poutine-d%C3%A9fend-sa-guerre-au-g20-hommage-%C3%A0-ginette-kolinka-premiers-pas-d-eisenkot-en-isra%C3%ABl",
+      "source": "France 24",
+      "date": "2026-12-19T21:40:37+01:00",
+      "resume": "L'actualité internationale est marquée par plusieurs séquences politiques contrastées, notamment la tribune accordée à Vladimir Poutine au G20 pour défendre sa guerre, pendant que Volodymyr Zelensky se rendait à Bruxelles avec les dirigeants européens. En France, une controverse a éclaté autour de la présence contestée du Rassemblement national à l'hommage à Ginette Kolinka. En Israël, le nouveau gouvernement a lancé une commission d'enquête sur le 7 Octobre, tandis que la situation reste inchangée à Gaza.",
+      "contexte": "Ces différents événements reflètent des lignes de fracture politiques et mémorielles actuelles. Sur la scène diplomatique, les équilibres internationaux restent profondément divisés face au conflit russo-ukrainien et aux négociations avec les puissances occidentales. En politique intérieure, tant en Israël qu'en France, les dirigeants font face à de vives controverses publiques sur la mémoire et la légitimité institutionnelle.",
+      "image": "https://s.france24.com/media/display/47c1c7a8-fbec-11f1-9909-c96e65c7c051/w:1024/p:16x9/vignette-jpeg.jpg"
     },
     {
       "titre": "Mobilisation du 19 décembre : 73 000 manifestants en France selon la police, 100 000 selon un syndicat étudiant",
       "lien": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-73-000-manifestants-en-france-selon-la-police-100-000-selon-un-syndicat-etudiant_8336841.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo · Le Monde",
+      "source": "franceinfo",
       "date": "2026-12-19T20:41:06+01:00",
-      "resume": "Une journée de mobilisation contre la vie chère a rassemblé samedi entre 73 000 personnes, selon la police, et 100 000 selon un syndicat étudiant, dans toute la France. Le ministre de l'Intérieur, Laurent Nuñez, a annoncé que 662 personnes ont été interpellées sur l'ensemble du territoire en marge des défilés. Il a estimé que le dispositif sécuritaire avait « parfaitement fonctionné » malgré une situation compliquée, permettant d'éviter des débordements majeurs. De son côté, la Coordination nationale des Gilets jaunes a dénoncé un musellement du mouvement social.",
-      "contexte": "Cette journée d'action s'inscrit dans un climat de forte contestation sociale lié à l'érosion du pouvoir d'achat des ménages. Les autorités déploient régulièrement d'importants dispositifs policiers pour prévenir les dégradations observées lors de précédents mouvements d'ampleur. La gestion du maintien de l'ordre reste toutefois vivement critiquée par les collectifs manifestants, qui y voient une volonté d'entraver le droit de protester.",
+      "resume": "Des dizaines de milliers de personnes ont manifesté samedi à travers toute la France, principalement pour dénoncer la vie chère. Selon les autorités policières, le rassemblement a réuni environ 73 000 participants dans le pays, tandis qu'un syndicat étudiant en a dénombré 100 000.",
+      "contexte": "La contestation sociale demeure vive face à l'érosion continue du pouvoir d'achat sous l'effet de l'inflation passée sur les produits alimentaires, le logement et l'énergie. Les organisations syndicales et de jeunesse cherchent à maintenir la pression sur le gouvernement pour obtenir des revalorisations salariales et des mesures d'aide ciblées.",
       "image": "https://www.franceinfo.fr/pictures/OKliRCQWXC4ShRt47kOezotFURU/0x255:6615x3976/432x243/filters:format(jpg)/2026/12/19/6b26c7b41c0d6644678027.jpg"
+    }
+  ],
+  "aujourdhui": [
+    {
+      "titre": "Lycéen éborgné à Tours : « Libération » révèle les images de l’intervention des policiers devant le lycée Balzac et du tir de LBD en cause",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/20/lyceen-eborgne-a-tours-liberation-revele-les-images-de-l-intervention-des-policiers-devant-le-lycee-balzac-et-du-tir-de-lbd-en-cause_6823727_3224.html",
+      "source": "Le Monde",
+      "date": "2026-12-20T10:09:04+01:00",
+      "resume": "Le journal Libération a diffusé les images des caméras-piétons policières enregistrées lors du blocage du lycée Balzac à Tours en septembre, où un élève avait été éborgné. Les vidéos révèlent que les lycéens étaient calmes avant le tir de LBD et montrent des agents se félicitant des blessures occasionnées. Le policier à l'origine du tir fait l'objet d'une mise en examen pour violences aggravées.",
+      "contexte": "L'utilisation du lanceur de balles de défense (LBD) par les forces de l'ordre françaises lors des manifestations fait l'objet de vives contestations régulières de la part des ONG et de l'opposition. Ces nouvelles révélations vidéo relancent le débat public sur la doctrine du maintien de l'ordre, la proportionnalité de la force employée face à des mineurs et l'efficacité des caméras-piétons dans le contrôle de l'action policière.",
+      "image": "https://img.lemde.fr/2026/09/07/191/0/3000/1500/644/322/60/0/a0e6c10_upload-1-i5uqxsjx0rjq-frame-1272.jpg"
     },
     {
-      "titre": "Nantes déjà sorti, Auxerre, Brest, Le Havre qualifiés dans la douleur et la surprise des Ulis : le récap des 32e de finale de la Coupe de France",
-      "lien": "https://www.franceinfo.fr/sports/foot/coupe-de-france/nantes-deja-sorti-auxerre-brest-le-havre-qualifies-dans-la-douleur-et-la-surprise-des-ulis-le-recap-des-32e-de-finale-de-la-coupe-de-france_8336385.html#xtor=RSS-3-[lestitres]",
+      "titre": "Une frappe israélienne fait deux morts dans le sud du Liban",
+      "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-une-frappe-israelienne-fait-deux-morts-dans-le-sud-du-pays_8336805.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-20T10:03:22+01:00",
+      "resume": "Une frappe aérienne menée par l'armée israélienne a tué deux personnes samedi dans le sud du Liban. Selon les déclarations des forces militaires d'Israël, l'opération ciblait deux membres du Hezbollah pro-iranien.",
+      "contexte": "La zone frontalière entre le Liban et Israël est le théâtre d'affrontements armés quasi quotidiens depuis le début de la guerre dans la bande de Gaza. Les frappes chirurgicales israéliennes visent régulièrement les capacités militaires et les cadres du mouvement chiite libanais, maintenant un risque permanent de conflagration régionale ouverte.",
+      "image": "https://www.franceinfo.fr/pictures/mUwmEVX0at970TX4s5z_jIwlyQY/0x0:5472x3078/432x243/filters:format(jpg)/2026/12/19/6b26cdf6ed674870904176.jpg"
+    },
+    {
+      "titre": "Présidentielle 2027 : le Haut-commissaire au Plan Clément Beaune démissionnera en cas d'élection de Marine Le Pen ou de Jean-Luc Mélenchon",
+      "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-le-haut-commissaire-au-plan-clement-beaune-demissionnera-en-cas-d-election-de-marine-le-pen-ou-de-jean-luc-melenchon_8337339.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-19T20:34:24+01:00",
-      "resume": "Les 32es de finale de la Coupe de France ont été marqués par l'entrée en lice des clubs de Ligue 1 ce week-end. Le FC Nantes a d'ores et déjà été éliminé de la compétition, tandis qu'Auxerre, Brest et Le Havre ont obtenu leur qualification au terme de rencontres difficiles. Le club francilien des Ulis a pour sa part créé la surprise lors de ce tour.",
-      "contexte": "La Coupe de France est une compétition réputée pour confronter des formations amateurs à l'élite du football professionnel au sein d'un format à élimination directe. L'entrée des équipes de première division aux 32es de finale expose régulièrement les favoris à des pièges face à des clubs des divisions inférieures très motivés. Ces premiers tours permettent souvent à de modestes équipes de réaliser des parcours historiques et d'attirer l'attention médiatique.",
-      "image": "https://www.franceinfo.fr/pictures/iv-puiyY7YGvUOLwtR8kUcd4K7I/0x705:8256x5349/432x243/filters:format(jpg)/2026/12/19/6b26d5507388d778231273.jpg"
+      "date": "2026-12-20T10:00:52+01:00",
+      "resume": "Clément Beaune, actuel Haut-commissaire au Plan, a affirmé qu'il démissionnerait de ses fonctions si Jean-Luc Mélenchon remportait l'élection présidentielle de 2027. Il avait préalablement pris un engagement similaire dans l'éventualité d'une victoire de Marine Le Pen.",
+      "contexte": "Nommé à des fonctions stratégiques au sein de l'appareil d'État, l'ancien ministre macroniste entend marquer son opposition catégorique aux programmes politiques de la gauche radicale et de l'extrême droite. Cette prise de position publique s'inscrit dans les prémices du positionnement des figures de l'actuelle majorité en vue de l'échéance électorale de 2027.",
+      "image": "https://www.franceinfo.fr/pictures/KA1rkSqAnm0xv6H6RcZpEHj1ink/1225x833:5040x2979/432x243/filters:format(jpg)/2026/12/20/6b27990aa6961407917440.jpg"
     },
     {
-      "titre": "Attaqué par David Lisnard, François Bayrou accuse le candidat Nouvelle Energie de vouloir donner le \"pouvoir\" à \"l'argent\"",
-      "lien": "https://www.franceinfo.fr/elections/attaque-par-david-lisnard-francois-bayrou-accuse-le-candidat-nouvelle-energie-de-vouloir-donner-le-pouvoir-a-l-argent_8336820.html#xtor=RSS-3-[lestitres]",
+      "titre": "La « chaise gaming » fête ses 20 ans : comment cet objet est passé de la course automobile à Twitch",
+      "lien": "https://www.lemonde.fr/pixels/article/2026/12/20/la-chaise-gaming-fete-ses-20-ans-comment-cet-objet-est-passe-de-la-course-automobile-a-twitch_6823726_4408996.html",
+      "source": "Le Monde",
+      "date": "2026-12-20T10:00:14+01:00",
+      "resume": "Le fauteuil dédié aux jeux vidéo, dit « chaise gaming », célèbre ses 20 ans d'existence après le lancement de son tout premier modèle commercialisé en 2006. Conçu à l'origine par un fabricant de sièges pour voitures de course, cet objet est progressivement devenu un élément central de l'univers de l'e-sport et des diffusions sur Twitch.",
+      "contexte": "L'explosion de l'industrie du streaming en direct et la professionnalisation du jeu vidéo ont transformé des accessoires d'abord très spécialisés en produits de consommation de masse. En reprenant l'ergonomie et le design des sports mécaniques, les constructeurs ont capitalisé sur l'image de performance pour séduire un public jeune passant de nombreuses heures devant les écrans.",
+      "image": "https://img.lemde.fr/2026/12/15/405/0/5080/2540/644/322/60/0/467bba0_upload-1-ctttxpts4jwl-2015-08-05t120000z-1099297353-lr2eb850x5waq-rtrmadp-3-germany-gaming.JPG"
+    },
+    {
+      "titre": "\"Tout est plus cher, il faut être malin\" : pour les fêtes, les chefs cherchent des solutions pour proposer des menus abordables",
+      "lien": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/reportage-tout-est-plus-cher-il-faut-etre-malin-pour-les-fetes-les-chefs-cherchent-des-solutions-pour-proposer-des-menus-abordables_8336760.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-19T20:27:39+01:00",
-      "resume": "François Bayrou a vivement réagi aux critiques de David Lisnard en accusant le président du parti Nouvelle Énergie de vouloir confier le pouvoir aux intérêts financiers. Cette passe d'armes fait suite aux propos de l'ancien Premier ministre, qui avait reproché au représentant du MoDem d'ouvrir la porte à un rapprochement avec l'extrême droite. Cet échange illustre les tensions croissantes entre différentes figures du camp modéré et de la droite républicaine.",
-      "contexte": "Les tensions entre David Lisnard et François Bayrou reflètent la recomposition en cours au sein de l'échiquier politique français en vue des futures échéances présidentielles. Les différentes composantes de la majorité sortante et de la droite traditionnelle cherchent à affirmer leur ligne idéologique respective face à la montée du Rassemblement national. Les accusations réciproques de compromission ou de dérive économique sont couramment mobilisées pour disqualifier les rivaux potentiels.",
-      "image": "https://www.franceinfo.fr/pictures/CsdP6PeawRbKUC3Bs0XlglF46UY/0x0:5000x2812/432x243/filters:format(jpg)/2026/12/19/6b26daa838bde593245388.jpg"
+      "date": "2026-12-20T09:40:34+01:00",
+      "resume": "À l'approche du réveillon de Noël, les restaurateurs français tentent de trouver des compromis pour élaborer des menus de fête abordables. Face à la hausse généralisée des coûts des matières premières comme le saumon, le foie gras ou la volaille, les chefs doivent adapter leurs recettes pour éviter de répercuter entièrement ces hausses sur l'addition.",
+      "contexte": "Le secteur de la restauration subit de plein fouet l'augmentation des coûts de l'énergie et des denrées alimentaires nobles typiques de la fin d'année. Afin de préserver leur fréquentation alors que les ménages surveillent attentivement leur budget festif, les professionnels privilégient l'ingéniosité culinaire et des produits de substitution.",
+      "image": "https://www.franceinfo.fr/pictures/wFyVUX7C3hFQnIfns-ajuecBflw/0x178:5568x3310/432x243/filters:format(jpg)/2026/12/19/6b26c51b4cabb321860785.jpg"
     },
     {
-      "titre": "Le Népal réclame \"des comptes\" à Israël après la mort de quatre Casques bleus népalais en Syrie",
-      "lien": "https://www.france24.com/fr/moyen-orient/20261219-le-n%C3%A9pal-r%C3%A9clame-des-comptes-%C3%A0-isra%C3%ABl-apr%C3%A8s-la-mort-de-quatre-casques-bleus-n%C3%A9palais-en-syrie",
+      "titre": "\"I Play Rocky\" : dans les coulisses du premier film de Sylvester Stallone incarné par un Anthony Ippolito plus vrai que nature",
+      "lien": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/i-play-rocky-dans-les-coulisses-du-premier-film-de-sylvester-stallone-incarne-par-un-anthony-ippolito-plus-vrai-que-nature_8319006.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-20T09:37:14+01:00",
+      "resume": "Le long-métrage \"I Play Rocky\", réalisé par Peter Farrelly, plonge les spectateurs dans les coulisses de la création du tout premier film de Sylvester Stallone. Le comédien Anthony Ippolito y interprète l'acteur américain dans un rôle central qui marque un tournant dans sa carrière.",
+      "contexte": "Le premier volet de la saga Rocky, sorti en 1976, constitue l'une des histoires de persévérance les plus célèbres d'Hollywood, Stallone ayant refusé de vendre son scénario sans obtenir le rôle principal. Les biopics consacrés aux grandes légendes du cinéma et à la genèse de chefs-d'œuvre populaires continuent de susciter un fort intérêt commercial et critique.",
+      "image": "https://www.franceinfo.fr/pictures/RIEsO25aX5_sFiytAu03A3gxoqc/0x0:1600x900/432x243/filters:format(jpg)/2026/12/16/6b22cb00e3cac055524101.jpeg"
+    },
+    {
+      "titre": "En Israël, une manifestation pro-Netanyahu dégénère en affrontements avec la police",
+      "lien": "https://www.france24.com/fr/moyen-orient/20261219-en-isra%C3%ABl-une-manifestation-pro-netanyahu-d%C3%A9g%C3%A9n%C3%A8re-en-affrontements-avec-la-police",
+      "source": "France 24 · franceinfo",
+      "date": "2026-12-20T09:36:40+01:00",
+      "resume": "Plusieurs milliers de partisans de Benjamin Netanyahu ont manifesté samedi soir à Tel-Aviv pour contester le nouveau gouvernement dirigé par Gadi Eisenkot. Le rassemblement a dégénéré en affrontements avec les forces de l'ordre, faisant entre 29 et 43 policiers blessés selon les bilans, et entraînant plus d'une vingtaine d'interpellations. Face à ces heurts, le Premier ministre Gadi Eisenkot a fermement condamné les violences et a appelé l'opposition à faire preuve de responsabilité.",
+      "contexte": "Ces tensions interviennent dans un climat politique israélien particulièrement polarisé après un récent changement de majorité au pouvoir. Les partisans de l'ancien Premier ministre dénoncent la nouvelle coalition, tandis que des violences ciblées avaient déjà été rapportées les jours précédents. Cette contestation virulente illustre la fracture profonde au sein de la société israélienne et les difficultés du nouvel exécutif à stabiliser le pays.",
+      "image": "https://s.france24.com/media/display/17b948fe-fbfd-11f1-87ba-216aed18483f/w:1024/p:16x9/010d5aba0e9243fab634ad2ebd559c29688f45ab.jpg"
+    },
+    {
+      "titre": "Le chef de la diplomatie française en Israël pour tenter de relancer les relations bilatérales",
+      "lien": "https://www.france24.com/fr/moyen-orient/20261220-le-chef-de-la-diplomatie-fran%C3%A7aise-barrot-en-israel-pour-tenter-de-relancer-les-relations-bilaterales-eisenkot-netanyahu",
       "source": "France 24",
-      "date": "2026-12-19T20:07:21+01:00",
-      "resume": "Le ministre des Affaires étrangères du Népal s'est rendu à Damas pour exiger des comptes après la mort de quatre Casques bleus népalais, tués lors d'une frappe israélienne en Syrie. Aux côtés de son homologue syrien, le diplomate népalais a appelé l'ONU et Israël à déterminer les responsabilités à travers une enquête indépendante et impartiale. Les autorités népalaises ont fermement condamné cette attaque survenue mercredi contre les personnels de maintien de la paix.",
-      "contexte": "Les troupes de l'ONU sont déployées depuis des décennies sur les lignes de cessez-le-feu entre la Syrie et Israël, notamment sur le plateau du Golan. Les frappes menées par Israël en territoire syrien visent régulièrement des cibles militaires attribuées à des groupes affiliés à l'Iran, mais elles touchent parfois des zones proches des positions internationales. La mort de personnels de l'ONU suscite de vives protestations diplomatiques de la part des pays contributeurs en troupes, qui réclament le strict respect du droit international.",
-      "image": "https://s.france24.com/media/display/f2668592-fbdb-11f1-969f-216aed18483f/w:1024/p:16x9/AP26353485941375.jpg"
+      "date": "2026-12-20T09:30:53+01:00",
+      "resume": "Le ministre français des Affaires étrangères, Jean-Noël Barrot, doit se rendre dimanche à Jérusalem pour s'entretenir avec son homologue israélien Yaïr Lapid. Cette visite vise à relancer les relations diplomatiques bilatérales après l'arrivée au pouvoir de Gadi Eisenkot, en dépit de désaccords persistants entre Paris et l'État hébreu au sujet de la colonisation en Cisjordanie.",
+      "contexte": "Les relations entre la France et Israël ont traversé plusieurs périodes de turbulences diplomatiques ces dernières années, notamment en raison de positions divergentes sur la gestion du conflit israélo-palestinien. Paris cherche traditionnellement à maintenir un canal de dialogue direct et influent au Proche-Orient, tout en réaffirmant le respect du droit international et l'opposition à l'extension des colonies.",
+      "image": "https://s.france24.com/media/display/5448c90a-fc4f-11f1-abba-216aed18483f/w:1024/p:16x9/AFP-20261007-D2H22CU-v1-HighRes-IsraelPalestinianFranceConflictAnniversaryDiplo.jpg"
     },
     {
-      "titre": "Le dessinateur François Walthéry, créateur de \"Natacha\" et figure majeure de l’histoire du Journal \"Spirou\", est mort à l'âge de 80 ans",
-      "lien": "https://www.franceinfo.fr/culture/bd/le-dessinateur-francois-walthery-createur-de-natacha-et-figure-majeure-de-l-histoire-du-journal-spirou-est-mort-a-l-age-de-80-ans_8336715.html#xtor=RSS-3-[lestitres]",
+      "titre": "Neuf personnes exécutées en Jordanie, dont les auteurs de l'attaque d'une église",
+      "lien": "https://www.franceinfo.fr/monde/moyen-orient/neuf-personnes-executees-en-jordanie-dont-les-auteurs-de-l-attaque-d-une-eglise_8337201.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-19T20:06:03+01:00",
-      "resume": "Le dessinateur de bande dessinée belge François Walthéry est mort à l'âge de 80 ans. Il était notamment le créateur du personnage de Natacha, une hôtesse de l'air lancée au début des années 1970 et devenue une figure majeure de l'aventure au féminin. L'artiste représentait l'une des personnalités historiques emblématiques du journal Spirou et de l'école franco-belge.",
-      "contexte": "L'arrivée de l'héroïne Natacha en 1970 a marqué l'histoire de la bande dessinée francophone en introduisant un personnage féminin autonome et émancipé dans un univers éditorial alors dominé par les héros masculins. François Walthéry s'inscrivait dans la tradition graphique de l'école de Marcinelle, réputée pour son trait dynamique et son humour expressif. Sa disparition tourne une page importante de l'âge d'or du périodique Spirou.",
-      "image": "https://www.franceinfo.fr/pictures/r2fGqYUgYrBMxDSLP8ZJGK6LCIw/0x0:3801x2138/432x243/filters:format(jpg)/2026/12/19/6b26d450e8299732918602.jpg"
+      "date": "2026-12-20T09:19:16+01:00",
+      "resume": "Neuf personnes ont été exécutées par pendaison en Jordanie, parmi lesquelles figuraient les auteurs de l'attaque meurtrière perpétrée contre une église. Il s'agit de la vague d'exécutions la plus importante ordonnée dans le pays depuis le mois de mars 2017, où quinze individus avaient été mis à mort.",
+      "contexte": "Le royaume jordanien applique régulièrement la peine de mort pour des faits qualifiés de terrorisme ou des crimes de sang d'une particulière gravité, après des périodes de moratoire de fait. Les autorités entendent ainsi afficher une fermeté absolue face aux menaces sécuritaires intérieures et aux tentatives de déstabilisation confessionnelle dans un Moyen-Orient sous tension.",
+      "image": "https://www.franceinfo.fr/pictures/9ZNXUa_O-HDlAhbVeM8mByJRnU0/0x176:3000x1863/432x243/filters:format(jpg)/2026/12/20/6b278eb89c3f0703387514.jpg"
+    },
+    {
+      "titre": "Andy Burnham a un plan révolutionnaire pour le Royaume-Uni",
+      "lien": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/andy-burnham-a-un-plan-revolutionnaire-pour-le-royaume-uni_8337291.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-20T09:05:38+01:00",
+      "resume": "Le Premier ministre britannique Andy Burnham prépare un projet de réformes majeures étalé sur une décennie pour transformer le Royaume-Uni. Parmi les chantiers annoncés figurent une refonte de la Chambre des lords, chambre haute du Parlement, ainsi qu'une révision des relations liant le pays à l'Union européenne.",
+      "contexte": "La Chambre des lords, composée de membres nommés non élus et de pairs héréditaires, fait l'objet de critiques historiques sur son manque de représentativité démocratique. Par ailleurs, la question des accords économiques et politiques post-Brexit avec l'Union européenne reste au cœur des débats sur la relance de la croissance et de la productivité britannique.",
+      "image": "https://www.franceinfo.fr/pictures/n-S-J7ZX35hW8mL5WiMJOMwyFHc/175x0:1067x502/432x243/filters:format(jpg)/2026/12/20/6b278b85b05b2075239889.jpg"
     }
   ],
   "culture": [
     {
-      "theme": "nature et animaux",
-      "titre": "Le rat-taupe nu, un rongeur hors norme",
-      "texte": "Originaire des régions arides d'Afrique de l'Est, le rat-taupe nu mène une existence souterraine tout à fait singulière. Il vit au sein de colonies organisées sur le modèle des insectes sociaux, où une unique reine assure la reproduction pour l'ensemble du groupe. Dépourvu de fourrure et presque insensible à certaines formes de douleur, ce petit animal possède une longévité record pour sa taille. Son organisme présente également une remarquable résistance naturelle face au vieillissement et aux tumeurs cancéreuses. Ces propriétés biologiques exceptionnelles en font aujourd'hui un sujet d'étude privilégié pour les chercheurs en médecine.",
-      "a_retenir": "Avec son mode de vie proche de celui des fourmis et sa résistance au vieillissement, le rat-taupe nu bouscule les règles habituelles de la biologie des mammifères.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Nacktmull.jpg/960px-Nacktmull.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "theme": "mythologie grecque",
-      "titre": "L'enlèvement de Perséphone",
-      "texte": "Fille de la déesse de l'agriculture Déméter, la jeune Perséphone est enlevée par Hadès, le souverain du monde souterrain, qui désire en faire son épouse. Accablée de chagrin, sa mère cesse de s'occuper des récoltes, plongeant la terre dans une stérilité et une famine dévastatrices. Devant la détresse des hommes, Zeus intervient pour obliger son frère à rendre la jeune captive. Cependant, Perséphone ayant consommé des grains de grenade aux Enfers, elle demeure liée au royaume des morts. Un compromis est alors instauré : elle passe une partie de l'année sous terre, ce qui provoque la saison froide, puis remonte à la surface pour faire renaître la végétation au printemps.",
-      "a_retenir": "Le mythe de Perséphone constitue une explication allégorique de l'alternance des saisons et du retour cyclique de la fertilité de la terre.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Isis_Persephone_archmus_Heraklion.jpg/960px-Isis_Persephone_archmus_Heraklion.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
       "theme": "origine des grands événements ou conflits actuels",
-      "titre": "La partition de 1947 et le conflit du Cachemire",
-      "texte": "Lors du départ des Britanniques en 1947, l'ancien empire des Indes est scindé en deux États indépendants : l'Union indienne et le Pakistan. Les principautés régionales ont alors l'instruction de choisir librement le pays auquel elles souhaitent être rattachées. Au Cachemire, la situation est explosive : le prince régnant est hindou, alors que la très grande majorité de ses sujets est musulmane. Menacé par des incursions de tribus pakistanaises, le souverain signe en urgence son rattachement à l'Inde pour obtenir un secours militaire. Cet acte déclenche la première guerre indo-pakistanaise et fige une ligne de démarcation devenue une frontière de haute tension entre deux puissances nucléaires.",
-      "a_retenir": "Né de la partition brutale de 1947, le litige sur la souveraineté du Cachemire reste l'une des poudrières géopolitiques les plus dangereuses d'Asie.",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/French-Kashmir_map.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+      "titre": "Les origines du conflit du Haut-Karabagh",
+      "texte": "Les tensions contemporaines autour du Haut-Karabagh trouvent en grande partie leur origine dans la politique de délimitation des frontières menée par le pouvoir soviétique dans les années 1920. Bien que majoritairement peuplée d'Arméniens, cette région montagneuse fut alors intégrée à la République socialiste soviétique d'Azerbaïdjan avec un statut d'oblast autonome. À la fin des années 1980, le délitement progressif de l'URSS a réveillé les revendications territoriales et débouché sur une première guerre sanglante entre les deux républiques naissantes. Malgré plusieurs cessez-le-feu et des décennies de pourparlers sous l'égide de la communauté internationale, l'enclave est restée le théâtre d'affrontements réguliers. En 2023, une offensive militaire éclair des forces azerbaïdjanaises a mis fin à l'indépendance de facto de la région, provoquant l'exode de la quasi-totalité de la population arménienne locale.",
+      "a_retenir": "Héritage du découpage territorial soviétique, la rivalité pour le contrôle du Haut-Karabagh a nourri plusieurs décennies de guerre entre l'Arménie et l'Azerbaïdjan.",
+      "image": ""
+    },
+    {
+      "theme": "économie",
+      "titre": "L'aléa moral en économie",
+      "texte": "En économie, l'aléa moral désigne une situation dans laquelle une personne ou une entité prend davantage de risques parce qu'elle sait qu'elle n'en subira pas toutes les conséquences. Le concept a d'abord été documenté dans le milieu des assurances, où un individu couvert contre le vol ou l'incendie a tendance à réduire sa vigilance. Cette notion s'illustre également dans le secteur financier à travers les institutions jugées trop importantes pour faire faillite. Conscientes que la puissance publique interviendra pour préserver la stabilité générale en cas de crise, certaines grandes banques peuvent être incitées à spéculer de manière imprudente. Pour contrer ces comportements indésirables, les économistes et les régulateurs préconisent des franchises, des audits renforcés et des exigences accrues en fonds propres.",
+      "a_retenir": "L'aléa moral décrit la tendance à relâcher sa prudence dès lors que les coûts d'un échec potentiel sont supportés par autrui ou par la collectivité.",
+      "image": ""
+    },
+    {
+      "theme": "technologie",
+      "titre": "L'invention du code-barres",
+      "texte": "Le principe du code-barres a été imaginé à la fin des années 1940 par les inventeurs américains Joseph Woodland et Bernard Silver, qui cherchaient un moyen d'accélérer le passage en caisse des supermarchés. Pour concevoir ce langage visuel, Joseph Woodland s'est directement inspiré du code Morse en étirant les points et les traits pour en faire des lignes parallèles. L'innovation a toutefois dû attendre l'apparition du laser et l'essor de l'informatique commerciale pour devenir pleinement opérationnelle. Le tout premier article scanné officiellement à une caisse enregistreuse fut un paquet de chewing-gums en 1974 dans l'Ohio. Devenu omniprésent dans le monde entier, ce système optique a totalement transformé la gestion des stocks, la logistique et la traçabilité des produits.",
+      "a_retenir": "Conçu à partir d'une adaptation du code Morse et démocratisé par le rayon laser, le code-barres a révolutionné le commerce et le suivi logistique mondial.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Code_barres.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     }
   ],
-  "quiz_jour": [
-    {
-      "id": "e28e91b810",
-      "date": "2026-12-19",
-      "type": "actu",
-      "question": "Contre le nouveau gouvernement de quel dirigeant des milliers de personnes ont-elles manifesté à Tel-Aviv à l'appel de Benyamin Nétanyahou ?",
-      "choix": [
-        "Benny Gantz",
-        "Naftali Bennett",
-        "Yaïr Lapid",
-        "Gadi Eisenkot"
-      ],
-      "reponse": 3,
-      "explication": "Les manifestants se sont rassemblés à Tel-Aviv pour s'opposer au nouveau gouvernement israélien dirigé par Gadi Eisenkot.",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
-      "image": "https://img.lemde.fr/2026/12/19/500/0/6000/3000/644/322/60/0/3c9ba18_ftp-1-relgt4cu12u1-afp-e32d8gg.jpg"
-    },
-    {
-      "id": "ba446b89b4",
-      "date": "2026-12-19",
-      "type": "actu",
-      "question": "Quel pays a été accusé par la Roumanie d'être responsable d'attaques de drones contre trois navires marchands en mer Noire ?",
-      "choix": [
-        "L'Iran",
-        "L'Ukraine",
-        "La Russie",
-        "La Turquie"
-      ],
-      "reponse": 2,
-      "explication": "Le président roumain a publiquement accusé Moscou (la Russie) d'avoir mené des frappes de drones contre des navires en mer Noire.",
-      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/attaques-de-navires-en-mer-noire-le-president-roumain-accuse-moscou_8336865.html#xtor=RSS-3-%5Bmonde%5D",
-      "image": "https://www.franceinfo.fr/pictures/cIYNZBHuunx3Ws9AmoPV-PHzgvk/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/19/6b26e5fee5d3a366816163.jpg"
-    },
-    {
-      "id": "f904720d7e",
-      "date": "2026-12-19",
-      "type": "actu",
-      "question": "Combien d'interpellations ont été recensées en France lors de la journée de mobilisation du 19 décembre contre la vie chère ?",
-      "choix": [
-        "185",
-        "662",
-        "340",
-        "950"
-      ],
-      "reponse": 1,
-      "explication": "Le ministre de l'Intérieur, Laurent Nuñez, a annoncé que 662 personnes ont été interpellées sur l'ensemble du territoire.",
-      "lien": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-73-000-manifestants-en-france-selon-la-police-100-000-selon-un-syndicat-etudiant_8336841.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/OKliRCQWXC4ShRt47kOezotFURU/0x255:6615x3976/432x243/filters:format(jpg)/2026/12/19/6b26c7b41c0d6644678027.jpg"
-    },
-    {
-      "id": "3fa8ebc9a3",
-      "date": "2026-12-19",
-      "type": "actu",
-      "question": "Quel pays a exigé des comptes à Israël après la mort de quatre de ses Casques bleus tués lors d'une frappe en Syrie ?",
-      "choix": [
-        "Le Bangladesh",
-        "Le Sri Lanka",
-        "Le Népal",
-        "L'Inde"
-      ],
-      "reponse": 2,
-      "explication": "Le ministre des Affaires étrangères du Népal s'est rendu à Damas pour condamner l'attaque et demander l'ouverture d'une enquête indépendante.",
-      "lien": "https://www.france24.com/fr/moyen-orient/20261219-le-n%C3%A9pal-r%C3%A9clame-des-comptes-%C3%A0-isra%C3%ABl-apr%C3%A8s-la-mort-de-quatre-casques-bleus-n%C3%A9palais-en-syrie",
-      "image": "https://s.france24.com/media/display/f2668592-fbdb-11f1-969f-216aed18483f/w:1024/p:16x9/AP26353485941375.jpg"
-    },
-    {
-      "id": "cc156c898b",
-      "date": "2026-12-19",
-      "type": "actu",
-      "question": "Quel célèbre personnage de bande dessinée, exerçant le métier d'hôtesse de l'air, a été créé par François Walthéry ?",
-      "choix": [
-        "Natacha",
-        "Laureline",
-        "Sophie",
-        "Yoko Tsuno"
-      ],
-      "reponse": 0,
-      "explication": "Le dessinateur belge François Walthéry, décédé à l'âge de 80 ans, était notamment le créateur de Natacha l'hôtesse de l'air.",
-      "lien": "https://www.franceinfo.fr/culture/bd/le-dessinateur-francois-walthery-createur-de-natacha-et-figure-majeure-de-l-histoire-du-journal-spirou-est-mort-a-l-age-de-80-ans_8336715.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/r2fGqYUgYrBMxDSLP8ZJGK6LCIw/0x0:3801x2138/432x243/filters:format(jpg)/2026/12/19/6b26d450e8299732918602.jpg"
-    },
-    {
-      "id": "ee8ab7fa77",
-      "date": "2026-12-19",
-      "type": "culture",
-      "question": "Quelle est l'une des particularités de l'organisation sociale et biologique du rat-taupe nu ?",
-      "choix": [
-        "Il vit uniquement dans les arbres des forêts tropicales humides",
-        "Il hiberne durant plus de six mois et possède une épaisse fourrure",
-        "Il vit en colonie avec une reine unique et résiste naturellement aux tumeurs",
-        "Il est strictement solitaire et craint la chaleur des profondeurs"
-      ],
-      "reponse": 2,
-      "explication": "Le rat-taupe nu vit en colonie souterraine organisée autour d'une seule reine reproductrice et présente une remarquable résistance naturelle au cancer et au vieillissement.",
-      "lien": "",
-      "image": ""
-    },
-    {
-      "id": "8f186216da",
-      "date": "2026-12-19",
-      "type": "culture",
-      "question": "Dans la mythologie grecque, quel aliment Perséphone a-t-elle consommé aux Enfers, la contraignant à y retourner chaque année ?",
-      "choix": [
-        "Du pain d'orge",
-        "Des grains de grenade",
-        "Une figue sacrée",
-        "Une pomme d'or"
-      ],
-      "reponse": 1,
-      "explication": "Ayant mangé des grains de grenade dans le royaume d'Hadès, Perséphone reste liée au monde souterrain et doit y passer une partie de l'année.",
-      "lien": "",
-      "image": ""
-    }
-  ]
+  "quiz_jour": []
 }
