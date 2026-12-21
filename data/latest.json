@@ -1,382 +1,242 @@
 {
-  "date": "2026-12-20",
-  "mode": "evening",
-  "updated": "2026-12-20T22:11:36.145710+01:00",
+  "date": "2026-12-21",
+  "mode": "morning",
+  "updated": "2026-12-21T11:57:46.274958+01:00",
   "deja_presente": [
     {
-      "titre": "Un incendie en cours sur un site industriel classé Seveso seuil haut dans le Bas-Rhin, les personnes à proximité invitées à se confiner",
-      "lien": "https://www.franceinfo.fr/faits-divers/incendie/un-incendie-en-cours-sur-un-site-industriel-classe-seveso-seuil-haut-dans-le-bas-rhin-les-personnes-a-proximite-invitees-a-se-confiner_8336301.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-19T10:21:06+01:00",
-      "resume": "Un incendie s'est déclaré sur un site industriel classé Seveso seuil haut situé dans le département du Bas-Rhin. Les forces de gendarmerie ont immédiatement mis en place un périmètre de sécurité autour de l'installation sinistrée. Les autorités ont invité les riverains et personnes se trouvant à proximité immédiate à rester confinés chez eux.",
-      "contexte": "Le statut Seveso seuil haut est attribué aux installations industrielles manipulant d'importantes quantités de produits dangereux, imposant des mesures de prévention strictes en cas d'accident. Les consignes de confinement sont généralement ordonnées par précaution pour éviter l'exposition des populations à d'éventuelles fumées toxiques. Les secours cherchent en priorité à maîtriser les flammes et à évaluer les risques chimiques dans l'environnement.",
-      "image": "https://www.franceinfo.fr/pictures/JBfyXVSeSGYUdIreDu6TP2hAc6w/0x0:5392x3033/432x243/filters:format(jpg)/2026/12/19/6b264c59838c5014623229.jpg"
-    },
-    {
-      "titre": "Bouygues Telecom, Iliad, Orange et Altice signent un \"accord engageant\" en vue de la vente de SFR, toujours soumise à autorisation",
-      "lien": "https://www.franceinfo.fr/economie/telecom/rachat-de-sfr/bouygues-telecom-iliad-orange-et-altice-signent-un-accord-engageant-en-vue-de-la-vente-de-sfr-toujours-soumise-a-autorisation_8336298.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo · Le Monde",
-      "date": "2026-12-19T10:14:55+01:00",
-      "resume": "Bouygues Telecom, Orange et Iliad (Free) ont conclu un accord définitif avec Altice pour le rachat de SFR. Cette cession de l'opérateur numéro deux en France s'élève à 20,35 milliards d'euros. La signature intervient après un compromis trouvé avec les syndicats de SFR sur le volet social au terme de six mois de négociations. L'opération reste toutefois soumise à l'autorisation des autorités compétentes.",
-      "contexte": "Cette transaction marque un tournant majeur pour le secteur des télécommunications français, qui pourrait passer de quatre à trois opérateurs principaux. Pour le groupe Altice, lourdement endetté, cette cession vise principalement à assainir ses finances. Les autorités de régulation devront désormais examiner l'impact d'un tel rapprochement sur la concurrence, les prix pour les consommateurs et le maintien de l'emploi.",
-      "image": "https://www.franceinfo.fr/pictures/jWroHoxkS4_ZMnEh1v3ElH101b4/0x30:1200x705/432x243/filters:format(jpg)/2026/12/19/6b264a50f266c927663059.jpg"
-    },
-    {
-      "titre": "\"Wikipédia fait face à de grands défis pour les années à venir\" explique le directeur exécutif de Wikimédia France.",
-      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/wikipedia-fait-face-a-de-grands-defis-pour-les-annees-a-venir-explique-le-directeur-executif-de-wikimedia-france_8334834.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-19T10:00:02+01:00",
-      "resume": "À l'occasion des 25 ans d'existence de l'encyclopédie en ligne Wikipédia, le directeur exécutif de Wikimédia France, Remy Gerbet, s'est exprimé sur les défis futurs du site. Il a abordé les questions de la fiabilité des informations, de l'impact de l'intelligence artificielle et des pressions politiques, notamment d'extrême droite. Les thématiques de la sous-représentation des femmes parmi les contributeurs et du rôle des modérateurs ont également été évoquées.",
-      "contexte": "Wikipédia constitue l'une des plateformes de savoir collaboratif les plus consultées à l'échelle mondiale, fondée sur la gratuité et le bénévolat de ses rédacteurs. L'essor des modèles d'intelligence artificielle pose aujourd'hui un double défi : le pillage des contenus encyclopédiques pour entraîner des robots conversationnels et le risque d'inondation de la plateforme par des textes générés automatiquement. L'encyclopédie cherche à protéger la neutralité et la rigueur de ses contenus dans un climat d'infobésité.",
-      "image": "https://www.franceinfo.fr/pictures/ycolqBIK-6Zw-Ui-5PjdC79ArOc/0x0:900x1600/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/18/6b2502091f18d121606313.jpg"
-    },
-    {
-      "titre": "Washington autorise près de 7 milliards de dollars de vente d'armes à Israël",
-      "lien": "https://www.franceinfo.fr/monde/israel/washington-autorise-pres-de-7-milliards-de-dollars-de-vente-d-armes-a-israel_8336205.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-19T09:46:28+01:00",
-      "resume": "Le département d'État américain a approuvé treize ventes d'équipements militaires destinées à quatre pays alliés. Parmi ces transactions figure une autorisation de vente d'armes à Israël estimée à près de 7 milliards de dollars, selon des informations divulguées par le New York Times et une sénatrice démocrate. L'administration américaine n'a pas officialisé dans le détail les montants par pays bénéficiaire.",
-      "contexte": "Les États-Unis sont historiquement le premier bailleur d'aide militaire et fournisseur d'armes à destination d'Israël. Ces livraisons soulèvent régulièrement de vifs débats au sein de la classe politique américaine, notamment parmi l'aile gauche du Parti démocrate, concernant le respect du droit humanitaire dans les zones de conflit. Washington justifie généralement ces contrats au nom du droit d'Israël à assurer sa propre défense.",
-      "image": "https://www.franceinfo.fr/pictures/3gxij1WeNz6AVF_jytsmiaXgQoo/0x38:1200x713/432x243/filters:format(jpg)/2026/12/19/6b26437b0cb4b610982471.jpg"
-    },
-    {
-      "titre": "L’Allemagne signe l’acquisition de 50 % de KNDS et contrôle le groupe d’armement terrestre à parité avec la France",
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/19/l-allemagne-signe-l-acquisition-de-50-de-knds-et-controle-le-groupe-d-armement-terrestre-a-parite-avec-la-france_6823397_3234.html",
+      "titre": "Lycéen éborgné à Tours : « Libération » révèle les images de l’intervention des policiers devant le lycée Balzac et du tir de LBD en cause",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/20/lyceen-eborgne-a-tours-liberation-revele-les-images-de-l-intervention-des-policiers-devant-le-lycee-balzac-et-du-tir-de-lbd-en-cause_6823727_3224.html",
       "source": "Le Monde",
-      "date": "2026-12-19T09:40:24+01:00",
-      "resume": "L'État fédéral allemand a signé l'acquisition de 50 % du capital du groupe d'armement terrestre KNDS. L'Allemagne détient désormais cette entreprise stratégique à stricte parité avec l'État français. La ministre allemande de l'Économie a déclaré que cette entrée au capital vise à garantir sur le plan stratégique les capacités de défense du pays.",
-      "contexte": "KNDS est né du rapprochement entre le français Nexter et l'allemand Krauss-Maffei Wegmann, notamment au cœur de grands projets comme le char de combat européen du futur (MGCS). La participation directe de Berlin renforce l'assise institutionnelle de l'entreprise mais formalise un équilibre des pouvoirs souvent délicat à gérer entre les deux pays. Cela s'inscrit dans la volonté européenne de consolider son industrie de souveraineté militaire.",
-      "image": "https://img.lemde.fr/2026/12/18/684/0/8192/4096/644/322/60/0/f7e86c9_ftp-1-reb4veu43ogq-afp-e2xz9g7.jpg"
+      "date": "2026-12-20T10:09:04+01:00",
+      "resume": "Le journal Libération a diffusé les images des caméras-piétons policières enregistrées lors du blocage du lycée Balzac à Tours en septembre, où un élève avait été éborgné. Les vidéos révèlent que les lycéens étaient calmes avant le tir de LBD et montrent des agents se félicitant des blessures occasionnées. Le policier à l'origine du tir fait l'objet d'une mise en examen pour violences aggravées.",
+      "contexte": "L'utilisation du lanceur de balles de défense (LBD) par les forces de l'ordre françaises lors des manifestations fait l'objet de vives contestations régulières de la part des ONG et de l'opposition. Ces nouvelles révélations vidéo relancent le débat public sur la doctrine du maintien de l'ordre, la proportionnalité de la force employée face à des mineurs et l'efficacité des caméras-piétons dans le contrôle de l'action policière.",
+      "image": "https://img.lemde.fr/2026/09/07/191/0/3000/1500/644/322/60/0/a0e6c10_upload-1-i5uqxsjx0rjq-frame-1272.jpg"
     },
     {
-      "titre": "Au lendemain de l'adoption du budget pour 2027, Roland Lescure assure \"qu'on a rassuré les marchés et répondu aux crises\"",
-      "lien": "https://www.franceinfo.fr/economie/budget/video-au-lendemain-de-l-adoption-du-budget-pour-2027-roland-lescure-assure-qu-on-a-rassure-les-marches-et-repondu-aux-crises_8336274.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-19T09:27:42+01:00",
-      "resume": "Au lendemain du vote validant le budget de l'État pour 2027, le ministre français de l'Économie Roland Lescure a pris la parole pour défendre ce texte. Il a estimé que cette loi de finances permettait à la fois de rassurer les marchés financiers et de répondre aux crises actuelles. Le ministre a qualifié ce budget d'ambitieux et d'équilibré, affirmant que tous les acteurs contribuent à l'effort demandé.",
-      "contexte": "L'adoption des lois de finances constitue un moment politique et financier crucial, surveillé de près par les agences de notation et les investisseurs internationaux quant à la gestion de la dette publique. Face aux contraintes de déficit public en Europe, le gouvernement cherche à combiner rigueur budgétaire et maintien des investissements essentiels. Le compromis budgétaire reste souvent contesté par les oppositions qui dénoncent l'impact des mesures sur le pouvoir d'achat ou les services publics.",
-      "image": "https://www.franceinfo.fr/pictures/hffSY9akMp0Mz1py7lsT074qzyE/0x0:1089x612/432x243/filters:format(jpg)/2026/12/19/6b263f56581ca354851206.jpg"
+      "titre": "Une frappe israélienne fait deux morts dans le sud du Liban",
+      "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-une-frappe-israelienne-fait-deux-morts-dans-le-sud-du-pays_8336805.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-20T10:03:22+01:00",
+      "resume": "Une frappe aérienne menée par l'armée israélienne a tué deux personnes samedi dans le sud du Liban. Selon les déclarations des forces militaires d'Israël, l'opération ciblait deux membres du Hezbollah pro-iranien.",
+      "contexte": "La zone frontalière entre le Liban et Israël est le théâtre d'affrontements armés quasi quotidiens depuis le début de la guerre dans la bande de Gaza. Les frappes chirurgicales israéliennes visent régulièrement les capacités militaires et les cadres du mouvement chiite libanais, maintenant un risque permanent de conflagration régionale ouverte.",
+      "image": "https://www.franceinfo.fr/pictures/mUwmEVX0at970TX4s5z_jIwlyQY/0x0:5472x3078/432x243/filters:format(jpg)/2026/12/19/6b26cdf6ed674870904176.jpg"
     },
     {
-      "titre": "Emmanuel Macron a perçu près de 975 000 euros de revenus depuis mai 2022",
-      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-a-percu-pres-de-975-000-euros-de-revenus-depuis-mai-2022_8336199.html#xtor=RSS-3-[lestitres]",
+      "titre": "Présidentielle 2027 : le Haut-commissaire au Plan Clément Beaune démissionnera en cas d'élection de Marine Le Pen ou de Jean-Luc Mélenchon",
+      "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-le-haut-commissaire-au-plan-clement-beaune-demissionnera-en-cas-d-election-de-marine-le-pen-ou-de-jean-luc-melenchon_8337339.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-19T09:00:02+01:00",
-      "resume": "Selon des données publiques récemment consultables, Emmanuel Macron a perçu près de 975 000 euros de revenus au total depuis son investiture de mai 2022. L'essentiel de cette somme correspond aux indemnités associées à l'exercice de la charge présidentielle. Ces montants reflètent le traitement légal alloué au chef de l'État sur cette période.",
-      "contexte": "En France, les revenus et le patrimoine du chef de l'État font l'objet d'obligations légales strictes de déclaration gérées par la Haute Autorité pour la transparence de la vie publique (HATVP). Ces règles visent à prévenir tout conflit d'intérêts et à assurer l'honnêteté de la vie politique. Le salaire et les avantages accordés au président sont régis par un barème officiel fixé par la loi.",
-      "image": "https://www.franceinfo.fr/pictures/zBva-cBochXky2-ZwCZ_pUg7I5o/0x95:1200x770/432x243/filters:format(jpg)/2026/12/19/6b2638d499577668509149.jpg"
+      "date": "2026-12-20T10:00:52+01:00",
+      "resume": "Clément Beaune, actuel Haut-commissaire au Plan, a affirmé qu'il démissionnerait de ses fonctions si Jean-Luc Mélenchon remportait l'élection présidentielle de 2027. Il avait préalablement pris un engagement similaire dans l'éventualité d'une victoire de Marine Le Pen.",
+      "contexte": "Nommé à des fonctions stratégiques au sein de l'appareil d'État, l'ancien ministre macroniste entend marquer son opposition catégorique aux programmes politiques de la gauche radicale et de l'extrême droite. Cette prise de position publique s'inscrit dans les prémices du positionnement des figures de l'actuelle majorité en vue de l'échéance électorale de 2027.",
+      "image": "https://www.franceinfo.fr/pictures/KA1rkSqAnm0xv6H6RcZpEHj1ink/1225x833:5040x2979/432x243/filters:format(jpg)/2026/12/20/6b27990aa6961407917440.jpg"
     },
     {
-      "titre": "\"Un acte de résistance à LFI\" : à Colmar, Marine Le Pen organise un banquet de Noël aux airs de Canon français",
-      "lien": "https://www.franceinfo.fr/politique/marine-le-pen/un-acte-de-resistance-a-lfi-a-colmar-marine-le-pen-organise-un-banquet-de-noel-aux-airs-de-canon-francais_8336232.html#xtor=RSS-3-[lestitres]",
+      "titre": "La « chaise gaming » fête ses 20 ans : comment cet objet est passé de la course automobile à Twitch",
+      "lien": "https://www.lemonde.fr/pixels/article/2026/12/20/la-chaise-gaming-fete-ses-20-ans-comment-cet-objet-est-passe-de-la-course-automobile-a-twitch_6823726_4408996.html",
+      "source": "Le Monde",
+      "date": "2026-12-20T10:00:14+01:00",
+      "resume": "Le fauteuil dédié aux jeux vidéo, dit « chaise gaming », célèbre ses 20 ans d'existence après le lancement de son tout premier modèle commercialisé en 2006. Conçu à l'origine par un fabricant de sièges pour voitures de course, cet objet est progressivement devenu un élément central de l'univers de l'e-sport et des diffusions sur Twitch.",
+      "contexte": "L'explosion de l'industrie du streaming en direct et la professionnalisation du jeu vidéo ont transformé des accessoires d'abord très spécialisés en produits de consommation de masse. En reprenant l'ergonomie et le design des sports mécaniques, les constructeurs ont capitalisé sur l'image de performance pour séduire un public jeune passant de nombreuses heures devant les écrans.",
+      "image": "https://img.lemde.fr/2026/12/15/405/0/5080/2540/644/322/60/0/467bba0_upload-1-ctttxpts4jwl-2015-08-05t120000z-1099297353-lr2eb850x5waq-rtrmadp-3-germany-gaming.JPG"
+    },
+    {
+      "titre": "\"Tout est plus cher, il faut être malin\" : pour les fêtes, les chefs cherchent des solutions pour proposer des menus abordables",
+      "lien": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/reportage-tout-est-plus-cher-il-faut-etre-malin-pour-les-fetes-les-chefs-cherchent-des-solutions-pour-proposer-des-menus-abordables_8336760.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-19T08:39:55+01:00",
-      "resume": "Marine Le Pen a réuni près de 2 000 personnes vendredi soir à Colmar lors d'un banquet de Noël inspiré des traditions du Canon français. La dirigeante politique a qualifié cet événement d'acte de résistance face à La France insoumise. Les participants rassemblés autour de longues tables ont célébré à cette occasion les traditions et l'art de vivre français.",
-      "contexte": "Ce type de rassemblement festif s'inscrit dans la stratégie politique du Rassemblement national visant à valoriser les traditions régionales et chrétiennes face à ce qu'il décrit comme un recul culturel. L'opposition frontale avec la gauche de LFI reste un axe majeur de communication du parti à l'approche des échéances électorales nationales. Ces événements permettent également de mobiliser la base militante dans une atmosphère conviviale.",
-      "image": "https://www.franceinfo.fr/pictures/3GpV_JlyUnUywNYpr07CAGrGVb8/0x62:1200x737/432x243/filters:format(jpg)/2026/12/19/6b26278ac3757972452246.jpg"
+      "date": "2026-12-20T09:40:34+01:00",
+      "resume": "À l'approche du réveillon de Noël, les restaurateurs français tentent de trouver des compromis pour élaborer des menus de fête abordables. Face à la hausse généralisée des coûts des matières premières comme le saumon, le foie gras ou la volaille, les chefs doivent adapter leurs recettes pour éviter de répercuter entièrement ces hausses sur l'addition.",
+      "contexte": "Le secteur de la restauration subit de plein fouet l'augmentation des coûts de l'énergie et des denrées alimentaires nobles typiques de la fin d'année. Afin de préserver leur fréquentation alors que les ménages surveillent attentivement leur budget festif, les professionnels privilégient l'ingéniosité culinaire et des produits de substitution.",
+      "image": "https://www.franceinfo.fr/pictures/wFyVUX7C3hFQnIfns-ajuecBflw/0x178:5568x3310/432x243/filters:format(jpg)/2026/12/19/6b26c51b4cabb321860785.jpg"
+    },
+    {
+      "titre": "\"I Play Rocky\" : dans les coulisses du premier film de Sylvester Stallone incarné par un Anthony Ippolito plus vrai que nature",
+      "lien": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/i-play-rocky-dans-les-coulisses-du-premier-film-de-sylvester-stallone-incarne-par-un-anthony-ippolito-plus-vrai-que-nature_8319006.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-20T09:37:14+01:00",
+      "resume": "Le long-métrage \"I Play Rocky\", réalisé par Peter Farrelly, plonge les spectateurs dans les coulisses de la création du tout premier film de Sylvester Stallone. Le comédien Anthony Ippolito y interprète l'acteur américain dans un rôle central qui marque un tournant dans sa carrière.",
+      "contexte": "Le premier volet de la saga Rocky, sorti en 1976, constitue l'une des histoires de persévérance les plus célèbres d'Hollywood, Stallone ayant refusé de vendre son scénario sans obtenir le rôle principal. Les biopics consacrés aux grandes légendes du cinéma et à la genèse de chefs-d'œuvre populaires continuent de susciter un fort intérêt commercial et critique.",
+      "image": "https://www.franceinfo.fr/pictures/RIEsO25aX5_sFiytAu03A3gxoqc/0x0:1600x900/432x243/filters:format(jpg)/2026/12/16/6b22cb00e3cac055524101.jpeg"
+    },
+    {
+      "titre": "En Israël, une manifestation pro-Netanyahu dégénère en affrontements avec la police",
+      "lien": "https://www.france24.com/fr/moyen-orient/20261219-en-isra%C3%ABl-une-manifestation-pro-netanyahu-d%C3%A9g%C3%A9n%C3%A8re-en-affrontements-avec-la-police",
+      "source": "France 24 · franceinfo",
+      "date": "2026-12-20T09:36:40+01:00",
+      "resume": "Plusieurs milliers de partisans de Benjamin Netanyahu ont manifesté samedi soir à Tel-Aviv pour contester le nouveau gouvernement dirigé par Gadi Eisenkot. Le rassemblement a dégénéré en affrontements avec les forces de l'ordre, faisant entre 29 et 43 policiers blessés selon les bilans, et entraînant plus d'une vingtaine d'interpellations. Face à ces heurts, le Premier ministre Gadi Eisenkot a fermement condamné les violences et a appelé l'opposition à faire preuve de responsabilité.",
+      "contexte": "Ces tensions interviennent dans un climat politique israélien particulièrement polarisé après un récent changement de majorité au pouvoir. Les partisans de l'ancien Premier ministre dénoncent la nouvelle coalition, tandis que des violences ciblées avaient déjà été rapportées les jours précédents. Cette contestation virulente illustre la fracture profonde au sein de la société israélienne et les difficultés du nouvel exécutif à stabiliser le pays.",
+      "image": "https://s.france24.com/media/display/17b948fe-fbfd-11f1-87ba-216aed18483f/w:1024/p:16x9/010d5aba0e9243fab634ad2ebd559c29688f45ab.jpg"
+    },
+    {
+      "titre": "Le chef de la diplomatie française en Israël pour tenter de relancer les relations bilatérales",
+      "lien": "https://www.france24.com/fr/moyen-orient/20261220-le-chef-de-la-diplomatie-fran%C3%A7aise-barrot-en-israel-pour-tenter-de-relancer-les-relations-bilaterales-eisenkot-netanyahu",
+      "source": "France 24",
+      "date": "2026-12-20T09:30:53+01:00",
+      "resume": "Le ministre français des Affaires étrangères, Jean-Noël Barrot, doit se rendre dimanche à Jérusalem pour s'entretenir avec son homologue israélien Yaïr Lapid. Cette visite vise à relancer les relations diplomatiques bilatérales après l'arrivée au pouvoir de Gadi Eisenkot, en dépit de désaccords persistants entre Paris et l'État hébreu au sujet de la colonisation en Cisjordanie.",
+      "contexte": "Les relations entre la France et Israël ont traversé plusieurs périodes de turbulences diplomatiques ces dernières années, notamment en raison de positions divergentes sur la gestion du conflit israélo-palestinien. Paris cherche traditionnellement à maintenir un canal de dialogue direct et influent au Proche-Orient, tout en réaffirmant le respect du droit international et l'opposition à l'extension des colonies.",
+      "image": "https://s.france24.com/media/display/5448c90a-fc4f-11f1-abba-216aed18483f/w:1024/p:16x9/AFP-20261007-D2H22CU-v1-HighRes-IsraelPalestinianFranceConflictAnniversaryDiplo.jpg"
+    },
+    {
+      "titre": "Neuf personnes exécutées en Jordanie, dont les auteurs de l'attaque d'une église",
+      "lien": "https://www.franceinfo.fr/monde/moyen-orient/neuf-personnes-executees-en-jordanie-dont-les-auteurs-de-l-attaque-d-une-eglise_8337201.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-20T09:19:16+01:00",
+      "resume": "Neuf personnes ont été exécutées par pendaison en Jordanie, parmi lesquelles figuraient les auteurs de l'attaque meurtrière perpétrée contre une église. Il s'agit de la vague d'exécutions la plus importante ordonnée dans le pays depuis le mois de mars 2017, où quinze individus avaient été mis à mort.",
+      "contexte": "Le royaume jordanien applique régulièrement la peine de mort pour des faits qualifiés de terrorisme ou des crimes de sang d'une particulière gravité, après des périodes de moratoire de fait. Les autorités entendent ainsi afficher une fermeté absolue face aux menaces sécuritaires intérieures et aux tentatives de déstabilisation confessionnelle dans un Moyen-Orient sous tension.",
+      "image": "https://www.franceinfo.fr/pictures/9ZNXUa_O-HDlAhbVeM8mByJRnU0/0x176:3000x1863/432x243/filters:format(jpg)/2026/12/20/6b278eb89c3f0703387514.jpg"
+    },
+    {
+      "titre": "Andy Burnham a un plan révolutionnaire pour le Royaume-Uni",
+      "lien": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/andy-burnham-a-un-plan-revolutionnaire-pour-le-royaume-uni_8337291.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-20T09:05:38+01:00",
+      "resume": "Le Premier ministre britannique Andy Burnham prépare un projet de réformes majeures étalé sur une décennie pour transformer le Royaume-Uni. Parmi les chantiers annoncés figurent une refonte de la Chambre des lords, chambre haute du Parlement, ainsi qu'une révision des relations liant le pays à l'Union européenne.",
+      "contexte": "La Chambre des lords, composée de membres nommés non élus et de pairs héréditaires, fait l'objet de critiques historiques sur son manque de représentativité démocratique. Par ailleurs, la question des accords économiques et politiques post-Brexit avec l'Union européenne reste au cœur des débats sur la relance de la croissance et de la productivité britannique.",
+      "image": "https://www.franceinfo.fr/pictures/n-S-J7ZX35hW8mL5WiMJOMwyFHc/175x0:1067x502/432x243/filters:format(jpg)/2026/12/20/6b278b85b05b2075239889.jpg"
     }
   ],
   "depuis_hier": [
     {
-      "titre": "Le dessinateur François Walthéry, créateur de \"Natacha\" et figure majeure de l’histoire du Journal \"Spirou\", est mort à l'âge de 80 ans",
-      "lien": "https://www.franceinfo.fr/culture/bd/le-dessinateur-francois-walthery-createur-de-natacha-et-figure-majeure-de-l-histoire-du-journal-spirou-est-mort-a-l-age-de-80-ans_8336715.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-19T23:47:17+01:00",
-      "resume": "Le dessinateur de bande dessinée François Walthéry s'est éteint à l'âge de 80 ans. Il était notamment le créateur du personnage emblématique de Natacha, hôtesse de l'air intrépide lancée il y a plus de cinquante ans. L'artiste était reconnu comme une figure majeure de l'histoire du Journal Spirou et un grand représentant de la bande dessinée franco-belge.",
-      "contexte": "Lancée en 1970, la série Natacha a marqué l'histoire du neuvième art en mettant en scène l'une des premières héroïnes indépendantes et actives dans un milieu éditorial alors largement masculin. François Walthéry, formé au sein de l'école de Marcinelle auprès de maîtres comme Peyo, a influencé plusieurs générations d'auteurs. Sa disparition marque la perte d'un des derniers grands témoins de l'âge d'or de la bande dessinée belge.",
-      "image": "https://www.franceinfo.fr/pictures/r2fGqYUgYrBMxDSLP8ZJGK6LCIw/0x0:3801x2138/432x243/filters:format(jpg)/2026/12/19/6b26d450e8299732918602.jpg"
-    },
-    {
-      "titre": "\"Il faut qu'on résiste, c'est tout\" : Cuba, un pays asphyxié par la crise",
-      "lien": "https://www.franceinfo.fr/monde/cuba/il-faut-qu-on-resiste-c-est-tout-cuba-un-pays-asphyxie-par-la-crise_8336844.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-19T22:35:52+01:00",
-      "resume": "Cuba traverse une crise économique et sociale majeure qui laisse le pays et ses habitants à bout de souffle. Les États-Unis appliquent depuis plusieurs mois un quasi-blocus pétrolier ainsi que des sanctions financières ciblant les dirigeants de l'île. Donald Trump a récemment déclaré prévoir des événements spectaculaires à venir sur le territoire cubain.",
-      "contexte": "L'économie cubaine souffre traditionnellement de faiblesses structurelles et dépend fortement des importations pour son énergie et son alimentation de base. Le durcissement des sanctions américaines aggrave les pénuries d'électricité, de carburant et de produits de première nécessité. Cette situation pousse une part croissante de la population à l'émigration et accentue la pression politique sur le gouvernement de La Havane.",
-      "image": "https://www.franceinfo.fr/pictures/rgpiQUwYdNrRx-PDaxY4Jm0uq4M/0x45:1422x844/432x243/filters:format(jpg)/2026/12/19/6b26e00b10473052506248.png"
-    },
-    {
-      "titre": "Attaques de navires en mer Noire : le président roumain accuse Moscou",
-      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/attaques-de-navires-en-mer-noire-le-president-roumain-accuse-moscou_8336865.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-19T22:32:38+01:00",
-      "resume": "Le président roumain, Nicusor Dan, a publiquement accusé Moscou d'avoir mené des attaques de drones contre trois navires marchands en mer Noire. En réponse à ces incidents maritimes, le chef d'État a précisé qu'il se trouvait en lien direct avec l'OTAN.",
-      "contexte": "La mer Noire constitue un axe de transit crucial pour le commerce international, en particulier pour les céréales et les hydrocarbures, mais elle est devenue une zone de haute tension depuis le début du conflit en Ukraine. La Roumanie, pays membre de l'Alliance atlantique, surveille de près la sécurité de ses eaux territoriales et de ses voies maritimes. De tels incidents augmentent le risque d'escalade sécuritaire aux frontières directes de l'Alliance.",
-      "image": "https://www.franceinfo.fr/pictures/cIYNZBHuunx3Ws9AmoPV-PHzgvk/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/19/6b26e5fee5d3a366816163.jpg"
-    },
-    {
-      "titre": "Le mandat de la Monusco prolongé d’un an",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261219-le-mandat-de-la-monusco-prolong%C3%A9-d-un-an",
+      "titre": "La junte malienne interdit les ONG critiques des autorités",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261220-la-junte-malienne-interdit-les-ong-critiques-des-autorit%C3%A9s",
       "source": "France 24",
-      "date": "2026-12-19T22:30:34+01:00",
-      "resume": "L'Organisation des Nations unies a voté le renouvellement pour une année supplémentaire du mandat de la Monusco. Cette mission de maintien de la paix maintient ainsi ses Casques bleus déployés sur le territoire de la République démocratique du Congo.",
-      "contexte": "La Monusco opère en République démocratique du Congo depuis de nombreuses années pour tenter de stabiliser l'est du pays, en proie aux attaques régulières de multiples groupes armés. Malgré les critiques récurrentes des autorités locales et des populations sur son efficacité et les demandes de retrait progressif, l'ONU juge souvent sa présence indispensable pour protéger les civils et appuyer l'aide humanitaire d'urgence.",
-      "image": "https://s.france24.com/media/display/858a4f2a-fbf0-11f1-8f86-93f4f5b28d02/w:1024/p:16x9/DL00016531-VOD-00045009-01.jpg"
+      "date": "2026-12-20T23:22:30+01:00",
+      "resume": "Dix civils, dont au moins quatre enfants, ont perdu la vie dans une frappe de drone attribuée à l'armée malienne. En parallèle, les autorités militaires ont décidé de suspendre 22 associations, principalement connues pour leurs critiques envers le pouvoir en place.",
+      "contexte": "Ces mesures s'inscrivent dans un contexte de durcissement autoritaire de la junte malienne au pouvoir, confrontée à des défis sécuritaires majeurs face aux groupes armés jihadistes. La suspension d'ONG et de la société civile critique vise généralement à réduire toute contestation interne et à restreindre l'espace médiatique et politique, soulevant de vives inquiétudes auprès des organisations internationales de défense des droits humains.",
+      "image": "https://s.france24.com/media/display/692f9068-fcba-11f1-adf1-93f4f5b28d02/w:1024/p:16x9/DL00016526-VOD-00045008.jpg"
     },
     {
-      "titre": "Les diasporas africaines peuvent-elles vraiment développer l'Afrique ?",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261219-les-diasporas-africaines-peuvent-elles-vraiment-d%C3%A9velopper-l-afrique",
+      "titre": "Marie-Cécile Zinsou : quand les arbres d'Afrique nous racontent le monde",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261220-marie-c%C3%A9cile-zinsou-quand-les-arbres-d-afrique-nous-racontent-le-monde",
       "source": "France 24",
-      "date": "2026-12-19T22:24:02+01:00",
-      "resume": "Les transferts financiers des migrants vers l'Afrique représentent chaque année plusieurs dizaines de milliards de dollars. Pourtant, le rôle de ces diasporas comme levier direct de développement suscite le débat chez les spécialistes, à l'image de Serge Éric Menye qui questionne la réalité de ce potentiel économique. Les analyses soulignent notamment que ces fonds se dirigent rarement vers des investissements productifs locaux et interrogent la responsabilité des États.",
-      "contexte": "L'argent envoyé par les diasporas sert très majoritairement aux besoins immédiats des familles, comme la nourriture, les soins de santé ou la scolarisation. Le manque d'infrastructures bancaires adaptées, l'instabilité politique et un climat des affaires souvent incertain freinent la réorientation de cette épargne vers des projets industriels ou commerciaux durables en Afrique.",
-      "image": "https://s.france24.com/media/display/d99906aa-fbf1-11f1-8e57-216aed18483f/w:1024/p:16x9/FR-20261219-214701-215457-CS.jpg"
+      "date": "2026-12-20T22:22:42+01:00",
+      "resume": "Marie-Cécile Zinsou, fondatrice de la Fondation Zinsou et figure majeure de l'art contemporain africain, publie un nouveau livre intitulé « Contes des arbres d’Afrique et d’ailleurs ». Inspiré par un jardin situé à Ouidah au Bénin, l'ouvrage propose 28 récits mêlant mythologie, botanique, traditions orales et art contemporain. Le livre est illustré par les aquarelles du peintre franco-béninois Jeremy Demester.",
+      "contexte": "Ce projet artistique et littéraire met en lumière la richesse du patrimoine culturel et naturel du continent africain à travers le prisme universel du végétal. Il s'inscrit dans une démarche contemporaine de réappropriation des récits traditionnels et de sensibilisation aux enjeux liés au vivant et à la transmission mémorielle.",
+      "image": "https://s.france24.com/media/display/d090c344-fcba-11f1-a116-dda51d11c6f2/w:1024/p:16x9/FR-20261220-214906-215742-CS.jpg"
     },
     {
-      "titre": "Rami Abou Jamous : \"la population de Gaza est saturée de problèmes et épuisée\"",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261219-rami-abou-jamous-la-population-de-gaza-est-satur%C3%A9e-de-probl%C3%A8mes-et-%C3%A9puis%C3%A9e",
+      "titre": "Karim Emile Bitar : \"le Hezbollah est d'autant plus défiant envers l'État qu'il est affaibli\"",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261220-karim-emile-bitar-le-hezbollah-est-d-autant-plus-d%C3%A9fiant-envers-l-etat-qu-il-est-affaibli",
+      "source": "France 24 · franceinfo",
+      "date": "2026-12-20T22:18:12+01:00",
+      "resume": "Le mouvement chiite Hezbollah a rassemblé environ 200 000 partisans à Beyrouth pour manifester contre la volonté du gouvernement de le désarmer et contre toute normalisation avec Israël. Dans le même temps, le président français Emmanuel Macron est attendu au Liban pour une visite officielle afin de rencontrer les soldats français de la Finul. Cette visite intervient après l'adoption par l'ONU d'une résolution française prolongeant le mandat de la force de paix des Nations unies.",
+      "contexte": "Le Liban traverse une période de forte instabilité, accentuée par les tensions régionales persistantes et l'occupation d'une partie du sud du pays par Israël. La présence de la Finul et l'engagement diplomatique et militaire de la France visent à stabiliser la région, tandis que le Hezbollah cherche à affirmer son poids politique et militaire face aux pressions intérieures et extérieures.",
+      "image": "https://s.france24.com/media/display/9110e8dc-fcad-11f1-b421-93f4f5b28d02/w:1024/p:16x9/FR-20261220-200542-202009-CS.jpg"
+    },
+    {
+      "titre": "Soudan : des dizaines de morts, dont des enfants, tués en plein match de football dans un camp",
+      "lien": "https://www.france24.com/fr/afrique/20261220-soudan-des-dizaines-de-morts-dont-enfants-tu%C3%A9s-en-plein-match-de-football-dans-un-camp-d%C3%A9plac%C3%A9es",
       "source": "France 24",
-      "date": "2026-12-19T21:53:22+01:00",
-      "resume": "Une semaine après la prise de fonction de Gadi Eisenkot en Israël, les frappes militaires continuent de toucher la bande de Gaza sans amélioration sur le terrain. La situation humanitaire y demeure critique, avec environ trois quarts des habitants contraints de vivre sous des tentes de fortune. Les conditions de vie des civils sont encore dégradées par l'arrivée du froid, de fortes pluies et d'inondations.",
-      "contexte": "L'enclave palestinienne subit des destructions massives d'infrastructures d'eau, d'électricité et d'assainissement après de longs mois de guerre continue. Les organisations internationales peinent à acheminer et distribuer une aide alimentaire et médicale suffisante pour répondre à l'urgence. Malgré les évolutions politiques à Tel-Aviv, la stratégie militaire et les contraintes de blocus maintiennent pour l'instant la population gazaouie dans une extrême détresse.",
-      "image": "https://s.france24.com/media/display/0c3d639a-fb29-11f1-b8ba-b345180e84f4/w:1024/p:16x9/FR-20261218-191507-195647-CS.jpg"
-    },
-    {
-      "titre": "Poutine défend sa guerre au G20, hommage à Ginette Kolinka, premiers pas d'Eisenkot en Israël",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261219-poutine-d%C3%A9fend-sa-guerre-au-g20-hommage-%C3%A0-ginette-kolinka-premiers-pas-d-eisenkot-en-isra%C3%ABl",
-      "source": "France 24",
-      "date": "2026-12-19T21:40:37+01:00",
-      "resume": "L'actualité internationale est marquée par plusieurs séquences politiques contrastées, notamment la tribune accordée à Vladimir Poutine au G20 pour défendre sa guerre, pendant que Volodymyr Zelensky se rendait à Bruxelles avec les dirigeants européens. En France, une controverse a éclaté autour de la présence contestée du Rassemblement national à l'hommage à Ginette Kolinka. En Israël, le nouveau gouvernement a lancé une commission d'enquête sur le 7 Octobre, tandis que la situation reste inchangée à Gaza.",
-      "contexte": "Ces différents événements reflètent des lignes de fracture politiques et mémorielles actuelles. Sur la scène diplomatique, les équilibres internationaux restent profondément divisés face au conflit russo-ukrainien et aux négociations avec les puissances occidentales. En politique intérieure, tant en Israël qu'en France, les dirigeants font face à de vives controverses publiques sur la mémoire et la légitimité institutionnelle.",
-      "image": "https://s.france24.com/media/display/47c1c7a8-fbec-11f1-9909-c96e65c7c051/w:1024/p:16x9/vignette-jpeg.jpg"
-    },
-    {
-      "titre": "Mobilisation du 19 décembre : 73 000 manifestants en France selon la police, 100 000 selon un syndicat étudiant",
-      "lien": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-73-000-manifestants-en-france-selon-la-police-100-000-selon-un-syndicat-etudiant_8336841.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-19T20:41:06+01:00",
-      "resume": "Des dizaines de milliers de personnes ont manifesté samedi à travers toute la France, principalement pour dénoncer la vie chère. Selon les autorités policières, le rassemblement a réuni environ 73 000 participants dans le pays, tandis qu'un syndicat étudiant en a dénombré 100 000.",
-      "contexte": "La contestation sociale demeure vive face à l'érosion continue du pouvoir d'achat sous l'effet de l'inflation passée sur les produits alimentaires, le logement et l'énergie. Les organisations syndicales et de jeunesse cherchent à maintenir la pression sur le gouvernement pour obtenir des revalorisations salariales et des mesures d'aide ciblées.",
-      "image": "https://www.franceinfo.fr/pictures/OKliRCQWXC4ShRt47kOezotFURU/0x255:6615x3976/432x243/filters:format(jpg)/2026/12/19/6b26c7b41c0d6644678027.jpg"
+      "date": "2026-12-20T18:56:50+01:00",
+      "resume": "Un camp de déplacés situé à Nyala, dans la région du Darfour au Soudan, a été visé par des attaques de drones qui ont fait des dizaines de morts, dont de nombreux enfants. Les victimes ont notamment été touchées samedi soir alors qu'elles jouaient au football sur un terrain du camp ainsi que sur un marché voisin.",
+      "contexte": "Cette attaque illustre la violence dramatique du conflit qui oppose l'armée régulière aux Forces de soutien rapide (FSR) depuis le printemps 2023 au Soudan. Les populations civiles, en particulier dans la région du Darfour, paient un lourd tribut à cette guerre qui a provoqué une crise humanitaire majeure et des déplacements massifs de population.",
+      "image": "https://s.france24.com/media/display/1b923872-954d-11f0-ac3c-005056bf30b7/w:1024/p:16x9/2025-09-12t040032z-1731995333-rc2kpga09ri6-rtrmadp-3-sudan-politics-drones.jpg"
     }
   ],
   "aujourdhui": [
     {
-      "titre": "Marseille Endoume hérite de l'OL, Concarneau affrontera le PSG, un derby breton Brest-Rennes… Découvrez les affiches des 16es de finale de la Coupe de France",
-      "lien": "https://www.franceinfo.fr/sports/foot/coupe-de-france/marseille-endoume-herite-de-l-ol-concarneau-affrontera-le-psg-un-derby-breton-brest-rennes-decouvrez-les-affiches-des-16es-de-finale-de-la-coupe-de-france_8337903.html#xtor=RSS-3-[lestitres]",
+      "titre": "Le chanteur Frankie Valli, connu pour le tube \"Can't Take My Eyes Off You\", est mort à l'âge de 92 ans",
+      "lien": "https://www.franceinfo.fr/culture/musique/le-chanteur-frankie-valli-connu-pour-le-tube-can-t-take-my-eyes-off-you-est-mort-a-l-age-de-92-ans_8338155.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-20T21:34:33+01:00",
-      "resume": "Le tirage au sort des 16es de finale de la Coupe de France a été effectué dimanche, épargnant les confrontations directes entre équipes de Ligue 1 pour le Paris Saint-Germain, l'Olympique de Marseille, l'AS Monaco et l'Olympique lyonnais. Lyon affrontera le club marseillais d'Endoume, qualifié après les 32es de finale, Concarneau jouera contre le PSG et un derby breton opposera Brest à Rennes. Plus tôt dans le week-end, le FC Sochaux a créé la surprise lors des 32es de finale en éliminant le Paris FC.",
-      "contexte": "La Coupe de France est réputée pour faire s'affronter des formations professionnelles et des équipes amateures, favorisant des scénarios inattendus tout au long du tableau. Pour les clubs des divisions inférieures, la qualification et la réception de cadors de l'élite représentent à la fois une opportunité sportive unique et une rentrée financière majeure issue des droits télévisés et de la billetterie.",
-      "image": "https://www.franceinfo.fr/pictures/WveWY_Xp_n-nsJqKYjUqySF5Jps/0x399:5544x3518/432x243/filters:format(jpg)/2026/12/20/6b283bc247489054424672.jpg"
+      "date": "2026-12-21T11:50:26+01:00",
+      "resume": "Le chanteur américain Frankie Valli, célèbre pour le tube international « Can't Take My Eyes Off You », est décédé à l'âge de 92 ans. Il s'est éteint chez lui, entouré de ses proches.",
+      "contexte": "En tant que leader du groupe The Four Seasons puis en solo, Frankie Valli a marqué l'histoire de la pop et de la musique soul américaine des années 1960 et 1970. Sa voix de falsetto caractéristique et ses nombreux succès ont traversé les décennies, influençant durablement la culture populaire.",
+      "image": "https://www.franceinfo.fr/pictures/AgEKY8B7JyJECTCEUQq_nUomBw0/0x0:3264x1836/432x243/filters:format(jpg)/2026/12/21/6b28bd20a5028219965007.jpg"
     },
     {
-      "titre": "\"Il faut beaucoup de courage pour faire ce qu'elle a fait\" : en Iran, la vidéo d'une adolescente sans voile dans un stade de football devient virale",
-      "lien": "https://www.franceinfo.fr/monde/iran/en-iran-le-courage-d-une-jeune-fille-dans-un-stade-de-football-bouleverse-le-pays_8337876.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-20T21:18:44+01:00",
-      "resume": "En Iran, la vidéo d'Arefeh Azimi, une adolescente de 13 ans filmée sans voile dans un stade de football, est devenue virale sur les réseaux sociaux. La jeune fille s'est élancée sur le terrain afin de faire une accolade à un joueur de football, dans un pays où l'accès des femmes aux enceintes sportives est strictement encadré depuis des décennies. Son initiative suscite de nombreuses réactions admiratives saluant son courage.",
-      "contexte": "Depuis le soulèvement populaire né de la mort de Mahsa Amini en 2022, le refus du port obligatoire du hijab est devenu le principal symbole de défiance envers la République islamique. Les stades de football demeurent un espace d'expression politique et sociale fort, où les femmes iraniennes bravent régulièrement les interdits du régime pour réclamer l'égalité des droits et leur liberté publique.",
-      "image": "https://www.franceinfo.fr/pictures/JzGj89hzhcW3fXajUjXHzs4r804/0x89:1396x874/432x243/filters:format(jpg)/2026/12/20/6b2832be03f51532915839.png"
-    },
-    {
-      "titre": "Trois cas de coronavirus MERS, dont un mortel, détectés en Chine selon l'OMS",
-      "lien": "https://www.franceinfo.fr/sante/trois-cas-de-coronavirus-mers-dont-un-mortel-detectes-en-chine-selon-l-oms_8337885.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-20T21:05:13+01:00",
-      "resume": "Trois cas d'infection par le coronavirus MERS ont été détectés en Chine, dont un cas mortel, d'après les déclarations de l'Organisation mondiale de la santé. Selon les autorités de Pékin, aucun des trois patients diagnostiqués n'avait voyagé en dehors de la localité d'Urumqi, située dans le nord-est du pays, au cours des 14 jours précédant l'apparition des premiers symptômes.",
-      "contexte": "Le syndrome respiratoire du Moyen-Orient (MERS-CoV) est un agent pathogène particulièrement surveillé en raison de son taux de mortalité élevé et des risques d'insuffisance respiratoire sévère qu'il entraîne. L'absence de déplacement récent hors de la zone infectée impose un suivi épidémiologique rigoureux pour repérer l'origine exacte des transmissions et éviter une chaîne de contamination locale.",
-      "image": "https://www.franceinfo.fr/pictures/5Dk3IfF2vdXcm0wRN_eKa6zC4nc/0x374:5954x3723/432x243/filters:format(jpg)/2026/12/20/6b28349358efe853552542.jpg"
-    },
-    {
-      "titre": "SUD-LIBAN : le dernier Noël des Casques bleus",
-      "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/sud-liban-le-dernier-noel-des-casques-bleus_8335632.html#xtor=RSS-3-%5Bmonde%5D",
+      "titre": "Jean-Noël Barrot : “Je viens d’entrer à Gaza, en territoire palestinien”",
+      "lien": "https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-je-viens-d-entrer-a-gaza-en-territoire-palestinien_8338484.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "franceinfo Monde",
-      "date": "2026-12-20T21:00:01+01:00",
-      "resume": "Les Casques bleus français de la FINUL ont partagé leur dernier réveillon de Noël avec les habitants de Marjayoun, au Sud-Liban. La mission des Nations unies prépare son départ de la région à la fin de l'année civile, mettant fin à un engagement continu entamé 47 ans plus tôt. Ce désengagement imminent plonge la population locale dans une période d'incertitude quant à la sécurité future de la zone frontalière.",
-      "contexte": "Déployée à partir de 1978 à la frontière entre le Liban et Israël, la Force intérimaire des Nations unies au Liban avait pour objectif de vérifier le retrait des forces armées et d'aider au maintien de la paix. Son départ intervient dans une période de très fortes tensions armées régionales, ce qui fait redouter un vide sécuritaire susceptible d'accentuer les affrontements frontaliers.",
-      "image": "https://www.franceinfo.fr/pictures/K8S-sJh0nyA2zMCa1M4NiVvKAFA/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/18/6b256a2023f83745249965.png"
+      "date": "2026-12-21T11:47:18+01:00",
+      "resume": "Le ministre français des Affaires étrangères, Jean-Noël Barrot, s'est brièvement rendu lundi 21 décembre dans la bande de Gaza. Il a déclaré que cette ouverture devait permettre le passage de l'aide humanitaire, ainsi que l'accès des journalistes et des diplomates au territoire.",
+      "contexte": "Ce déplacement diplomatique s'inscrit dans le cadre des efforts internationaux pour acheminer de l'aide humanitaire d'urgence dans l'enclave palestinienne touchée par un blocus sévère et des destructions massives. La question de l'accès des observateurs extérieurs et de la presse reste un enjeu géopolitique et humanitaire central du conflit.",
+      "image": "https://www.franceinfo.fr/pictures/ou3woHl-HjcUSL0WAdK8gWcSrFs/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/21/6b290357890a6575612968.jpg"
     },
     {
-      "titre": "Explosion en Serbie : la piste d'un sabotage russe évoquée par le renseignement américain",
-      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/explosion-en-serbie-la-piste-d-un-sabotage-russe-evoquee-par-le-renseignement-americain_8337870.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-20T20:45:41+01:00",
-      "resume": "Une explosion d'une grande ampleur survenue dans une usine en Serbie a fait 16 morts et plus de 1 700 blessés. Selon des informations publiées par le New York Times et issues de la CIA, le renseignement américain privilégie et examine la piste d'un acte de sabotage orchestré par la Russie. Les autorités serbes n'ont pour le moment pas corroboré publiquement cette responsabilité extérieure.",
-      "contexte": "Depuis plusieurs mois, plusieurs chancelleries et services de sécurité européens s'inquiètent de la multiplication d'actes de déstabilisation et de sabotages hybrides attribués à des réseaux pro-russes à travers l'Europe. En Serbie, pays historiquement proche de la diplomatie russe mais candidat à l'Union européenne, un tel événement aggraverait les équilibres géopolitiques déjà complexes dans la région des Balkans.",
-      "image": "https://www.franceinfo.fr/pictures/cWR590kjjliEAGCe9MJ4CGn1Vyc/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/20/6b282ea77cf8a600666210.jpg"
-    },
-    {
-      "titre": "Projet d'attaque terroriste : \"Certains jeunes n'ont plus besoin de justification idéologique pour recourir à la violence\", explique une psychologue",
-      "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/projet-d-attaque-terroriste-certains-jeunes-n-ont-plus-besoin-de-justification-ideologique-pour-recourir-a-la-violence-explique-une-psychologue_8337843.html#xtor=RSS-3-[lestitres]",
+      "titre": "L'Indonésie déclenche artificiellement des pluies en mer pour tenter de limiter les inondations",
+      "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/l-indonesie-declenche-artificiellement-des-pluies-en-mer-pour-tenter-de-limiter-les-inondations_8338442.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-20T20:24:29+01:00",
-      "resume": "Deux jeunes individus, dont l'un est mineur, ont été mis en examen pour avoir planifié un projet d'attentat terroriste. Le ministre de l'Intérieur a fait savoir que leur plan visait nommément des personnalités du mouvement La France insoumise ainsi que d'autres responsables politiques. Face à cette affaire, une psychologue interrogée a pointé le fait que certains jeunes en rupture semblent désormais recourir à la violence sans avoir besoin d'une justification idéologique précise.",
-      "contexte": "La justice antiterroriste et les services de renseignement constatent depuis quelques années un rajeunissement régulier des personnes impliquées dans des projets d'action violente en France. Les plateformes en ligne et les messageries cryptées favorisent une fascination précoce pour les attaques ciblées, parfois déconnectée des filières doctrinales ou organisations politiques et religieuses traditionnelles.",
-      "image": "https://www.franceinfo.fr/pictures/CkIZiqocoC5pdMo_z9rwj2Pflzc/0x543:5194x3465/432x243/filters:format(jpg)/2026/12/20/6b28265615172976605551.jpg"
+      "date": "2026-12-21T11:44:53+01:00",
+      "resume": "L'Indonésie a recours à l'ensemencement des nuages, une technique de déclenchement artificiel de pluies en mer, pour tenter de limiter les inondations qui menacent ses terres. Les avis des experts restent toutefois partagés sur l'efficacité réelle de cette méthode et sur la justification de son coût financier.",
+      "contexte": "Face aux risques climatiques accrus et aux inondations récurrentes aggravées par la saison des moussons et l'urbanisation, de nombreux pays cherchent des solutions technologiques d'atténuation. L'ensemencement artificiel des nuages est une pratique ancienne mais dont l'impact scientifique exact fait l'objet de débats constants au sein de la communauté météorologique.",
+      "image": "https://www.franceinfo.fr/pictures/1DauIOQGZewwXLktsR8sU6vGJcE/0x0:6720x3780/432x243/filters:format(jpg)/2026/12/21/6b2902a60ab55376699156.jpg"
     },
     {
-      "titre": "France-Allemagne : Laura Glauser, gardienne infranchissable, porte les Bleues jusqu’à un deuxième titre européen",
-      "lien": "https://www.lemonde.fr/sport/article/2026/12/20/france-allemagne-portees-par-une-laura-glauser-infranchissable-les-bleues-s-adjugent-un-deuxieme-titre-europeen_6823783_3242.html",
-      "source": "Le Monde · franceinfo",
-      "date": "2026-12-20T20:24:00+01:00",
-      "resume": "L'équipe de France féminine de handball a remporté l'Euro dimanche à Katowice, en Pologne, en dominant l'Allemagne en finale sur le score de 28 à 18. Portées notamment par 16 arrêts de la gardienne Laura Glauser, les Bleues décrochent le deuxième titre continental de leur histoire après celui de 2018. Le directeur technique national a salué la prestation collective des Françaises, qualifiant la rencontre de « forme de masterclass ».",
-      "contexte": "Cette victoire conforte le statut des Bleues parmi l'élite du handball mondial après un parcours remarquable lors des derniers tournois majeurs. Le renouvellement des cadres après les récents Jeux olympiques était l'un des principaux défis de la sélection, qui entame ce nouveau cycle avec un succès de prestige face à une nation rivale historique.",
-      "image": "https://img.lemde.fr/2026/12/20/342/0/6925/3462/644/322/60/0/d45bfb8_ftp-1-h8rmvefai3a7-afp-e33u2dd.jpg"
+      "titre": "La mise en garde cyclonique activée en Polynésie pour l'archipel des Tuamotu",
+      "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/cyclones-et-ouragans/la-mise-en-garde-cyclonique-activee-en-polynesie-pour-l-archipel-des-tuamotu_8338445.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-21T11:33:00+01:00",
+      "resume": "Les autorités ont activé la mise en garde cyclonique en Polynésie française pour l'archipel des Tuamotu. Cette mesure de sécurité concerne neuf îles du nord-ouest de l'archipel, situées entre 220 et 500 kilomètres au nord-est de Tahiti.",
+      "contexte": "La région Pacifique fait face à des risques météorologiques réguliers liés à la saison des cyclones, menaçant la sécurité des infrastructures et des habitants des îles isolées. L'anticipation et l'alerte précoce sont des outils essentiels pour limiter les dégâts humains et matériels face à ces phénomènes climatiques extrêmes.",
+      "image": "https://www.franceinfo.fr/pictures/nJGRZwpvVmJX1vJFNi87gSqPxbw/0x856:8192x5464/432x243/filters:format(jpg)/2026/12/21/6b28ffcfcc6cc041638861.jpg"
     },
     {
-      "titre": "EN DIRECT, guerre en Ukraine : Kiev visée par des frappes russes ; le pont de Kerch de nouveau endommagé par des bombardements ukrainiens",
-      "lien": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-kiev-visee-par-des-frappes-russes-le-pont-de-kerch-de-nouveau-endommage-par-des-bombardements-ukrainiens_6823647_3210.html",
+      "titre": "TEMOIGNAGES. \"Je te repasse le flambeau\" : Gisèle Pelicot rencontre Joanne Young, victime de soumission chimique au Royaume-Uni",
+      "lien": "https://www.franceinfo.fr/societe/violences-faites-aux-femmes/temoignages-je-te-repasse-le-flambeau-gisele-pelicot-rencontre-joanne-young-victime-de-soumission-chimique-au-royaume-uni_8338269.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-21T11:32:15+01:00",
+      "resume": "Gisèle Pelicot a rencontré à Paris, à la mi-décembre, la Britannique Joanne Young, âgée de 49 ans et victime de viols et de soumission chimique pendant treize ans. Toutes deux ont fait le choix de renoncer à leur anonymat pour témoigner publiquement de leur épreuve.",
+      "contexte": "Cette rencontre symbolique met en lumière la parole libérée des victimes de violences sexuelles et de soumission chimique à travers l'Europe. Le choix de porter ces affaires sur la place publique contribue à briser le tabou sociétal autour de ces crimes et à exiger une meilleure prise en charge judiciaire et policière.",
+      "image": "https://www.franceinfo.fr/pictures/6fa3An8T641XVAUqSrZG_WK2tro/0x281:5000x3094/432x243/filters:format(jpg)/2026/12/21/6b28dcd70e9ba351038104.jpg"
+    },
+    {
+      "titre": "Le courage d'une jeune iranienne bouleverse le pays",
+      "lien": "https://www.franceinfo.fr/monde/iran/le-courage-d-une-jeune-iranienne-bouleverse-le-pays_8338386.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde · France 24",
+      "date": "2026-12-21T11:30:02+01:00",
+      "resume": "Arefeh Azimi, une adolescente iranienne de 13 ans, est devenue un symbole de liberté après avoir traversé en quelques foulées la pelouse d'un terrain de football près de Téhéran, sans porter le voile, pour étreindre son joueur préféré. La police des mœurs est intervenue pour l'évacuer sous les protestations des spectatrices présentes dans les tribunes.",
+      "contexte": "En Iran, l'accès des femmes aux stades de football et l'obligation du port du voile font l'objet de luttes sociétales intenses. Cet acte spontané s'inscrit dans la continuité des mouvements de contestation pour les droits des femmes et des libertés individuelles, durement réprimés par le pouvoir en place.",
+      "image": "https://www.franceinfo.fr/pictures/X24QB-Ua8woWSj69DFmQgfFf9tQ/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/21/6b28f168c4563871572976.jpg"
+    },
+    {
+      "titre": "Projet d’attentat ciblant notamment le siège de LFI : le parti accuse le ministre de l’intérieur de « minimiser » les menaces la visant",
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/21/projet-d-attentat-ciblant-notamment-le-siege-de-lfi-le-parti-accuse-le-ministre-de-l-interieur-laurent-nunez-de-minimiser-les-menaces-la-visant_6824066_823448.html",
       "source": "Le Monde",
-      "date": "2026-12-20T20:19:29+01:00",
-      "resume": "Des frappes russes ont visé la capitale ukrainienne, Kiev, dimanche, blessant deux personnes selon les déclarations du maire Vitali Klitschko. En riposte, l'armée ukrainienne a revendiqué une attaque massive par drones contre le pont de Kertch, reliant la Russie à la péninsule de Crimée occupée. Cette infrastructure a de nouveau été endommagée, les forces de Kiev affichant pour objectif de la voir finir « au fond de la mer Noire ».",
-      "contexte": "Le pont de Kertch représente une artère logistique et militaire cruciale pour l'acheminement du matériel et des troupes russes vers les fronts du sud de l'Ukraine. L'armée ukrainienne cherche régulièrement à endommager ces voies d'accès pour affaiblir les capacités de ravitaillement de Moscou, tandis que la Russie poursuit ses campagnes de bombardements sur les grandes villes ukrainiennes.",
-      "image": "https://img.lemde.fr/2026/12/19/476/0/9395/4697/644/322/60/0/2fea366_ftp-1-gcljcf3539nt-2026-12-19t180427z-348479293-rc2xapamkd4h-rtrmadp-3-ukraine-crisis-russia-crimea.JPG"
+      "date": "2026-12-21T11:29:58+01:00",
+      "resume": "Des membres de La France insoumise, dont le député Eric Coquerel, déplorent de n'avoir pas été informés par les autorités d'un projet d'attentat les ciblant et de l'avoir découvert par la voie de la presse. Le procureur national antiterroriste, Olivier Christen, a affirmé de son côté que les personnalités politiques concernées n'avaient pas été ciblées en tant que telles.",
+      "contexte": "La gestion de la communication autour des menaces terroristes déjouées susprime régulièrement des tensions entre les formations politiques et l'appareil judiciaire. Les règles de notification des menaces visent à protéger les individus tout en garantissant le secret des enquêtes en cours.",
+      "image": "https://img.lemde.fr/2026/12/21/65/0/7098/3549/644/322/60/0/394f8cb_upload-1-h1ytdrm0jubt-afp-20261014-d38v3n3-v1-highres-france2027politicselectionlfi.jpg"
     },
     {
-      "titre": "Rassemblement interdit, route bloquée : nouveaux incidents en Bretagne après le placement d'un enfant de la communauté des gens du voyage",
-      "lien": "https://www.franceinfo.fr/faits-divers/rassemblement-interdit-route-bloquee-nouveaux-incidents-en-bretagne-apres-le-placement-d-un-enfant-de-la-communaute-des-gens-du-voyage_8337846.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-20T20:18:24+01:00",
-      "resume": "De nouveaux incidents ont éclaté en Bretagne, marqués par un rassemblement interdit et le blocage d'un axe routier à la suite du placement judiciaire d'un enfant appartenant à la communauté des gens du voyage. Le préfet du Morbihan a fermement condamné ces blocages en les qualifiant de « troubles inacceptables ». La procureure de la République de Lorient a quant à elle indiqué que ce placement avait été ordonné après que l'enfant a dénoncé des faits de violences physiques et sexuelles subis dans son cadre intrafamilial.",
-      "contexte": "Les décisions judiciaires de protection de l'enfance relèvent de procédures d'urgence appliquées pour préserver l'intégrité de mineurs présumés en danger. L'intervention des services sociaux et des forces de l'ordre peut parfois se heurter à une forte résistance collective au sein de certaines communautés traditionnelles, particulièrement méfiantes vis-à-vis des institutions de l'État.",
-      "image": "https://www.franceinfo.fr/pictures/lCuQWjrejXRoqCdApJvwUIa5uk8/0x449:4300x2868/432x243/filters:format(jpg)/2026/12/20/6b2829e4aaf1c255735180.jpg"
+      "titre": "Handball : L'équipe de France féminine sacrée championne d'Europe",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261221-handball-l-%C3%A9quipe-de-france-f%C3%A9minine-sacr%C3%A9e-championne-d-europe",
+      "source": "France 24",
+      "date": "2026-12-21T11:23:01+01:00",
+      "resume": "L'équipe de France féminine de handball a remporté le championnat d'Europe le 20 décembre à Katowice, en Pologne, en s'imposant largement en finale face à l'Allemagne sur le score de 28 à 18. Il s'agit du deuxième titre européen de l'histoire de la sélection, huit ans après son premier sacre.",
+      "contexte": "Cette victoire confirme la domination et la régularité du handball féminin français sur la scène internationale, après plusieurs podiums mondiaux et olympiques ces dernières années. Ce succès renforce le statut de référence de l'équipe tricolore dans le sport collectif féminin.",
+      "image": "https://s.france24.com/media/display/d892299e-fca5-11f1-b996-b345180e84f4/w:1024/p:16x9/AP26354675204524.jpg"
     },
     {
-      "titre": "\"La menace russe est réelle\", affirme Benjamin Haddad, ministre délégué chargé de l'Europe",
-      "lien": "https://www.franceinfo.fr/replay-magazine/franceinfo/le-grand-enjeu/la-menace-russe-est-reelle-affirme-benjamin-haddad-ministre-delegue-charge-de-l-europe_8337837.html#xtor=RSS-3-%5Bmonde%5D",
+      "titre": "Week-end record au box-office américain avec les sorties simultanées des films \"Avengers Doomsday\" et \"Dune 3\"",
+      "lien": "https://www.franceinfo.fr/culture/cinema/week-end-record-au-box-office-americain-avec-avengers-doomsday-et-dune-3_8338403.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "franceinfo Monde",
-      "date": "2026-12-20T19:52:34+01:00",
-      "resume": "Intervenant lors de l'émission Le Grand Enjeu sur franceinfo dimanche 20 décembre, le ministre délégué chargé de l'Europe, Benjamin Haddad, a soutenu que « la menace russe est réelle ». Il a consacré son intervention à l'évaluation des capacités militaires des pays membres de l'Union européenne et à la confirmation des engagements opérationnels de la France au côté de ses alliés de l'Otan.",
-      "contexte": "Depuis l'invasion à grande échelle de l'Ukraine par la Russie, les pays européens cherchent à réévaluer leur dispositif de défense conventionnelle et à accélérer la réindustrialisation de leurs filières militaires. Le discours des dirigeants français vise généralement à plaider pour un renforcement substantiel du pilier européen au sein de l'Alliance atlantique afin de dissuader de nouvelles offensives russes.",
-      "image": "https://www.franceinfo.fr/pictures/2tLZEgVehkyLYe5McjhRTiNypXE/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/20/6b2820f7e254d433650996.jpg"
+      "date": "2026-12-21T11:22:51+01:00",
+      "resume": "Le box-office américain a enregistré un week-end record en engraissant près de 460 millions de dollars de recettes grâce aux sorties simultanées des blockbusters « Avengers Doomsday » et « Dune 3 » dans les salles de cinéma.",
+      "contexte": "Cette performance historique illustre la stratégie de programmation des studios hollywoodiens qui misent sur la sortie simultanée de films à très forte attente pour stimuler la fréquentation des salles obscures. Le secteur cherche ainsi à renouer durablement avec des niveaux de rentabilité d'avant-crise face à la concurrence des plateformes de streaming.",
+      "image": "https://www.franceinfo.fr/pictures/E_OnZ9DC2gw1U7xGUtv-FWi8qIk/0x0:6219x3498/432x243/filters:format(jpg)/2026/12/21/6b28f97901ece433739719.jpg"
     }
   ],
   "culture": [
     {
-      "theme": "origine des grands événements ou conflits actuels",
-      "titre": "Les origines du conflit du Haut-Karabagh",
-      "texte": "Les tensions contemporaines autour du Haut-Karabagh trouvent en grande partie leur origine dans la politique de délimitation des frontières menée par le pouvoir soviétique dans les années 1920. Bien que majoritairement peuplée d'Arméniens, cette région montagneuse fut alors intégrée à la République socialiste soviétique d'Azerbaïdjan avec un statut d'oblast autonome. À la fin des années 1980, le délitement progressif de l'URSS a réveillé les revendications territoriales et débouché sur une première guerre sanglante entre les deux républiques naissantes. Malgré plusieurs cessez-le-feu et des décennies de pourparlers sous l'égide de la communauté internationale, l'enclave est restée le théâtre d'affrontements réguliers. En 2023, une offensive militaire éclair des forces azerbaïdjanaises a mis fin à l'indépendance de facto de la région, provoquant l'exode de la quasi-totalité de la population arménienne locale.",
-      "a_retenir": "Héritage du découpage territorial soviétique, la rivalité pour le contrôle du Haut-Karabagh a nourri plusieurs décennies de guerre entre l'Arménie et l'Azerbaïdjan.",
-      "image": ""
-    },
-    {
-      "theme": "économie",
-      "titre": "L'aléa moral en économie",
-      "texte": "En économie, l'aléa moral désigne une situation dans laquelle une personne ou une entité prend davantage de risques parce qu'elle sait qu'elle n'en subira pas toutes les conséquences. Le concept a d'abord été documenté dans le milieu des assurances, où un individu couvert contre le vol ou l'incendie a tendance à réduire sa vigilance. Cette notion s'illustre également dans le secteur financier à travers les institutions jugées trop importantes pour faire faillite. Conscientes que la puissance publique interviendra pour préserver la stabilité générale en cas de crise, certaines grandes banques peuvent être incitées à spéculer de manière imprudente. Pour contrer ces comportements indésirables, les économistes et les régulateurs préconisent des franchises, des audits renforcés et des exigences accrues en fonds propres.",
-      "a_retenir": "L'aléa moral décrit la tendance à relâcher sa prudence dès lors que les coûts d'un échec potentiel sont supportés par autrui ou par la collectivité.",
-      "image": ""
+      "theme": "santé et corps humain",
+      "titre": "La barrière cutanée",
+      "texte": "La peau humaine est bien plus qu'une simple enveloppe externe : elle constitue une barrière protectrice complexe et vitale contre le monde extérieur. Sa couche la plus externe, appelée couche cornée, fonctionne à la manière d'un mur de briques où les cellules sont cimentées par des lipides. Ce bouclier empêche efficacement notre organisme de se déshydrater tout en bloquant l'entrée des agents pathogènes et des substances toxiques. En plus de cette fonction de rempart, la peau abrite un microbiome riche, composé de milliards de micro-organismes indispensables à notre immunité locale. Elle régule également notre température corporelle grâce à la transpiration et à la dilatation des vaisseaux sanguins. Ainsi, ce tissu vivant se renouvelle en permanence pour maintenir l'intégrité de notre corps face aux agressions quotidiennes.",
+      "a_retenir": "La peau est un bouclier biologique complexe qui protège notre organisme des agressions extérieures tout en évitant la déshydratation.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Komodo_dragon_skin.jpg/960px-Komodo_dragon_skin.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "theme": "technologie",
-      "titre": "L'invention du code-barres",
-      "texte": "Le principe du code-barres a été imaginé à la fin des années 1940 par les inventeurs américains Joseph Woodland et Bernard Silver, qui cherchaient un moyen d'accélérer le passage en caisse des supermarchés. Pour concevoir ce langage visuel, Joseph Woodland s'est directement inspiré du code Morse en étirant les points et les traits pour en faire des lignes parallèles. L'innovation a toutefois dû attendre l'apparition du laser et l'essor de l'informatique commerciale pour devenir pleinement opérationnelle. Le tout premier article scanné officiellement à une caisse enregistreuse fut un paquet de chewing-gums en 1974 dans l'Ohio. Devenu omniprésent dans le monde entier, ce système optique a totalement transformé la gestion des stocks, la logistique et la traçabilité des produits.",
-      "a_retenir": "Conçu à partir d'une adaptation du code Morse et démocratisé par le rayon laser, le code-barres a révolutionné le commerce et le suivi logistique mondial.",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Code_barres.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+      "titre": "L'encre électronique",
+      "texte": "L'encre électronique, ou e-paper, est une technologie d'affichage conçue pour imiter l'apparence de l'encre sur du vrai papier. Contrairement aux écrans LCD ou OLED traditionnels qui émettent leur propre lumière, l'encre électronique utilise la lumière ambiante pour être lue, ce qui réduit considérablement la fatigue oculaire. Son principe repose sur des millions de micro-capsules transparentes contenant des pigments noirs et blancs chargés électriquement. Lorsqu'on applique une charge électrique positive ou négative, les pigments remontent ou descendent à la surface de la capsule pour former le texte ou l'image. Un avantage majeur de cette technologie est qu'elle ne consomme de l'énergie que lors du changement d'affichage, offrant ainsi une autonomie record aux liseuses numériques.",
+      "a_retenir": "L'encre électronique reproduit l'aspect du papier et n'consomme de l'énergie qu'au moment du changement de page.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/E-ink-display-detail.jpg/960px-E-ink-display-detail.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "theme": "origine des grands événements ou conflits actuels",
+      "titre": "La crise de Suez",
+      "texte": "La crise de Suez de 1956 est un événement géopolitique majeur dont les répercussions se font encore sentir dans l'organisation du Proche-Orient moderne. Tout commence lorsque l'Égypte, dirigée par Gamal Abdel Nasser, décide de nationaliser le canal de Suez, une voie maritime stratégique jusque-là contrôlée par des intérêts franco-britanniques. En réaction, la Grande-Bretagne, la France et Israël lancent une offensive militaire coordonnée pour reprendre le contrôle du canal et faire chuter le régime égyptien. Cependant, cette intervention est sévèrement condamnée par les deux superpuissances de la Guerre froide, les États-Unis et l'Union soviétique, qui forcent les belligérants à se retirer. Cet échec militaire consacre le déclin définitif des puissances coloniales européennes et redessine durablement les équilibres politiques de la région.",
+      "a_retenir": "La crise de Suez de 1956 a marqué le déclin de la puissance coloniale franco-britannique et l'affirmation des superpuissances au Moyen-Orient.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/British_tanks_in_Port_Said.jpg/960px-British_tanks_in_Port_Said.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     }
   ],
-  "quiz_jour": [
-    {
-      "id": "8ad7c7cb00",
-      "date": "2026-12-20",
-      "type": "actu",
-      "question": "Quelle équipe l'équipe de France féminine de handball a-t-elle battue pour remporter l'Euro en Pologne ?",
-      "choix": [
-        "La Norvège",
-        "Le Danemark",
-        "L'Espagne",
-        "L'Allemagne"
-      ],
-      "reponse": 3,
-      "explication": "Les Bleues ont dominé l'Allemagne en finale sur le score de 28 à 18 pour remporter leur deuxième titre européen.",
-      "lien": "https://www.lemonde.fr/sport/article/2026/12/20/france-allemagne-portees-par-une-laura-glauser-infranchissable-les-bleues-s-adjugent-un-deuxieme-titre-europeen_6823783_3242.html",
-      "image": "https://img.lemde.fr/2026/12/20/342/0/6925/3462/644/322/60/0/d45bfb8_ftp-1-h8rmvefai3a7-afp-e33u2dd.jpg"
-    },
-    {
-      "id": "49b6125403",
-      "date": "2026-12-20",
-      "type": "actu",
-      "question": "Pourquoi la vidéo d'une adolescente iranienne de 13 ans est-elle devenue virale dans un stade de football ?",
-      "choix": [
-        "Elle a marqué un but exceptionnel",
-        "Elle a brandi une banderole politique",
-        "Elle a dirigé la tribune en tant que supportrice officielle",
-        "Elle a fait une accolade à un joueur sans porter le voile"
-      ],
-      "reponse": 3,
-      "explication": "Arefeh Azimi a été filmée sans voile en train de faire une accolade à un joueur sur le terrain, bravant l'accès strict des femmes aux enceintes sportives.",
-      "lien": "https://www.franceinfo.fr/monde/iran/en-iran-le-courage-d-une-jeune-fille-dans-un-stade-de-football-bouleverse-le-pays_8337876.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/JzGj89hzhcW3fXajUjXHzs4r804/0x89:1396x874/432x243/filters:format(jpg)/2026/12/20/6b2832be03f51532915839.png"
-    },
-    {
-      "id": "6ecb0d0b81",
-      "date": "2026-12-20",
-      "type": "actu",
-      "question": "Combien de cas d'infection par le coronavirus MERS ont été détectés en Chine selon l'OMS ?",
-      "choix": [
-        "Une cinquantaine de cas",
-        "Douze cas",
-        "Un seul cas",
-        "Trois cas"
-      ],
-      "reponse": 3,
-      "explication": "L'OMS a confirmé la détection de trois cas d'infection par le coronavirus MERS en Chine, dont un mortel.",
-      "lien": "https://www.franceinfo.fr/sante/trois-cas-de-coronavirus-mers-dont-un-mortel-detectes-en-chine-selon-l-oms_8337885.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/5Dk3IfF2vdXcm0wRN_eKa6zC4nc/0x374:5954x3723/432x243/filters:format(jpg)/2026/12/20/6b28349358efe853552542.jpg"
-    },
-    {
-      "id": "4429f22404",
-      "date": "2026-12-20",
-      "type": "actu",
-      "question": "Depuis combien de temps les Casques bleus français de la FINUL étaient-ils engagés au Sud-Liban avant leur départ ?",
-      "choix": [
-        "25 ans",
-        "60 ans",
-        "10 ans",
-        "47 ans"
-      ],
-      "reponse": 3,
-      "explication": "Le désengagement des Casques bleus met fin à un engagement continu entamé 47 ans plus tôt dans la région.",
-      "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/sud-liban-le-dernier-noel-des-casques-bleus_8335632.html#xtor=RSS-3-%5Bmonde%5D",
-      "image": "https://www.franceinfo.fr/pictures/K8S-sJh0nyA2zMCa1M4NiVvKAFA/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/18/6b256a2023f83745249965.png"
-    },
-    {
-      "id": "b4dcb124af",
-      "date": "2026-12-20",
-      "type": "actu",
-      "question": "Quel pays le renseignement américain pointe-t-il dans l'affaire du sabotage de l'usine en Serbie ?",
-      "choix": [
-        "La Russie",
-        "Les États-Unis",
-        "L'Ukraine",
-        "La Chine"
-      ],
-      "reponse": 0,
-      "explication": "Selon le New York Times et la CIA, le renseignement américain privilégie la piste d'un acte de sabotage orchestré par la Russie.",
-      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/explosion-en-serbie-la-piste-d-un-sabotage-russe-evoquee-par-le-renseignement-americain_8337870.html#xtor=RSS-3-%5Bmonde%5D",
-      "image": "https://www.franceinfo.fr/pictures/cWR590kjjliEAGCe9MJ4CGn1Vyc/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/20/6b282ea77cf8a600666210.jpg"
-    },
-    {
-      "id": "c981bd0ef1",
-      "date": "2026-12-20",
-      "type": "culture",
-      "question": "Dans quel domaine le concept d'aléa moral a-t-il été documenté en premier lieu ?",
-      "choix": [
-        "L'immobilier commercial",
-        "Le secteur des assurances",
-        "Le marché des cryptomonnaies",
-        "L'industrie automobile"
-      ],
-      "reponse": 1,
-      "explication": "Le concept d'aléa moral a d'abord été documenté dans le milieu des assurances, avant de s'étendre au secteur financier.",
-      "lien": "",
-      "image": ""
-    },
-    {
-      "id": "90f67f4f9d",
-      "date": "2026-12-20",
-      "type": "culture",
-      "question": "De quel système de communication Joseph Woodland s'est-il inspiré pour concevoir le code-barres ?",
-      "choix": [
-        "Le sémaphore",
-        "L'alphabet phonétique international",
-        "Le braille",
-        "Le code Morse"
-      ],
-      "reponse": 3,
-      "explication": "Joseph Woodland s'est directement inspiré du code Morse en étirant les points et les traits pour créer les lignes parallèles du code-barres.",
-      "lien": "",
-      "image": ""
-    }
-  ]
+  "quiz_jour": []
 }

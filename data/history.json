@@ -1,74 +1,5 @@
 {
   "days": {
-    "2026-11-05": {
-      "morning_run": "2026-11-05T12:16:15.386847+01:00",
-      "morning_items": [
-        {
-          "titre": "L'Arabie saoudite affirme avoir intercepté un missile tiré par les Houthis dans la région de Médine",
-          "lien": "https://www.france24.com/fr/moyen-orient/20261105-l-arabie-saoudite-affirme-avoir-intercept%C3%A9-un-missile-tir%C3%A9-par-les-houthis-dans-la-r%C3%A9gion-de-m%C3%A9dine",
-          "source": "France 24",
-          "date": "2026-11-05T12:13:21+01:00",
-          "resume": "L'Arabie saoudite a annoncé avoir intercepté un missile tiré en direction de la région de Médine, ville sainte de l'islam. Riyad attribue cette attaque aux rebelles houthis du Yémen, qui nient régulièrement cibler les lieux saints tout en revendiquant des frappes sur des infrastructures saoudiennes.",
-          "contexte": "Ce tir s'inscrit dans le cadre du conflit complexe au Yémen, où une coalition menée par l'Arabie saoudite combat les Houthis. L'implication des lieux saints dans les tensions militaires exacerbe les enjeux géopolitiques et religieux de la région."
-        },
-        {
-          "titre": "Donald Trump est-il toujours aussi puissant après sa défaite aux midterms ?",
-          "lien": "https://www.franceinfo.fr/monde/usa/midterms-2018/donald-trump-est-il-toujours-aussi-puissant-apres-sa-defaite-aux-midterms_8268431.html#xtor=RSS-3-%5Bgeneral%5D",
-          "source": "franceinfo Monde · franceinfo · France 24",
-          "date": "2026-11-05T12:12:14+01:00",
-          "resume": "À l'issue des élections de mi-mandat aux États-Unis, le Parti républicain a perdu le contrôle du Congrès, cédant la majorité au Sénat et à la Chambre des représentants aux démocrates. Face à ce revers, Donald Trump fait l'objet de pressions internes pour remanier son administration et changer de stratégie. Le président a d'ailleurs qualifié de « grande partie vrai » l'argument de JD Vance attribuant la défaite à la gestion de la guerre en Iran.",
-          "contexte": "Les 'midterms' agissent traditionnellement comme un référendum sur la politique du président en exercice. La perte du Congrès limite considérablement la marge de manœuvre législative de l'administration Trump, qui devra désormais composer avec une opposition en capacité de bloquer ses nominations et d'enquêter sur son action."
-        },
-        {
-          "titre": "France : la banque Crédit mutuel Arkéa victime d’une cyberattaque",
-          "lien": "https://www.france24.com/fr/vid%C3%A9o/20261105-france-la-banque-cr%C3%A9dit-mutuel-ark%C3%A9a-victime-d-une-cyberattaque",
-          "source": "France 24",
-          "date": "2026-11-05T12:04:55+01:00",
-          "resume": "Le Crédit mutuel Arkéa a été la cible d'une cyberattaque importante, révélée le 4 novembre, ayant entraîné le détournement de plus de 100 millions d'euros. Les fonds volés auraient été convertis en cryptomonnaies, et le parquet de Paris a ouvert une enquête.",
-          "contexte": "Le secteur bancaire est une cible privilégiée pour les cybercriminels en raison des sommes importantes en jeu. L'utilisation de cryptomonnaies complique le traçage des fonds, rendant les enquêtes judiciaires particulièrement complexes pour les autorités."
-        },
-        {
-          "titre": "Un avion de ligne A320 reliant Dublin à Rome a été dérouté vers la base aérienne d'Evreux à la suite d'une alerte à la bombe, annonce Matignon",
-          "lien": "https://www.franceinfo.fr/france/un-avion-de-ligne-a320-reliant-dublin-a-rome-a-ete-deroute-vers-la-base-aerienne-d-evreux-a-la-suite-d-une-alerte-a-la-bombe-annonce-matignon_8268986.html#xtor=RSS-3-[lestitres]",
-          "source": "franceinfo",
-          "date": "2026-11-05T12:00:20+01:00",
-          "resume": "Un vol reliant Dublin à Rome a dû être dérouté vers la base aérienne d'Évreux suite à une alerte à la bombe. Cet événement s'inscrit dans une série d'alertes similaires touchant une dizaine de vols en Europe, toutes jugées fausses par les autorités.",
-          "contexte": "Les fausses alertes à la bombe perturbent gravement le trafic aérien et génèrent des coûts opérationnels importants. Elles sont souvent utilisées pour tester les protocoles de sécurité ou causer des troubles à l'ordre public."
-        },
-        {
-          "titre": "Attentat à l'explosif contre les locaux de la Corsica Linea à Ajaccio",
-          "lien": "https://france3-regions.franceinfo.fr/corse/explosion-devant-les-locaux-de-la-corsica-linea-a-ajaccio-3444660.html#xtor=RSS-3-[lestitres]",
-          "source": "franceinfo",
-          "date": "2026-11-05T11:52:35+01:00",
-          "resume": "Les bureaux de la compagnie maritime Corsica Linea à Ajaccio ont été endommagés par une charge explosive dans la nuit du 5 novembre 2026. Une enquête est en cours pour déterminer les circonstances de cet attentat.",
-          "contexte": "Les attaques contre des entreprises ou infrastructures sont parfois liées à des revendications politiques ou sociales locales. En Corse, ce type d'acte est souvent pris très au sérieux par les autorités judiciaires."
-        },
-        {
-          "titre": "Manifestations du 5 novembre : 81 lycées bloqués à 10 heures selon le ministère, l'Union syndicale lycéenne annonce 1 000 établissements \"à l'arrêt\"",
-          "lien": "https://www.franceinfo.fr/societe/manifestations/direct-greve-du-5-novembre-plus-de-250-actions-annoncees-dans-toute-la-france-selon-une-carte-de-la-ggt_8268827.html#xtor=RSS-3-[lestitres]",
-          "source": "franceinfo",
-          "date": "2026-11-05T11:51:35+01:00",
-          "resume": "Une journée de mobilisation est organisée ce jeudi 5 novembre pour protester contre la vie chère et réclamer des hausses de salaires. Le ministère de l'Éducation fait état de 81 lycées bloqués, tandis que l'Union syndicale lycéenne évoque un chiffre bien plus élevé de 1 000 établissements à l'arrêt.",
-          "contexte": "Les mouvements de contestation sociale en France se traduisent fréquemment par des blocages d'établissements scolaires pour accroître la visibilité des revendications. Ces actions témoignent d'un mécontentement persistant sur le pouvoir d'achat."
-        },
-        {
-          "titre": "Des vidéos au milieu des cadavres : la communication du nouveau président colombien fait réagir",
-          "lien": "https://www.france24.com/fr/am%C3%A9riques/20261105-videos-milieu-cadavres-communication-nouveau-president-colombien-fait-reagir-abelardo-de-la-espriella-farc",
-          "source": "France 24",
-          "date": "2026-11-05T11:43:53+01:00",
-          "resume": "La communication du nouveau président colombien, Abelardo de la Espriella, suscite de vives critiques. Le dirigeant d'extrême droite diffuse régulièrement des vidéos mettant en scène ses opérations répressives, notamment devant des corps ou des prisonniers, dans le cadre de sa lutte contre les groupes armés.",
-          "contexte": "Cette stratégie de communication choc vise à afficher une fermeté absolue contre la criminalité. Cependant, elle est dénoncée par des observateurs qui s'inquiètent de la mise en scène de la violence et du respect des droits humains."
-        },
-        {
-          "titre": "Football : Cristiano Ronaldo annonce sa retraite internationale",
-          "lien": "https://www.france24.com/fr/sports/20261105-football-cristiano-ronaldo-retraite-internationale",
-          "source": "France 24",
-          "date": "2026-11-05T11:39:42+01:00",
-          "resume": "Le footballeur Cristiano Ronaldo a officiellement annoncé sa retraite de la sélection nationale. Cette décision met fin à une carrière internationale marquée par de nombreux records et titres majeurs.",
-          "contexte": "Le départ de figures emblématiques du sport mondial marque souvent la fin d'une ère. Pour la sélection nationale concernée, cette annonce impose un renouvellement important de l'effectif et du leadership sur le terrain."
-        }
-      ]
-    },
     "2026-11-06": {
       "morning_run": "2026-11-06T12:14:40.938458+01:00",
       "morning_items": [
@@ -3242,6 +3173,92 @@
           "image": "https://www.franceinfo.fr/pictures/n-S-J7ZX35hW8mL5WiMJOMwyFHc/175x0:1067x502/432x243/filters:format(jpg)/2026/12/20/6b278b85b05b2075239889.jpg"
         }
       ]
+    },
+    "2026-12-21": {
+      "morning_run": "2026-12-21T11:57:46.274958+01:00",
+      "morning_items": [
+        {
+          "titre": "Le chanteur Frankie Valli, connu pour le tube \"Can't Take My Eyes Off You\", est mort à l'âge de 92 ans",
+          "lien": "https://www.franceinfo.fr/culture/musique/le-chanteur-frankie-valli-connu-pour-le-tube-can-t-take-my-eyes-off-you-est-mort-a-l-age-de-92-ans_8338155.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-21T11:50:26+01:00",
+          "resume": "Le chanteur américain Frankie Valli, célèbre pour le tube international « Can't Take My Eyes Off You », est décédé à l'âge de 92 ans. Il s'est éteint chez lui, entouré de ses proches.",
+          "contexte": "En tant que leader du groupe The Four Seasons puis en solo, Frankie Valli a marqué l'histoire de la pop et de la musique soul américaine des années 1960 et 1970. Sa voix de falsetto caractéristique et ses nombreux succès ont traversé les décennies, influençant durablement la culture populaire.",
+          "image": "https://www.franceinfo.fr/pictures/AgEKY8B7JyJECTCEUQq_nUomBw0/0x0:3264x1836/432x243/filters:format(jpg)/2026/12/21/6b28bd20a5028219965007.jpg"
+        },
+        {
+          "titre": "Jean-Noël Barrot : “Je viens d’entrer à Gaza, en territoire palestinien”",
+          "lien": "https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-je-viens-d-entrer-a-gaza-en-territoire-palestinien_8338484.html#xtor=RSS-3-%5Bmonde%5D",
+          "source": "franceinfo Monde",
+          "date": "2026-12-21T11:47:18+01:00",
+          "resume": "Le ministre français des Affaires étrangères, Jean-Noël Barrot, s'est brièvement rendu lundi 21 décembre dans la bande de Gaza. Il a déclaré que cette ouverture devait permettre le passage de l'aide humanitaire, ainsi que l'accès des journalistes et des diplomates au territoire.",
+          "contexte": "Ce déplacement diplomatique s'inscrit dans le cadre des efforts internationaux pour acheminer de l'aide humanitaire d'urgence dans l'enclave palestinienne touchée par un blocus sévère et des destructions massives. La question de l'accès des observateurs extérieurs et de la presse reste un enjeu géopolitique et humanitaire central du conflit.",
+          "image": "https://www.franceinfo.fr/pictures/ou3woHl-HjcUSL0WAdK8gWcSrFs/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/21/6b290357890a6575612968.jpg"
+        },
+        {
+          "titre": "L'Indonésie déclenche artificiellement des pluies en mer pour tenter de limiter les inondations",
+          "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/l-indonesie-declenche-artificiellement-des-pluies-en-mer-pour-tenter-de-limiter-les-inondations_8338442.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-21T11:44:53+01:00",
+          "resume": "L'Indonésie a recours à l'ensemencement des nuages, une technique de déclenchement artificiel de pluies en mer, pour tenter de limiter les inondations qui menacent ses terres. Les avis des experts restent toutefois partagés sur l'efficacité réelle de cette méthode et sur la justification de son coût financier.",
+          "contexte": "Face aux risques climatiques accrus et aux inondations récurrentes aggravées par la saison des moussons et l'urbanisation, de nombreux pays cherchent des solutions technologiques d'atténuation. L'ensemencement artificiel des nuages est une pratique ancienne mais dont l'impact scientifique exact fait l'objet de débats constants au sein de la communauté météorologique.",
+          "image": "https://www.franceinfo.fr/pictures/1DauIOQGZewwXLktsR8sU6vGJcE/0x0:6720x3780/432x243/filters:format(jpg)/2026/12/21/6b2902a60ab55376699156.jpg"
+        },
+        {
+          "titre": "La mise en garde cyclonique activée en Polynésie pour l'archipel des Tuamotu",
+          "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/cyclones-et-ouragans/la-mise-en-garde-cyclonique-activee-en-polynesie-pour-l-archipel-des-tuamotu_8338445.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-21T11:33:00+01:00",
+          "resume": "Les autorités ont activé la mise en garde cyclonique en Polynésie française pour l'archipel des Tuamotu. Cette mesure de sécurité concerne neuf îles du nord-ouest de l'archipel, situées entre 220 et 500 kilomètres au nord-est de Tahiti.",
+          "contexte": "La région Pacifique fait face à des risques météorologiques réguliers liés à la saison des cyclones, menaçant la sécurité des infrastructures et des habitants des îles isolées. L'anticipation et l'alerte précoce sont des outils essentiels pour limiter les dégâts humains et matériels face à ces phénomènes climatiques extrêmes.",
+          "image": "https://www.franceinfo.fr/pictures/nJGRZwpvVmJX1vJFNi87gSqPxbw/0x856:8192x5464/432x243/filters:format(jpg)/2026/12/21/6b28ffcfcc6cc041638861.jpg"
+        },
+        {
+          "titre": "TEMOIGNAGES. \"Je te repasse le flambeau\" : Gisèle Pelicot rencontre Joanne Young, victime de soumission chimique au Royaume-Uni",
+          "lien": "https://www.franceinfo.fr/societe/violences-faites-aux-femmes/temoignages-je-te-repasse-le-flambeau-gisele-pelicot-rencontre-joanne-young-victime-de-soumission-chimique-au-royaume-uni_8338269.html#xtor=RSS-3-%5Bmonde%5D",
+          "source": "franceinfo Monde",
+          "date": "2026-12-21T11:32:15+01:00",
+          "resume": "Gisèle Pelicot a rencontré à Paris, à la mi-décembre, la Britannique Joanne Young, âgée de 49 ans et victime de viols et de soumission chimique pendant treize ans. Toutes deux ont fait le choix de renoncer à leur anonymat pour témoigner publiquement de leur épreuve.",
+          "contexte": "Cette rencontre symbolique met en lumière la parole libérée des victimes de violences sexuelles et de soumission chimique à travers l'Europe. Le choix de porter ces affaires sur la place publique contribue à briser le tabou sociétal autour de ces crimes et à exiger une meilleure prise en charge judiciaire et policière.",
+          "image": "https://www.franceinfo.fr/pictures/6fa3An8T641XVAUqSrZG_WK2tro/0x281:5000x3094/432x243/filters:format(jpg)/2026/12/21/6b28dcd70e9ba351038104.jpg"
+        },
+        {
+          "titre": "Le courage d'une jeune iranienne bouleverse le pays",
+          "lien": "https://www.franceinfo.fr/monde/iran/le-courage-d-une-jeune-iranienne-bouleverse-le-pays_8338386.html#xtor=RSS-3-%5Bmonde%5D",
+          "source": "franceinfo Monde · France 24",
+          "date": "2026-12-21T11:30:02+01:00",
+          "resume": "Arefeh Azimi, une adolescente iranienne de 13 ans, est devenue un symbole de liberté après avoir traversé en quelques foulées la pelouse d'un terrain de football près de Téhéran, sans porter le voile, pour étreindre son joueur préféré. La police des mœurs est intervenue pour l'évacuer sous les protestations des spectatrices présentes dans les tribunes.",
+          "contexte": "En Iran, l'accès des femmes aux stades de football et l'obligation du port du voile font l'objet de luttes sociétales intenses. Cet acte spontané s'inscrit dans la continuité des mouvements de contestation pour les droits des femmes et des libertés individuelles, durement réprimés par le pouvoir en place.",
+          "image": "https://www.franceinfo.fr/pictures/X24QB-Ua8woWSj69DFmQgfFf9tQ/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/21/6b28f168c4563871572976.jpg"
+        },
+        {
+          "titre": "Projet d’attentat ciblant notamment le siège de LFI : le parti accuse le ministre de l’intérieur de « minimiser » les menaces la visant",
+          "lien": "https://www.lemonde.fr/politique/article/2026/12/21/projet-d-attentat-ciblant-notamment-le-siege-de-lfi-le-parti-accuse-le-ministre-de-l-interieur-laurent-nunez-de-minimiser-les-menaces-la-visant_6824066_823448.html",
+          "source": "Le Monde",
+          "date": "2026-12-21T11:29:58+01:00",
+          "resume": "Des membres de La France insoumise, dont le député Eric Coquerel, déplorent de n'avoir pas été informés par les autorités d'un projet d'attentat les ciblant et de l'avoir découvert par la voie de la presse. Le procureur national antiterroriste, Olivier Christen, a affirmé de son côté que les personnalités politiques concernées n'avaient pas été ciblées en tant que telles.",
+          "contexte": "La gestion de la communication autour des menaces terroristes déjouées susprime régulièrement des tensions entre les formations politiques et l'appareil judiciaire. Les règles de notification des menaces visent à protéger les individus tout en garantissant le secret des enquêtes en cours.",
+          "image": "https://img.lemde.fr/2026/12/21/65/0/7098/3549/644/322/60/0/394f8cb_upload-1-h1ytdrm0jubt-afp-20261014-d38v3n3-v1-highres-france2027politicselectionlfi.jpg"
+        },
+        {
+          "titre": "Handball : L'équipe de France féminine sacrée championne d'Europe",
+          "lien": "https://www.france24.com/fr/vid%C3%A9o/20261221-handball-l-%C3%A9quipe-de-france-f%C3%A9minine-sacr%C3%A9e-championne-d-europe",
+          "source": "France 24",
+          "date": "2026-12-21T11:23:01+01:00",
+          "resume": "L'équipe de France féminine de handball a remporté le championnat d'Europe le 20 décembre à Katowice, en Pologne, en s'imposant largement en finale face à l'Allemagne sur le score de 28 à 18. Il s'agit du deuxième titre européen de l'histoire de la sélection, huit ans après son premier sacre.",
+          "contexte": "Cette victoire confirme la domination et la régularité du handball féminin français sur la scène internationale, après plusieurs podiums mondiaux et olympiques ces dernières années. Ce succès renforce le statut de référence de l'équipe tricolore dans le sport collectif féminin.",
+          "image": "https://s.france24.com/media/display/d892299e-fca5-11f1-b996-b345180e84f4/w:1024/p:16x9/AP26354675204524.jpg"
+        },
+        {
+          "titre": "Week-end record au box-office américain avec les sorties simultanées des films \"Avengers Doomsday\" et \"Dune 3\"",
+          "lien": "https://www.franceinfo.fr/culture/cinema/week-end-record-au-box-office-americain-avec-avengers-doomsday-et-dune-3_8338403.html#xtor=RSS-3-%5Bmonde%5D",
+          "source": "franceinfo Monde",
+          "date": "2026-12-21T11:22:51+01:00",
+          "resume": "Le box-office américain a enregistré un week-end record en engraissant près de 460 millions de dollars de recettes grâce aux sorties simultanées des blockbusters « Avengers Doomsday » et « Dune 3 » dans les salles de cinéma.",
+          "contexte": "Cette performance historique illustre la stratégie de programmation des studios hollywoodiens qui misent sur la sortie simultanée de films à très forte attente pour stimuler la fréquentation des salles obscures. Le secteur cherche ainsi à renouer durablement avec des niveaux de rentabilité d'avant-crise face à la concurrence des plateformes de streaming.",
+          "image": "https://www.franceinfo.fr/pictures/E_OnZ9DC2gw1U7xGUtv-FWi8qIk/0x0:6219x3498/432x243/filters:format(jpg)/2026/12/21/6b28f97901ece433739719.jpg"
+        }
+      ]
     }
   },
   "culture_seen": [
@@ -3418,6 +3435,9 @@
     "La partition de 1947 et le conflit du Cachemire",
     "Les origines du conflit du Haut-Karabagh",
     "L'aléa moral en économie",
-    "L'invention du code-barres"
+    "L'invention du code-barres",
+    "La barrière cutanée",
+    "L'encre électronique",
+    "La crise de Suez"
   ]
 }
