@@ -1,111 +1,6 @@
 {
   "questions": [
     {
-      "id": "58f9fdd55c",
-      "date": "2026-11-03",
-      "type": "actu",
-      "question": "Dans le cadre du budget 2027 examiné par l'Assemblée nationale, quel type de vote est prévu mardi pour l'ensemble du volet des recettes ?",
-      "choix": [
-        "Un vote solennel",
-        "Un vote de censure",
-        "Un référendum",
-        "Un vote secret"
-      ],
-      "reponse": 0,
-      "explication": "L'article indique qu'un vote solennel sur l'ensemble du volet des recettes est prévu mardi.",
-      "lien": "https://www.lemonde.fr/politique/article/2026/11/03/budget-2027-les-deputes-remanient-la-tva-sur-l-electricite-la-television-payante-ou-encore-les-produits-de-premiere-necessite_6805244_823449.html"
-    },
-    {
-      "id": "1c06248a6b",
-      "date": "2026-11-03",
-      "type": "actu",
-      "question": "Où doivent se dérouler les négociations entre Moscou et Kiev prévues la semaine prochaine ?",
-      "choix": [
-        "À Vienne",
-        "À Istanbul",
-        "À Abou Dhabi",
-        "À Genève"
-      ],
-      "reponse": 2,
-      "explication": "L'émissaire américain a annoncé que les négociations se tiendront à Abou Dhabi sous la médiation de Washington.",
-      "lien": "https://www.lemonde.fr/international/live/2026/11/03/en-direct-guerre-en-ukraine-le-bilan-des-bombardements-russes-dans-l-oblast-de-zaporijia-passe-a-26-morts-annonce-volodymyr-zelensky_6803934_3210.html"
-    },
-    {
-      "id": "4fdd913a22",
-      "date": "2026-11-03",
-      "type": "actu",
-      "question": "Quel pays assure la médiation pour les négociations entre la Russie et l'Ukraine prévues à Abou Dhabi ?",
-      "choix": [
-        "La Chine",
-        "Le Royaume-Uni",
-        "Les États-Unis",
-        "La France"
-      ],
-      "reponse": 2,
-      "explication": "Les négociations se tiendront sous la médiation de Washington (les États-Unis).",
-      "lien": "https://www.lemonde.fr/international/live/2026/11/03/en-direct-guerre-en-ukraine-le-bilan-des-bombardements-russes-dans-l-oblast-de-zaporijia-passe-a-26-morts-annonce-volodymyr-zelensky_6803934_3210.html"
-    },
-    {
-      "id": "c4d248ea6c",
-      "date": "2026-11-03",
-      "type": "actu",
-      "question": "Quelle plateforme de cryptomonnaies a subi une cyberattaque récemment, selon les accusations du FBI ?",
-      "choix": [
-        "Binance",
-        "FTX",
-        "Kraken",
-        "Coinbase"
-      ],
-      "reponse": 0,
-      "explication": "Le FBI a désigné la Corée du Nord comme responsable de la cyberattaque subie par la plateforme de cryptomonnaies Binance.",
-      "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261102-piratage-binance-coree-du-nord-qualifie-accusations-fbi-grave-provocation-politique"
-    },
-    {
-      "id": "41f7e1b9f0",
-      "date": "2026-11-03",
-      "type": "actu",
-      "question": "Comment la Corée du Nord a-t-elle qualifié les accusations du FBI concernant le piratage de Binance ?",
-      "choix": [
-        "D'erreur technique",
-        "De grave provocation politique",
-        "De malentendu diplomatique",
-        "De simple rumeur infondée"
-      ],
-      "reponse": 1,
-      "explication": "Pyongyang a qualifié ces accusations de « grave provocation politique » et de « rhétorique absurde ».",
-      "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261102-piratage-binance-coree-du-nord-qualifie-accusations-fbi-grave-provocation-politique"
-    },
-    {
-      "id": "3ced651952",
-      "date": "2026-11-03",
-      "type": "actu",
-      "question": "Quelle tempête a provoqué des inondations majeures sur l'île de Rhodes en Grèce ?",
-      "choix": [
-        "La tempête Agneta",
-        "La tempête Ciaran",
-        "La tempête Xynthia",
-        "La tempête Alex"
-      ],
-      "reponse": 0,
-      "explication": "La tempête Agneta a entraîné des pluies diluviennes sur l'île de Rhodes, emportant de nombreux véhicules.",
-      "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-en-grece-des-voitures-emportees-par-les-eaux_8265848.html#xtor=RSS-3-%5Bgeneral%5D"
-    },
-    {
-      "id": "49c23611f4",
-      "date": "2026-11-03",
-      "type": "actu",
-      "question": "Quel était le domaine de prédilection de la journaliste Vanessa Dougnac, décédée à 54 ans ?",
-      "choix": [
-        "L'Inde",
-        "Le Royaume-Uni",
-        "Les États-Unis",
-        "La Russie"
-      ],
-      "reponse": 0,
-      "explication": "Vanessa Dougnac était une grande spécialiste de l'Inde, pays qu'elle a dû quitter en 2024.",
-      "lien": "https://www.lemonde.fr/disparitions/article/2026/11/03/la-journaliste-vanessa-dougnac-grande-specialiste-de-l-inde-est-morte-a-54-ans_6805587_3382.html"
-    },
-    {
       "id": "9d8f8bf578",
       "date": "2026-11-03",
       "type": "actu",
@@ -9505,6 +9400,118 @@
       ],
       "reponse": 3,
       "explication": "Joseph Woodland s'est directement inspiré du code Morse en étirant les points et les traits pour créer les lignes parallèles du code-barres.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "75455f116f",
+      "date": "2026-12-21",
+      "type": "actu",
+      "question": "Quelle découverte archéologique majeure a récemment été réalisée à Saqqarah, au sud du Caire ?",
+      "choix": [
+        "Le palais d'été de Toutânkhamon",
+        "Une nécropole intacte de la reine Néfertiti",
+        "La tombe d'une épouse et d'un fils de Ramsès II",
+        "Le trésor royal d'Akhenaton"
+      ],
+      "reponse": 2,
+      "explication": "Les archéologues ont mis au jour à Saqqarah un tombeau contenant les sarcophages en granite rose de la reine Isis-Néféret et de son fils Khâemouaset, membres de la famille de Ramsès II.",
+      "lien": "https://www.franceinfo.fr/monde/afrique/egypte/une-decouverte-magnifique-les-tombes-d-une-epouse-de-ramses-ii-et-de-son-fils-retrouvees-au-sud-du-caire_8339183.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/M86t37OtXCsoytfIT6PFuYZRn7s/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/21/6b299e4e8cfae746788986.jpg"
+    },
+    {
+      "id": "6eedaf91ec",
+      "date": "2026-12-21",
+      "type": "actu",
+      "question": "Qui a été nommé pour succéder au maréchal Khalifa Haftar à la tête de l'Armée nationale libyenne ?",
+      "choix": [
+        "Le général Ali al-Zaïdi",
+        "Son frère aîné Belgacem Haftar",
+        "Son fils benjamin Saddam Haftar",
+        "L'ancien ministre de la Défense Fathi Bachagha"
+      ],
+      "reponse": 2,
+      "explication": "Saddam Haftar, l'un des fils du maréchal Khalifa Haftar âgé d'environ 35 ans, a été désigné pour succéder à son père à la tête de l'armée dans l'est de la Libye.",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261221-le-fils-du-mar%C3%A9chal-haftar-prend-la-t%C3%AAte-de-l-arm%C3%A9e-libyenne",
+      "image": "https://s.france24.com/media/display/7eb6aa48-fd82-11f1-98ab-b345180e84f4/w:1024/p:16x9/DL00016522-VOD-00045007-01.jpg"
+    },
+    {
+      "id": "7a42fcfc2d",
+      "date": "2026-12-21",
+      "type": "actu",
+      "question": "Quelle personnalité a été recommandée par le Conseil de sécurité pour diriger l'ONU par intérim à la fin du mandat d'António Guterres ?",
+      "choix": [
+        "Rebeca Grynspan",
+        "Amina J. Mohammed",
+        "Catherine Pollard",
+        "Mia Mottley"
+      ],
+      "reponse": 2,
+      "explication": "La diplomate guyanienne Catherine Pollard a été recommandée pour assurer la direction par intérim des Nations unies, devenant la première femme pressentie pour ce poste.",
+      "lien": "https://www.franceinfo.fr/monde/onu/la-diplomate-du-guyana-catherine-pollard-recommandee-par-le-conseil-de-securite-pour-diriger-l-onu-par-interim_8339192.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/1mYfws8itwl9GPcrCVeUbLAxy0M/0x116:3000x1803/432x243/filters:format(jpg)/2026/12/21/6b29a2194fac0574118332.jpg"
+    },
+    {
+      "id": "8e536b717f",
+      "date": "2026-12-21",
+      "type": "actu",
+      "question": "Pour quelle raison la Banque centrale européenne (BCE) recommande-t-elle aux particuliers de conserver une réserve d'argent liquide chez eux ?",
+      "choix": [
+        "Face à une forte hausse des cyberattaques bancaires",
+        "En prévision d'une pénurie imminente de billets de banque",
+        "En raison de coupures de courant majeures programmées",
+        "Pour contrer le risque d'une faillite généralisée des banques"
+      ],
+      "reponse": 0,
+      "explication": "La BCE conseille de garder des espèces en réserve pour faire face aux urgences en raison du doublement des cyberattaques ciblant les banques.",
+      "lien": "https://www.franceinfo.fr/economie/suffisamment-d-argent-liquide-pour-les-urgences-face-a-la-hausse-des-cyberattaques-bancaires-la-bce-conseille-de-garder-des-especes-chez-soi_8339150.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/_4_IboN8EpbS_Fpv92zVVA_jhIs/0x255:4896x3009/432x243/filters:format(jpg)/2026/12/21/6b2996174e378081926747.jpg"
+    },
+    {
+      "id": "e9b1e90385",
+      "date": "2026-12-21",
+      "type": "actu",
+      "question": "Comment un étudiant américain a-t-il réussi à reconstituer des archives de l'affaire Epstein détruites à la déchiqueteuse ?",
+      "choix": [
+        "En analysant manuellement les fragments pendant plusieurs années",
+        "À l'aide d'un scanner à rayons X haute résolution",
+        "Grâce à un modèle d'intelligence artificielle",
+        "En exploitant des sauvegardes retrouvées sur le Dark Web"
+      ],
+      "reponse": 2,
+      "explication": "L'étudiant a utilisé un modèle innovant d'intelligence artificielle pour reconstituer 182 documents passés dans une déchiqueteuse et saisis en 2019.",
+      "lien": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/un-etudiant-reconstitue-des-documents-lies-a-l-affaire-epstein-grace-a-l-ia_8338658.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/2qKXTIxw6X501E0opgFMWj7Fqb4/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/21/6b2925e72d297904243273.png"
+    },
+    {
+      "id": "bd8dbd9fdd",
+      "date": "2026-12-21",
+      "type": "culture",
+      "question": "Comment se nomme la couche la plus externe de l'épiderme humain qui fait office de rempart protecteur ?",
+      "choix": [
+        "L'hypoderme",
+        "Le derme réticulaire",
+        "La couche cornée",
+        "La membrane basale"
+      ],
+      "reponse": 2,
+      "explication": "La couche cornée est la partie la plus externe de la peau ; elle agit comme un mur protecteur dont les cellules sont reliées par des lipides pour empêcher la déshydratation et bloquer les toxines.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "eb5fa5c427",
+      "date": "2026-12-21",
+      "type": "culture",
+      "question": "Sur le plan énergétique, quelle est la particularité principale de la technologie d'encre électronique (e-paper) ?",
+      "choix": [
+        "Elle utilise une batterie chimique qui se recharge en continu",
+        "Elle consomme constamment de l'énergie pour maintenir les pigments orientés",
+        "Elle ne consomme de l'énergie que lors du rafraîchissement de l'affichage",
+        "Elle produit sa propre électricité grâce à la lumière ambiante"
+      ],
+      "reponse": 2,
+      "explication": "L'encre électronique n'a besoin d'énergie que pour déplacer les pigments lors d'un changement de page ou d'affichage, ce qui assure une très grande autonomie aux liseuses.",
       "lien": "",
       "image": ""
     }
