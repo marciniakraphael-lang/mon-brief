@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "mode": "evening",
-  "updated": "2026-12-22T14:24:51.203382+01:00",
+  "updated": "2026-12-22T21:39:34.715457+01:00",
   "deja_presente": [
     {
       "titre": "Le chanteur Frankie Valli, connu pour le tube \"Can't Take My Eyes Off You\", est mort à l'âge de 92 ans",
@@ -161,94 +161,112 @@
   ],
   "aujourdhui": [
     {
-      "titre": "Un \"passeport\" pour aider des Ultramarins de l'Hexagone souhaitant se réinstaller en Outre-mer entrera en vigueur le 1er janvier, et pourra atteindre jusqu'à 3 700 euros",
-      "lien": "https://www.franceinfo.fr/france/outremer/jusqu-a-3-700-euros-d-allocation-pour-faciliter-la-mobilite-des-travailleurs-ultramarins_8340053.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-22T14:15:55+01:00",
-      "resume": "À partir du 1er janvier, un nouveau dispositif nommé « passeport pour le retour » aidera les Ultramarins résidant dans l'Hexagone à financer leur réinstallation en Outre-mer. Cette aide gouvernementale comprend un socle fixe de 1 500 euros, pouvant être complété par une prise en charge des frais de déménagement jusqu'à un plafond total de 3 700 euros.",
-      "contexte": "Cette mesure vise à faciliter la mobilité professionnelle et le retour des citoyens ultramarins vers leurs territoires d'origine. Elle s'inscrit dans une politique plus large de soutien à l'emploi et de renforcement des liens entre les territoires ultramarins et la métropole.",
-      "image": "https://www.franceinfo.fr/pictures/yB9XCVS-2RtGxxrvHcyToerL7ok/0x0:3838x2158/432x243/filters:format(jpg)/2026/12/22/6b2a72bae8ce4629036894.jpg"
+      "titre": "\"Tout-numérique\" : à quel point sommes-nous vulnérables face aux cyberattaques ?",
+      "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261222-tout-num%C3%A9rique-%C3%A0-quel-point-sommes-nous-vuln%C3%A9rables-face-aux-cyberattaques",
+      "source": "France 24",
+      "date": "2026-12-22T21:14:43+01:00",
+      "resume": "La Banque centrale européenne a invité les citoyens européens à conserver une réserve d'argent liquide à leur domicile en raison des risques de cyberattaques. Cette consigne fait suite à la multiplication des offensives numériques qui ont ciblé le secteur bancaire et financier ces derniers mois. Si l'ensemble de l'économie est désormais exposé au risque informatique, les niveaux de préparation demeurent très inégaux selon les acteurs.",
+      "contexte": "La numérisation quasi totale des paiements et des infrastructures critiques rend les sociétés particulièrement vulnérables aux pannes massives ou aux sabotages informatiques menés par des groupes criminels ou étatiques. Les banques centrales et les gouvernements intègrent désormais le maintien d'une circulation physique d'espèces comme une mesure élémentaire de résilience civile.",
+      "image": "https://s.france24.com/media/display/123d8ca2-fe35-11f1-8779-c96e65c7c051/w:1024/p:16x9/AP26343603155913.jpg"
     },
     {
-      "titre": "Présidentielle 2027 : le militant contre le narcotrafic Amine Kessaci accueille Raphaël Glucksman à Marseille",
+      "titre": "🔴 SpaceX réussit une récupération intégrale de sa fusée Starship, une première historique",
+      "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261222-spacex-musk-rattrape-deuxi%C3%A8me-%C3%A9tage-fus%C3%A9e-starship-double-r%C3%A9cup%C3%A9ration-historique",
+      "source": "France 24",
+      "date": "2026-12-22T21:11:20+01:00",
+      "resume": "L'entreprise aérospatiale SpaceX a réussi pour la première fois la récupération intégrale des deux étages de sa fusée géante Starship. Cette opération inédite constitue une étape majeure dans le développement de ce lanceur lourd. L'exploit confirme les capacités de l'engin à revenir sur Terre après son vol d'essai.",
+      "contexte": "La réutilisation complète des lanceurs spatiaux est au cœur de la stratégie d'Elon Musk pour réduire drastiquement les coûts des vols orbitaux. Cet engin est également conçu pour transporter de futures charges utiles massives ainsi que des équipages vers la Lune dans le cadre du programme Artemis de la NASA, puis à terme vers Mars.",
+      "image": ""
+    },
+    {
+      "titre": "Loterie de Noël en Espagne : des centaines d'habitants deviennent millionnaires",
+      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/loterie-de-noel-en-espagne-des-centaines-d-habitants-deviennent-millionnaires_8340632.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-22T21:08:25+01:00",
+      "resume": "Le tirage de la célèbre loterie de Noël a fait basculer la vie de centaines d'habitants d'une même localité en Espagne. Les résidents de cette commune se partagent un montant global supérieur à 800 millions d'euros. L'événement a provoqué de nombreuses scènes de liesse populaire à travers la ville.",
+      "contexte": "Appelée « El Gordo », cette loterie de fin d'année est une tradition nationale très populaire en Espagne, où les billets sont souvent achetés collectivement par des familles, des collègues ou les clients de commerces de quartier. Cette organisation permet régulièrement à un village entier ou à un quartier spécifique de remporter simultanément des sommes considérables.",
+      "image": "https://www.franceinfo.fr/pictures/C_JOvdxUP2MDT6vKQdON2Aw-AcQ/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/22/6b2ad5e2730f6427074121.jpg"
+    },
+    {
+      "titre": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky estime que la Chine pourrait « arrêter cette guerre »",
+      "lien": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-volodymyr-zelensky-estime-que-la-chine-pourrait-arreter-cette-guerre_6823647_3210.html",
+      "source": "Le Monde",
+      "date": "2026-12-22T20:55:38+01:00",
+      "resume": "Lors de la réunion annuelle des ambassadeurs ukrainiens, Volodymyr Zelensky a affirmé que la Chine possédait les leviers nécessaires pour mettre fin à la guerre en Ukraine. Le président ukrainien a souligné que Pékin se tenait pour le moment à l'écart des négociations, tout en jugeant cette posture préférable à un soutien ouvert accordé à Moscou. Il a officiellement manifesté son souhait de voir les autorités chinoises participer au processus de règlement diplomatique et formuler leur propre cadre de discussion.",
+      "contexte": "Pékin maintient une position de neutralité affichée tout en conservant des liens économiques et diplomatiques étroits avec la Russie depuis le début de l'invasion en 2022. L'Ukraine et ses alliés cherchent régulièrement à convaincre la diplomatie chinoise de peser sur Moscou, la dépendance russe envers l'économie chinoise s'étant considérablement accrue.",
+      "image": "https://img.lemde.fr/2026/12/22/378/0/4528/2264/644/322/60/0/35c5580_ftp-1-g70lmsuprdul-2026-12-22t133202z-208548005-rc2g8paz2r65-rtrmadp-3-ukraine-crisis-zelenskiy-ambassadors.JPG"
+    },
+    {
+      "titre": "Donald Trump annonce qu'un bâtiment hébergeant la Croix-Rouge va être intégré à la Maison Blanche pour en faire son musée",
+      "lien": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/donald-trump-annonce-qu-un-batiment-hebergeant-la-croix-rouge-va-etre-integre-a-la-maison-blanche-pour-en-faire-son-musee_8340572.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-22T20:40:12+01:00",
+      "resume": "Donald Trump a annoncé la conclusion d'un accord financier pour acquérir un bâtiment officiel situé à Washington afin de l'annexer à la Maison Blanche et d'y installer son musée. L'édifice concerné abrite notamment les locaux du siège de la Croix-Rouge américaine. Le président des États-Unis a officialisé cette transaction au cours de la journée de mardi.",
+      "contexte": "Les anciens présidents américains disposent traditionnellement d'une bibliothèque et d'un musée présidentiels financés par des fonds privés pour retracer leurs mandats, mais ceux-ci sont généralement construits dans leur État d'origine. L'installation d'un tel établissement à proximité immédiate de la Maison Blanche et le déplacement d'organisations historiques soulèvent des interrogations sur la gestion du patrimoine fédéral.",
+      "image": "https://www.franceinfo.fr/pictures/is8xB6xA0YEhaQO7ylE_Hmd6bVI/0x0:3500x1968/432x243/filters:format(jpg)/2026/12/22/6b2aca8e3ce8c208373566.jpg"
+    },
+    {
+      "titre": "Emmanuel Macron au Liban : \"Il ne faut pas abandonner la Finul\", lance le président français avant son départ",
+      "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-22T20:37:33+01:00",
+      "resume": "En déplacement au Liban, Emmanuel Macron a rendu visite aux soldats français intégrés à la Force intérimaire des Nations unies (Finul). Le président de la République a exhorté la communauté internationale à ne pas abandonner cette mission de paix de l'ONU avant son départ du pays. Cette prise de parole intervient alors que le contingent français doit amorcer son retrait progressif à compter du 31 décembre.",
+      "contexte": "Déployée dans le sud du pays pour veiller au cessez-le-feu avec Israël, la Finul opère dans une région particulièrement instable marquée par les hostilités régulières entre l'armée israélienne et le Hezbollah. La France reste un partenaire historique du Liban et tente de maintenir une influence diplomatique pour stabiliser la frontière sud du pays.",
+      "image": "https://www.franceinfo.fr/pictures/_IjFQDoJKOcSqihBnhUprRTX3B4/0x0:2326x1308/432x243/filters:format(jpg)/2026/12/22/6b2a92b95728d073701695.jpg"
+    },
+    {
+      "titre": "\"Tout ce que j'ai pu prendre, c'est une photo et une valise\" : en Grèce, l'expulsion d'une femme de 91 ans suscite une vague d'émotion",
+      "lien": "https://www.franceinfo.fr/monde/grece/tout-ce-que-j-ai-pu-prendre-c-est-une-photo-et-une-valise-en-grece-l-expulsion-d-une-femme-de-91-ans-suscite-une-vague-d-emotion_8340617.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-22T20:25:35+01:00",
+      "resume": "En Grèce, l'expulsion forcée d'une femme de 91 ans sans famille a suscité une vive indignation dans l'opinion publique. La nonagénaire a dû quitter son domicile sous la surveillance des forces de police avec seulement une valise, son logement ayant été vendu à un acquéreur étranger. Cet événement met en lumière les situations de grande précarité subies par de nombreuses personnes âgées dans le pays.",
+      "contexte": "Le marché immobilier grec connaît une forte hausse des prix due au tourisme et aux programmes de visas dorés qui facilitent l'achat de biens par des investisseurs internationaux. Cette pression foncière entraîne une vague d'expulsions locatives et frappe durement les retraités modestes dont les pensions ont été lourdement amputées par les années d'austérité financière.",
+      "image": "https://www.franceinfo.fr/pictures/glg2JKUuJ4VnIruyFtFSJHY3Azs/0x8:1037x591/432x243/filters:format(jpg)/2026/12/22/6b2ace0e7af29890264866.jpg"
+    },
+    {
+      "titre": "Pourquoi le scandale Nvidia fait-il trembler les États-Unis dans la course à l'IA ?",
+      "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261222-pourquoi-scandale-nvidia-trump-huang-fait-trembler-%C3%A9tats-unis-course-ia",
+      "source": "France 24",
+      "date": "2026-12-22T20:17:13+01:00",
+      "resume": "Le directeur général du géant des puces Nvidia, Jensen Huang, se retrouve au cœur d'une polémique géopolitique après la divulgation de sa relation avec une dirigeante d'entreprise suspectée de collaborer avec le renseignement chinois. Convoqué devant le Congrès américain, le chef d'entreprise a été accusé de compromettre la sécurité nationale. L'affaire suscite de vives inquiétudes quant à l'exposition des technologies stratégiques américaines face aux ambitions de Pékin.",
+      "contexte": "Nvidia conçoit les microprocesseurs les plus avancés au monde, devenus indispensables au développement des modèles d'intelligence artificielle. Les États-Unis considèrent cette technologie comme un enjeu de souveraineté majeur et multiplient les restrictions commerciales pour freiner l'accès de l'armée et des entreprises chinoises à ces puces de pointe.",
+      "image": "https://s.france24.com/media/display/b04a88da-fe32-11f1-b86a-b345180e84f4/w:1024/p:16x9/nimia-vierge.png"
+    },
+    {
+      "titre": "Laurent Nuñez demande aux préfets un \"renforcement des mesures de vigilance\" pour les fêtes de fin d'année",
+      "lien": "https://www.franceinfo.fr/faits-divers/police/laurent-nunez-demande-aux-prefets-un-renforcement-des-mesures-de-vigilance-pour-les-fetes-de-fin-d-annee_8340596.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-22T20:11:53+01:00",
+      "resume": "Le ministre de l'Intérieur, Laurent Nuñez, a adressé un télégramme aux préfets pour réclamer un renforcement immédiat des mesures de vigilance sécuritaire. Le représentant du gouvernement motive cette consigne par un niveau particulièrement élevé de la menace terroriste sur le territoire national. Les forces de l'ordre sont appelées à sécuriser en priorité les rassemblements publics et les événements festifs de la fin d'année.",
+      "contexte": "Les périodes de fêtes de Noël et du Nouvel An concentrent d'importantes foules dans les centres-villes, les gares et les lieux de culte, ce qui accroît traditionnellement leur vulnérabilité face aux attaques terroristes. Les autorités adaptent ainsi régulièrement le dispositif Vigipirate et la présence policière pour dissuader d'éventuels passages à l'acte.",
+      "image": "https://www.franceinfo.fr/pictures/KrR6KtowFZM9TPfOKuon5LDfPHw/0x53:1024x629/432x243/filters:format(jpg)/2026/12/22/6b2ac931aa257958776047.jpg"
+    },
+    {
+      "titre": "Marine Le Pen réfléchit au retrait de son pourvoi en cassation, synonyme de condamnation définitive, pour éviter l’inéligibilité",
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/22/marine-le-pen-confrontee-au-risque-d-ineligibilite-reflechit-au-retrait-de-son-pourvoi-synonyme-de-condamnation-definitive_6824560_823448.html",
+      "source": "Le Monde",
+      "date": "2026-12-22T20:03:27+01:00",
+      "resume": "Marine Le Pen envisage de retirer son pourvoi en cassation dans le dossier des assistants parlementaires européens du Front national, ce qui rendrait sa condamnation définitive. La dirigeante du Rassemblement national attend d'évaluer les conséquences juridiques d'une éventuelle cassation partielle avant d'arrêter sa stratégie pour préserver son éligibilité. Un tel désistement l'exposerait toutefois à un passage devant le juge de l'application des peines avant l'élection présidentielle de 2027.",
+      "contexte": "Condamnée en appel pour détournement de fonds publics, la députée risque une peine d'inéligibilité susceptible de bloquer sa candidature à la prochaine présidentielle. Ses conseils cherchent à contourner l'exécution de cette peine tout en évitant un calendrier judiciaire défavorable à l'approche de la campagne électorale.",
+      "image": "https://img.lemde.fr/2026/12/18/0/0/5071/2535/644/322/60/0/ccd3dea_ftp-1-pl9sib57ueru-afp-e2yn9k4.jpg"
+    },
+    {
+      "titre": "Présidentielle 2027 : \"Aucun déplacement\" ni \"aucune réunion politique\" ne doivent être empêchés, demande le ministre de l'Intérieur aux préfets",
       "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-22T14:14:20+01:00",
-      "resume": "Le militant marseillais Amine Kessaci, engagé contre le narcotrafic, a reçu Raphaël Glucksmann à Marseille. Parallèlement, un élu local marseillais a annoncé son départ du parti des Écologistes, refusant de s'aligner sur une éventuelle candidature de Jean-Luc Mélenchon pour la présidentielle de 2027.",
-      "contexte": "Ces mouvements illustrent les recompositions politiques en cours au sein de la gauche française à l'approche de l'échéance présidentielle. Les désaccords sur les alliances et la stratégie nationale provoquent des tensions au sein des partis et favorisent l'émergence de nouvelles figures locales.",
-      "image": "https://www.franceinfo.fr/pictures/Gca-qNBQkp9jtNUTeIMTQJ-A7Fc/0x371:7134x4384/432x243/filters:format(jpg)/2026/12/22/6b2a767531f40334531581.jpg"
+      "date": "2026-12-22T19:35:12+01:00",
+      "resume": "Dans une directive transmise aux représentants de l'État, le ministre de l'Intérieur a exigé qu'aucun déplacement ni aucun meeting politique ne soient empêchés à l'approche de la présidentielle de 2027. Laurent Nuñez a demandé aux préfets d'exercer une vigilance renforcée autour des sièges de campagne et des permanences électorales. Cette instruction vise à garantir le déroulement serein des activités de l'ensemble des partis politiques.",
+      "contexte": "Ces consignes interviennent après plusieurs incidents et alertes de sécurité ayant ciblé des locaux de partis politiques et des personnalités publiques. Les pouvoirs publics cherchent à éviter toute escalade des violences militantes et à préserver les conditions normales du débat démocratique en vue des prochaines échéances électorales.",
+      "image": "https://www.franceinfo.fr/pictures/gxsqq5zMixw2BdpqgjJLNOh1whI/0x326:5000x3139/432x243/filters:format(jpg)/2026/12/22/6b2aa0fa7e849732482935.jpg"
     },
     {
-      "titre": "L'ancien président de la Fédération espagnole de football Luis Rubiales définitivement condamné pour avoir embrassé une joueuse de force",
-      "lien": "https://www.franceinfo.fr/sports/foot/l-ancien-president-de-la-federation-espagnole-de-football-luis-rubiales-definitivement-condamne-pour-avoir-embrasse-une-joueuse-de-force_8340056.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde · Le Monde",
-      "date": "2026-12-22T14:13:25+01:00",
-      "resume": "La Cour suprême espagnole a rendu une condamnation définitive contre Luis Rubiales, l'ancien président de la Fédération espagnole de football. Il a été reconnu coupable d'agression sexuelle pour avoir embrassé de force la joueuse Jenni Hermoso lors de la remise des médailles de la Coupe du monde féminine 2023.",
-      "contexte": "Cette affaire avait suscité une vive polémique internationale sur le sexisme dans le sport et le consentement. La décision judiciaire marque l'aboutissement d'un processus qui a conduit à la démission de M. Rubiales et a mis en lumière la nécessité d'une meilleure protection des athlètes féminines.",
-      "image": "https://www.franceinfo.fr/pictures/_VcFx2M_qtNdDNBmsOoKnxhn5wY/0x0:3864x2171/432x243/filters:format(jpg)/2025/02/11/000-36xk6pq-67ab387867ce4940141963.jpg"
-    },
-    {
-      "titre": "Le parquet antiterroriste requiert le renvoi en procès de Margaux Dubreuil, qui avait rejoint le groupe Etat islamique en Syrie",
-      "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/le-parquet-antiterroriste-requiert-le-renvoi-en-proces-de-margaux-dubreuil-l-une-des-figures-des-revenantes-de-l-etat-islamique_8339996.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-22T14:03:55+01:00",
-      "resume": "Le parquet antiterroriste français a requis le renvoi en procès de Margaux Dubreuil, une ressortissante française ayant rejoint le groupe État islamique en Syrie. Après avoir passé cinq ans dans un camp de détention suite à la chute du califat, elle est emprisonnée en France depuis quatre ans.",
-      "contexte": "Le sort des « revenants » de Syrie constitue un enjeu majeur pour la justice française, qui doit traiter les dossiers de citoyens partis combattre pour des organisations terroristes. Ces procès visent à déterminer les responsabilités individuelles tout en gérant le retour de ces personnes sur le territoire national.",
-      "image": "https://www.franceinfo.fr/pictures/LwXgRY4AF7ab33DKZgKVZPPYci0/0x0:7914x4451/432x243/filters:format(jpg)/2026/12/22/6b2a639f68827974669868.jpg"
-    },
-    {
-      "titre": "Libye : Saddam Haftar succède à son père à la tête de l'armée",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-libye-saddam-haftar-succ%C3%A8de-%C3%A0-son-p%C3%A8re-%C3%A0-la-t%C3%AAte-de-l-arm%C3%A9e",
+      "titre": "Kenya : Nairobi accueille son tout premier marché de Noël",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-kenya-nairobi-accueille-son-tout-premier-march%C3%A9-de-no%C3%ABl",
       "source": "France 24",
-      "date": "2026-12-22T13:51:11+01:00",
-      "resume": "Saddam Haftar, âgé d'environ 35 ans, a officiellement succédé à son père à la tête de l'Armée nationale libyenne. Ce transfert de pouvoir intervient dans un contexte de division persistante du pays depuis la chute de Mouammar Kadhafi.",
-      "contexte": "La Libye reste marquée par une instabilité politique chronique et la présence de factions rivales se disputant le contrôle du territoire. Cette succession place Saddam Haftar au cœur des enjeux stratégiques et militaires libyens, influençant potentiellement les futures tentatives de réunification du pays.",
-      "image": "https://s.france24.com/media/display/270e9c92-fdff-11f1-ac7b-c96e65c7c051/w:1024/p:16x9/Couv-LIBYE-Saddam-Haftar.jpg"
-    },
-    {
-      "titre": "REPORTAGE. \"Trois opérations de sauvetage l'une derrière l'autre\" : l'Italie face à un afflux inhabituel de migrants en fin d'année",
-      "lien": "https://www.franceinfo.fr/societe/immigration/reportage-trois-operations-de-sauvetage-l-une-derriere-l-autre-l-italie-face-a-un-afflux-inhabituel-de-migrants-en-fin-d-annee_8339828.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-22T13:49:53+01:00",
-      "resume": "L'île italienne de Lampedusa a enregistré l'arrivée d'environ 600 migrants en l'espace de trois jours. Les autorités et les ONG qualifient cet afflux d'inhabituel pour une période de fin d'année, marquée par la multiplication des opérations de sauvetage en mer.",
-      "contexte": "La Méditerranée demeure une route migratoire périlleuse, et les flux varient souvent en fonction des conditions météorologiques et des situations politiques dans les pays de départ. L'Italie, en tant que porte d'entrée européenne, fait face à des défis logistiques et diplomatiques récurrents concernant la gestion de ces arrivées.",
-      "image": "https://www.franceinfo.fr/pictures/qUHvxiVkM_yEiQrL0OaAl560eKA/0x860:8256x5504/432x243/filters:format(jpg)/2026/12/22/6b2a57dd9aae1148696068.jpg"
-    },
-    {
-      "titre": "Vichy, un régime \"de gauche\" ? Une \"inversion du réel\" selon les historiens",
-      "lien": "https://www.france24.com/fr/france/20261222-gouvernement-vichy-gauche-inversion-r%C3%A9el-selon-historiens",
-      "source": "France 24",
-      "date": "2026-12-22T13:45:23+01:00",
-      "resume": "Des historiens ont démenti une publication d'un député du Rassemblement national affirmant que le régime de Vichy était composé de membres de la gauche française. Les experts ont démontré que la majorité des personnes citées dans le tableau avaient rejoint la droite, n'avaient aucune affiliation politique ou n'étaient plus à gauche en 1940.",
-      "contexte": "Ce débat s'inscrit dans un contexte de polémiques mémorielles fréquentes sur l'histoire de la Seconde Guerre mondiale en France. La précision historique est régulièrement au cœur des échanges politiques pour éviter toute réécriture ou instrumentalisation du passé.",
-      "image": "https://s.france24.com/media/display/f7e9b676-fdf0-11f1-ada9-c96e65c7c051/w:1024/p:16x9/Mod%C3%A8le-1920-x-1080-21-2.png"
-    },
-    {
-      "titre": "En Nouvelle-Calédonie, le président du gouvernement Milakulo Tukumuli réussit son premier pari en faisant adopter les réformes sociales",
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/22/en-nouvelle-caledonie-le-president-du-gouvernement-milakulo-tukumuli-reussit-son-premier-pari-en-faisant-adopter-les-reformes-sociales_6824505_823448.html",
-      "source": "Le Monde",
-      "date": "2026-12-22T13:45:08+01:00",
-      "resume": "Le président du gouvernement de Nouvelle-Calédonie, Milakulo Tukumuli, a réussi à faire adopter plusieurs réformes sociales quelques mois après son élection. Il doit désormais entamer des négociations complexes sur la fiscalité avec ses alliés non-indépendantistes.",
-      "contexte": "La Nouvelle-Calédonie traverse une période de transformation politique et sociale importante. La capacité du gouvernement à maintenir une coalition stable, malgré des positions divergentes sur l'avenir institutionnel de l'archipel, est cruciale pour la mise en œuvre des réformes structurelles.",
-      "image": "https://img.lemde.fr/2026/12/22/250/0/5000/2500/644/322/60/0/7ab3cb1_upload-1-x8chfrg21vmv-afp-20260731-c3me9g8-v1-highres-francenewcaledoniapoliticsvote-1.jpg"
-    },
-    {
-      "titre": "Le Syndicat national des journalistes va saisir la justice après la cyberattaque contre la Commission de la carte de presse",
-      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-syndicat-national-des-journalistes-va-saisir-la-justice-apres-la-cyberattaque-contre-la-commission-de-la-carte-de-presse_8340035.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-22T13:38:34+01:00",
-      "resume": "La Commission de la carte de presse a été victime d'une cyberattaque massive entraînant le vol des données de plus de 150 000 personnes. Le Syndicat national des journalistes a annoncé son intention de saisir la justice, tandis que la CNIL rappelle les précautions à prendre pour protéger ses données personnelles face à l'intensification des violations numériques.",
-      "contexte": "La recrudescence des cyberattaques visant des institutions publiques ou professionnelles souligne la vulnérabilité croissante des bases de données numériques. Ces incidents imposent un renforcement des protocoles de cybersécurité et une vigilance accrue de la part des organisations et des citoyens.",
-      "image": "https://www.franceinfo.fr/pictures/2FjXVao0aFN9h8aUIhAgbpfgdcM/0x480:4615x3076/432x243/filters:format(jpg)/2026/12/22/6b2a6f422f07f092332912.jpg"
-    },
-    {
-      "titre": "Puces électroniques : après le scandale Nvidia, Washington durcit le ton face à la Chine",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-puces-%C3%A9lectroniques-apr%C3%A8s-le-scandale-nvidia-washington-durcit-le-ton-face-%C3%A0-la-chine",
-      "source": "France 24",
-      "date": "2026-12-22T13:37:11+01:00",
-      "resume": "Le Congrès américain a adopté une loi durcissant les contrôles à l'exportation de puces informatiques cruciales pour l'intelligence artificielle, visant principalement la Chine. Pékin a immédiatement dénoncé cette mesure et promis une réponse vigoureuse, sur fond de tensions technologiques mondiales.",
-      "contexte": "La domination technologique, particulièrement dans le secteur des semi-conducteurs et de l'IA, est devenue un terrain d'affrontement stratégique majeur entre les États-Unis et la Chine. Ces restrictions visent à limiter les capacités de développement militaire et technologique chinois, tout en protégeant les intérêts industriels américains.",
-      "image": "https://s.france24.com/media/display/2d6ea010-fe03-11f1-8d72-c96e65c7c051/w:1024/p:16x9/Nvidia-FR.jpg"
+      "date": "2026-12-22T19:34:29+01:00",
+      "resume": "La ville de Nairobi a inauguré le tout premier marché de Noël de son histoire, proposant chalets en bois, décorations lumineuses et animations festives. L'événement attire un public curieux tout en offrant une vitrine commerciale aux artisans et entreprises locales. Si l'initiative est saluée par le secteur économique kenyan, l'importation de cette tradition occidentale suscite encore des avis partagés.",
+      "contexte": "Le Kenya compte une population majoritairement chrétienne qui célèbre traditionnellement Noël par des offices religieux et des rassemblements familiaux ruraux. Les municipalités et les acteurs privés des grandes métropoles africaines développent de plus en plus d'animations commerciales pour capter les dépenses des classes moyennes urbaines en plein essor pendant les fêtes.",
+      "image": "https://s.france24.com/media/display/a1b1d8f2-fe35-11f1-b2e7-216aed18483f/w:1024/p:16x9/Couv-KENYA-March%C3%A9-No%C3%ABl.jpg"
     }
   ],
   "culture": [
@@ -276,113 +294,113 @@
   ],
   "quiz_jour": [
     {
-      "id": "8a8f6ccd6c",
+      "id": "1b8e979308",
       "date": "2026-12-22",
       "type": "actu",
-      "question": "Quel est le montant maximal du nouveau « passeport pour le retour » destiné aux Ultramarins ?",
+      "question": "Quelle institution a conseillé aux citoyens européens de conserver de l'argent liquide chez eux ?",
       "choix": [
-        "5 000 euros",
-        "2 200 euros",
-        "3 700 euros",
-        "1 500 euros"
+        "La Commission européenne",
+        "La Banque centrale européenne",
+        "Le Fonds monétaire international",
+        "Le Parlement européen"
       ],
-      "reponse": 2,
-      "explication": "Le dispositif prévoit un socle fixe de 1 500 euros, complété par les frais de déménagement jusqu'à un plafond total de 3 700 euros.",
-      "lien": "https://www.franceinfo.fr/france/outremer/jusqu-a-3-700-euros-d-allocation-pour-faciliter-la-mobilite-des-travailleurs-ultramarins_8340053.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/yB9XCVS-2RtGxxrvHcyToerL7ok/0x0:3838x2158/432x243/filters:format(jpg)/2026/12/22/6b2a72bae8ce4629036894.jpg"
+      "reponse": 1,
+      "explication": "C'est la Banque centrale européenne qui a émis cette consigne en raison des risques accrus de cyberattaques.",
+      "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261222-tout-num%C3%A9rique-%C3%A0-quel-point-sommes-nous-vuln%C3%A9rables-face-aux-cyberattaques",
+      "image": "https://s.france24.com/media/display/123d8ca2-fe35-11f1-8779-c96e65c7c051/w:1024/p:16x9/AP26343603155913.jpg"
     },
     {
-      "id": "393a40242d",
+      "id": "d9348c4eeb",
       "date": "2026-12-22",
       "type": "actu",
-      "question": "Pour quel motif Luis Rubiales, ancien président de la Fédération espagnole de football, a-t-il été condamné ?",
+      "question": "Quelle entreprise a réussi pour la première fois la récupération intégrale des deux étages de sa fusée Starship ?",
       "choix": [
-        "Abus de confiance",
-        "Détournement de fonds",
-        "Corruption sportive",
-        "Agression sexuelle"
+        "Blue Origin",
+        "Virgin Galactic",
+        "SpaceX",
+        "NASA"
+      ],
+      "reponse": 2,
+      "explication": "SpaceX a réalisé cette première historique avec sa fusée géante Starship.",
+      "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261222-spacex-musk-rattrape-deuxi%C3%A8me-%C3%A9tage-fus%C3%A9e-starship-double-r%C3%A9cup%C3%A9ration-historique",
+      "image": ""
+    },
+    {
+      "id": "4f8243a99a",
+      "date": "2026-12-22",
+      "type": "actu",
+      "question": "Quel bâtiment abritant la Croix-Rouge américaine va être intégré à la Maison Blanche pour y installer un musée ?",
+      "choix": [
+        "Un pavillon situé à New York",
+        "Une annexe du capitole",
+        "Un bâtiment officiel situé à Washington",
+        "Un édifice ministériel à Philadelphie"
+      ],
+      "reponse": 2,
+      "explication": "Donald Trump a annoncé l'acquisition d'un bâtiment officiel à Washington pour l'annexer à la Maison Blanche.",
+      "lien": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/donald-trump-annonce-qu-un-batiment-hebergeant-la-croix-rouge-va-etre-integre-a-la-maison-blanche-pour-en-faire-son-musee_8340572.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/is8xB6xA0YEhaQO7ylE_Hmd6bVI/0x0:3500x1968/432x243/filters:format(jpg)/2026/12/22/6b2aca8e3ce8c208373566.jpg"
+    },
+    {
+      "id": "f31640b290",
+      "date": "2026-12-22",
+      "type": "actu",
+      "question": "Quel contingent militaire français au Liban Emmanuel Macron a-t-il exhorté à ne pas abandonner ?",
+      "choix": [
+        "La force Barkhane",
+        "L'opération Chammal",
+        "La force Licorne",
+        "La Finul"
       ],
       "reponse": 3,
-      "explication": "Luis Rubiales a été reconnu coupable d'agression sexuelle pour avoir embrassé de force la joueuse Jenni Hermoso.",
-      "lien": "https://www.franceinfo.fr/sports/foot/l-ancien-president-de-la-federation-espagnole-de-football-luis-rubiales-definitivement-condamne-pour-avoir-embrasse-une-joueuse-de-force_8340056.html#xtor=RSS-3-%5Bmonde%5D",
-      "image": "https://www.franceinfo.fr/pictures/_VcFx2M_qtNdDNBmsOoKnxhn5wY/0x0:3864x2171/432x243/filters:format(jpg)/2025/02/11/000-36xk6pq-67ab387867ce4940141963.jpg"
+      "explication": "Il s'agit de la Force intérimaire des Nations unies (Finul), dont le contingent français devait amorcer un retrait progressif.",
+      "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/_IjFQDoJKOcSqihBnhUprRTX3B4/0x0:2326x1308/432x243/filters:format(jpg)/2026/12/22/6b2a92b95728d073701695.jpg"
     },
     {
-      "id": "200751608e",
+      "id": "df9affb97c",
       "date": "2026-12-22",
       "type": "actu",
-      "question": "Qui a succédé à son père à la tête de l'Armée nationale libyenne ?",
+      "question": "Quelle ville kenyane a inauguré son tout premier marché de Noël ?",
       "choix": [
-        "Bachir Saleh",
-        "Mouammar Kadhafi",
-        "Saddam Haftar",
-        "Khalifa Haftar"
+        "Mombasa",
+        "Nairobi",
+        "Kisumu",
+        "Nakuru"
       ],
-      "reponse": 2,
-      "explication": "Saddam Haftar a officiellement succédé à son père à la tête de l'Armée nationale libyenne.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-libye-saddam-haftar-succ%C3%A8de-%C3%A0-son-p%C3%A8re-%C3%A0-la-t%C3%AAte-de-l-arm%C3%A9e",
-      "image": "https://s.france24.com/media/display/270e9c92-fdff-11f1-ac7b-c96e65c7c051/w:1024/p:16x9/Couv-LIBYE-Saddam-Haftar.jpg"
+      "reponse": 1,
+      "explication": "La ville de Nairobi a accueilli pour la première fois cet événement festif inspiré des traditions occidentales.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-kenya-nairobi-accueille-son-tout-premier-march%C3%A9-de-no%C3%ABl",
+      "image": "https://s.france24.com/media/display/a1b1d8f2-fe35-11f1-b2e7-216aed18483f/w:1024/p:16x9/Couv-KENYA-March%C3%A9-No%C3%ABl.jpg"
     },
     {
-      "id": "50ae6152d0",
-      "date": "2026-12-22",
-      "type": "actu",
-      "question": "Quelle institution a été victime d'une cyberattaque entraînant le vol de données de 150 000 personnes ?",
-      "choix": [
-        "La Commission de la carte de presse",
-        "La CNIL",
-        "Le Syndicat national des journalistes",
-        "Le ministère de la Justice"
-      ],
-      "reponse": 0,
-      "explication": "C'est la Commission de la carte de presse qui a subi cette cyberattaque massive.",
-      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-syndicat-national-des-journalistes-va-saisir-la-justice-apres-la-cyberattaque-contre-la-commission-de-la-carte-de-presse_8340035.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/2FjXVao0aFN9h8aUIhAgbpfgdcM/0x480:4615x3076/432x243/filters:format(jpg)/2026/12/22/6b2a6f422f07f092332912.jpg"
-    },
-    {
-      "id": "97477336bc",
-      "date": "2026-12-22",
-      "type": "actu",
-      "question": "Quelle technologie est au cœur des nouvelles restrictions d'exportation adoptées par les États-Unis vis-à-vis de la Chine ?",
-      "choix": [
-        "Les batteries au lithium",
-        "Les moteurs d'avion",
-        "Les puces informatiques",
-        "Les panneaux solaires"
-      ],
-      "reponse": 2,
-      "explication": "La loi américaine durcit les contrôles sur les puces informatiques cruciales pour l'intelligence artificielle.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-puces-%C3%A9lectroniques-apr%C3%A8s-le-scandale-nvidia-washington-durcit-le-ton-face-%C3%A0-la-chine",
-      "image": "https://s.france24.com/media/display/2d6ea010-fe03-11f1-8d72-c96e65c7c051/w:1024/p:16x9/Nvidia-FR.jpg"
-    },
-    {
-      "id": "87ba602b90",
+      "id": "ea8395a371",
       "date": "2026-12-22",
       "type": "culture",
-      "question": "Quel système permet aux arbres d'une même forêt d'échanger des ressources et des signaux ?",
+      "question": "Quel réseau souterrain permet aux arbres d'une forêt de communiquer et de partager des ressources ?",
       "choix": [
-        "Le Wood Wide Web",
-        "La sève conductrice",
-        "Le réseau mycélien aérien",
-        "La photosynthèse racinaire"
+        "Le réseau mycorhizien (Wood Wide Web)",
+        "Le système lymphatique végétal",
+        "Le réseau rhizosphérique central",
+        "Le réseau racinaire chlorophyllien"
       ],
       "reponse": 0,
-      "explication": "Le réseau souterrain de champignons mycorhiziens, surnommé le Wood Wide Web, permet aux arbres d'interagir et de partager des ressources.",
+      "explication": "Les arbres interagissent grâce à un réseau souterrain composé de champignons mycorhiziens, souvent surnommé le Wood Wide Web.",
       "lien": "",
       "image": ""
     },
     {
-      "id": "cebeea43d0",
+      "id": "0cdeae15c5",
       "date": "2026-12-22",
       "type": "culture",
-      "question": "Qu'est-ce qui permet principalement à la lymphe de circuler dans le corps humain ?",
+      "question": "Grâce à quoi la lymphe circule-t-elle dans le corps humain ?",
       "choix": [
+        "La pression artérielle pulmonaire",
         "Les mouvements musculaires",
-        "Les battements cardiaques",
-        "Le système nerveux central",
-        "La pression artérielle"
+        "Les contractions du foie",
+        "Les battements du cœur"
       ],
-      "reponse": 0,
+      "reponse": 1,
       "explication": "Contrairement au sang, la lymphe ne circule pas grâce à une pompe centrale comme le cœur, mais via les mouvements musculaires.",
       "lien": "",
       "image": ""

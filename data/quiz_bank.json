@@ -1,111 +1,6 @@
 {
   "questions": [
     {
-      "id": "f4c84bc3d0",
-      "date": "2026-11-03",
-      "type": "actu",
-      "question": "Quelle nation a remporté le tournoi de rugby à 7 féminin aux JOJ de Dakar 2026, marquant une première historique pour l'Afrique ?",
-      "choix": [
-        "L'Afrique du Sud",
-        "L'Australie",
-        "Le Sénégal",
-        "Le Kenya"
-      ],
-      "reponse": 3,
-      "explication": "Le Kenya s'est imposé face à l'Australie, remportant la première médaille d'or olympique pour une nation africaine dans cette discipline.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261103-joj-dakar-2026-l-or-pour-le-kenya-une-premi%C3%A8re-olympique-pour-l-afrique-en-rugby-%C3%A0-7"
-    },
-    {
-      "id": "8f726d4300",
-      "date": "2026-11-03",
-      "type": "actu",
-      "question": "Quel écrivain a remporté le prix Goncourt 2026 pour son roman 'L'Inconnue du quai de Javel' ?",
-      "choix": [
-        "Kevin Tessier",
-        "Oscar Puente",
-        "Jean-Jacques Rousseau",
-        "Philippe Jaenada"
-      ],
-      "reponse": 3,
-      "explication": "Philippe Jaenada a été récompensé du prix Goncourt 2026 pour son treizième roman.",
-      "lien": "https://www.franceinfo.fr/culture/je-ne-peux-rien-dire-d-autre-que-c-est-joyeux-ca-fait-plaisir-philippe-jaenada-auteur-de-l-inconnue-du-quai-de-javel-reagit-a-son-prix-goncourt-2026_8266622.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "8ca1091e30",
-      "date": "2026-11-03",
-      "type": "actu",
-      "question": "Quel ministre espagnol a présenté sa démission à la suite d'une collision meurtrière entre deux trains ?",
-      "choix": [
-        "Kevin Tessier",
-        "Oscar Puente",
-        "Philippe Jaenada",
-        "Jesús de Miguel"
-      ],
-      "reponse": 1,
-      "explication": "Le ministre espagnol des Transports, Oscar Puente, a démissionné par dignité après cet accident tragique.",
-      "lien": "https://www.franceinfo.fr/monde/espagne/accident-de-trains-pres-de-tolede/une-question-de-dignite-le-ministre-espagnol-des-transports-presente-sa-demission-apres-la-collision-meurtriere-entre-deux-trains_8266619.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "38c779b7be",
-      "date": "2026-11-03",
-      "type": "culture",
-      "question": "Quel concept économique popularisé par Adam Smith met en lumière le décalage entre la valeur d'utilité et la valeur d'échange d'un bien ?",
-      "choix": [
-        "Le paradoxe de l'eau et du diamant",
-        "Le principe de rareté absolue",
-        "La loi de l'offre et de la demande pure",
-        "La théorie de la valeur-travail"
-      ],
-      "reponse": 0,
-      "explication": "Ce paradoxe explique pourquoi l'eau, indispensable mais abondante, coûte peu, tandis que le diamant, inutile mais rare, coûte très cher.",
-      "lien": ""
-    },
-    {
-      "id": "7a082f8cd2",
-      "date": "2026-11-03",
-      "type": "culture",
-      "question": "Au dix-huitième siècle, quel genre littéraire constitué exclusivement de lettres échangées a été popularisé notamment par Jean-Jacques Rousseau ?",
-      "choix": [
-        "Le roman picaresque",
-        "Le roman épistolaire",
-        "Le roman historique",
-        "Le théâtre de boulevard"
-      ],
-      "reponse": 1,
-      "explication": "Le roman épistolaire, comme 'La Nouvelle Héloïse', utilise l'échange de lettres pour créer une illusion de réalité et multiplier les points de vue.",
-      "lien": ""
-    },
-    {
-      "id": "eda18d8697",
-      "date": "2026-11-04",
-      "type": "actu",
-      "question": "Quel homme politique Édouard Philippe a-t-il interpellé pour lui proposer un débat sur l'immigration ?",
-      "choix": [
-        "Jordan Bardella",
-        "Jean-Luc Mélenchon",
-        "François Ruffin",
-        "Emmanuel Macron"
-      ],
-      "reponse": 1,
-      "explication": "Edouard Philippe a proposé un débat sur l'immigration au leader de La France insoumise Jean-Luc Mélenchon après des accusations de calomnies racistes.",
-      "lien": "https://www.franceinfo.fr/elections/presidentielle/oui-il-y-a-un-probleme-d-integration-en-france-edouard-philippe-propose-a-jean-luc-melenchon-un-debat-sur-l-immigration_8267711.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "e78f58d1e1",
-      "date": "2026-11-04",
-      "type": "actu",
-      "question": "Quelle est la nouvelle fonction attribuée à la magistrate Valérie Delnaud ?",
-      "choix": [
-        "Garde des Sceaux et ministre de la Justice",
-        "Procureure de la République de Paris",
-        "Directrice de l'Ecole nationale de la magistrature",
-        "Présidente de l'Assemblée nationale"
-      ],
-      "reponse": 2,
-      "explication": "Valérie Delnaud a été nommée à la tête de l'Ecole nationale de la magistrature, après avoir été directrice de cabinet d'Eric Dupond-Moretti.",
-      "lien": "https://www.lemonde.fr/societe/article/2026/11/04/la-magistrate-valerie-delnaud-nommee-a-la-tete-de-l-ecole-nationale-de-la-magistrature_6806232_3224.html"
-    },
-    {
       "id": "9ba2917429",
       "date": "2026-11-04",
       "type": "actu",
@@ -9522,6 +9417,118 @@
         "La pression artérielle"
       ],
       "reponse": 0,
+      "explication": "Contrairement au sang, la lymphe ne circule pas grâce à une pompe centrale comme le cœur, mais via les mouvements musculaires.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "1b8e979308",
+      "date": "2026-12-22",
+      "type": "actu",
+      "question": "Quelle institution a conseillé aux citoyens européens de conserver de l'argent liquide chez eux ?",
+      "choix": [
+        "La Commission européenne",
+        "La Banque centrale européenne",
+        "Le Fonds monétaire international",
+        "Le Parlement européen"
+      ],
+      "reponse": 1,
+      "explication": "C'est la Banque centrale européenne qui a émis cette consigne en raison des risques accrus de cyberattaques.",
+      "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261222-tout-num%C3%A9rique-%C3%A0-quel-point-sommes-nous-vuln%C3%A9rables-face-aux-cyberattaques",
+      "image": "https://s.france24.com/media/display/123d8ca2-fe35-11f1-8779-c96e65c7c051/w:1024/p:16x9/AP26343603155913.jpg"
+    },
+    {
+      "id": "d9348c4eeb",
+      "date": "2026-12-22",
+      "type": "actu",
+      "question": "Quelle entreprise a réussi pour la première fois la récupération intégrale des deux étages de sa fusée Starship ?",
+      "choix": [
+        "Blue Origin",
+        "Virgin Galactic",
+        "SpaceX",
+        "NASA"
+      ],
+      "reponse": 2,
+      "explication": "SpaceX a réalisé cette première historique avec sa fusée géante Starship.",
+      "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261222-spacex-musk-rattrape-deuxi%C3%A8me-%C3%A9tage-fus%C3%A9e-starship-double-r%C3%A9cup%C3%A9ration-historique",
+      "image": ""
+    },
+    {
+      "id": "4f8243a99a",
+      "date": "2026-12-22",
+      "type": "actu",
+      "question": "Quel bâtiment abritant la Croix-Rouge américaine va être intégré à la Maison Blanche pour y installer un musée ?",
+      "choix": [
+        "Un pavillon situé à New York",
+        "Une annexe du capitole",
+        "Un bâtiment officiel situé à Washington",
+        "Un édifice ministériel à Philadelphie"
+      ],
+      "reponse": 2,
+      "explication": "Donald Trump a annoncé l'acquisition d'un bâtiment officiel à Washington pour l'annexer à la Maison Blanche.",
+      "lien": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/donald-trump-annonce-qu-un-batiment-hebergeant-la-croix-rouge-va-etre-integre-a-la-maison-blanche-pour-en-faire-son-musee_8340572.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/is8xB6xA0YEhaQO7ylE_Hmd6bVI/0x0:3500x1968/432x243/filters:format(jpg)/2026/12/22/6b2aca8e3ce8c208373566.jpg"
+    },
+    {
+      "id": "f31640b290",
+      "date": "2026-12-22",
+      "type": "actu",
+      "question": "Quel contingent militaire français au Liban Emmanuel Macron a-t-il exhorté à ne pas abandonner ?",
+      "choix": [
+        "La force Barkhane",
+        "L'opération Chammal",
+        "La force Licorne",
+        "La Finul"
+      ],
+      "reponse": 3,
+      "explication": "Il s'agit de la Force intérimaire des Nations unies (Finul), dont le contingent français devait amorcer un retrait progressif.",
+      "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/_IjFQDoJKOcSqihBnhUprRTX3B4/0x0:2326x1308/432x243/filters:format(jpg)/2026/12/22/6b2a92b95728d073701695.jpg"
+    },
+    {
+      "id": "df9affb97c",
+      "date": "2026-12-22",
+      "type": "actu",
+      "question": "Quelle ville kenyane a inauguré son tout premier marché de Noël ?",
+      "choix": [
+        "Mombasa",
+        "Nairobi",
+        "Kisumu",
+        "Nakuru"
+      ],
+      "reponse": 1,
+      "explication": "La ville de Nairobi a accueilli pour la première fois cet événement festif inspiré des traditions occidentales.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-kenya-nairobi-accueille-son-tout-premier-march%C3%A9-de-no%C3%ABl",
+      "image": "https://s.france24.com/media/display/a1b1d8f2-fe35-11f1-b2e7-216aed18483f/w:1024/p:16x9/Couv-KENYA-March%C3%A9-No%C3%ABl.jpg"
+    },
+    {
+      "id": "ea8395a371",
+      "date": "2026-12-22",
+      "type": "culture",
+      "question": "Quel réseau souterrain permet aux arbres d'une forêt de communiquer et de partager des ressources ?",
+      "choix": [
+        "Le réseau mycorhizien (Wood Wide Web)",
+        "Le système lymphatique végétal",
+        "Le réseau rhizosphérique central",
+        "Le réseau racinaire chlorophyllien"
+      ],
+      "reponse": 0,
+      "explication": "Les arbres interagissent grâce à un réseau souterrain composé de champignons mycorhiziens, souvent surnommé le Wood Wide Web.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "0cdeae15c5",
+      "date": "2026-12-22",
+      "type": "culture",
+      "question": "Grâce à quoi la lymphe circule-t-elle dans le corps humain ?",
+      "choix": [
+        "La pression artérielle pulmonaire",
+        "Les mouvements musculaires",
+        "Les contractions du foie",
+        "Les battements du cœur"
+      ],
+      "reponse": 1,
       "explication": "Contrairement au sang, la lymphe ne circule pas grâce à une pompe centrale comme le cœur, mais via les mouvements musculaires.",
       "lien": "",
       "image": ""
