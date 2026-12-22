@@ -1,111 +1,6 @@
 {
   "questions": [
     {
-      "id": "9ba2917429",
-      "date": "2026-11-04",
-      "type": "actu",
-      "question": "Quel parti a remporté la majorité absolue au Congrès américain lors des midterms de 2026 ?",
-      "choix": [
-        "Le parti Démocrate",
-        "Le parti Républicain",
-        "Le parti Libertarien",
-        "Le parti Vert"
-      ],
-      "reponse": 0,
-      "explication": "Les démocrates ont remporté la majorité absolue au Sénat et à la Chambre des représentants lors des élections de mi-mandat de novembre 2026.",
-      "lien": "https://www.franceinfo.fr/monde/usa/midterms-2018/direct-midterms-2026-nette-avance-democrate-au-congres-des-premieres-victoires-historiques-suivez-les-resultats-des-elections-de-mi-mandat_8265776.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "821536fcda",
-      "date": "2026-11-04",
-      "type": "actu",
-      "question": "Quels syndicats ont dénoncé les conditions d'organisation des manifestations pour la grève du 5 novembre ?",
-      "choix": [
-        "La CFE-CGC et la CFTC",
-        "UNSA et FSU",
-        "La CGT et la CFDT",
-        "FO et Solidaires"
-      ],
-      "reponse": 2,
-      "explication": "Les secrétaires généraux de la CGT (Sophie Binet) et de la CFDT ont vivement critiqué les conditions d'organisation de ces manifestations.",
-      "lien": "https://www.lemonde.fr/politique/article/2026/11/04/greve-du-5-novembre-cfdt-et-cgt-denoncent-les-conditions-d-organisation-des-manifestations_6806226_823448.html"
-    },
-    {
-      "id": "1da5ccdb95",
-      "date": "2026-11-04",
-      "type": "actu",
-      "question": "Quelle institution a saisi la présidente de l'Assemblée nationale suite aux propos du député Julien Odoul ?",
-      "choix": [
-        "La CNIL",
-        "La Haute Autorité pour la transparence de la vie publique",
-        "Le Défenseur des droits",
-        "La Ciivise"
-      ],
-      "reponse": 3,
-      "explication": "La directrice de la Ciivise, Maryse Le Men-Régnier, a saisi la présidente de l'Assemblée nationale après des propos jugés inacceptables concernant les victimes de violences sexuelles.",
-      "lien": "https://www.franceinfo.fr/politique/la-ciivise-saisit-la-presidente-de-l-assemblee-nationale-apres-des-attaques-inacceptables-du-depute-rn-julien-odoul_8267735.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "218e7e7194",
-      "date": "2026-11-04",
-      "type": "culture",
-      "question": "Quel État indépendant est entièrement enclavé à l'intérieur de la ville de Rome ?",
-      "choix": [
-        "Le Vatican",
-        "Saint-Marin",
-        "Malte",
-        "Monaco"
-      ],
-      "reponse": 0,
-      "explication": "Le Vatican est l'État indépendant le plus petit du monde et possède la particularité d'être entièrement enclavé au cœur de la ville de Rome.",
-      "lien": ""
-    },
-    {
-      "id": "4d388c7203",
-      "date": "2026-11-04",
-      "type": "culture",
-      "question": "Dans quelle culture les racines profondes du surf moderne trouvent-elles principalement leur origine ?",
-      "choix": [
-        "La culture polynésienne",
-        "La culture celtique",
-        "La culture aztèque",
-        "La culture aborigène"
-      ],
-      "reponse": 0,
-      "explication": "Le surf moderne tire ses racines profondes de la culture polynésienne, et plus particulièrement d'Hawaï, où il était pratiqué comme un art royal et spirituel.",
-      "lien": ""
-    },
-    {
-      "id": "70ce4b1232",
-      "date": "2026-11-04",
-      "type": "actu",
-      "question": "Quelle est la principale accusation portée contre la mère d'élèves après l'agression dans une école de Nice ?",
-      "choix": [
-        "Vol à main armée dans un établissement scolaire",
-        "Menaces de mort sans usage d'arme",
-        "Dégradation de biens publics et séquestration",
-        "Tentatives de meurtre sur un enseignant ou un membre du personnel"
-      ],
-      "reponse": 3,
-      "explication": "Elle est poursuivie pour tentatives de meurtre sur un enseignant ou tout membre du personnel travaillant dans un établissement scolaire.",
-      "lien": "https://www.franceinfo.fr/faits-divers/la-mere-d-eleves-suspectee-d-avoir-commis-une-agression-dans-une-ecole-de-nice-mise-en-examen-et-placee-en-detention-provisoire_8268437.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "8c315300a8",
-      "date": "2026-11-04",
-      "type": "actu",
-      "question": "Quel État américain traditionnellement républicain a basculé chez les démocrates lors des élections de mi-mandat de 2026 ?",
-      "choix": [
-        "Le Michigan",
-        "L'Ohio",
-        "La Floride",
-        "Le Texas"
-      ],
-      "reponse": 3,
-      "explication": "Le Texas, bastion républicain dirigé depuis plus de 30 ans, a basculé avec la victoire de la démocrate Gina Hinojosa.",
-      "lien": "https://www.franceinfo.fr/monde/usa/midterms-2018/je-suis-tellement-submergee-de-joie-pour-le-futur-des-enfants-le-texas-bastion-republicain-historique-devient-democrate_8268419.html#xtor=RSS-3-%5Bgeneral%5D"
-    },
-    {
       "id": "e28512b342",
       "date": "2026-11-04",
       "type": "actu",
@@ -9530,6 +9425,118 @@
       ],
       "reponse": 1,
       "explication": "Contrairement au sang, la lymphe ne circule pas grâce à une pompe centrale comme le cœur, mais via les mouvements musculaires.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "3bfd586bfc",
+      "date": "2026-12-22",
+      "type": "actu",
+      "question": "Quelle ville ukrainienne a été ciblée par des missiles balistiques avant la trêve de Noël ?",
+      "choix": [
+        "Lviv",
+        "Kharkiv",
+        "Kiev",
+        "Odessa"
+      ],
+      "reponse": 2,
+      "explication": "Des frappes russes ont fait six morts à Zaporijjia et des missiles balistiques ont ciblé Kiev juste avant le cessez-le-feu.",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-des-frappes-russes-font-six-morts-et-neuf-blesses-a-zaporijjia_8340653.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/sl0Flqz5Bvo3kVDiLNd5jZ9p5dE/0x100:1024x676/432x243/filters:format(jpg)/2026/12/22/6b2ae81294601107699901.jpg"
+    },
+    {
+      "id": "dde4358ea4",
+      "date": "2026-12-22",
+      "type": "actu",
+      "question": "Où le nouveau Premier ministre israélien Gadi Eisenkot a-t-il rencontré Donald Trump ?",
+      "choix": [
+        "A Washington",
+        "A Jerusalem",
+        "A New York",
+        "A Mar-a-Lago"
+      ],
+      "reponse": 3,
+      "explication": "La rencontre entre Gadi Eisenkot et Donald Trump s'est déroulée à la résidence de ce dernier à Mar-a-Lago, en Floride.",
+      "lien": "https://www.franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-rencontre-donald-trump-pour-un-premier-echange_8340749.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/ZB40J3qkZNDzLpZQSRilh_tHGSg/0x0:1200x675/432x243/filters:format(jpg)/2026/12/22/6b2af7ab7241f053298057.jpg"
+    },
+    {
+      "id": "fe9f4d61e9",
+      "date": "2026-12-22",
+      "type": "actu",
+      "question": "Combien de migrants étaient retenus prisonniers par des trafiquants sur des îles thaïlandaises ?",
+      "choix": [
+        "500",
+        "150",
+        "80",
+        "240"
+      ],
+      "reponse": 3,
+      "explication": "Un trafic d'êtres humains a mené à la séquestration de 240 migrants originaires du Bangladesh et de Birmanie sur des îles inhabitées de Thaïlande.",
+      "lien": "https://www.franceinfo.fr/faits-divers/s-ils-ne-payent-pas-ils-peuvent-y-rester-des-mois-des-centaines-de-migrants-decouverts-prisonniers-sur-des-iles-thailandaises_8340722.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/Dlcf9k66cSpZgiLfqg6aoUw2Zio/48x0:1206x651/432x243/filters:format(jpg)/2026/12/22/6b2aef8449853671416697.jpg"
+    },
+    {
+      "id": "eb37103c5a",
+      "date": "2026-12-22",
+      "type": "actu",
+      "question": "A quelle date prévisionnelle la ligne 18 du Grand Paris Express doit-elle entrer en service ?",
+      "choix": [
+        "1er trimestre 2025",
+        "Courant 2030",
+        "Fin 2028",
+        "1er trimestre 2027"
+      ],
+      "reponse": 3,
+      "explication": "La nouvelle ligne 18, reliant Versailles à l'aéroport d'Orly, devrait entrer en service au premier trimestre 2027.",
+      "lien": "https://www.franceinfo.fr/economie/transports/grand-paris-express-la-ligne-18-devrait-entrer-en-service-au-1er-trimestre-2027_8340683.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/Z7VFe4BLZDnszB_nlLbTjZ6FaVU/0x194:4966x2987/432x243/filters:format(jpg)/2026/12/22/6b2af17493e62986935533.jpg"
+    },
+    {
+      "id": "43f2bafbeb",
+      "date": "2026-12-22",
+      "type": "actu",
+      "question": "Pourquoi Hamza \"La Douane\" ne fera-t-il finalement pas de stage à l'Élysée ?",
+      "choix": [
+        "Il est trop jeune",
+        "Il ne remplit pas les conditions d'exemplarité requises",
+        "Le stage a été annulé pour tout le monde",
+        "Il a refusé l'offre"
+      ],
+      "reponse": 1,
+      "explication": "Le collégien de 14 ans a vu son stage annulé car il ne remplissait pas les conditions d'exemplarité requises par la présidence.",
+      "lien": "https://www.franceinfo.fr/politique/hamza-la-douane-ne-fera-pas-de-stage-a-l-elysee-car-il-ne-remplit-pas-les-conditions-d-exemplarite-requises_8340710.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/LhBSfm6xMckZuaoZgYeL4PUnvaE/176x0:1575x787/432x243/filters:format(jpg)/2026/12/22/6b2aeb20f21fd941674924.png"
+    },
+    {
+      "id": "9f765d69fa",
+      "date": "2026-12-22",
+      "type": "culture",
+      "question": "Comment appelle-t-on le réseau souterrain de champignons permettant aux arbres d'interagir et de s'entraider ?",
+      "choix": [
+        "Le Wood Wide Web",
+        "Le Green System",
+        "Le Myco Root",
+        "Le Forest Net"
+      ],
+      "reponse": 0,
+      "explication": "Les arbres communiquent grâce à un réseau mycorhizien souterrain souvent surnommé le Wood Wide Web.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "16a31f4dda",
+      "date": "2026-12-22",
+      "type": "culture",
+      "question": "Qu'est-ce qui permet principalement à la lymphe de circuler dans le système lymphatique ?",
+      "choix": [
+        "La respiration pulmonaire",
+        "Les mouvements musculaires",
+        "La pression artérielle",
+        "Les battements du cœur"
+      ],
+      "reponse": 1,
+      "explication": "Contrairement au sang qui est pompé par le cœur, la lymphe circule dans le corps grâce aux mouvements musculaires.",
       "lien": "",
       "image": ""
     }
