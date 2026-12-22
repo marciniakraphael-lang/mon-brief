@@ -1,66 +1,6 @@
 {
   "questions": [
     {
-      "id": "9d8f8bf578",
-      "date": "2026-11-03",
-      "type": "actu",
-      "question": "Quel auteur a remporté le prix Goncourt 2026 pour son roman 'L'Inconnue du quai de Javel' ?",
-      "choix": [
-        "Michel Houellebecq",
-        "Philippe Jaenada",
-        "Kamel Daoud",
-        "Jean-Paul Dubois"
-      ],
-      "reponse": 1,
-      "explication": "Philippe Jaenada a remporté le prix Goncourt 2026 en utilisant le personnage de Maigret pour élucider une affaire de 1949.",
-      "lien": "https://www.franceinfo.fr/culture/livres/prix-litteraires/l-inconnue-du-quai-de-javel-prix-goncourt-2026-avec-l-aide-de-maigret-philippe-jaenada-resout-une-affaire-criminelle-vieille-de-plus-de-soixante-dix-ans_8265794.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "712b069412",
-      "date": "2026-11-03",
-      "type": "actu",
-      "question": "De combien de centimes par litre la baisse des prix des carburants a-t-elle été évaluée en moyenne ?",
-      "choix": [
-        "8 centimes",
-        "12 centimes",
-        "5 centimes",
-        "20 centimes"
-      ],
-      "reponse": 1,
-      "explication": "La baisse des prix des carburants a été évaluée en moyenne à 12 centimes par litre après le déstockage des réserves stratégiques.",
-      "lien": "https://www.franceinfo.fr/economie/automobile/essence/apres-le-destockage-des-reserves-strategiques-la-baisse-des-prix-des-carburants-amorcee-dans-6-000-stations-service-selon-le-gouvernement_8265662.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "aa6462c074",
-      "date": "2026-11-03",
-      "type": "actu",
-      "question": "Quel pays a vu son Assemblée nationale, contrôlée par l'opposition, rejeter le projet de budget rectificatif 2026 ?",
-      "choix": [
-        "Le Cameroun",
-        "Le Mali",
-        "La Côte d'Ivoire",
-        "Le Sénégal"
-      ],
-      "reponse": 3,
-      "explication": "Au Sénégal, l'Assemblée nationale contrôlée par l'opposition a rejeté le projet de budget rectificatif 2026.",
-      "lien": "https://www.france24.com/fr/afrique/20261103-au-s%C3%A9n%C3%A9gal-un-budget-crucial-rejet%C3%A9-par-l-assembl%C3%A9e-nationale-pour-la-troisi%C3%A8me-fois"
-    },
-    {
-      "id": "4f50bd2447",
-      "date": "2026-11-03",
-      "type": "culture",
-      "question": "Quel célèbre économiste a popularisé le « paradoxe de l'eau et du diamant » ?",
-      "choix": [
-        "David Ricardo",
-        "John Maynard Keynes",
-        "Adam Smith",
-        "Karl Marx"
-      ],
-      "reponse": 2,
-      "explication": "Adam Smith a popularisé ce concept pour illustrer le décalage entre la valeur d'utilité et la valeur d'échange d'un bien.",
-      "lien": ""
-    },
-    {
       "id": "733f6081e5",
       "date": "2026-11-03",
       "type": "culture",
@@ -9514,6 +9454,70 @@
       "explication": "L'encre électronique n'a besoin d'énergie que pour déplacer les pigments lors d'un changement de page ou d'affichage, ce qui assure une très grande autonomie aux liseuses.",
       "lien": "",
       "image": ""
+    },
+    {
+      "id": "6d211eabb1",
+      "date": "2026-12-22",
+      "type": "actu",
+      "question": "Dans quel lieu le Premier ministre israélien Gadi Eisenkot doit-il rencontrer Donald Trump pour la première fois ?",
+      "choix": [
+        "Dans la résidence de Mar-a-Lago en Floride",
+        "À Camp David dans le Maryland",
+        "Au siège de l'ONU à New York",
+        "À la Maison-Blanche à Washington"
+      ],
+      "reponse": 0,
+      "explication": "La première entrevue entre Gadi Eisenkot et Donald Trump est prévue en Floride, dans la résidence de Mar-a-Lago.",
+      "lien": "https://www.france24.com/fr/moyen-orient/20261222-israel-gadi-eisenkot-va-rencontrer-donald-trump-mar-a-lago-etats-unis",
+      "image": "https://s.france24.com/media/display/5cda7cca-fd9a-11f1-ac7f-c96e65c7c051/w:1024/p:16x9/AP26354284501581.jpg"
+    },
+    {
+      "id": "5d0825fc3c",
+      "date": "2026-12-22",
+      "type": "actu",
+      "question": "Quel dossier figurera en tête de l'ordre du jour de la réunion entre Donald Trump et Gadi Eisenkot ?",
+      "choix": [
+        "Le dossier iranien",
+        "La politique spatiale",
+        "Un accord de libre-échange",
+        "Le réchauffement climatique"
+      ],
+      "reponse": 0,
+      "explication": "Le dossier iranien sera placé en tête de l'ordre du jour des discussions entre les deux dirigeants.",
+      "lien": "https://www.france24.com/fr/moyen-orient/20261222-israel-gadi-eisenkot-va-rencontrer-donald-trump-mar-a-lago-etats-unis",
+      "image": "https://s.france24.com/media/display/5cda7cca-fd9a-11f1-ac7f-c96e65c7c051/w:1024/p:16x9/AP26354284501581.jpg"
+    },
+    {
+      "id": "7cf954de51",
+      "date": "2026-12-22",
+      "type": "actu",
+      "question": "Contre quelle menace imminente le président ukrainien Volodymyr Zelensky a-t-il récemment mis en garde sa population ?",
+      "choix": [
+        "Une rupture totale du réseau d'eau potable",
+        "Une offensive terrestre depuis la Biélorussie",
+        "De nouvelles frappes de missiles russes",
+        "Une vague massive de cyberattaques"
+      ],
+      "reponse": 2,
+      "explication": "Volodymyr Zelensky a alerté sur la préparation de nouvelles frappes de missiles russes visant le territoire ukrainien.",
+      "lien": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-la-russie-prepare-de-nouvelles-frappes-de-missiles-contre-le-territoire-ukrainien-selon-volodymyr-zelensky_6823647_3210.html",
+      "image": "https://img.lemde.fr/2026/12/17/17/0/1242/621/644/322/60/0/330819c_ftp-1-nf40l1w1dica-1dada6b0967e479c9259f49756ad9860-1-36f7d63bc8db4f5ebc54a66ce03ff62e.jpg"
+    },
+    {
+      "id": "3deb2498ec",
+      "date": "2026-12-22",
+      "type": "actu",
+      "question": "Que demande avec insistance Volodymyr Zelensky aux partenaires de l'Ukraine face aux menaces de frappes ?",
+      "choix": [
+        "L'accélération des livraisons de systèmes de défense antiaérienne",
+        "La suspension immédiate de toutes les alertes aériennes",
+        "La renégociation des frontières maritimes",
+        "L'envoi de troupes de combat étrangères au sol"
+      ],
+      "reponse": 0,
+      "explication": "Face à la menace des frappes russes, le président ukrainien a insisté sur l'urgence d'accélérer la livraison de systèmes de défense antiaérienne.",
+      "lien": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-la-russie-prepare-de-nouvelles-frappes-de-missiles-contre-le-territoire-ukrainien-selon-volodymyr-zelensky_6823647_3210.html",
+      "image": "https://img.lemde.fr/2026/12/17/17/0/1242/621/644/322/60/0/330819c_ftp-1-nf40l1w1dica-1dada6b0967e479c9259f49756ad9860-1-36f7d63bc8db4f5ebc54a66ce03ff62e.jpg"
     }
   ]
 }
