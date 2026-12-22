@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
-  "mode": "morning",
-  "updated": "2026-12-22T11:33:58.777063+01:00",
+  "mode": "evening",
+  "updated": "2026-12-22T14:24:51.203382+01:00",
   "deja_presente": [
     {
       "titre": "Le chanteur Frankie Valli, connu pour le tube \"Can't Take My Eyes Off You\", est mort à l'âge de 92 ans",
@@ -161,85 +161,94 @@
   ],
   "aujourdhui": [
     {
-      "titre": "Le phénomène El Niño devrait rester \"très intense\" de janvier à mars, selon l'ONU",
-      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/le-phenomene-el-nino-devrait-rester-tres-intense-de-janvier-a-mars-selon-l-onu_8339864.html#xtor=RSS-3-[lestitres]",
+      "titre": "Un \"passeport\" pour aider des Ultramarins de l'Hexagone souhaitant se réinstaller en Outre-mer entrera en vigueur le 1er janvier, et pourra atteindre jusqu'à 3 700 euros",
+      "lien": "https://www.franceinfo.fr/france/outremer/jusqu-a-3-700-euros-d-allocation-pour-faciliter-la-mobilite-des-travailleurs-ultramarins_8340053.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-22T11:26:22+01:00",
-      "resume": "L'ONU et l'Organisation météorologique mondiale prévoient que le phénomène climatique El Niño restera très intense de janvier à mars. Ce phénomène est considéré comme le plus puissant enregistré depuis 1950.",
-      "contexte": "El Niño est un réchauffement des eaux du Pacifique qui perturbe les régimes climatiques mondiaux, provoquant des sécheresses, des inondations ou des tempêtes selon les régions. Son intensité actuelle est un sujet d'inquiétude pour la sécurité alimentaire et la gestion des catastrophes naturelles.",
-      "image": "https://www.franceinfo.fr/pictures/5CmFANg9TV8MZ62w5ygL1zUPK98/0x311:6048x3713/432x243/filters:format(jpg)/2026/12/22/6b2a500161f2b575665136.jpg"
+      "date": "2026-12-22T14:15:55+01:00",
+      "resume": "À partir du 1er janvier, un nouveau dispositif nommé « passeport pour le retour » aidera les Ultramarins résidant dans l'Hexagone à financer leur réinstallation en Outre-mer. Cette aide gouvernementale comprend un socle fixe de 1 500 euros, pouvant être complété par une prise en charge des frais de déménagement jusqu'à un plafond total de 3 700 euros.",
+      "contexte": "Cette mesure vise à faciliter la mobilité professionnelle et le retour des citoyens ultramarins vers leurs territoires d'origine. Elle s'inscrit dans une politique plus large de soutien à l'emploi et de renforcement des liens entre les territoires ultramarins et la métropole.",
+      "image": "https://www.franceinfo.fr/pictures/yB9XCVS-2RtGxxrvHcyToerL7ok/0x0:3838x2158/432x243/filters:format(jpg)/2026/12/22/6b2a72bae8ce4629036894.jpg"
     },
     {
-      "titre": "Handball : le retour des championnes d'Europe à Paris",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-handball-le-retour-des-championnes-d-europe-%C3%A0-paris",
+      "titre": "Présidentielle 2027 : le militant contre le narcotrafic Amine Kessaci accueille Raphaël Glucksman à Marseille",
+      "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-22T14:14:20+01:00",
+      "resume": "Le militant marseillais Amine Kessaci, engagé contre le narcotrafic, a reçu Raphaël Glucksmann à Marseille. Parallèlement, un élu local marseillais a annoncé son départ du parti des Écologistes, refusant de s'aligner sur une éventuelle candidature de Jean-Luc Mélenchon pour la présidentielle de 2027.",
+      "contexte": "Ces mouvements illustrent les recompositions politiques en cours au sein de la gauche française à l'approche de l'échéance présidentielle. Les désaccords sur les alliances et la stratégie nationale provoquent des tensions au sein des partis et favorisent l'émergence de nouvelles figures locales.",
+      "image": "https://www.franceinfo.fr/pictures/Gca-qNBQkp9jtNUTeIMTQJ-A7Fc/0x371:7134x4384/432x243/filters:format(jpg)/2026/12/22/6b2a767531f40334531581.jpg"
+    },
+    {
+      "titre": "L'ancien président de la Fédération espagnole de football Luis Rubiales définitivement condamné pour avoir embrassé une joueuse de force",
+      "lien": "https://www.franceinfo.fr/sports/foot/l-ancien-president-de-la-federation-espagnole-de-football-luis-rubiales-definitivement-condamne-pour-avoir-embrasse-une-joueuse-de-force_8340056.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde · Le Monde",
+      "date": "2026-12-22T14:13:25+01:00",
+      "resume": "La Cour suprême espagnole a rendu une condamnation définitive contre Luis Rubiales, l'ancien président de la Fédération espagnole de football. Il a été reconnu coupable d'agression sexuelle pour avoir embrassé de force la joueuse Jenni Hermoso lors de la remise des médailles de la Coupe du monde féminine 2023.",
+      "contexte": "Cette affaire avait suscité une vive polémique internationale sur le sexisme dans le sport et le consentement. La décision judiciaire marque l'aboutissement d'un processus qui a conduit à la démission de M. Rubiales et a mis en lumière la nécessité d'une meilleure protection des athlètes féminines.",
+      "image": "https://www.franceinfo.fr/pictures/_VcFx2M_qtNdDNBmsOoKnxhn5wY/0x0:3864x2171/432x243/filters:format(jpg)/2025/02/11/000-36xk6pq-67ab387867ce4940141963.jpg"
+    },
+    {
+      "titre": "Le parquet antiterroriste requiert le renvoi en procès de Margaux Dubreuil, qui avait rejoint le groupe Etat islamique en Syrie",
+      "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/le-parquet-antiterroriste-requiert-le-renvoi-en-proces-de-margaux-dubreuil-l-une-des-figures-des-revenantes-de-l-etat-islamique_8339996.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-22T14:03:55+01:00",
+      "resume": "Le parquet antiterroriste français a requis le renvoi en procès de Margaux Dubreuil, une ressortissante française ayant rejoint le groupe État islamique en Syrie. Après avoir passé cinq ans dans un camp de détention suite à la chute du califat, elle est emprisonnée en France depuis quatre ans.",
+      "contexte": "Le sort des « revenants » de Syrie constitue un enjeu majeur pour la justice française, qui doit traiter les dossiers de citoyens partis combattre pour des organisations terroristes. Ces procès visent à déterminer les responsabilités individuelles tout en gérant le retour de ces personnes sur le territoire national.",
+      "image": "https://www.franceinfo.fr/pictures/LwXgRY4AF7ab33DKZgKVZPPYci0/0x0:7914x4451/432x243/filters:format(jpg)/2026/12/22/6b2a639f68827974669868.jpg"
+    },
+    {
+      "titre": "Libye : Saddam Haftar succède à son père à la tête de l'armée",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-libye-saddam-haftar-succ%C3%A8de-%C3%A0-son-p%C3%A8re-%C3%A0-la-t%C3%AAte-de-l-arm%C3%A9e",
       "source": "France 24",
-      "date": "2026-12-22T11:18:17+01:00",
-      "resume": "L'équipe de France féminine de handball a été sacrée championne d'Europe à Katowice après une victoire en finale contre l'Allemagne (28-18). Il s'agit du deuxième titre européen de l'histoire pour les Bleues, porté par une performance remarquable de la gardienne Laura Glauser.",
-      "contexte": "Ce sacre confirme le haut niveau du handball français sur la scène internationale. Les victoires sportives de ce type renforcent la popularité des disciplines concernées et servent souvent de moteur à la pratique sportive dans le pays.",
-      "image": "https://s.france24.com/media/display/40aa6034-fdee-11f1-b6f9-dda51d11c6f2/w:1024/p:16x9/FR-20261222-101039-101233-CS.jpg"
+      "date": "2026-12-22T13:51:11+01:00",
+      "resume": "Saddam Haftar, âgé d'environ 35 ans, a officiellement succédé à son père à la tête de l'Armée nationale libyenne. Ce transfert de pouvoir intervient dans un contexte de division persistante du pays depuis la chute de Mouammar Kadhafi.",
+      "contexte": "La Libye reste marquée par une instabilité politique chronique et la présence de factions rivales se disputant le contrôle du territoire. Cette succession place Saddam Haftar au cœur des enjeux stratégiques et militaires libyens, influençant potentiellement les futures tentatives de réunification du pays.",
+      "image": "https://s.france24.com/media/display/270e9c92-fdff-11f1-ac7b-c96e65c7c051/w:1024/p:16x9/Couv-LIBYE-Saddam-Haftar.jpg"
     },
     {
-      "titre": "Le nombre de mineurs mis en cause dans un trafic de stupéfiants a bondi de 55% sur les dix dernières années, selon un rapport de l'Office antistupéfiants",
-      "lien": "https://www.franceinfo.fr/societe/drogue/info-franceinfo-le-nombre-de-mineurs-mis-en-cause-dans-un-trafic-de-stupefiants-a-bondi-de-55-sur-les-10-dernieres-annees-selon-un-rapport-de-l-office-antistupefiants_8339189.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-22T11:16:39+01:00",
-      "resume": "Le rapport de l'Office antistupéfiants (Ofast) indique que le nombre de mineurs mis en cause dans le trafic de drogue a bondi de 55% en dix ans, avec une majorité de garçons de 16 ou 17 ans impliqués. Parallèlement, les saisies de cocaïne atteignent des niveaux inédits, soulignant l'expansion du narcotrafic en France.",
-      "contexte": "La vulnérabilité des mineurs face aux réseaux criminels est une préoccupation majeure des autorités. L'augmentation des saisies de cocaïne reflète une demande persistante et une structuration toujours plus complexe des cartels, posant un défi sécuritaire et social croissant pour les pouvoirs publics.",
-      "image": "https://www.franceinfo.fr/pictures/ASovdQbH9W2HEYg5HWR2oC0SISs/0x335:4300x2753/432x243/filters:format(jpg)/2026/08/27/6a9076706b49c347297638.jpg"
-    },
-    {
-      "titre": "Un collectif de victimes demande au pape de renoncer à nommer cardinal l'archevêque de Paris",
-      "lien": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/un-collectif-de-victimes-demande-au-pape-de-renoncer-a-nommer-cardinal-l-archeveque-de-paris_8319885.html#xtor=RSS-3-%5Bmonde%5D",
+      "titre": "REPORTAGE. \"Trois opérations de sauvetage l'une derrière l'autre\" : l'Italie face à un afflux inhabituel de migrants en fin d'année",
+      "lien": "https://www.franceinfo.fr/societe/immigration/reportage-trois-operations-de-sauvetage-l-une-derriere-l-autre-l-italie-face-a-un-afflux-inhabituel-de-migrants-en-fin-d-annee_8339828.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "franceinfo Monde",
-      "date": "2026-12-22T11:13:44+01:00",
-      "resume": "Un collectif de victimes de l'ex-prêtre Jacques Delfosse demande au pape de ne pas nommer l'archevêque de Paris, Laurent Ulrich, cardinal. Le collectif reproche à l'archevêque une mauvaise gestion de l'affaire concernant le religieux condamné pour deux viols.",
-      "contexte": "La gestion des affaires d'abus sexuels au sein de l'Église catholique est un sujet sensible qui mobilise régulièrement les associations de victimes. La nomination d'un cardinal est une décision pontificale qui fait souvent l'objet de débats lorsque des questions de responsabilité morale ou administrative sont soulevées.",
-      "image": "https://www.franceinfo.fr/pictures/ZAbYb46NDfr_7pdoEi8PmkpyDvc/0x165:1800x1178/432x243/filters:format(jpg)/2026/12/22/6b2a4cbb32d2f485281917.jpg"
+      "date": "2026-12-22T13:49:53+01:00",
+      "resume": "L'île italienne de Lampedusa a enregistré l'arrivée d'environ 600 migrants en l'espace de trois jours. Les autorités et les ONG qualifient cet afflux d'inhabituel pour une période de fin d'année, marquée par la multiplication des opérations de sauvetage en mer.",
+      "contexte": "La Méditerranée demeure une route migratoire périlleuse, et les flux varient souvent en fonction des conditions météorologiques et des situations politiques dans les pays de départ. L'Italie, en tant que porte d'entrée européenne, fait face à des défis logistiques et diplomatiques récurrents concernant la gestion de ces arrivées.",
+      "image": "https://www.franceinfo.fr/pictures/qUHvxiVkM_yEiQrL0OaAl560eKA/0x860:8256x5504/432x243/filters:format(jpg)/2026/12/22/6b2a57dd9aae1148696068.jpg"
     },
     {
-      "titre": "\"Une découverte magnifique\" : les tombes d'une épouse de Ramsès II et de son fils retrouvées au sud du Caire",
-      "lien": "https://www.franceinfo.fr/monde/afrique/egypte/une-decouverte-magnifique-les-tombes-d-une-epouse-de-ramses-ii-et-de-son-fils-retrouvees-au-sud-du-caire_8339183.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde · franceinfo",
-      "date": "2026-12-22T11:12:58+01:00",
-      "resume": "Des archéologues ont découvert à Saqqarah, au sud du Caire, les sarcophages en granite rose de la reine Isis-Néféret et de son fils Khâemouaset, datant de l'époque de Ramsès II. Cette trouvaille, vieille de 3 000 ans, est jugée exceptionnelle pour la compréhension des rites funéraires de l'Égypte ancienne.",
-      "contexte": "Saqqarah est un site archéologique majeur qui continue de livrer des secrets sur la vie et la mort des pharaons. De telles découvertes permettent aux historiens de mieux reconstituer la généalogie royale et les pratiques religieuses d'une civilisation qui fascine encore aujourd'hui.",
-      "image": "https://www.franceinfo.fr/pictures/M86t37OtXCsoytfIT6PFuYZRn7s/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/21/6b299e4e8cfae746788986.jpg"
+      "titre": "Vichy, un régime \"de gauche\" ? Une \"inversion du réel\" selon les historiens",
+      "lien": "https://www.france24.com/fr/france/20261222-gouvernement-vichy-gauche-inversion-r%C3%A9el-selon-historiens",
+      "source": "France 24",
+      "date": "2026-12-22T13:45:23+01:00",
+      "resume": "Des historiens ont démenti une publication d'un député du Rassemblement national affirmant que le régime de Vichy était composé de membres de la gauche française. Les experts ont démontré que la majorité des personnes citées dans le tableau avaient rejoint la droite, n'avaient aucune affiliation politique ou n'étaient plus à gauche en 1940.",
+      "contexte": "Ce débat s'inscrit dans un contexte de polémiques mémorielles fréquentes sur l'histoire de la Seconde Guerre mondiale en France. La précision historique est régulièrement au cœur des échanges politiques pour éviter toute réécriture ou instrumentalisation du passé.",
+      "image": "https://s.france24.com/media/display/f7e9b676-fdf0-11f1-ada9-c96e65c7c051/w:1024/p:16x9/Mod%C3%A8le-1920-x-1080-21-2.png"
     },
     {
-      "titre": "Marta Meszaros, grande réalisatrice hongroise, est morte",
-      "lien": "https://www.lemonde.fr/disparitions/article/2026/12/22/marta-meszaros-grande-realisatrice-hongroise-est-morte_6824489_3382.html",
+      "titre": "En Nouvelle-Calédonie, le président du gouvernement Milakulo Tukumuli réussit son premier pari en faisant adopter les réformes sociales",
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/22/en-nouvelle-caledonie-le-president-du-gouvernement-milakulo-tukumuli-reussit-son-premier-pari-en-faisant-adopter-les-reformes-sociales_6824505_823448.html",
       "source": "Le Monde",
-      "date": "2026-12-22T11:10:57+01:00",
-      "resume": "La réalisatrice hongroise Marta Meszaros est décédée le 18 décembre à l'âge de 95 ans. Figure majeure du cinéma, elle avait été la première femme à remporter l'Ours d'or au Festival de Berlin en 1975, ouvrant la voie à de nombreuses cinéastes.",
-      "contexte": "Marta Meszaros est reconnue pour avoir abordé des thèmes sociaux et politiques complexes à travers une perspective féminine. Son héritage artistique a durablement influencé le cinéma européen et la lutte pour la reconnaissance des femmes réalisatrices.",
-      "image": "https://img.lemde.fr/2025/12/17/0/0/4169/2084/644/322/60/0/c8032a0_upload-1-nw8awtpg2xkv-opale-photo-men11307.jpg"
+      "date": "2026-12-22T13:45:08+01:00",
+      "resume": "Le président du gouvernement de Nouvelle-Calédonie, Milakulo Tukumuli, a réussi à faire adopter plusieurs réformes sociales quelques mois après son élection. Il doit désormais entamer des négociations complexes sur la fiscalité avec ses alliés non-indépendantistes.",
+      "contexte": "La Nouvelle-Calédonie traverse une période de transformation politique et sociale importante. La capacité du gouvernement à maintenir une coalition stable, malgré des positions divergentes sur l'avenir institutionnel de l'archipel, est cruciale pour la mise en œuvre des réformes structurelles.",
+      "image": "https://img.lemde.fr/2026/12/22/250/0/5000/2500/644/322/60/0/7ab3cb1_upload-1-x8chfrg21vmv-afp-20260731-c3me9g8-v1-highres-francenewcaledoniapoliticsvote-1.jpg"
     },
     {
-      "titre": "France : une multiplication des cyberattaques en fin d'année",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-france-une-multiplication-des-cyberattaques-en-fin-d-ann%C3%A9e",
-      "source": "France 24",
-      "date": "2026-12-22T11:10:11+01:00",
-      "resume": "La France fait face à une multiplication des cyberattaques visant notamment de grandes enseignes et des banques. Face à ces menaces, une responsable de la Banque centrale européenne a conseillé aux consommateurs de conserver une réserve d'argent liquide pour pallier d'éventuelles interruptions des systèmes de paiement.",
-      "contexte": "La dépendance accrue aux paiements numériques rend les économies vulnérables aux cyber-agressions. Cette recommandation illustre la nécessité pour les citoyens et les institutions de maintenir une résilience face aux pannes technologiques ou aux attaques malveillantes.",
-      "image": "https://s.france24.com/media/display/385ea60c-fded-11f1-b4b4-b345180e84f4/w:1024/p:16x9/FR-20261222-100827-101022-CS.jpg"
-    },
-    {
-      "titre": "Une femme de 25 ans mortellement percutée par un bus à Bordeaux, une enquête ouverte",
-      "lien": "https://www.franceinfo.fr/faits-divers/une-femme-de-25-ans-mortellement-percutee-par-un-bus-a-bordeaux-une-enquete-ouverte_8339852.html#xtor=RSS-3-[lestitres]",
+      "titre": "Le Syndicat national des journalistes va saisir la justice après la cyberattaque contre la Commission de la carte de presse",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-syndicat-national-des-journalistes-va-saisir-la-justice-apres-la-cyberattaque-contre-la-commission-de-la-carte-de-presse_8340035.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-22T11:08:39+01:00",
-      "resume": "Une femme de 25 ans est décédée mardi matin à Bordeaux après avoir été percutée par un bus. Une enquête a été ouverte pour déterminer les circonstances exactes de cet accident mortel.",
-      "contexte": "Les accidents impliquant des transports en commun en zone urbaine font systématiquement l'objet d'enquêtes judiciaires pour établir les responsabilités et prévenir de futurs drames. Ce type d'événement souligne les enjeux liés à la sécurité routière et à la cohabitation des différents modes de transport en ville.",
-      "image": "https://www.franceinfo.fr/pictures/lSvPSXpRq_-Z66Xz53xEgX3-PeM/0x327:5568x3459/432x243/filters:format(jpg)/2026/12/22/6b2a4b8faf72b558494658.jpg"
+      "date": "2026-12-22T13:38:34+01:00",
+      "resume": "La Commission de la carte de presse a été victime d'une cyberattaque massive entraînant le vol des données de plus de 150 000 personnes. Le Syndicat national des journalistes a annoncé son intention de saisir la justice, tandis que la CNIL rappelle les précautions à prendre pour protéger ses données personnelles face à l'intensification des violations numériques.",
+      "contexte": "La recrudescence des cyberattaques visant des institutions publiques ou professionnelles souligne la vulnérabilité croissante des bases de données numériques. Ces incidents imposent un renforcement des protocoles de cybersécurité et une vigilance accrue de la part des organisations et des citoyens.",
+      "image": "https://www.franceinfo.fr/pictures/2FjXVao0aFN9h8aUIhAgbpfgdcM/0x480:4615x3076/432x243/filters:format(jpg)/2026/12/22/6b2a6f422f07f092332912.jpg"
     },
     {
-      "titre": "Au Liban, Macron plaide pour le déploiement d'une nouvelle \"mission multinationale\" après la Finul",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-au-liban-macron-plaide-pour-le-d%C3%A9ploiement-d-une-nouvelle-mission-multinationale-apr%C3%A8s-la-finul",
+      "titre": "Puces électroniques : après le scandale Nvidia, Washington durcit le ton face à la Chine",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-puces-%C3%A9lectroniques-apr%C3%A8s-le-scandale-nvidia-washington-durcit-le-ton-face-%C3%A0-la-chine",
       "source": "France 24",
-      "date": "2026-12-22T11:05:51+01:00",
-      "resume": "Le président français Emmanuel Macron s'est rendu au Liban pour célébrer Noël avec les Casques bleus français. Il a plaidé pour la mise en place d'une nouvelle mission multinationale afin d'accompagner l'armée libanaise suite au retrait progressif de la Finul, afin d'éviter tout vide sécuritaire.",
-      "contexte": "Le Liban traverse une période de fortes tensions impliquant le Hezbollah et un contexte régional instable. Le maintien d'une présence internationale est souvent considéré comme un facteur de stabilité nécessaire pour soutenir la souveraineté libanaise et prévenir une escalade des conflits armés.",
-      "image": "https://s.france24.com/media/display/46e5a700-fdea-11f1-b3c4-216aed18483f/w:1024/p:16x9/FR-20261222-100145-100333-CS.jpg"
+      "date": "2026-12-22T13:37:11+01:00",
+      "resume": "Le Congrès américain a adopté une loi durcissant les contrôles à l'exportation de puces informatiques cruciales pour l'intelligence artificielle, visant principalement la Chine. Pékin a immédiatement dénoncé cette mesure et promis une réponse vigoureuse, sur fond de tensions technologiques mondiales.",
+      "contexte": "La domination technologique, particulièrement dans le secteur des semi-conducteurs et de l'IA, est devenue un terrain d'affrontement stratégique majeur entre les États-Unis et la Chine. Ces restrictions visent à limiter les capacités de développement militaire et technologique chinois, tout en protégeant les intérêts industriels américains.",
+      "image": "https://s.france24.com/media/display/2d6ea010-fe03-11f1-8d72-c96e65c7c051/w:1024/p:16x9/Nvidia-FR.jpg"
     }
   ],
   "culture": [
@@ -265,5 +274,118 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Western_Sahara_%28orthographic_projection%29.svg/960px-Western_Sahara_%28orthographic_projection%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     }
   ],
-  "quiz_jour": []
+  "quiz_jour": [
+    {
+      "id": "8a8f6ccd6c",
+      "date": "2026-12-22",
+      "type": "actu",
+      "question": "Quel est le montant maximal du nouveau « passeport pour le retour » destiné aux Ultramarins ?",
+      "choix": [
+        "5 000 euros",
+        "2 200 euros",
+        "3 700 euros",
+        "1 500 euros"
+      ],
+      "reponse": 2,
+      "explication": "Le dispositif prévoit un socle fixe de 1 500 euros, complété par les frais de déménagement jusqu'à un plafond total de 3 700 euros.",
+      "lien": "https://www.franceinfo.fr/france/outremer/jusqu-a-3-700-euros-d-allocation-pour-faciliter-la-mobilite-des-travailleurs-ultramarins_8340053.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/yB9XCVS-2RtGxxrvHcyToerL7ok/0x0:3838x2158/432x243/filters:format(jpg)/2026/12/22/6b2a72bae8ce4629036894.jpg"
+    },
+    {
+      "id": "393a40242d",
+      "date": "2026-12-22",
+      "type": "actu",
+      "question": "Pour quel motif Luis Rubiales, ancien président de la Fédération espagnole de football, a-t-il été condamné ?",
+      "choix": [
+        "Abus de confiance",
+        "Détournement de fonds",
+        "Corruption sportive",
+        "Agression sexuelle"
+      ],
+      "reponse": 3,
+      "explication": "Luis Rubiales a été reconnu coupable d'agression sexuelle pour avoir embrassé de force la joueuse Jenni Hermoso.",
+      "lien": "https://www.franceinfo.fr/sports/foot/l-ancien-president-de-la-federation-espagnole-de-football-luis-rubiales-definitivement-condamne-pour-avoir-embrasse-une-joueuse-de-force_8340056.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/_VcFx2M_qtNdDNBmsOoKnxhn5wY/0x0:3864x2171/432x243/filters:format(jpg)/2025/02/11/000-36xk6pq-67ab387867ce4940141963.jpg"
+    },
+    {
+      "id": "200751608e",
+      "date": "2026-12-22",
+      "type": "actu",
+      "question": "Qui a succédé à son père à la tête de l'Armée nationale libyenne ?",
+      "choix": [
+        "Bachir Saleh",
+        "Mouammar Kadhafi",
+        "Saddam Haftar",
+        "Khalifa Haftar"
+      ],
+      "reponse": 2,
+      "explication": "Saddam Haftar a officiellement succédé à son père à la tête de l'Armée nationale libyenne.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-libye-saddam-haftar-succ%C3%A8de-%C3%A0-son-p%C3%A8re-%C3%A0-la-t%C3%AAte-de-l-arm%C3%A9e",
+      "image": "https://s.france24.com/media/display/270e9c92-fdff-11f1-ac7b-c96e65c7c051/w:1024/p:16x9/Couv-LIBYE-Saddam-Haftar.jpg"
+    },
+    {
+      "id": "50ae6152d0",
+      "date": "2026-12-22",
+      "type": "actu",
+      "question": "Quelle institution a été victime d'une cyberattaque entraînant le vol de données de 150 000 personnes ?",
+      "choix": [
+        "La Commission de la carte de presse",
+        "La CNIL",
+        "Le Syndicat national des journalistes",
+        "Le ministère de la Justice"
+      ],
+      "reponse": 0,
+      "explication": "C'est la Commission de la carte de presse qui a subi cette cyberattaque massive.",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-syndicat-national-des-journalistes-va-saisir-la-justice-apres-la-cyberattaque-contre-la-commission-de-la-carte-de-presse_8340035.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/2FjXVao0aFN9h8aUIhAgbpfgdcM/0x480:4615x3076/432x243/filters:format(jpg)/2026/12/22/6b2a6f422f07f092332912.jpg"
+    },
+    {
+      "id": "97477336bc",
+      "date": "2026-12-22",
+      "type": "actu",
+      "question": "Quelle technologie est au cœur des nouvelles restrictions d'exportation adoptées par les États-Unis vis-à-vis de la Chine ?",
+      "choix": [
+        "Les batteries au lithium",
+        "Les moteurs d'avion",
+        "Les puces informatiques",
+        "Les panneaux solaires"
+      ],
+      "reponse": 2,
+      "explication": "La loi américaine durcit les contrôles sur les puces informatiques cruciales pour l'intelligence artificielle.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-puces-%C3%A9lectroniques-apr%C3%A8s-le-scandale-nvidia-washington-durcit-le-ton-face-%C3%A0-la-chine",
+      "image": "https://s.france24.com/media/display/2d6ea010-fe03-11f1-8d72-c96e65c7c051/w:1024/p:16x9/Nvidia-FR.jpg"
+    },
+    {
+      "id": "87ba602b90",
+      "date": "2026-12-22",
+      "type": "culture",
+      "question": "Quel système permet aux arbres d'une même forêt d'échanger des ressources et des signaux ?",
+      "choix": [
+        "Le Wood Wide Web",
+        "La sève conductrice",
+        "Le réseau mycélien aérien",
+        "La photosynthèse racinaire"
+      ],
+      "reponse": 0,
+      "explication": "Le réseau souterrain de champignons mycorhiziens, surnommé le Wood Wide Web, permet aux arbres d'interagir et de partager des ressources.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "cebeea43d0",
+      "date": "2026-12-22",
+      "type": "culture",
+      "question": "Qu'est-ce qui permet principalement à la lymphe de circuler dans le corps humain ?",
+      "choix": [
+        "Les mouvements musculaires",
+        "Les battements cardiaques",
+        "Le système nerveux central",
+        "La pression artérielle"
+      ],
+      "reponse": 0,
+      "explication": "Contrairement au sang, la lymphe ne circule pas grâce à une pompe centrale comme le cœur, mais via les mouvements musculaires.",
+      "lien": "",
+      "image": ""
+    }
+  ]
 }

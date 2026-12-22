@@ -1,111 +1,6 @@
 {
   "questions": [
     {
-      "id": "733f6081e5",
-      "date": "2026-11-03",
-      "type": "culture",
-      "question": "Au cours de quel siècle le roman épistolaire a-t-il connu un immense succès ?",
-      "choix": [
-        "Le XIXe siècle",
-        "Le XVIe siècle",
-        "Le XVIIe siècle",
-        "Le XVIIIe siècle"
-      ],
-      "reponse": 3,
-      "explication": "Le roman épistolaire a connu un grand succès au XVIIIe siècle, notamment grâce à des auteurs comme Jean-Jacques Rousseau.",
-      "lien": ""
-    },
-    {
-      "id": "a8e578396c",
-      "date": "2026-11-03",
-      "type": "actu",
-      "question": "Quel montant d'aide militaire annuelle à Israël Donald Trump a-t-il annoncé vouloir couper ?",
-      "choix": [
-        "1,2 milliard de dollars",
-        "5,0 milliards de dollars",
-        "10,0 milliards de dollars",
-        "3,8 milliards de dollars"
-      ],
-      "reponse": 3,
-      "explication": "Donald Trump a annoncé sur Fox News que l'aide militaire annuelle de 3,8 milliards de dollars à Israël serait coupée à la fin de l'année.",
-      "lien": "https://www.franceinfo.fr/monde/usa/midterms-2018/direct-midterms-2026-suivez-les-resultats-des-elections-de-mi-mandat-cruciales-pour-donald-trump-et-les-premieres-reactions_8265464.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "8ebc0e9cad",
-      "date": "2026-11-03",
-      "type": "actu",
-      "question": "Quel surnom est souvent donné au cuivre en raison de son importance et des vols dont il fait l'objet ?",
-      "choix": [
-        "Le métal gris",
-        "L'or rouge",
-        "La mine d'argent",
-        "Le bronze précieux"
-      ],
-      "reponse": 1,
-      "explication": "Le cuivre est qualifié d'« or rouge » en raison de son rôle indispensable et de sa forte valeur qui attire les voleurs.",
-      "lien": "https://www.franceinfo.fr/monde/europe/a-la-source-du-cuivre-un-metal-indispensable-prise-vole_8266133.html#xtor=RSS-3-%5Bgeneral%5D"
-    },
-    {
-      "id": "2540437c10",
-      "date": "2026-11-03",
-      "type": "actu",
-      "question": "Quel auteur a remporté le prestigieux prix Goncourt pour son ouvrage \"L'Inconnue du quai de Javel\" ?",
-      "choix": [
-        "François-Henri Désérable",
-        "Edouard Geffray",
-        "Philippe Jaenada",
-        "Laurent Nuñez"
-      ],
-      "reponse": 2,
-      "explication": "Philippe Jaenada a remporté le prix Goncourt pour son livre \"L'Inconnue du quai de Javel\".",
-      "lien": "https://www.franceinfo.fr/culture/livres/prix-litteraires/direct-prix-goncourt-2026-qui-succedera-a-la-maison-vide-de-laurent-mauvignier_8264468.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "d11e390eee",
-      "date": "2026-11-03",
-      "type": "culture",
-      "question": "Au cours de quel siècle le roman épistolaire, constitué de lettres échangées entre personnages, a-t-il connu un immense succès ?",
-      "choix": [
-        "Le XIXe siècle",
-        "Le XVIIIe siècle",
-        "Le XXe siècle",
-        "Le XVIIe siècle"
-      ],
-      "reponse": 1,
-      "explication": "Le roman épistolaire a connu un immense succès au XVIIIe siècle, notamment grâce à des œuvres comme 'La Nouvelle Héloïse' de Jean-Jacques Rousseau.",
-      "lien": ""
-    },
-    {
-      "id": "a3ef1aa099",
-      "date": "2026-11-03",
-      "type": "actu",
-      "question": "Quel joueur de football de Tenerife est décédé tragiquement à l'âge de 30 ans après une collision en plein match ?",
-      "choix": [
-        "Jesús de Miguel",
-        "Kevin Tessier",
-        "Oscar Puente",
-        "Philippe Jaenada"
-      ],
-      "reponse": 0,
-      "explication": "Jesús de Miguel est décédé à 30 ans après avoir été percuté par le gardien d'Andorre lors d'un match de deuxième division espagnole.",
-      "lien": "https://www.franceinfo.fr/sports/foot/mort-de-jesus-de-miguel-l-espagne-et-le-monde-du-football-en-deuil-apres-la-disparition-brutale-du-joueur-de-tenerife-percute-en-plein-match_8266592.html#xtor=RSS-3-%5Bgeneral%5D"
-    },
-    {
-      "id": "f960be9cc5",
-      "date": "2026-11-03",
-      "type": "actu",
-      "question": "Quel est le surnom de la ville mexicaine de Los Algodones, très prisée par les Américains pour les soins dentaires ?",
-      "choix": [
-        "Coronation City",
-        "Molaire City",
-        "Dentist Town",
-        "Smile Mexico"
-      ],
-      "reponse": 1,
-      "explication": "La ville de Los Algodones est surnommée 'Molaire City' en raison de son activité florissante liée aux soins dentaires à moindre coût.",
-      "lien": "https://www.franceinfo.fr/monde/ameriques/pour-quatre-couronnes-achetees-deux-offertes-visite-de-molaire-city-la-ville-mexicaine-qui-a-fait-du-soin-dentaire-a-moindre-cout-pour-les-americains-un-business_8266604.html#xtor=RSS-3-%5Bgeneral%5D"
-    },
-    {
       "id": "f4c84bc3d0",
       "date": "2026-11-03",
       "type": "actu",
@@ -9518,6 +9413,118 @@
       "explication": "Face à la menace des frappes russes, le président ukrainien a insisté sur l'urgence d'accélérer la livraison de systèmes de défense antiaérienne.",
       "lien": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-la-russie-prepare-de-nouvelles-frappes-de-missiles-contre-le-territoire-ukrainien-selon-volodymyr-zelensky_6823647_3210.html",
       "image": "https://img.lemde.fr/2026/12/17/17/0/1242/621/644/322/60/0/330819c_ftp-1-nf40l1w1dica-1dada6b0967e479c9259f49756ad9860-1-36f7d63bc8db4f5ebc54a66ce03ff62e.jpg"
+    },
+    {
+      "id": "8a8f6ccd6c",
+      "date": "2026-12-22",
+      "type": "actu",
+      "question": "Quel est le montant maximal du nouveau « passeport pour le retour » destiné aux Ultramarins ?",
+      "choix": [
+        "5 000 euros",
+        "2 200 euros",
+        "3 700 euros",
+        "1 500 euros"
+      ],
+      "reponse": 2,
+      "explication": "Le dispositif prévoit un socle fixe de 1 500 euros, complété par les frais de déménagement jusqu'à un plafond total de 3 700 euros.",
+      "lien": "https://www.franceinfo.fr/france/outremer/jusqu-a-3-700-euros-d-allocation-pour-faciliter-la-mobilite-des-travailleurs-ultramarins_8340053.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/yB9XCVS-2RtGxxrvHcyToerL7ok/0x0:3838x2158/432x243/filters:format(jpg)/2026/12/22/6b2a72bae8ce4629036894.jpg"
+    },
+    {
+      "id": "393a40242d",
+      "date": "2026-12-22",
+      "type": "actu",
+      "question": "Pour quel motif Luis Rubiales, ancien président de la Fédération espagnole de football, a-t-il été condamné ?",
+      "choix": [
+        "Abus de confiance",
+        "Détournement de fonds",
+        "Corruption sportive",
+        "Agression sexuelle"
+      ],
+      "reponse": 3,
+      "explication": "Luis Rubiales a été reconnu coupable d'agression sexuelle pour avoir embrassé de force la joueuse Jenni Hermoso.",
+      "lien": "https://www.franceinfo.fr/sports/foot/l-ancien-president-de-la-federation-espagnole-de-football-luis-rubiales-definitivement-condamne-pour-avoir-embrasse-une-joueuse-de-force_8340056.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/_VcFx2M_qtNdDNBmsOoKnxhn5wY/0x0:3864x2171/432x243/filters:format(jpg)/2025/02/11/000-36xk6pq-67ab387867ce4940141963.jpg"
+    },
+    {
+      "id": "200751608e",
+      "date": "2026-12-22",
+      "type": "actu",
+      "question": "Qui a succédé à son père à la tête de l'Armée nationale libyenne ?",
+      "choix": [
+        "Bachir Saleh",
+        "Mouammar Kadhafi",
+        "Saddam Haftar",
+        "Khalifa Haftar"
+      ],
+      "reponse": 2,
+      "explication": "Saddam Haftar a officiellement succédé à son père à la tête de l'Armée nationale libyenne.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-libye-saddam-haftar-succ%C3%A8de-%C3%A0-son-p%C3%A8re-%C3%A0-la-t%C3%AAte-de-l-arm%C3%A9e",
+      "image": "https://s.france24.com/media/display/270e9c92-fdff-11f1-ac7b-c96e65c7c051/w:1024/p:16x9/Couv-LIBYE-Saddam-Haftar.jpg"
+    },
+    {
+      "id": "50ae6152d0",
+      "date": "2026-12-22",
+      "type": "actu",
+      "question": "Quelle institution a été victime d'une cyberattaque entraînant le vol de données de 150 000 personnes ?",
+      "choix": [
+        "La Commission de la carte de presse",
+        "La CNIL",
+        "Le Syndicat national des journalistes",
+        "Le ministère de la Justice"
+      ],
+      "reponse": 0,
+      "explication": "C'est la Commission de la carte de presse qui a subi cette cyberattaque massive.",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-syndicat-national-des-journalistes-va-saisir-la-justice-apres-la-cyberattaque-contre-la-commission-de-la-carte-de-presse_8340035.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/2FjXVao0aFN9h8aUIhAgbpfgdcM/0x480:4615x3076/432x243/filters:format(jpg)/2026/12/22/6b2a6f422f07f092332912.jpg"
+    },
+    {
+      "id": "97477336bc",
+      "date": "2026-12-22",
+      "type": "actu",
+      "question": "Quelle technologie est au cœur des nouvelles restrictions d'exportation adoptées par les États-Unis vis-à-vis de la Chine ?",
+      "choix": [
+        "Les batteries au lithium",
+        "Les moteurs d'avion",
+        "Les puces informatiques",
+        "Les panneaux solaires"
+      ],
+      "reponse": 2,
+      "explication": "La loi américaine durcit les contrôles sur les puces informatiques cruciales pour l'intelligence artificielle.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-puces-%C3%A9lectroniques-apr%C3%A8s-le-scandale-nvidia-washington-durcit-le-ton-face-%C3%A0-la-chine",
+      "image": "https://s.france24.com/media/display/2d6ea010-fe03-11f1-8d72-c96e65c7c051/w:1024/p:16x9/Nvidia-FR.jpg"
+    },
+    {
+      "id": "87ba602b90",
+      "date": "2026-12-22",
+      "type": "culture",
+      "question": "Quel système permet aux arbres d'une même forêt d'échanger des ressources et des signaux ?",
+      "choix": [
+        "Le Wood Wide Web",
+        "La sève conductrice",
+        "Le réseau mycélien aérien",
+        "La photosynthèse racinaire"
+      ],
+      "reponse": 0,
+      "explication": "Le réseau souterrain de champignons mycorhiziens, surnommé le Wood Wide Web, permet aux arbres d'interagir et de partager des ressources.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "cebeea43d0",
+      "date": "2026-12-22",
+      "type": "culture",
+      "question": "Qu'est-ce qui permet principalement à la lymphe de circuler dans le corps humain ?",
+      "choix": [
+        "Les mouvements musculaires",
+        "Les battements cardiaques",
+        "Le système nerveux central",
+        "La pression artérielle"
+      ],
+      "reponse": 0,
+      "explication": "Contrairement au sang, la lymphe ne circule pas grâce à une pompe centrale comme le cœur, mais via les mouvements musculaires.",
+      "lien": "",
+      "image": ""
     }
   ]
 }
