@@ -1,94 +1,269 @@
 {
   "date": "2026-12-22",
-  "mode": "evening",
-  "updated": "2026-12-22T01:08:34.321491+01:00",
-  "deja_presente": [],
-  "depuis_hier": [],
-  "aujourdhui": [
+  "mode": "morning",
+  "updated": "2026-12-22T11:33:58.777063+01:00",
+  "deja_presente": [
     {
-      "titre": "Israël : Gadi Eisenkot va rencontrer Donald Trump pour la première fois à Mar-a-Lago",
-      "lien": "https://www.france24.com/fr/moyen-orient/20261222-israel-gadi-eisenkot-va-rencontrer-donald-trump-mar-a-lago-etats-unis",
-      "source": "France 24",
-      "date": "2026-12-22T01:00:38+01:00",
-      "resume": "Le nouveau Premier ministre israélien, Gadi Eisenkot, en fonction depuis le 10 décembre, doit rencontrer pour la première fois le président américain Donald Trump mardi en Floride. Cette entrevue se tiendra dans la résidence de Mar-a-Lago. Le dossier iranien sera placé en tête de l'ordre du jour de leurs discussions.",
-      "contexte": "Cette première rencontre officielle vise à coordonner les positions stratégiques entre Israël et les États-Unis, qui sont des alliés historiques majeurs au Moyen-Orient. La question du programme nucléaire et de l'influence régionale de l'Iran constitue une priorité sécuritaire centrale pour les deux dirigeants. De tels échanges permettent généralement de fixer les grandes orientations diplomatiques et militaires communes pour les mois à venir.",
-      "image": "https://s.france24.com/media/display/5cda7cca-fd9a-11f1-ac7f-c96e65c7c051/w:1024/p:16x9/AP26354284501581.jpg"
+      "titre": "Le chanteur Frankie Valli, connu pour le tube \"Can't Take My Eyes Off You\", est mort à l'âge de 92 ans",
+      "lien": "https://www.franceinfo.fr/culture/musique/le-chanteur-frankie-valli-connu-pour-le-tube-can-t-take-my-eyes-off-you-est-mort-a-l-age-de-92-ans_8338155.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-21T11:50:26+01:00",
+      "resume": "Le chanteur américain Frankie Valli, célèbre pour le tube international « Can't Take My Eyes Off You », est décédé à l'âge de 92 ans. Il s'est éteint chez lui, entouré de ses proches.",
+      "contexte": "En tant que leader du groupe The Four Seasons puis en solo, Frankie Valli a marqué l'histoire de la pop et de la musique soul américaine des années 1960 et 1970. Sa voix de falsetto caractéristique et ses nombreux succès ont traversé les décennies, influençant durablement la culture populaire.",
+      "image": "https://www.franceinfo.fr/pictures/AgEKY8B7JyJECTCEUQq_nUomBw0/0x0:3264x1836/432x243/filters:format(jpg)/2026/12/21/6b28bd20a5028219965007.jpg"
     },
     {
-      "titre": "EN DIRECT, guerre en Ukraine : la Russie prépare de nouvelles frappes de missiles contre le territoire ukrainien, selon Volodymyr Zelensky",
-      "lien": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-la-russie-prepare-de-nouvelles-frappes-de-missiles-contre-le-territoire-ukrainien-selon-volodymyr-zelensky_6823647_3210.html",
+      "titre": "Jean-Noël Barrot : “Je viens d’entrer à Gaza, en territoire palestinien”",
+      "lien": "https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-je-viens-d-entrer-a-gaza-en-territoire-palestinien_8338484.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-21T11:47:18+01:00",
+      "resume": "Le ministre français des Affaires étrangères, Jean-Noël Barrot, s'est brièvement rendu lundi 21 décembre dans la bande de Gaza. Il a déclaré que cette ouverture devait permettre le passage de l'aide humanitaire, ainsi que l'accès des journalistes et des diplomates au territoire.",
+      "contexte": "Ce déplacement diplomatique s'inscrit dans le cadre des efforts internationaux pour acheminer de l'aide humanitaire d'urgence dans l'enclave palestinienne touchée par un blocus sévère et des destructions massives. La question de l'accès des observateurs extérieurs et de la presse reste un enjeu géopolitique et humanitaire central du conflit.",
+      "image": "https://www.franceinfo.fr/pictures/ou3woHl-HjcUSL0WAdK8gWcSrFs/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/21/6b290357890a6575612968.jpg"
+    },
+    {
+      "titre": "L'Indonésie déclenche artificiellement des pluies en mer pour tenter de limiter les inondations",
+      "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/l-indonesie-declenche-artificiellement-des-pluies-en-mer-pour-tenter-de-limiter-les-inondations_8338442.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-21T11:44:53+01:00",
+      "resume": "L'Indonésie a recours à l'ensemencement des nuages, une technique de déclenchement artificiel de pluies en mer, pour tenter de limiter les inondations qui menacent ses terres. Les avis des experts restent toutefois partagés sur l'efficacité réelle de cette méthode et sur la justification de son coût financier.",
+      "contexte": "Face aux risques climatiques accrus et aux inondations récurrentes aggravées par la saison des moussons et l'urbanisation, de nombreux pays cherchent des solutions technologiques d'atténuation. L'ensemencement artificiel des nuages est une pratique ancienne mais dont l'impact scientifique exact fait l'objet de débats constants au sein de la communauté météorologique.",
+      "image": "https://www.franceinfo.fr/pictures/1DauIOQGZewwXLktsR8sU6vGJcE/0x0:6720x3780/432x243/filters:format(jpg)/2026/12/21/6b2902a60ab55376699156.jpg"
+    },
+    {
+      "titre": "La mise en garde cyclonique activée en Polynésie pour l'archipel des Tuamotu",
+      "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/cyclones-et-ouragans/la-mise-en-garde-cyclonique-activee-en-polynesie-pour-l-archipel-des-tuamotu_8338445.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-21T11:33:00+01:00",
+      "resume": "Les autorités ont activé la mise en garde cyclonique en Polynésie française pour l'archipel des Tuamotu. Cette mesure de sécurité concerne neuf îles du nord-ouest de l'archipel, situées entre 220 et 500 kilomètres au nord-est de Tahiti.",
+      "contexte": "La région Pacifique fait face à des risques météorologiques réguliers liés à la saison des cyclones, menaçant la sécurité des infrastructures et des habitants des îles isolées. L'anticipation et l'alerte précoce sont des outils essentiels pour limiter les dégâts humains et matériels face à ces phénomènes climatiques extrêmes.",
+      "image": "https://www.franceinfo.fr/pictures/nJGRZwpvVmJX1vJFNi87gSqPxbw/0x856:8192x5464/432x243/filters:format(jpg)/2026/12/21/6b28ffcfcc6cc041638861.jpg"
+    },
+    {
+      "titre": "TEMOIGNAGES. \"Je te repasse le flambeau\" : Gisèle Pelicot rencontre Joanne Young, victime de soumission chimique au Royaume-Uni",
+      "lien": "https://www.franceinfo.fr/societe/violences-faites-aux-femmes/temoignages-je-te-repasse-le-flambeau-gisele-pelicot-rencontre-joanne-young-victime-de-soumission-chimique-au-royaume-uni_8338269.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-21T11:32:15+01:00",
+      "resume": "Gisèle Pelicot a rencontré à Paris, à la mi-décembre, la Britannique Joanne Young, âgée de 49 ans et victime de viols et de soumission chimique pendant treize ans. Toutes deux ont fait le choix de renoncer à leur anonymat pour témoigner publiquement de leur épreuve.",
+      "contexte": "Cette rencontre symbolique met en lumière la parole libérée des victimes de violences sexuelles et de soumission chimique à travers l'Europe. Le choix de porter ces affaires sur la place publique contribue à briser le tabou sociétal autour de ces crimes et à exiger une meilleure prise en charge judiciaire et policière.",
+      "image": "https://www.franceinfo.fr/pictures/6fa3An8T641XVAUqSrZG_WK2tro/0x281:5000x3094/432x243/filters:format(jpg)/2026/12/21/6b28dcd70e9ba351038104.jpg"
+    },
+    {
+      "titre": "Le courage d'une jeune iranienne bouleverse le pays",
+      "lien": "https://www.franceinfo.fr/monde/iran/le-courage-d-une-jeune-iranienne-bouleverse-le-pays_8338386.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde · France 24",
+      "date": "2026-12-21T11:30:02+01:00",
+      "resume": "Arefeh Azimi, une adolescente iranienne de 13 ans, est devenue un symbole de liberté après avoir traversé en quelques foulées la pelouse d'un terrain de football près de Téhéran, sans porter le voile, pour étreindre son joueur préféré. La police des mœurs est intervenue pour l'évacuer sous les protestations des spectatrices présentes dans les tribunes.",
+      "contexte": "En Iran, l'accès des femmes aux stades de football et l'obligation du port du voile font l'objet de luttes sociétales intenses. Cet acte spontané s'inscrit dans la continuité des mouvements de contestation pour les droits des femmes et des libertés individuelles, durement réprimés par le pouvoir en place.",
+      "image": "https://www.franceinfo.fr/pictures/X24QB-Ua8woWSj69DFmQgfFf9tQ/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/21/6b28f168c4563871572976.jpg"
+    },
+    {
+      "titre": "Projet d’attentat ciblant notamment le siège de LFI : le parti accuse le ministre de l’intérieur de « minimiser » les menaces la visant",
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/21/projet-d-attentat-ciblant-notamment-le-siege-de-lfi-le-parti-accuse-le-ministre-de-l-interieur-laurent-nunez-de-minimiser-les-menaces-la-visant_6824066_823448.html",
       "source": "Le Monde",
-      "date": "2026-12-22T00:28:08+01:00",
-      "resume": "Le président ukrainien Volodymyr Zelensky a alerté, lundi soir, sur la préparation de nouvelles frappes de missiles russes visant le territoire de son pays. Face à cette menace, il a formellement appelé la population ukrainienne à ne pas négliger les alertes aériennes. Il a également insisté sur l'urgence d'accélérer les livraisons de systèmes de défense antiaérienne fournies par les partenaires de l'Ukraine.",
-      "contexte": "Dans le cadre de la guerre menée par la Russie contre l'Ukraine, les frappes de missiles et de drones ciblent régulièrement les infrastructures énergétiques et civiles pour affaiblir la résistance du pays. L'efficacité du bouclier antiaérien est donc devenue vitale pour protéger les populations et limiter les destructions majeures. Les appels répétés de Kiev visent à maintenir la mobilisation internationale et à pallier l'épuisement des stocks de munitions de défense.",
-      "image": "https://img.lemde.fr/2026/12/17/17/0/1242/621/644/322/60/0/330819c_ftp-1-nf40l1w1dica-1dada6b0967e479c9259f49756ad9860-1-36f7d63bc8db4f5ebc54a66ce03ff62e.jpg"
+      "date": "2026-12-21T11:29:58+01:00",
+      "resume": "Des membres de La France insoumise, dont le député Eric Coquerel, déplorent de n'avoir pas été informés par les autorités d'un projet d'attentat les ciblant et de l'avoir découvert par la voie de la presse. Le procureur national antiterroriste, Olivier Christen, a affirmé de son côté que les personnalités politiques concernées n'avaient pas été ciblées en tant que telles.",
+      "contexte": "La gestion de la communication autour des menaces terroristes déjouées susprime régulièrement des tensions entre les formations politiques et l'appareil judiciaire. Les règles de notification des menaces visent à protéger les individus tout en garantissant le secret des enquêtes en cours.",
+      "image": "https://img.lemde.fr/2026/12/21/65/0/7098/3549/644/322/60/0/394f8cb_upload-1-h1ytdrm0jubt-afp-20261014-d38v3n3-v1-highres-france2027politicselectionlfi.jpg"
+    },
+    {
+      "titre": "Handball : L'équipe de France féminine sacrée championne d'Europe",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261221-handball-l-%C3%A9quipe-de-france-f%C3%A9minine-sacr%C3%A9e-championne-d-europe",
+      "source": "France 24",
+      "date": "2026-12-21T11:23:01+01:00",
+      "resume": "L'équipe de France féminine de handball a remporté le championnat d'Europe le 20 décembre à Katowice, en Pologne, en s'imposant largement en finale face à l'Allemagne sur le score de 28 à 18. Il s'agit du deuxième titre européen de l'histoire de la sélection, huit ans après son premier sacre.",
+      "contexte": "Cette victoire confirme la domination et la régularité du handball féminin français sur la scène internationale, après plusieurs podiums mondiaux et olympiques ces dernières années. Ce succès renforce le statut de référence de l'équipe tricolore dans le sport collectif féminin.",
+      "image": "https://s.france24.com/media/display/d892299e-fca5-11f1-b996-b345180e84f4/w:1024/p:16x9/AP26354675204524.jpg"
+    },
+    {
+      "titre": "Week-end record au box-office américain avec les sorties simultanées des films \"Avengers Doomsday\" et \"Dune 3\"",
+      "lien": "https://www.franceinfo.fr/culture/cinema/week-end-record-au-box-office-americain-avec-avengers-doomsday-et-dune-3_8338403.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-21T11:22:51+01:00",
+      "resume": "Le box-office américain a enregistré un week-end record en engraissant près de 460 millions de dollars de recettes grâce aux sorties simultanées des blockbusters « Avengers Doomsday » et « Dune 3 » dans les salles de cinéma.",
+      "contexte": "Cette performance historique illustre la stratégie de programmation des studios hollywoodiens qui misent sur la sortie simultanée de films à très forte attente pour stimuler la fréquentation des salles obscures. Le secteur cherche ainsi à renouer durablement avec des niveaux de rentabilité d'avant-crise face à la concurrence des plateformes de streaming.",
+      "image": "https://www.franceinfo.fr/pictures/E_OnZ9DC2gw1U7xGUtv-FWi8qIk/0x0:6219x3498/432x243/filters:format(jpg)/2026/12/21/6b28f97901ece433739719.jpg"
     }
   ],
-  "culture": [],
-  "quiz_jour": [
+  "depuis_hier": [
     {
-      "id": "6d211eabb1",
-      "date": "2026-12-22",
-      "type": "actu",
-      "question": "Dans quel lieu le Premier ministre israélien Gadi Eisenkot doit-il rencontrer Donald Trump pour la première fois ?",
-      "choix": [
-        "Dans la résidence de Mar-a-Lago en Floride",
-        "À Camp David dans le Maryland",
-        "Au siège de l'ONU à New York",
-        "À la Maison-Blanche à Washington"
-      ],
-      "reponse": 0,
-      "explication": "La première entrevue entre Gadi Eisenkot et Donald Trump est prévue en Floride, dans la résidence de Mar-a-Lago.",
-      "lien": "https://www.france24.com/fr/moyen-orient/20261222-israel-gadi-eisenkot-va-rencontrer-donald-trump-mar-a-lago-etats-unis",
-      "image": "https://s.france24.com/media/display/5cda7cca-fd9a-11f1-ac7f-c96e65c7c051/w:1024/p:16x9/AP26354284501581.jpg"
+      "titre": "Elon Musk et SpaceX dotent les \"comptes Trump\" pour les enfants américains de 20 milliards d'euros en actions",
+      "lien": "https://www.franceinfo.fr/monde/usa/elon-musk-et-spacex-dotent-les-comptes-trump-pour-les-enfants-americains-de-20-milliards-d-euros-en-actions_8339210.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-21T23:53:07+01:00",
+      "resume": "Le président Donald Trump a annoncé lundi que les \"comptes Trump\", des portefeuilles d'investissement destinés aux mineurs américains, recevront chacun deux actions de l'entreprise SpaceX. Cette initiative représente une dotation globale de 20 milliards d'euros en actions, financée par Elon Musk et SpaceX.",
+      "contexte": "Cette mesure s'inscrit dans une volonté de promouvoir l'investissement et l'épargne dès le plus jeune âge à travers des véhicules financiers spécifiques. Elle illustre également le rapprochement étroit entre l'administration Trump et le secteur privé technologique, représenté ici par le milliardaire Elon Musk.",
+      "image": "https://www.franceinfo.fr/pictures/OCIabMnKvqYobi2tAKTey4eJPas/0x860:8256x5504/432x243/filters:format(jpg)/2026/12/21/6b29ad4150946401449316.jpg"
     },
     {
-      "id": "5d0825fc3c",
-      "date": "2026-12-22",
-      "type": "actu",
-      "question": "Quel dossier figurera en tête de l'ordre du jour de la réunion entre Donald Trump et Gadi Eisenkot ?",
-      "choix": [
-        "Le dossier iranien",
-        "La politique spatiale",
-        "Un accord de libre-échange",
-        "Le réchauffement climatique"
-      ],
-      "reponse": 0,
-      "explication": "Le dossier iranien sera placé en tête de l'ordre du jour des discussions entre les deux dirigeants.",
-      "lien": "https://www.france24.com/fr/moyen-orient/20261222-israel-gadi-eisenkot-va-rencontrer-donald-trump-mar-a-lago-etats-unis",
-      "image": "https://s.france24.com/media/display/5cda7cca-fd9a-11f1-ac7f-c96e65c7c051/w:1024/p:16x9/AP26354284501581.jpg"
+      "titre": "Criminels \"opportunistes\" : l'Australie met en garde contre une deuxième vague de cyberattaques",
+      "lien": "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques",
+      "source": "France 24",
+      "date": "2026-12-21T23:31:46+01:00",
+      "resume": "L'Australie a mis en garde contre une nouvelle vague de cyberattaques, après une série d'incidents survenus en décembre. Le gouvernement attribue ces actes à des réseaux criminels opportunistes plutôt qu'à des cyberattaques étatiques.",
+      "contexte": "La multiplication des cyberattaques est devenue un enjeu de sécurité nationale majeur pour de nombreux pays. Ces attaques visent souvent à extorquer des fonds ou à déstabiliser des infrastructures critiques, poussant les gouvernements à renforcer leur cybersécurité et à mieux informer les citoyens sur les risques numériques.",
+      "image": "https://s.france24.com/media/display/4d9314fe-fd8e-11f1-b25c-93f4f5b28d02/w:1024/p:16x9/bd20aac88124514b632988439a13f6daac463bcf.jpg"
     },
     {
-      "id": "7cf954de51",
-      "date": "2026-12-22",
-      "type": "actu",
-      "question": "Contre quelle menace imminente le président ukrainien Volodymyr Zelensky a-t-il récemment mis en garde sa population ?",
-      "choix": [
-        "Une rupture totale du réseau d'eau potable",
-        "Une offensive terrestre depuis la Biélorussie",
-        "De nouvelles frappes de missiles russes",
-        "Une vague massive de cyberattaques"
-      ],
-      "reponse": 2,
-      "explication": "Volodymyr Zelensky a alerté sur la préparation de nouvelles frappes de missiles russes visant le territoire ukrainien.",
-      "lien": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-la-russie-prepare-de-nouvelles-frappes-de-missiles-contre-le-territoire-ukrainien-selon-volodymyr-zelensky_6823647_3210.html",
-      "image": "https://img.lemde.fr/2026/12/17/17/0/1242/621/644/322/60/0/330819c_ftp-1-nf40l1w1dica-1dada6b0967e479c9259f49756ad9860-1-36f7d63bc8db4f5ebc54a66ce03ff62e.jpg"
+      "titre": "Le Congrès américain restreint l'exportation de puces informatiques, l'UE \"regrette\" cette décision et la Chine promet une réponse \"vigoureuse\"",
+      "lien": "https://www.franceinfo.fr/monde/usa/le-congres-americain-restreint-l-exportation-de-puces-informatiques-l-ue-regrette-cette-decision-et-la-chine-promet-une-reponse-vigoureuse_8339198.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-21T23:25:19+01:00",
+      "resume": "Le Congrès américain a adopté lundi un texte restreignant l'exportation de puces informatiques, une décision qui doit encore être promulguée par le président Donald Trump. Cette mesure a suscité les regrets de l'Union européenne et la promesse d'une réponse vigoureuse de la part de la Chine.",
+      "contexte": "Cette décision s'inscrit dans une guerre commerciale et technologique mondiale pour le contrôle des semi-conducteurs, composants essentiels à l'intelligence artificielle et aux technologies militaires. Ces restrictions visent généralement à limiter l'accès de puissances rivales aux technologies de pointe.",
+      "image": "https://www.franceinfo.fr/pictures/49c6YzMIigevMAmdlQ0dg7vhKKQ/0x0:8256x4644/432x243/filters:format(jpg)/2026/12/21/6b29a6cce6e42676373297.jpg"
     },
     {
-      "id": "3deb2498ec",
-      "date": "2026-12-22",
-      "type": "actu",
-      "question": "Que demande avec insistance Volodymyr Zelensky aux partenaires de l'Ukraine face aux menaces de frappes ?",
-      "choix": [
-        "L'accélération des livraisons de systèmes de défense antiaérienne",
-        "La suspension immédiate de toutes les alertes aériennes",
-        "La renégociation des frontières maritimes",
-        "L'envoi de troupes de combat étrangères au sol"
-      ],
-      "reponse": 0,
-      "explication": "Face à la menace des frappes russes, le président ukrainien a insisté sur l'urgence d'accélérer la livraison de systèmes de défense antiaérienne.",
-      "lien": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-la-russie-prepare-de-nouvelles-frappes-de-missiles-contre-le-territoire-ukrainien-selon-volodymyr-zelensky_6823647_3210.html",
-      "image": "https://img.lemde.fr/2026/12/17/17/0/1242/621/644/322/60/0/330819c_ftp-1-nf40l1w1dica-1dada6b0967e479c9259f49756ad9860-1-36f7d63bc8db4f5ebc54a66ce03ff62e.jpg"
+      "titre": "Le fils du maréchal Haftar, nouveau chef militaire de l'est de la Libye",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261221-le-fils-du-mar%C3%A9chal-haftar-prend-la-t%C3%AAte-de-l-arm%C3%A9e-libyenne",
+      "source": "France 24",
+      "date": "2026-12-21T23:04:16+01:00",
+      "resume": "Saddam Haftar, âgé d'environ 35 ans, a été nommé lundi chef militaire de l'est de la Libye, succédant à son père, le maréchal Khalifa Haftar. Il prend ainsi la tête de l'Armée nationale libyenne, consolidant son rôle d'acteur central dans le paysage politique libyen.",
+      "contexte": "La Libye reste marquée par une instabilité politique chronique depuis la chute de Mouammar Kadhafi. Cette nomination par héritage au sein du clan Haftar souligne la persistance des divisions internes et la concentration du pouvoir entre les mains de figures militaires influentes dans l'est du pays.",
+      "image": "https://s.france24.com/media/display/7eb6aa48-fd82-11f1-98ab-b345180e84f4/w:1024/p:16x9/DL00016522-VOD-00045007-01.jpg"
+    },
+    {
+      "titre": "La diplomate du Guyana Catherine Pollard recommandée par le Conseil de sécurité pour diriger l'ONU par intérim",
+      "lien": "https://www.franceinfo.fr/monde/onu/la-diplomate-du-guyana-catherine-pollard-recommandee-par-le-conseil-de-securite-pour-diriger-l-onu-par-interim_8339192.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde · France 24",
+      "date": "2026-12-21T23:03:13+01:00",
+      "resume": "Le Conseil de sécurité de l'ONU a recommandé la nomination de la diplomate du Guyana, Catherine Pollard, pour assurer la présidence par intérim de l'organisation. Cette transition intervient alors que le mandat de l'actuel secrétaire général, Antonio Guterres, prend fin le 31 décembre.",
+      "contexte": "La présidence ou direction par intérim de l'ONU est une procédure standard lorsque le mandat du secrétaire général arrive à échéance sans remplacement immédiat. Cette nomination temporaire permet d'assurer la continuité des missions diplomatiques et humanitaires de l'institution.",
+      "image": "https://www.franceinfo.fr/pictures/1mYfws8itwl9GPcrCVeUbLAxy0M/0x116:3000x1803/432x243/filters:format(jpg)/2026/12/21/6b29a2194fac0574118332.jpg"
+    },
+    {
+      "titre": "Une tempête de neige frappe le nord-ouest des États-Unis",
+      "lien": "https://www.franceinfo.fr/monde/usa/tempete-de-neige-aux-etats-unis/une-tempete-de-neige-frappe-le-nord-ouest-des-etats-unis_8339138.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-21T23:00:02+01:00",
+      "resume": "Une tempête de neige historique a frappé l'État de Washington, notamment Seattle, où il est tombé en une journée l'équivalent d'une année de précipitations neigeuses. Le bilan fait état de plus de 500 vols annulés ou retardés et de 470 000 foyers privés d'électricité.",
+      "contexte": "Des phénomènes météorologiques extrêmes de cette ampleur causent des perturbations majeures sur les réseaux de transport et d'énergie. Ces événements sont parfois exacerbés par le changement climatique, qui augmente la fréquence et l'intensité des tempêtes hivernales dans certaines régions.",
+      "image": "https://www.franceinfo.fr/pictures/rW4tO5tapD144QcJYywEfex_lTg/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/21/6b29900ec1631040278829.jpg"
+    },
+    {
+      "titre": "La fusée Starship de SpaceX décolle pour tenter de rattraper ses deux étages",
+      "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261221-la-fus%C3%A9e-starship-de-spacex-d%C3%A9colle-pour-tenter-de-rattraper-ses-deux-%C3%A9tages",
+      "source": "France 24",
+      "date": "2026-12-21T22:37:46+01:00",
+      "resume": "La fusée Starship de SpaceX a décollé lundi du Texas pour un vol d'essai visant à valider la récupération de ses deux étages. Environ six minutes après le lancement, l'étage inférieur a été rattrapé par les bras mécaniques du pas de tir, une étape cruciale vers la réutilisation totale des lanceurs.",
+      "contexte": "L'objectif de SpaceX avec Starship est de réduire drastiquement les coûts d'accès à l'espace grâce à une fusée entièrement réutilisable. Cette technologie est essentielle pour les futurs projets d'exploration lunaire et martienne portés par l'entreprise d'Elon Musk.",
+      "image": "https://s.france24.com/media/display/b69931c8-fd88-11f1-abf7-b345180e84f4/w:1024/p:16x9/e1fc30f7e22798c757d1faa3436f12dbdbbfa6ec.jpg"
+    },
+    {
+      "titre": "D'où vient le pain d'épices ?",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261221-d-o%C3%B9-vient-pain-d-%C3%A9pices-no%C3%ABl-histoire-chine-asie-culture-prime",
+      "source": "France 24",
+      "date": "2026-12-21T21:33:23+01:00",
+      "resume": "Le pain d'épices, traditionnellement associé aux fêtes de fin d'année, possède des origines plus lointaines et moins exclusivement européennes qu'on ne le pense souvent. Le sujet explore l'histoire de cette recette emblématique des célébrations hivernales.",
+      "contexte": "La culture générale s'intéresse souvent aux origines des traditions populaires pour mieux comprendre les échanges culturels passés. Le pain d'épices illustre comment des spécialités culinaires ont voyagé à travers les siècles et les frontières pour devenir des symboles festifs mondiaux.",
+      "image": "https://s.france24.com/media/display/c663008a-f931-11f1-87ef-93f4f5b28d02/w:1024/p:16x9/Miniature-Pain-d-%C3%A9pices-Web.jpg"
     }
-  ]
+  ],
+  "aujourdhui": [
+    {
+      "titre": "Le phénomène El Niño devrait rester \"très intense\" de janvier à mars, selon l'ONU",
+      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/le-phenomene-el-nino-devrait-rester-tres-intense-de-janvier-a-mars-selon-l-onu_8339864.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-22T11:26:22+01:00",
+      "resume": "L'ONU et l'Organisation météorologique mondiale prévoient que le phénomène climatique El Niño restera très intense de janvier à mars. Ce phénomène est considéré comme le plus puissant enregistré depuis 1950.",
+      "contexte": "El Niño est un réchauffement des eaux du Pacifique qui perturbe les régimes climatiques mondiaux, provoquant des sécheresses, des inondations ou des tempêtes selon les régions. Son intensité actuelle est un sujet d'inquiétude pour la sécurité alimentaire et la gestion des catastrophes naturelles.",
+      "image": "https://www.franceinfo.fr/pictures/5CmFANg9TV8MZ62w5ygL1zUPK98/0x311:6048x3713/432x243/filters:format(jpg)/2026/12/22/6b2a500161f2b575665136.jpg"
+    },
+    {
+      "titre": "Handball : le retour des championnes d'Europe à Paris",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-handball-le-retour-des-championnes-d-europe-%C3%A0-paris",
+      "source": "France 24",
+      "date": "2026-12-22T11:18:17+01:00",
+      "resume": "L'équipe de France féminine de handball a été sacrée championne d'Europe à Katowice après une victoire en finale contre l'Allemagne (28-18). Il s'agit du deuxième titre européen de l'histoire pour les Bleues, porté par une performance remarquable de la gardienne Laura Glauser.",
+      "contexte": "Ce sacre confirme le haut niveau du handball français sur la scène internationale. Les victoires sportives de ce type renforcent la popularité des disciplines concernées et servent souvent de moteur à la pratique sportive dans le pays.",
+      "image": "https://s.france24.com/media/display/40aa6034-fdee-11f1-b6f9-dda51d11c6f2/w:1024/p:16x9/FR-20261222-101039-101233-CS.jpg"
+    },
+    {
+      "titre": "Le nombre de mineurs mis en cause dans un trafic de stupéfiants a bondi de 55% sur les dix dernières années, selon un rapport de l'Office antistupéfiants",
+      "lien": "https://www.franceinfo.fr/societe/drogue/info-franceinfo-le-nombre-de-mineurs-mis-en-cause-dans-un-trafic-de-stupefiants-a-bondi-de-55-sur-les-10-dernieres-annees-selon-un-rapport-de-l-office-antistupefiants_8339189.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-22T11:16:39+01:00",
+      "resume": "Le rapport de l'Office antistupéfiants (Ofast) indique que le nombre de mineurs mis en cause dans le trafic de drogue a bondi de 55% en dix ans, avec une majorité de garçons de 16 ou 17 ans impliqués. Parallèlement, les saisies de cocaïne atteignent des niveaux inédits, soulignant l'expansion du narcotrafic en France.",
+      "contexte": "La vulnérabilité des mineurs face aux réseaux criminels est une préoccupation majeure des autorités. L'augmentation des saisies de cocaïne reflète une demande persistante et une structuration toujours plus complexe des cartels, posant un défi sécuritaire et social croissant pour les pouvoirs publics.",
+      "image": "https://www.franceinfo.fr/pictures/ASovdQbH9W2HEYg5HWR2oC0SISs/0x335:4300x2753/432x243/filters:format(jpg)/2026/08/27/6a9076706b49c347297638.jpg"
+    },
+    {
+      "titre": "Un collectif de victimes demande au pape de renoncer à nommer cardinal l'archevêque de Paris",
+      "lien": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/un-collectif-de-victimes-demande-au-pape-de-renoncer-a-nommer-cardinal-l-archeveque-de-paris_8319885.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-22T11:13:44+01:00",
+      "resume": "Un collectif de victimes de l'ex-prêtre Jacques Delfosse demande au pape de ne pas nommer l'archevêque de Paris, Laurent Ulrich, cardinal. Le collectif reproche à l'archevêque une mauvaise gestion de l'affaire concernant le religieux condamné pour deux viols.",
+      "contexte": "La gestion des affaires d'abus sexuels au sein de l'Église catholique est un sujet sensible qui mobilise régulièrement les associations de victimes. La nomination d'un cardinal est une décision pontificale qui fait souvent l'objet de débats lorsque des questions de responsabilité morale ou administrative sont soulevées.",
+      "image": "https://www.franceinfo.fr/pictures/ZAbYb46NDfr_7pdoEi8PmkpyDvc/0x165:1800x1178/432x243/filters:format(jpg)/2026/12/22/6b2a4cbb32d2f485281917.jpg"
+    },
+    {
+      "titre": "\"Une découverte magnifique\" : les tombes d'une épouse de Ramsès II et de son fils retrouvées au sud du Caire",
+      "lien": "https://www.franceinfo.fr/monde/afrique/egypte/une-decouverte-magnifique-les-tombes-d-une-epouse-de-ramses-ii-et-de-son-fils-retrouvees-au-sud-du-caire_8339183.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde · franceinfo",
+      "date": "2026-12-22T11:12:58+01:00",
+      "resume": "Des archéologues ont découvert à Saqqarah, au sud du Caire, les sarcophages en granite rose de la reine Isis-Néféret et de son fils Khâemouaset, datant de l'époque de Ramsès II. Cette trouvaille, vieille de 3 000 ans, est jugée exceptionnelle pour la compréhension des rites funéraires de l'Égypte ancienne.",
+      "contexte": "Saqqarah est un site archéologique majeur qui continue de livrer des secrets sur la vie et la mort des pharaons. De telles découvertes permettent aux historiens de mieux reconstituer la généalogie royale et les pratiques religieuses d'une civilisation qui fascine encore aujourd'hui.",
+      "image": "https://www.franceinfo.fr/pictures/M86t37OtXCsoytfIT6PFuYZRn7s/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/21/6b299e4e8cfae746788986.jpg"
+    },
+    {
+      "titre": "Marta Meszaros, grande réalisatrice hongroise, est morte",
+      "lien": "https://www.lemonde.fr/disparitions/article/2026/12/22/marta-meszaros-grande-realisatrice-hongroise-est-morte_6824489_3382.html",
+      "source": "Le Monde",
+      "date": "2026-12-22T11:10:57+01:00",
+      "resume": "La réalisatrice hongroise Marta Meszaros est décédée le 18 décembre à l'âge de 95 ans. Figure majeure du cinéma, elle avait été la première femme à remporter l'Ours d'or au Festival de Berlin en 1975, ouvrant la voie à de nombreuses cinéastes.",
+      "contexte": "Marta Meszaros est reconnue pour avoir abordé des thèmes sociaux et politiques complexes à travers une perspective féminine. Son héritage artistique a durablement influencé le cinéma européen et la lutte pour la reconnaissance des femmes réalisatrices.",
+      "image": "https://img.lemde.fr/2025/12/17/0/0/4169/2084/644/322/60/0/c8032a0_upload-1-nw8awtpg2xkv-opale-photo-men11307.jpg"
+    },
+    {
+      "titre": "France : une multiplication des cyberattaques en fin d'année",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-france-une-multiplication-des-cyberattaques-en-fin-d-ann%C3%A9e",
+      "source": "France 24",
+      "date": "2026-12-22T11:10:11+01:00",
+      "resume": "La France fait face à une multiplication des cyberattaques visant notamment de grandes enseignes et des banques. Face à ces menaces, une responsable de la Banque centrale européenne a conseillé aux consommateurs de conserver une réserve d'argent liquide pour pallier d'éventuelles interruptions des systèmes de paiement.",
+      "contexte": "La dépendance accrue aux paiements numériques rend les économies vulnérables aux cyber-agressions. Cette recommandation illustre la nécessité pour les citoyens et les institutions de maintenir une résilience face aux pannes technologiques ou aux attaques malveillantes.",
+      "image": "https://s.france24.com/media/display/385ea60c-fded-11f1-b4b4-b345180e84f4/w:1024/p:16x9/FR-20261222-100827-101022-CS.jpg"
+    },
+    {
+      "titre": "Une femme de 25 ans mortellement percutée par un bus à Bordeaux, une enquête ouverte",
+      "lien": "https://www.franceinfo.fr/faits-divers/une-femme-de-25-ans-mortellement-percutee-par-un-bus-a-bordeaux-une-enquete-ouverte_8339852.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-22T11:08:39+01:00",
+      "resume": "Une femme de 25 ans est décédée mardi matin à Bordeaux après avoir été percutée par un bus. Une enquête a été ouverte pour déterminer les circonstances exactes de cet accident mortel.",
+      "contexte": "Les accidents impliquant des transports en commun en zone urbaine font systématiquement l'objet d'enquêtes judiciaires pour établir les responsabilités et prévenir de futurs drames. Ce type d'événement souligne les enjeux liés à la sécurité routière et à la cohabitation des différents modes de transport en ville.",
+      "image": "https://www.franceinfo.fr/pictures/lSvPSXpRq_-Z66Xz53xEgX3-PeM/0x327:5568x3459/432x243/filters:format(jpg)/2026/12/22/6b2a4b8faf72b558494658.jpg"
+    },
+    {
+      "titre": "Au Liban, Macron plaide pour le déploiement d'une nouvelle \"mission multinationale\" après la Finul",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-au-liban-macron-plaide-pour-le-d%C3%A9ploiement-d-une-nouvelle-mission-multinationale-apr%C3%A8s-la-finul",
+      "source": "France 24",
+      "date": "2026-12-22T11:05:51+01:00",
+      "resume": "Le président français Emmanuel Macron s'est rendu au Liban pour célébrer Noël avec les Casques bleus français. Il a plaidé pour la mise en place d'une nouvelle mission multinationale afin d'accompagner l'armée libanaise suite au retrait progressif de la Finul, afin d'éviter tout vide sécuritaire.",
+      "contexte": "Le Liban traverse une période de fortes tensions impliquant le Hezbollah et un contexte régional instable. Le maintien d'une présence internationale est souvent considéré comme un facteur de stabilité nécessaire pour soutenir la souveraineté libanaise et prévenir une escalade des conflits armés.",
+      "image": "https://s.france24.com/media/display/46e5a700-fdea-11f1-b3c4-216aed18483f/w:1024/p:16x9/FR-20261222-100145-100333-CS.jpg"
+    }
+  ],
+  "culture": [
+    {
+      "theme": "nature et animaux",
+      "titre": "La communication des arbres",
+      "texte": "Les arbres d'une même forêt interagissent entre eux grâce à un réseau souterrain complexe composé de champignons mycorhiziens. Ce système, souvent surnommé le Wood Wide Web, permet aux arbres de partager des ressources comme le sucre ou l'eau. Des signaux chimiques sont également transmis pour alerter les voisins en cas d'attaque par des insectes ravageurs. Cette entraide assure une meilleure résilience de l'écosystème forestier face aux changements environnementaux. Ces échanges montrent que la forêt fonctionne davantage comme une communauté solidaire que comme une simple juxtaposition d'individus.",
+      "a_retenir": "Les arbres utilisent des réseaux fongiques souterrains pour communiquer et s'entraider.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Differents_types_d%27ectomycorhizes.jpg/960px-Differents_types_d%27ectomycorhizes.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "theme": "santé et corps humain",
+      "titre": "Le rôle du système lymphatique",
+      "texte": "Le système lymphatique est un réseau essentiel qui complète le système circulatoire sanguin dans notre corps. Il transporte la lymphe, un liquide clair contenant des globules blancs, qui joue un rôle majeur dans la défense immunitaire. Il permet également de drainer les déchets et les surplus de liquides présents dans nos tissus. Contrairement au sang, la lymphe ne circule pas grâce à une pompe centrale comme le cœur, mais via les mouvements musculaires. Ce système est indispensable pour filtrer les impuretés à travers les ganglions lymphatiques avant de renvoyer le liquide vers la circulation sanguine.",
+      "a_retenir": "Le système lymphatique est le pilier de notre immunité et du nettoyage de nos tissus.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Lymph_node_regions.jpg/960px-Lymph_node_regions.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "theme": "origine des grands événements ou conflits actuels",
+      "titre": "La question du Sahara occidental",
+      "texte": "Le conflit du Sahara occidental trouve ses racines dans la décolonisation de ce territoire par l'Espagne au milieu des années soixante-dix. Après le départ des Espagnols, le Maroc et le Front Polisario, soutenu par l'Algérie, ont revendiqué la souveraineté sur cette zone désertique. Un cessez-le-feu a été instauré sous l'égide des Nations unies dans les années quatre-vingt-dix, mais la question du statut final reste non résolue. Le territoire est aujourd'hui en grande partie contrôlé par le Maroc, tandis qu'une partie est administrée par le Front Polisario. Ce dossier demeure l'un des points de tension diplomatique majeurs en Afrique du Nord.",
+      "a_retenir": "Le Sahara occidental est un territoire disputé dont le statut définitif reste en attente d'un accord international.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Western_Sahara_%28orthographic_projection%29.svg/960px-Western_Sahara_%28orthographic_projection%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    }
+  ],
+  "quiz_jour": []
 }
