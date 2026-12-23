@@ -1,111 +1,6 @@
 {
   "questions": [
     {
-      "id": "e28512b342",
-      "date": "2026-11-04",
-      "type": "actu",
-      "question": "Quels objets dangereux ont été découverts dissimulés dans des bonbons d'Halloween en Europe centrale ?",
-      "choix": [
-        "Des substances chimiques toxiques",
-        "De petites piles bouton",
-        "Des morceaux de verre pilé",
-        "Des clous, des aiguilles et des épingles"
-      ],
-      "reponse": 3,
-      "explication": "Des objets dangereux, tels que des clous, des aiguilles et des épingles, ont été dissimulés dans des bonbons d'Halloween.",
-      "lien": "https://www.franceinfo.fr/decouverte/halloween/clous-aiguilles-et-epingles-dans-des-bonbons-d-halloween-des-enquetes-ouvertes-dans-plusieurs-pays-d-europe-centrale-une-fillette-blessee-en-autriche_8268428.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "c408253915",
-      "date": "2026-11-04",
-      "type": "actu",
-      "question": "Quelle particularité historique concerne l'élection d'Abdul El-Sayed au poste de sénateur du Michigan ?",
-      "choix": [
-        "Il a remporté l'élection avec 100% des voix",
-        "Il est le plus jeune sénateur de l'histoire du pays",
-        "Il est le premier sénateur musulman de l'histoire des États-Unis",
-        "Il est le premier médecin à siéger au Congrès"
-      ],
-      "reponse": 2,
-      "explication": "Abdul El-Sayed devient ainsi le premier sénateur musulman de l'histoire des États-Unis.",
-      "lien": "https://www.franceinfo.fr/monde/usa/midterms-2018/qui-est-abdul-el-sayed-le-premier-senateur-musulman-des-etats-unis_8268410.html#xtor=RSS-3-%5Bgeneral%5D"
-    },
-    {
-      "id": "2ccca4ff02",
-      "date": "2026-11-04",
-      "type": "actu",
-      "question": "Quel était l'objectif du plan de circulation dévoilé par la SNCF pour la mobilisation du 5 novembre ?",
-      "choix": [
-        "La suppression de l'ensemble des TER",
-        "La gratuité de tous les billets de train",
-        "Le maintien d'au moins neuf TGV sur 10",
-        "L'arrêt total du trafic ferroviaire national"
-      ],
-      "reponse": 2,
-      "explication": "La SNCF a dévoilé un plan de circulation prévoyant le maintien d'au moins neuf TGV sur 10 malgré la mobilisation.",
-      "lien": "https://www.franceinfo.fr/economie/greve/greve/tgv-ter-rer-la-sncf-devoile-son-plan-de-circulation-a-la-veille-de-la-mobilisation-du-5-novembre_8268011.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "19968cf8f7",
-      "date": "2026-11-04",
-      "type": "culture",
-      "question": "Comment s'appelle la formation en colonie très serrée adoptée par les manchots empereurs pour affronter le froid ?",
-      "choix": [
-        "La phalange",
-        "Le rempart",
-        "La meute",
-        "La tortue"
-      ],
-      "reponse": 3,
-      "explication": "Au sein de cette formation, appelée la tortue, les individus se relaient constamment pour occuper le centre plus chaud.",
-      "lien": ""
-    },
-    {
-      "id": "d9fad3cea9",
-      "date": "2026-11-04",
-      "type": "culture",
-      "question": "Quelle est la particularité géographique de l'État du Vatican ?",
-      "choix": [
-        "C'est un archipel artificiel au large de l'Italie",
-        "Il est situé sur une île de la Méditerranée",
-        "Il est entièrement enclavé à l'intérieur de la ville de Rome",
-        "Il partage ses frontières uniquement avec la Suisse"
-      ],
-      "reponse": 2,
-      "explication": "Sa particularité géographique est d'être entièrement enclavé à l'intérieur de la ville de Rome, en Italie.",
-      "lien": ""
-    },
-    {
-      "id": "c521e7de49",
-      "date": "2026-11-05",
-      "type": "actu",
-      "question": "Quel établissement scolaire est spécifiquement cité comme ayant été bloqué lors de la mobilisation du 5 novembre ?",
-      "choix": [
-        "Lycée Louis-le-Grand",
-        "Lycée Le Corbusier",
-        "Lycée Condorcet",
-        "Lycée Henri-IV"
-      ],
-      "reponse": 1,
-      "explication": "L'article mentionne explicitement des blocages, notamment au lycée Le Corbusier à Aubervilliers.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261105-le-point-sur-la-mobilisation-du-5-novembre"
-    },
-    {
-      "id": "d6e7292925",
-      "date": "2026-11-05",
-      "type": "actu",
-      "question": "Quel événement politique dans le Mississippi est qualifié d'historique dans l'article ?",
-      "choix": [
-        "La victoire d'un candidat indépendant",
-        "La possible élection du premier sénateur noir depuis la Reconstruction",
-        "La suppression du droit de vote pour certains citoyens",
-        "L'élection d'un gouverneur républicain"
-      ],
-      "reponse": 1,
-      "explication": "Le démocrate Scott Colom pourrait devenir le premier sénateur noir du Mississippi depuis la période de la Reconstruction.",
-      "lien": "https://www.lemonde.fr/international/live/2026/11/05/en-direct-midterms-2026-la-guerre-en-iran-fracture-le-camp-trump-une-election-qui-pourrait-etre-historique-dans-le-mississippi_6805528_3210.html"
-    },
-    {
       "id": "2dbc938c6b",
       "date": "2026-11-05",
       "type": "actu",
@@ -9537,6 +9432,118 @@
       ],
       "reponse": 1,
       "explication": "Contrairement au sang qui est pompé par le cœur, la lymphe circule dans le corps grâce aux mouvements musculaires.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "b7cc7e6496",
+      "date": "2026-12-23",
+      "type": "actu",
+      "question": "Dans quel pays se trouvait la discothèque qu'a quittée le jeune Luka avant sa disparition ?",
+      "choix": [
+        "En Espagne",
+        "En Allemagne",
+        "En Suisse",
+        "En Belgique"
+      ],
+      "reponse": 1,
+      "explication": "Luka a quitté une discothèque située à Kehl, en Allemagne, avant de disparaître.",
+      "lien": "https://www.franceinfo.fr/faits-divers/onze-jours-apres-la-disparition-de-luka-pres-de-strasbourg-a-la-sortie-d-une-discotheque-ou-en-est-l-enquete_8341235.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/bAijGYfnl9vXMV0RKu1R34_z-Vc/0x231:4000x2481/432x243/filters:format(jpg)/2026/12/23/6b2c0e51b4a18407536276.jpg"
+    },
+    {
+      "id": "ec084a1dfe",
+      "date": "2026-12-23",
+      "type": "actu",
+      "question": "Quel âge avaient les jumelles défenestrées à Pantin par l'ex-compagnon de leur mère ?",
+      "choix": [
+        "6 mois",
+        "1 an",
+        "3 mois",
+        "1 mois"
+      ],
+      "reponse": 2,
+      "explication": "L'homme a jeté par la fenêtre les jumelles de 3 mois de son ex-compagne.",
+      "lien": "https://www.franceinfo.fr/faits-divers/un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-a-pantin-leur-pronostic-vital-engage_8342003.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/mml0z8OxU_1raeDoJxjVwYRzqhA/0x0:6000x3375/432x243/filters:format(jpg)/2026/12/23/6b2c2704b4950438080535.jpg"
+    },
+    {
+      "id": "dad181579e",
+      "date": "2026-12-23",
+      "type": "actu",
+      "question": "Quelle est la durée prévue du premier cessez-le-feu négocié en Ukraine pour les fêtes ?",
+      "choix": [
+        "Du 30 décembre au 1er janvier",
+        "Du 20 au 22 décembre",
+        "Du 25 au 31 décembre",
+        "Du 24 au 26 décembre"
+      ],
+      "reponse": 3,
+      "explication": "Un cessez-le-feu est prévu du 24 au 26 décembre en Ukraine.",
+      "lien": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-cessez-le-feu-devrait-commencer-mercredi-a-23-heures_6823647_3210.html",
+      "image": "https://img.lemde.fr/2026/12/23/482/0/5787/2893/644/322/60/0/82ba4a2_ftp-1-fomxjnbeuww8-afp-e3bp96w.jpg"
+    },
+    {
+      "id": "6361c23303",
+      "date": "2026-12-23",
+      "type": "actu",
+      "question": "En quelle année l'accès des femmes aux stades de football a-t-il été officiellement autorisé en Iran ?",
+      "choix": [
+        "2015",
+        "2021",
+        "2019",
+        "2017"
+      ],
+      "reponse": 2,
+      "explication": "La présence des femmes dans les stades iraniens est autorisée depuis 2019, après la mort d'une supportrice.",
+      "lien": "https://www.franceinfo.fr/monde/iran/le-stade-espace-de-lutte-feministe-en-iran_8341637.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/JlF6S1Y5LkXzohoH9if6ybgX1Uo/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/23/6b2be04ae2aae381894355.jpg"
+    },
+    {
+      "id": "51b6a4747b",
+      "date": "2026-12-23",
+      "type": "actu",
+      "question": "Quel insecticide fait l'objet d'une controverse en raison d'un projet de dérogation pour les semences de betteraves ?",
+      "choix": [
+        "La deltaméthrine",
+        "L'imidaclopride",
+        "Le glyphosate",
+        "La flupyradifurone"
+      ],
+      "reponse": 3,
+      "explication": "La controverse concerne la flupyradifurone, classée parmi les produits dits 'tueurs d'abeilles'.",
+      "lien": "https://www.lemonde.fr/planete/article/2026/12/23/le-projet-d-avis-portant-derogation-d-usage-d-un-insecticide-tueur-d-abeilles-suscite-la-controverse_6824916_3244.html",
+      "image": "https://img.lemde.fr/2026/12/22/607/0/5200/2600/644/322/60/0/95b1ca7_upload-1-zxtyxfnk1hxs-bios-2578147.jpg"
+    },
+    {
+      "id": "1b8aeb8d60",
+      "date": "2026-12-23",
+      "type": "culture",
+      "question": "Quelle zone du cerveau abrite l'horloge interne qui pilote le rythme circadien ?",
+      "choix": [
+        "L'amygdale",
+        "Le noyau suprachiasmatique",
+        "Le cervelet",
+        "L'hippocampe"
+      ],
+      "reponse": 1,
+      "explication": "Ce mécanisme est piloté par une horloge interne située dans le noyau suprachiasmatique.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "72c306e5f7",
+      "date": "2026-12-23",
+      "type": "culture",
+      "question": "En quelle année le traité de Verdun a-t-il partagé l'Empire carolingien ?",
+      "choix": [
+        "843",
+        "768",
+        "800",
+        "987"
+      ],
+      "reponse": 0,
+      "explication": "Le traité de Verdun a été conclu en 843 entre les petits-fils de Charlemagne.",
       "lien": "",
       "image": ""
     }
