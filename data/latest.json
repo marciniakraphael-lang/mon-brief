@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "mode": "evening",
-  "updated": "2026-12-23T21:25:40.377029+01:00",
+  "updated": "2026-12-23T23:38:55.244735+01:00",
   "deja_presente": [
     {
       "titre": "Le phénomène El Niño devrait rester \"très intense\" de janvier à mars, selon l'ONU",
@@ -152,103 +152,94 @@
   ],
   "aujourdhui": [
     {
-      "titre": "Onze jours après la disparition de Luka près de Strasbourg, à la sortie d'une discothèque, où en est l'enquête ?",
-      "lien": "https://www.franceinfo.fr/faits-divers/onze-jours-apres-la-disparition-de-luka-pres-de-strasbourg-a-la-sortie-d-une-discotheque-ou-en-est-l-enquete_8341235.html#xtor=RSS-3-[lestitres]",
+      "titre": "La trêve de Noël entre la Russie et l'Ukraine a débuté après une ultime journée de bombardement",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo · franceinfo Monde",
+      "date": "2026-12-23T23:29:15+01:00",
+      "resume": "Une trêve de Noël de deux jours entre la Russie et l'Ukraine a débuté, précédée par une ultime journée de bombardements massifs. À quelques heures du cessez-le-feu, la Russie a frappé Kiev et d'autres régions ukrainiennes avec plusieurs vagues de missiles, faisant plusieurs morts, des dizaines de blessés et provoquant des coupures de courant. Les observateurs internationaux européens restent prudents quant à la capacité de la Russie à respecter cette trêve.",
+      "contexte": "Ces cessez-le-feu temporaires sont souvent instaurés lors de fêtes religieuses pour offrir un répit humanitaire aux populations civiles et tester de timides canaux de discussion. Cependant, les belligérants intensifient régulièrement leurs offensives juste avant leur entrée en vigueur pour gagner des positions tactiques. La méfiance des observateurs s'explique par les nombreuses violations de ces accords par le passé depuis le début du conflit.",
+      "image": "https://www.franceinfo.fr/pictures/N1dov1UfvVigkE_ZTu39dLokdEI/0x312:5992x3682/432x243/filters:format(jpg)/2026/12/23/6b2c4a1332bf3292420837.jpg"
+    },
+    {
+      "titre": "Samarcande, la cité ouzbèke de la Route de la soie aux mille couleurs",
+      "lien": "https://www.franceinfo.fr/economie/tourisme/samarcande-la-cite-ouzbeke-de-la-route-de-la-soie-aux-mille-couleurs_8342084.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-23T23:11:57+01:00",
+      "resume": "Un reportage télévisé invite à découvrir la cité historique de Samarcande en Ouzbékistan, célèbre étape de la Route de la soie. Avec ses mosquées aux coupoles bleues et ses palais étincelants, elle figure parmi les plus vieilles villes du monde et est inscrite au patrimoine mondial de l'Unesco.",
+      "contexte": "Samarcande est un carrefour historique majeur des civilisations et des échanges commerciaux entre l'Asie et l'Europe. Aujourd'hui, la mise en valeur de ce patrimoine culturel constitue un enjeu touristique et économique fort pour l'Ouzbékistan, désireux de s'ouvrir davantage aux voyageurs internationaux.",
+      "image": "https://www.franceinfo.fr/pictures/zghVz2_sMO4F-hL8DsYJP5Ve7gI/211x0:1315x621/432x243/filters:format(jpg)/2026/12/23/6b2c46ee6e14b344133890.jpg"
+    },
+    {
+      "titre": "Droits de douane : la Chine et les États-Unis prolongent leur trêve commerciale jusqu'au 10 juillet",
+      "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261223-droits-de-douane-la-chine-et-les-%C3%A9tats-unis-prolongent-leur-tr%C3%AAve-commerciale-jusqu-au-10-juillet",
+      "source": "France 24",
+      "date": "2026-12-23T23:07:51+01:00",
+      "resume": "Les États-Unis et la Chine ont convenu de prolonger leur trêve sur les droits de douane jusqu'au 10 juillet afin d'éviter des interruptions évitables à l'économie mondiale, a annoncé le secrétaire américain au Trésor. Malgré cet accord, les tensions persistent entre les deux superpuissances en raison de l'adoption par le Congrès américain de textes réglementant les exportations de puces et les importations de voitures chinoises.",
+      "contexte": "Cette guerre commerciale larguée s'inscrit dans une rivalité géopolitique et technologique globale pour la suprématie industrielle. La reconduction de la trêve montre la volonté des deux puissances de maintenir le dialogue pour ne pas pénaliser leurs chaînes d'approvisionnement, tout en continuant à protéger leurs marchés stratégiques respectifs.",
+      "image": "https://s.france24.com/media/display/3bacbca6-f8a5-11f1-a766-216aed18483f/w:1024/p:16x9/2026-12-15T161646Z-1750875999-RC2G8PARTI52-RTRMADP-3-G20-SUMMIT.jpg"
+    },
+    {
+      "titre": "Le Kenya déclare la fin de la première épidémie d'Ebola sur son sol",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261223-le-kenya-d%C3%A9clare-la-fin-de-la-premi%C3%A8re-%C3%A9pid%C3%A9mie-d-ebola-sur-son-sol",
+      "source": "France 24",
+      "date": "2026-12-23T22:44:19+01:00",
+      "resume": "Les autorités kényanes ont déclaré mercredi la fin de la première épidémie d'Ebola sur leur territoire, 42 jours après la sortie de l'hôpital du dernier patient recensé. Cette première vague de la maladie dans le pays a fait un total de deux morts.",
+      "contexte": "Le délai de 42 jours correspond au double de la période d'incubation maximale du virus, un seuil épidémiologique standard exigé par l'Organisation mondiale de la santé pour déclarer la fin d'une épidémie. La gestion rapide de ce type de foyer viral en Afrique de l'Est repose sur l'isolement des cas contacts et la sensibilisation des populations pour éviter une propagation à grande échelle.",
+      "image": "https://s.france24.com/media/display/8aede0a4-ff19-11f1-af05-b345180e84f4/w:1024/p:16x9/capture-2f314f74-1.png"
+    },
+    {
+      "titre": "\"C'est beaucoup trop cher\" : pourquoi certains automobilistes boudent l'autoroute A69 ?",
+      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/chantier-de-l-autoroute-a69/c-est-beaucoup-trop-cher-pourquoi-certains-automobilistes-boudent-l-autoroute-a69_8342060.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-23T21:17:46+01:00",
-      "resume": "Luka, un jeune Alsacien de 21 ans, a disparu depuis la nuit du 11 au 12 décembre après avoir quitté une discothèque à Kehl, en Allemagne. Onze jours après les faits, son père déplore la lenteur du démarrage des investigations. Il demande une meilleure coordination entre les forces de police françaises et allemandes pour retrouver la trace de son fils.",
-      "contexte": "Les disparitions transfrontalières posent souvent des défis complexes en matière de coopération judiciaire et policière entre les États. L'harmonisation des procédures et la rapidité des échanges d'informations sont cruciales pour mener des recherches efficaces dans les premières heures suivant une disparition.",
-      "image": "https://www.franceinfo.fr/pictures/bAijGYfnl9vXMV0RKu1R34_z-Vc/0x231:4000x2481/432x243/filters:format(jpg)/2026/12/23/6b2c0e51b4a18407536276.jpg"
+      "date": "2026-12-23T22:28:41+01:00",
+      "resume": "Ouverte le 6 novembre, la nouvelle autoroute A69 entre Toulouse et Castres suscite des divisions parmi les automobilistes. Si certains saluent le gain de temps pour leurs trajets quotidiens, la grande majorité juge le tarif du péage trop cher et choisit de continuer à emprunter les réseaux secondaires nationaux et départementaux.",
+      "contexte": "L'acceptabilité des nouvelles infrastructures autoroutières concédées au secteur privé se heurte régulièrement à la question du coût pour les usagers modestes et aux préoccupations environnementales. Le report du trafic vers les routes secondaires illustre la recherche d'alternatives face à l'augmentation du coût de la vie et des déplacements.",
+      "image": "https://www.franceinfo.fr/pictures/pUOjwQ_YDmxDOLiYf-Z061jMj8k/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/23/6b2c3cf760678956632288.jpg"
+    },
+    {
+      "titre": "Le Français Paco Rassat remporte le slalom de Madonna di Campiglio, Clément Noël au pied du podium",
+      "lien": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/le-francais-paco-rassat-remporte-le-slalom-de-madonna-di-campiglio-clement-noel-au-pied-du-podium_8341931.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-23T22:25:30+01:00",
+      "resume": "Le skieur français Paco Rassat a remporté le slalom de Madonna di Campiglio en Italie, s'imposant lors de cette cinquième épreuve de la Coupe du monde après avoir été impérial lors de la première manche. Un autre Français, Clément Noël, a terminé la course au pied du podium.",
+      "contexte": "Le circuit de la Coupe du monde de ski alpin rassemble l'élite mondiale de la discipline à travers plusieurs épreuves techniques et de vitesse tout au long de l'hiver. Ces performances tricolores confirment la compétitivité de l'équipe de France masculine dans la spécialité exigeante du slalom.",
+      "image": "https://www.franceinfo.fr/pictures/YKmnGTV8Uiqlhcrwk4AnRC7KuWs/0x0:3072x1728/432x243/filters:format(jpg)/2026/12/23/6b2c3c153b2bf427512856.jpg"
     },
     {
       "titre": "Un homme défenestre les jumelles de 3 mois de son ex-compagne à Pantin, leur pronostic vital engagé",
       "lien": "https://www.franceinfo.fr/faits-divers/un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-a-pantin-leur-pronostic-vital-engage_8342003.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-23T21:10:49+01:00",
-      "resume": "Un homme a jeté par la fenêtre les jumelles de 3 mois de son ex-compagne à Pantin. Le pronostic vital des deux nourrissons est engagé. L'auteur des faits a été pris à partie par des riverains et a dû être hospitalisé dans un état grave.",
-      "contexte": "Ces actes de violence extrême surviennent dans le cadre de tensions intrafamiliales ou de séparations conflictuelles. La prise en charge des victimes et l'intervention des forces de l'ordre visent à sécuriser les personnes vulnérables, bien que de tels drames illustrent la difficulté de prévenir les passages à l'acte imprévisibles.",
+      "date": "2026-12-23T22:24:59+01:00",
+      "resume": "Un homme a défenestré les jumelles de 3 mois de son ex-compagne à Pantin, engageant le pronostic vital des nourrissons. L'agresseur présumé a été pris à partie par les riverains et, grièvement blessé, a dû être hospitalisé.",
+      "contexte": "Ce drame s'inscrit dans les violences intrafamiliales et conjugales, un sujet de préoccupation sociétale et judiciaire majeur en France. Les réactions spontanées de la foule témoignent de l'émotion et de l'exaspération que suscitent les violences faites aux enfants et au sein du couple.",
       "image": "https://www.franceinfo.fr/pictures/mml0z8OxU_1raeDoJxjVwYRzqhA/0x0:6000x3375/432x243/filters:format(jpg)/2026/12/23/6b2c2704b4950438080535.jpg"
     },
     {
-      "titre": "Dans le Morbihan, l'enfant placé de la communauté des gens du voyage sera hébergé chez sa tante à partir de jeudi",
-      "lien": "https://www.franceinfo.fr/faits-divers/l-enfant-place-de-la-communaute-des-gens-du-voyage-sera-heberge-chez-sa-tante-a-partir-de-jeudi-dans-le-morbihan_8341982.html#xtor=RSS-3-[lestitres]",
+      "titre": "La diplomate guyanienne Catherine Pollard nommée secrétaire générale de l'ONU par intérim",
+      "lien": "https://www.franceinfo.fr/monde/onu/la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-de-l-onu-par-interim_8342042.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-23T21:01:36+01:00",
-      "resume": "Un enfant placé, issu de la communauté des gens du voyage, sera hébergé chez sa tante dans le Morbihan à partir de ce jeudi. Ce placement initial avait été décidé après que le mineur a dénoncé des violences physiques et sexuelles au sein de son environnement familial. Cette décision fait suite à une vive contestation de la part de sa communauté d'origine.",
-      "contexte": "Le placement d'un enfant par l'Aide sociale à l'enfance est une mesure de protection prise lorsque la sécurité ou la moralité du mineur sont en danger. Ces situations créent souvent des tensions entre les services de protection de l'enfance et les familles ou communautés concernées, qui remettent en cause la légitimité de l'État dans ces décisions.",
-      "image": "https://www.franceinfo.fr/pictures/5K48Gji50vy998aicytAd94pqGI/432x243/filters:format(jpg)/2026/12/19/6b26703aa73af242859300.png"
+      "date": "2026-12-23T21:50:53+01:00",
+      "resume": "La diplomate guyanienne Catherine Pollard a été nommée secrétaire générale de l'ONU par intérim. Cette décision intervient alors que les grandes puissances disposant d'un droit de veto au Conseil de sécurité ne parviennent pas à se mettre d'accord sur le nom du successeur officiel d'Antonio Guterres.",
+      "contexte": "Les blocages institutionnels au sommet des Nations unies sont fréquents lorsque les intérêts géopolitiques des membres permanents du Conseil de sécurité divergent. Le recours à un intérim permet d'assurer la continuité administrative de l'organisation internationale en attendant un compromis diplomatique.",
+      "image": "https://www.franceinfo.fr/pictures/hom6b-UFqso47MGpB0ct1zFd1ac/0x0:4889x2750/432x243/filters:format(jpg)/2026/12/23/6b2c34180f325436656763.jpg"
     },
     {
-      "titre": "EN DIRECT, guerre en Ukraine : le premier cessez-le-feu devrait commencer mercredi à 23 heures",
-      "lien": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-cessez-le-feu-devrait-commencer-mercredi-a-23-heures_6823647_3210.html",
-      "source": "Le Monde · franceinfo",
-      "date": "2026-12-23T20:50:26+01:00",
-      "resume": "Un cessez-le-feu de courte durée est prévu en Ukraine du 24 au 26 décembre, marquant la première de trois trêves négociées entre Moscou, Kiev et Washington pour les fêtes. Le président Volodymyr Zelensky a affirmé que l'Ukraine respecterait ce silence, tout en prévenant qu'il répondrait symétriquement à toute violation russe. Cette annonce intervient alors que des bombardements nocturnes ont fait au moins dix morts dans le pays.",
-      "contexte": "Les trêves durant les conflits armés sont généralement destinées à permettre des gestes humanitaires ou des célébrations religieuses, bien qu'elles soient souvent fragiles sur le terrain. Le conflit russo-ukrainien reste marqué par une absence de solution diplomatique durable, chaque camp cherchant à maintenir une pression militaire constante.",
-      "image": "https://img.lemde.fr/2026/12/23/482/0/5787/2893/644/322/60/0/82ba4a2_ftp-1-fomxjnbeuww8-afp-e3bp96w.jpg"
+      "titre": "Plus de 46 000 faux parfums saisis : les douanes démantèlent une usine clandestine en Île-de-France",
+      "lien": "https://www.franceinfo.fr/faits-divers/police/plus-de-46-000-faux-parfums-saisis-les-douanes-demantelent-une-usine-clandestine-en-ile-de-france_8342024.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-23T21:35:45+01:00",
+      "resume": "Les douanes françaises ont démantelé le 1er décembre une usine clandestine de fabrication de parfums contrefaits au Blanc-Mesnil, en Seine-Saint-Denis. L'intervention a permis de saisir plus de 46 000 flacons remplis ainsi que 60 000 autres prêts à être étiquetés, des produits qui présentaient des risques avérés pour la santé des consommateurs.",
+      "contexte": "La contrefaçon de produits cosmétiques et de luxe représente un vaste marché lucratif pour les réseaux criminels, échappant à toute norme sanitaire et fiscale. Les saisies douanières visent à protéger les consommateurs contre des substances potentiellement toxiques ou allergènes tout en luttant contre la concurrence déloyale.",
+      "image": "https://www.franceinfo.fr/pictures/jUDcUTe_NoV9tm-aS1SOYiwx7t0/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/23/6b2c308b439be634126924.jpg"
     },
     {
-      "titre": "Appels aux SAMU, passages aux urgences : les hôpitaux franciliens sous tension avant les fêtes",
-      "lien": "https://www.lemonde.fr/societe/article/2026/12/23/appels-aux-samu-passages-aux-urgences-les-hopitaux-franciliens-sous-tension-avant-les-fetes_6824921_3224.html",
+      "titre": "La Polynésie française placée en vigilance rouge à l’approche de la dépression tropicale Zita",
+      "lien": "https://www.lemonde.fr/planete/article/2026/12/23/la-polynesie-francaise-placee-en-vigilance-rouge-a-l-approche-de-la-depression-tropicale-zita_6824922_3244.html",
       "source": "Le Monde",
-      "date": "2026-12-23T20:27:11+01:00",
-      "resume": "Les hôpitaux d'Île-de-France font face à une tension accrue à l'approche des fêtes de fin d'année en raison de la progression simultanée des épidémies de grippe, de Covid-19 et de bronchiolite. Les services de secours rapportent des records d'appels au 15, alors que la région est officiellement passée en phase épidémique pour la grippe.",
-      "contexte": "Cette situation s'explique par la saisonnalité des virus hivernaux qui saturent les capacités d'accueil des urgences. Le système de santé français subit régulièrement ces pics de fréquentation, exacerbés par des difficultés de recrutement de personnel soignant et une forte demande de soins non programmés.",
-      "image": "https://img.lemde.fr/2026/12/16/170/0/5624/2812/644/322/60/0/4f28bd7_ftp-1-ehdsjhdhegyw-afp-e2qa4nr.jpg"
-    },
-    {
-      "titre": "TCHAD : la protection des enfants reste un défi majeur",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-tchad-la-protection-des-enfants-reste-un-d%C3%A9fi-majeur",
-      "source": "France 24",
-      "date": "2026-12-23T20:03:36+01:00",
-      "resume": "Le Réseau international des femmes avocates alerte sur les difficultés d'accès à la justice pour les enfants victimes de violences au Tchad. Une enquête menée dans quatre villes du pays souligne que ces mineurs peinent à obtenir réparation malgré la gravité des faits. L'organisation appelle les autorités tchadiennes à renforcer la protection des droits de l'enfant.",
-      "contexte": "Dans de nombreux pays, la protection de l'enfance est entravée par des carences juridiques, un manque de moyens des institutions judiciaires ou des pesanteurs socioculturelles. L'action des ONG est déterminante pour documenter ces violations et faire pression sur les gouvernements afin qu'ils respectent leurs engagements internationaux.",
-      "image": "https://s.france24.com/media/display/fd2c5a14-ff01-11f1-9646-b345180e84f4/w:1024/p:16x9/Couv-TCHAD-Protection-enfants.jpg"
-    },
-    {
-      "titre": "Le stade, espace de lutte féministe en Iran",
-      "lien": "https://www.franceinfo.fr/monde/iran/le-stade-espace-de-lutte-feministe-en-iran_8341637.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-23T20:00:02+01:00",
-      "resume": "En Iran, l'accès des femmes aux stades de football demeure un sujet de lutte féministe sous étroite surveillance. Bien que leur présence soit autorisée depuis 2019, à la suite de la mort d'une supportrice surnommée la « Blue Girl », les spectatrices restent soumises au contrôle strict de la police des mœurs.",
-      "contexte": "Le droit des femmes à assister à des événements sportifs est devenu un symbole des revendications pour les libertés individuelles en Iran. Cette question cristallise l'opposition entre une partie de la population qui réclame davantage de droits et un régime conservateur qui impose des règles strictes sur la mixité et l'apparence publique des femmes.",
-      "image": "https://www.franceinfo.fr/pictures/JlF6S1Y5LkXzohoH9if6ybgX1Uo/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/23/6b2be04ae2aae381894355.jpg"
-    },
-    {
-      "titre": "\"Cela me met en danger réel\" : pourquoi le vol de données visant la Commission de la carte de presse inquiète de nombreux journalistes",
-      "lien": "https://www.franceinfo.fr/economie/medias/cela-me-met-en-danger-reel-pourquoi-le-vol-de-donnees-de-la-commission-de-la-carte-de-presse-inquiete-de-nombreux-journalistes_8341526.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-23T19:45:45+01:00",
-      "resume": "La Commission de la carte de presse (CCIJP) a été victime d'une cyberattaque ayant entraîné la publication en ligne de dizaines de milliers de données personnelles de journalistes. Un suspect a été interpellé mardi par la section de lutte contre la cybercriminalité du parquet de Paris. Les victimes expriment de vives inquiétudes quant à leur sécurité personnelle suite à cette fuite.",
-      "contexte": "Le piratage de données sensibles visant des institutions ou des professions exposées, comme les journalistes, illustre la vulnérabilité croissante des bases de données numériques. Ces attaques visent souvent à déstabiliser les organisations ou à exercer des pressions sur les individus concernés.",
-      "image": "https://www.franceinfo.fr/pictures/sLyTtUO26MJfsiKLT2bmnOmLTns/0x264:8256x4908/432x243/filters:format(jpg)/2026/12/23/6b2bed9d552d5170426171.jpg"
-    },
-    {
-      "titre": "Passionné de jazz, chanteur, compositeur… La musique, l'autre passion de Clint Eastwood",
-      "lien": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/passionne-de-jazz-chanteur-compositeur-la-musique-l-autre-passion-de-clint-eastwood_8341253.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-23T19:44:55+01:00",
-      "resume": "L'acteur et réalisateur Clint Eastwood est également un musicien accompli, passionné de jazz et de blues. Il a composé la bande originale de plusieurs de ses propres films, révélant une facette artistique souvent méconnue du grand public derrière sa carrière cinématographique oscarisée.",
-      "contexte": "La polyvalence artistique de grandes figures du cinéma permet souvent d'enrichir l'identité d'une œuvre par une cohérence entre le visuel et le sonore. Cette passion souligne l'influence des racines culturelles du jazz américain dans l'imaginaire des créateurs hollywoodiens.",
-      "image": "https://www.franceinfo.fr/pictures/dWJ93ssbK9dDqKXao-nA9yJ2-Cs/0x107:1370x878/432x243/filters:format(jpg)/2026/12/23/6b2b9b138696a965660459.jpg"
-    },
-    {
-      "titre": "\"Cela nous fait rire\" : des Russes hissent le drapeau soviétique à la frontière lituanienne avec Kaliningrad",
-      "lien": "https://www.franceinfo.fr/monde/russie/cela-nous-fait-rire-des-russes-hissent-le-drapeau-sovietique-a-la-frontiere-lituanienne-avec-kaliningrad_8341592.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-23T19:44:01+01:00",
-      "resume": "Des habitants russes ont hissé un drapeau soviétique à la frontière lituanienne, près de l'enclave de Kaliningrad, provoquant une réaction des riverains lituaniens qui ont déployé des drapeaux ukrainiens et nationaux. La ville frontalière de Vistytis est devenue le théâtre de ce face-à-face symbolique entre les deux nations.",
-      "contexte": "Ces tensions symboliques aux frontières reflètent les inquiétudes sécuritaires des pays baltes face à la politique étrangère russe, particulièrement depuis le début du conflit en Ukraine. Le drapeau soviétique est perçu par les pays voisins comme un signe d'impérialisme et de menace territoriale.",
-      "image": "https://www.franceinfo.fr/pictures/Naaqi1Uj-bswg2wEMCSdpKKh1ao/0x33:638x391/432x243/filters:format(jpg)/2026/12/23/6b2bdc963873a636394156.jpg"
-    },
-    {
-      "titre": "Le projet d’avis portant dérogation d’usage d’un insecticide « tueur d’abeilles » suscite la controverse",
-      "lien": "https://www.lemonde.fr/planete/article/2026/12/23/le-projet-d-avis-portant-derogation-d-usage-d-un-insecticide-tueur-d-abeilles-suscite-la-controverse_6824916_3244.html",
-      "source": "Le Monde",
-      "date": "2026-12-23T19:29:43+01:00",
-      "resume": "L'Agence nationale de sécurité sanitaire (Anses) a lancé une consultation publique sur un projet de dérogation autorisant l'usage de la flupyradifurone, un insecticide, pour le traitement des semences de betteraves à sucre. Cette décision suscite une controverse en raison du classement de cette substance parmi les produits dits « tueurs d'abeilles ».",
-      "contexte": "Le recours aux pesticides est au cœur d'un débat entre les besoins de productivité du secteur agricole, notamment pour la filière sucrière, et les enjeux de préservation de la biodiversité. La réglementation européenne et française cherche régulièrement à restreindre l'usage de ces produits pour protéger les pollinisateurs, tout en gérant les pressions des agriculteurs face aux parasites.",
-      "image": "https://img.lemde.fr/2026/12/22/607/0/5200/2600/644/322/60/0/95b1ca7_upload-1-zxtyxfnk1hxs-bios-2578147.jpg"
+      "date": "2026-12-23T21:29:23+01:00",
+      "resume": "La Polynésie française a été placée en vigilance rouge en raison de l'approche de la dépression tropicale Zita. Quatre atolls de cette collectivité d'outre-mer de l'océan Pacifique sont directement menacés par des vents violents, des pluies intenses et un risque élevé de submersion marine.",
+      "contexte": "Les îles du Pacifique Sud sont particulièrement exposées aux phénomènes météorologiques extrêmes lors de la saison des cyclones et des tempêtes tropicales. La vigilance rouge permet de déclencher les mesures d'urgence pour sécuriser les populations et limiter les dégâts matériels face aux risques d'inondation et de vagues submersives.",
+      "image": "https://img.lemde.fr/2025/06/26/250/0/3000/1500/644/322/60/0/f9f4daa_upload-1-ljq0omnzpfie-frame-43.jpg"
     }
   ],
   "culture": [
@@ -276,98 +267,98 @@
   ],
   "quiz_jour": [
     {
-      "id": "b7cc7e6496",
+      "id": "9e8dd2987f",
       "date": "2026-12-23",
       "type": "actu",
-      "question": "Dans quel pays se trouvait la discothèque qu'a quittée le jeune Luka avant sa disparition ?",
+      "question": "Quel événement a précédé le début de la trêve de Noël entre la Russie et l'Ukraine ?",
       "choix": [
-        "En Espagne",
-        "En Allemagne",
-        "En Suisse",
-        "En Belgique"
+        "Une ultime journée de bombardements massifs russes",
+        "Une médiation réussie de l'Union européenne",
+        "Le retrait total des troupes des deux camps",
+        "Un accord de paix définitif signé à Genève"
+      ],
+      "reponse": 0,
+      "explication": "La trêve a été précédée par des frappes de missiles russes sur Kiev et d'autres régions ukrainiennes.",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/N1dov1UfvVigkE_ZTu39dLokdEI/0x312:5992x3682/432x243/filters:format(jpg)/2026/12/23/6b2c4a1332bf3292420837.jpg"
+    },
+    {
+      "id": "5c8510bab1",
+      "date": "2026-12-23",
+      "type": "actu",
+      "question": "Dans quel pays se trouve la célèbre cité historique de Samarcande ?",
+      "choix": [
+        "Au Kazakhstan",
+        "En Ouzbékistan",
+        "Au Tadjikistan",
+        "Au Turkménistan"
       ],
       "reponse": 1,
-      "explication": "Luka a quitté une discothèque située à Kehl, en Allemagne, avant de disparaître.",
-      "lien": "https://www.franceinfo.fr/faits-divers/onze-jours-apres-la-disparition-de-luka-pres-de-strasbourg-a-la-sortie-d-une-discotheque-ou-en-est-l-enquete_8341235.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/bAijGYfnl9vXMV0RKu1R34_z-Vc/0x231:4000x2481/432x243/filters:format(jpg)/2026/12/23/6b2c0e51b4a18407536276.jpg"
+      "explication": "Samarcande est une cité ouzbèke emblématique de la Route de la soie.",
+      "lien": "https://www.franceinfo.fr/economie/tourisme/samarcande-la-cite-ouzbeke-de-la-route-de-la-soie-aux-mille-couleurs_8342084.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/zghVz2_sMO4F-hL8DsYJP5Ve7gI/211x0:1315x621/432x243/filters:format(jpg)/2026/12/23/6b2c46ee6e14b344133890.jpg"
     },
     {
-      "id": "ec084a1dfe",
+      "id": "a28b727c3b",
       "date": "2026-12-23",
       "type": "actu",
-      "question": "Quel âge avaient les jumelles défenestrées à Pantin par l'ex-compagnon de leur mère ?",
+      "question": "Combien de morts a fait la première épidémie d'Ebola au Kenya avant qu'elle ne soit déclarée terminée ?",
       "choix": [
-        "6 mois",
-        "1 an",
-        "3 mois",
-        "1 mois"
+        "Zéro mort",
+        "Cinquante morts",
+        "Deux morts",
+        "Quinze morts"
       ],
       "reponse": 2,
-      "explication": "L'homme a jeté par la fenêtre les jumelles de 3 mois de son ex-compagne.",
-      "lien": "https://www.franceinfo.fr/faits-divers/un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-a-pantin-leur-pronostic-vital-engage_8342003.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/mml0z8OxU_1raeDoJxjVwYRzqhA/0x0:6000x3375/432x243/filters:format(jpg)/2026/12/23/6b2c2704b4950438080535.jpg"
+      "explication": "Cette première vague de la maladie au Kenya s'est soldée par un total de deux décès.",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261223-le-kenya-d%C3%A9clare-la-fin-de-la-premi%C3%A8re-%C3%A9pid%C3%A9mie-d-ebola-sur-son-sol",
+      "image": "https://s.france24.com/media/display/8aede0a4-ff19-11f1-af05-b345180e84f4/w:1024/p:16x9/capture-2f314f74-1.png"
     },
     {
-      "id": "dad181579e",
+      "id": "a7bd5878e5",
       "date": "2026-12-23",
       "type": "actu",
-      "question": "Quelle est la durée prévue du premier cessez-le-feu négocié en Ukraine pour les fêtes ?",
+      "question": "Quel skieur français a remporté le slalom de Madonna di Campiglio en Italie ?",
       "choix": [
-        "Du 30 décembre au 1er janvier",
-        "Du 20 au 22 décembre",
-        "Du 25 au 31 décembre",
-        "Du 24 au 26 décembre"
+        "Paco Rassat",
+        "Cyprien Sarrazin",
+        "Alexis Pinturault",
+        "Clément Noël"
       ],
-      "reponse": 3,
-      "explication": "Un cessez-le-feu est prévu du 24 au 26 décembre en Ukraine.",
-      "lien": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-cessez-le-feu-devrait-commencer-mercredi-a-23-heures_6823647_3210.html",
-      "image": "https://img.lemde.fr/2026/12/23/482/0/5787/2893/644/322/60/0/82ba4a2_ftp-1-fomxjnbeuww8-afp-e3bp96w.jpg"
+      "reponse": 0,
+      "explication": "Paco Rassat s'est imposé lors de cette épreuve après une première manche maîtrisée.",
+      "lien": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/le-francais-paco-rassat-remporte-le-slalom-de-madonna-di-campiglio-clement-noel-au-pied-du-podium_8341931.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/YKmnGTV8Uiqlhcrwk4AnRC7KuWs/0x0:3072x1728/432x243/filters:format(jpg)/2026/12/23/6b2c3c153b2bf427512856.jpg"
     },
     {
-      "id": "6361c23303",
+      "id": "98678d9448",
       "date": "2026-12-23",
       "type": "actu",
-      "question": "En quelle année l'accès des femmes aux stades de football a-t-il été officiellement autorisé en Iran ?",
+      "question": "Quel est le nom de la dépression tropicale qui a menacé la Polynésie française, entraînant une vigilance rouge ?",
       "choix": [
-        "2015",
-        "2021",
-        "2019",
-        "2017"
+        "Zita",
+        "Tamarua",
+        "Melina",
+        "Garance"
       ],
-      "reponse": 2,
-      "explication": "La présence des femmes dans les stades iraniens est autorisée depuis 2019, après la mort d'une supportrice.",
-      "lien": "https://www.franceinfo.fr/monde/iran/le-stade-espace-de-lutte-feministe-en-iran_8341637.html#xtor=RSS-3-%5Bmonde%5D",
-      "image": "https://www.franceinfo.fr/pictures/JlF6S1Y5LkXzohoH9if6ybgX1Uo/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/23/6b2be04ae2aae381894355.jpg"
+      "reponse": 0,
+      "explication": "La Polynésie française a été placée en vigilance rouge à l'approche de la dépression tropicale Zita.",
+      "lien": "https://www.lemonde.fr/planete/article/2026/12/23/la-polynesie-francaise-placee-en-vigilance-rouge-a-l-approche-de-la-depression-tropicale-zita_6824922_3244.html",
+      "image": "https://img.lemde.fr/2025/06/26/250/0/3000/1500/644/322/60/0/f9f4daa_upload-1-ljq0omnzpfie-frame-43.jpg"
     },
     {
-      "id": "51b6a4747b",
-      "date": "2026-12-23",
-      "type": "actu",
-      "question": "Quel insecticide fait l'objet d'une controverse en raison d'un projet de dérogation pour les semences de betteraves ?",
-      "choix": [
-        "La deltaméthrine",
-        "L'imidaclopride",
-        "Le glyphosate",
-        "La flupyradifurone"
-      ],
-      "reponse": 3,
-      "explication": "La controverse concerne la flupyradifurone, classée parmi les produits dits 'tueurs d'abeilles'.",
-      "lien": "https://www.lemonde.fr/planete/article/2026/12/23/le-projet-d-avis-portant-derogation-d-usage-d-un-insecticide-tueur-d-abeilles-suscite-la-controverse_6824916_3244.html",
-      "image": "https://img.lemde.fr/2026/12/22/607/0/5200/2600/644/322/60/0/95b1ca7_upload-1-zxtyxfnk1hxs-bios-2578147.jpg"
-    },
-    {
-      "id": "1b8aeb8d60",
+      "id": "c70ad9f74b",
       "date": "2026-12-23",
       "type": "culture",
-      "question": "Quelle zone du cerveau abrite l'horloge interne qui pilote le rythme circadien ?",
+      "question": "Quelle zone du cerveau pilote l'horloge interne qui régule le rythme circadien ?",
       "choix": [
-        "L'amygdale",
-        "Le noyau suprachiasmatique",
         "Le cervelet",
-        "L'hippocampe"
+        "L'amygdale",
+        "L'hippocampe",
+        "Le noyau suprachiasmatique"
       ],
-      "reponse": 1,
-      "explication": "Ce mécanisme est piloté par une horloge interne située dans le noyau suprachiasmatique.",
+      "reponse": 3,
+      "explication": "Le rythme circadien est piloté par une horloge interne située dans le noyau suprachiasmatique.",
       "lien": "",
       "image": ""
     },
@@ -377,13 +368,13 @@
       "type": "culture",
       "question": "En quelle année le traité de Verdun a-t-il partagé l'Empire carolingien ?",
       "choix": [
-        "843",
-        "768",
+        "732",
         "800",
+        "843",
         "987"
       ],
-      "reponse": 0,
-      "explication": "Le traité de Verdun a été conclu en 843 entre les petits-fils de Charlemagne.",
+      "reponse": 2,
+      "explication": "Conclu en 843, le traité de Verdun organise le partage de l'Empire carolingien entre les petits-fils de Charlemagne.",
       "lien": "",
       "image": ""
     }
