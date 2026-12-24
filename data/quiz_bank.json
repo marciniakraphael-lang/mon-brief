@@ -1,111 +1,6 @@
 {
   "questions": [
     {
-      "id": "ba8b1bb6e1",
-      "date": "2026-11-06",
-      "type": "actu",
-      "question": "Quelle organisation est à l'origine de l'installation illégale aux portes de Gaza ?",
-      "choix": [
-        "L'armée israélienne",
-        "L'organisation Nachala",
-        "L'ONU",
-        "Une association humanitaire"
-      ],
-      "reponse": 1,
-      "explication": "L'article précise que l'avant-poste illégal est rattaché à l'organisation extrémiste de droite Nachala.",
-      "lien": "https://www.franceinfo.fr/monde/palestine/gaza/un-avant-poste-israelien-illegal-aux-portes-de-gaza_8271275.html#xtor=RSS-3-%5Bgeneral%5D"
-    },
-    {
-      "id": "4780c0f057",
-      "date": "2026-11-06",
-      "type": "actu",
-      "question": "Pour quel film le réalisateur Sebastián Lelio a-t-il reçu un Oscar en 2017 ?",
-      "choix": [
-        "Une vie chilienne",
-        "Une femme fantastique",
-        "Le cinéma contemporain",
-        "Gloria"
-      ],
-      "reponse": 1,
-      "explication": "L'article mentionne explicitement que Sebastián Lelio a été oscarisé en 2017 pour son film 'Une femme fantastique'.",
-      "lien": "https://www.franceinfo.fr/culture/cinema/le-realisateur-chilien-sebastian-lelio-oscarise-pour-une-femme-fantastique-est-mort-a-l-age-de-52-ans_8271482.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "63472610f8",
-      "date": "2026-11-06",
-      "type": "actu",
-      "question": "Quel constructeur a livré le nouveau TGV de nouvelle génération à la SNCF ?",
-      "choix": [
-        "Siemens",
-        "Bombardier",
-        "Alstom",
-        "Thales"
-      ],
-      "reponse": 2,
-      "explication": "Il est indiqué dans l'article que le train a été livré par l'entreprise Alstom.",
-      "lien": "https://www.lemonde.fr/economie/article/2026/11/06/a-bord-du-tgv-nouvelle-generation-entre-paris-et-marseille-un-train-repense-de-a-a-z-a-la-capacite-accrue-et-moins-gourmand-en-energie_6807856_3234.html"
-    },
-    {
-      "id": "22e3d6e892",
-      "date": "2026-11-06",
-      "type": "actu",
-      "question": "Quel président est à l'origine de l'intervention des forces salvadoriennes en Haïti ?",
-      "choix": [
-        "Le chef des gangs",
-        "Nayib Bukele",
-        "Un président européen",
-        "Un dirigeant local haïtien"
-      ],
-      "reponse": 1,
-      "explication": "L'article précise que le déploiement des troupes salvadoriennes est mené sous l'impulsion du président Nayib Bukele.",
-      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261106-ha%C3%AFti-depuis-arriv%C3%A9e-forces-salvadoriennes-gangs-semblent-paniqu%C3%A9s"
-    },
-    {
-      "id": "c50af3b485",
-      "date": "2026-11-06",
-      "type": "culture",
-      "question": "Quelle est l'origine du mot « poubelle » ?",
-      "choix": [
-        "Le nom d'un préfet de la Seine du XIXe siècle",
-        "Le nom d'une ville française célèbre pour son hygiène",
-        "Une abréviation de 'pour les bennes'",
-        "Un terme latin signifiant 'déchet'"
-      ],
-      "reponse": 0,
-      "explication": "Le terme vient d'Eugène Poubelle, préfet de la Seine, qui a rendu obligatoire l'usage de récipients pour les ordures en 1883.",
-      "lien": ""
-    },
-    {
-      "id": "9a632007c8",
-      "date": "2026-11-06",
-      "type": "culture",
-      "question": "Quel est l'objectif principal de l'invention du format PDF par Adobe ?",
-      "choix": [
-        "Permettre la modification collaborative en ligne",
-        "Chiffrer les documents confidentiels",
-        "Garantir un affichage identique sur tous les systèmes",
-        "Réduire la taille des fichiers images"
-      ],
-      "reponse": 2,
-      "explication": "Le format PDF a été conçu pour être universel et figer la mise en page d'un document afin qu'il s'affiche de la même manière sur n'importe quel ordinateur.",
-      "lien": ""
-    },
-    {
-      "id": "40f78b2977",
-      "date": "2026-11-06",
-      "type": "actu",
-      "question": "Dans quel pays le pape Léon XIV a-t-il entamé sa tournée en Amérique latine ?",
-      "choix": [
-        "En Uruguay",
-        "En Argentine",
-        "Au Chili",
-        "Au Brésil"
-      ],
-      "reponse": 0,
-      "explication": "Le pape Léon XIV a entamé sa tournée par une visite en Uruguay, à Montevideo.",
-      "lien": "https://www.lemonde.fr/international/article/2026/11/06/voyage-de-leon-xiv-en-amerique-latine-en-uruguay-le-pape-evoque-sa-maladie-pour-defendre-des-soins-accessibles-a-chacun_6807867_3210.html"
-    },
-    {
       "id": "bbf4a80553",
       "date": "2026-11-06",
       "type": "actu",
@@ -9564,6 +9459,118 @@
       ],
       "reponse": 1,
       "explication": "La monnaie fiduciaire ne possède pas de contrepartie matérielle directe (comme l'or) : sa valeur découle entièrement de la confiance que les agents économiques placent dans l'institution émettrice.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "501a277cda",
+      "date": "2026-12-24",
+      "type": "actu",
+      "question": "Au Sénégal, quel motif a conduit l'Ofnac à ouvrir une enquête après les déclarations d'Ousmane Sonko ?",
+      "choix": [
+        "Une tentative de corruption subie par Ousmane Sonko lorsqu'il était Premier ministre",
+        "Une fraude électorale lors des récentes législatives",
+        "Un détournement de fonds au ministère des Finances",
+        "L'attribution illégale de marchés publics à une entreprise étrangère"
+      ],
+      "reponse": 0,
+      "explication": "Ousmane Sonko a affirmé avoir fait l'objet d'une tentative de corruption lorsqu'il était Premier ministre pour faciliter l'adoption de lois, ce qui a déclenché l'ouverture d'une enquête par l'Ofnac.",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261224-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-anti-corruption-apr%C3%A8s-des-propos-d-ousmane-sonko",
+      "image": "https://s.france24.com/media/display/a4ce7030-ffdf-11f1-8a5d-dda51d11c6f2/w:1024/p:16x9/capture-67d0f293-1.png"
+    },
+    {
+      "id": "8726f472c7",
+      "date": "2026-12-24",
+      "type": "actu",
+      "question": "Pour quelle raison le paiement en ligne des contraventions a-t-il été suspendu à titre conservatoire par le ministère de l'Intérieur ?",
+      "choix": [
+        "Une panne matérielle sur les serveurs informatiques",
+        "Une décision de justice suite à un recours citoyen",
+        "Une suspicion de cyberattaque et de fuite de données visant l'ANTAI",
+        "Un changement d'opérateur bancaire pour le Trésor public"
+      ],
+      "reponse": 2,
+      "explication": "Le service a été suspendu suite à des soupçons de cyberattaque et de fuite de données pouvant concerner jusqu'à 2,7 millions de références d'amendes gérées par l'ANTAI.",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/gxsqq5zMixw2BdpqgjJLNOh1whI/0x326:5000x3139/432x243/filters:format(jpg)/2026/12/22/6b2aa0fa7e849732482935.jpg"
+    },
+    {
+      "id": "9788ef6d28",
+      "date": "2026-12-24",
+      "type": "actu",
+      "question": "Dans quel pays asiatique les célébrations de Noël ont-elles la particularité de commencer dès le mois de septembre ?",
+      "choix": [
+        "En Corée du Sud",
+        "Aux Philippines",
+        "Au Vietnam",
+        "Au Japon"
+      ],
+      "reponse": 1,
+      "explication": "Aux Philippines, qui regroupent la plus importante communauté catholique d'Asie, les festivités de Noël commencent dès le mois de septembre et peuvent durer jusqu'en janvier.",
+      "lien": "https://www.franceinfo.fr/decouverte/noel/quatre-mois-c-est-trop-court-aux-philippines-le-noel-le-plus-long-du-monde-commence-en-septembre_8343410.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/UE_8Z5G2fFgQMpbi3CQt_WizFxQ/0x1:1120x631/432x243/filters:format(jpg)/2026/12/24/6b2d79c1d6ea8279402169.jpg"
+    },
+    {
+      "id": "5d41c83118",
+      "date": "2026-12-24",
+      "type": "actu",
+      "question": "Quel grand magasin parisien a annoncé sa fermeture définitive fin décembre avant son placement en liquidation judiciaire ?",
+      "choix": [
+        "Le BHV Marais",
+        "Le Bon Marché",
+        "Les Galeries Lafayette",
+        "Le Printemps Haussmann"
+      ],
+      "reponse": 0,
+      "explication": "Le BHV Marais et son antenne de Parly 2 ferment définitivement leurs portes le 27 décembre au soir après avoir été placés en redressement puis en liquidation judiciaire.",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html",
+      "image": "https://img.lemde.fr/2026/12/24/625/0/7490/3745/644/322/60/0/f0d9b94_upload-1-h4iyc8suas0s-afp-20251006-77uy8g3-v1-highres-franceeconomy.jpg"
+    },
+    {
+      "id": "815a67a1b9",
+      "date": "2026-12-24",
+      "type": "actu",
+      "question": "Pour traiter quelle maladie la patiente Valérie Paecht a-t-elle obtenu un accès accéléré au Rasonque ?",
+      "choix": [
+        "La sclérose en plaques",
+        "La maladie d'Alzheimer",
+        "Le cancer du pancréas",
+        "La leucémie myéloïde"
+      ],
+      "reponse": 2,
+      "explication": "Valérie Paecht est atteinte d'un cancer du pancréas et a obtenu un accord pour accéder à cette molécule novatrice suite à un appel public.",
+      "lien": "https://www.franceinfo.fr/sante/cancer/je-n-arrive-pas-a-realiser-valerie-paecht-atteinte-d-un-cancer-du-pancreas-va-recevoir-un-acces-accelere-au-rasonque_8343386.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/yhGC8Uj6c218C8LL3GGOkGpN7RI/3x0:1085x609/432x243/filters:format(jpg)/2026/12/24/6b2d723e1dcb9021701558.jpg"
+    },
+    {
+      "id": "f106f934bc",
+      "date": "2026-12-24",
+      "type": "culture",
+      "question": "Quelle célèbre structure destinée à préserver la biodiversité végétale face aux catastrophes se trouve sur l'archipel norvégien du Svalbard ?",
+      "choix": [
+        "Le Conservatoire mondial des forêts",
+        "La Banque arctique de pollen",
+        "L'Herbier polaire international",
+        "La Réserve mondiale de semences"
+      ],
+      "reponse": 3,
+      "explication": "L'archipel du Svalbard abrite la Réserve mondiale de semences, une chambre forte enterrée dans la glace afin de stocker des graines de cultures vivrières du monde entier.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "13ded9b581",
+      "date": "2026-12-24",
+      "type": "culture",
+      "question": "D'après la tradition historique, quel messager grec a inspiré la création de la course du marathon ?",
+      "choix": [
+        "Phidippidès",
+        "Léonidas",
+        "Thémistocle",
+        "Miltiade"
+      ],
+      "reponse": 0,
+      "explication": "Selon la légende, Phidippidès aurait couru de Marathon à Athènes pour annoncer la victoire militaire contre les Perses, inspirant ainsi l'épreuve sportive moderne.",
       "lien": "",
       "image": ""
     }

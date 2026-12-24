@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "mode": "evening",
-  "updated": "2026-12-24T21:26:49.702412+01:00",
+  "updated": "2026-12-24T23:33:59.749432+01:00",
   "deja_presente": [
     {
       "titre": "Mort de Clint Eastwood : \"Il faisait le pont entre le cinéma classique hollywoodien et le cinéma moderne\", affirme le patron du festival de Cannes",
@@ -128,27 +128,81 @@
       "titre": "Aux États-Unis, une tempête gâche la fête",
       "lien": "https://www.franceinfo.fr/monde/usa/aux-etats-unis-une-tempete-gache-la-fete_8343416.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "franceinfo Monde",
-      "date": "2026-12-24T21:13:15+01:00",
-      "resume": "Une violente tempête de neige s'abat sur le nord des États-Unis depuis plusieurs jours en pleine période de Noël. Les conditions de blizzard perturbent lourdement la circulation routière ainsi que les liaisons aériennes à travers la région. Ces intempéries hivernales viennent contrarier les déplacements de nombreux voyageurs durant les fêtes de fin d'année.",
-      "contexte": "Durant la fin d'année, les réseaux de transport américains connaissent un pic de fréquentation annuel, ce qui rend toute perturbation météorologique particulièrement critique pour des millions d'usagers. Les épisodes de blizzard polaire entraînent fréquemment des annulations massives de vols et des risques majeurs pour la sécurité routière. De tels événements climatiques mobilisent d'importants moyens de déneigement et d'assistance pour maintenir en état les infrastructures vitales.",
+      "date": "2026-12-24T23:00:49+01:00",
+      "resume": "Le nord des États-Unis subit depuis plusieurs jours une tempête de neige hivernale d'une grande ampleur. Ce blizzard perturbe fortement les réseaux de transport routiers et aériens en plein milieu des fêtes de Noël. Les conditions météorologiques extrêmes compliquent grandement les déplacements de millions de voyageurs à travers le pays.",
+      "contexte": "Les vagues de grand froid et les tempêtes hivernales frappent régulièrement le continent nord-américain en raison de descentes d'air polaire venues du Canada. Ces épisodes provoquent fréquemment des coupures de courant et la paralysie des hubs aéroportuaires à des moments critiques de l'année. La gestion des infrastructures face à ces phénomènes météorologiques intenses constitue un enjeu logistique récurrent pour les autorités locales et fédérales.",
       "image": "https://www.franceinfo.fr/pictures/P8pi52gPEsNhiq9tXjMlWcEQrFY/0x8:1506x855/432x243/filters:format(jpg)/2026/12/24/6b2d7ca2315fb535175171.jpg"
+    },
+    {
+      "titre": "L'ONU sert-elle encore à quelque chose ?",
+      "lien": "https://www.franceinfo.fr/monde/onu/l-onu-sert-elle-encore-a-quelque-chose_8343398.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-24T22:40:24+01:00",
+      "resume": "L'Organisation des Nations unies voit son rôle et son efficacité de plus en plus remis en question à l'échelle internationale. L'année 2026 est devenue la période ayant enregistré le plus grand nombre de conflits dans le monde depuis la création de l'institution. Parallèlement, les désaccords quasi constants entre puissances comme les États-Unis, la Chine et la Russie paralysent les processus décisionnels.",
+      "contexte": "Le Conseil de sécurité de l'ONU est régulièrement bloqué par le droit de veto détenu par ses membres permanents, ce qui empêche l'adoption de résolutions contraignantes face aux crises armées. Cette paralysie alimente les critiques sur l'obsolescence d'une architecture multilatérale issue de l'après-Seconde Guerre mondiale. Sans réformes profondes de son fonctionnement, l'organisation peine à s'imposer comme un arbitre crédible pour maintenir la paix mondiale.",
+      "image": "https://www.franceinfo.fr/pictures/uqGBq-8wP9ldbvfry4u0YdvTI0c/88x0:1448x765/432x243/filters:format(jpg)/2026/12/24/6b2d770bed8f5398034721.jpg"
+    },
+    {
+      "titre": "Guerre en Ukraine : un Noël particulier sur le front",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-noel-particulier-sur-le-front_8343383.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-24T22:29:23+01:00",
+      "resume": "Un cessez-le-feu est entré en vigueur entre l'Ukraine et la Russie depuis le mercredi 23 décembre, à l'occasion de Noël. Bien que qualifiée de particulièrement fragile, cette trêve apporte un soulagement moral aux soldats mobilisés sur la ligne de front. Les combats s'interrompent ainsi provisoirement après plusieurs mois d'affrontements continus.",
+      "contexte": "Les trêves temporaires conclues pour des célébrations religieuses sont souvent précaires et ne préjugent pas d'une reprise pérenne du dialogue de paix. Elles offrent néanmoins un répit logistique et psychologique indispensable aux combattants déployés dans des conditions hivernales très rudes. Le respect de cet arrêt des hostilités sera scruté de près pour évaluer la capacité des deux parties à honorer des accords de terrain plus larges.",
+      "image": "https://www.franceinfo.fr/pictures/ZoaJGykW26BCZPkh6_rtamnEzgs/6x0:1462x819/432x243/filters:format(jpg)/2026/12/24/6b2d6e8805be1141116371.jpg"
+    },
+    {
+      "titre": "Sénégal: l'Ofnac ouvre une enquête anti-corruption après des propos d'Ousmane Sonko",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261224-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-anti-corruption-apr%C3%A8s-des-propos-d-ousmane-sonko",
+      "source": "France 24",
+      "date": "2026-12-24T22:25:59+01:00",
+      "resume": "Au Sénégal, l'Office national de lutte contre la corruption (Ofnac) a ouvert une enquête visant des faits dénoncés par Ousmane Sonko. Lors d'une conférence de presse mardi, l'actuel président de l'Assemblée nationale a affirmé avoir subi une tentative de corruption lorsqu'il occupait le poste de Premier ministre afin de faciliter l'adoption de textes de loi. Il a annoncé jeudi avoir saisi officiellement l'organisme en lui transmettant l'identité du corrupteur présumé.",
+      "contexte": "La lutte contre la corruption et pour la transparence des institutions constituait l'un des engagements majeurs portés par Ousmane Sonko lors de son accession au pouvoir. En saisissant l'Ofnac, le dirigeant cherche à démontrer l'effectivité des mécanismes de contrôle de l'État sénégalais face aux pratiques illicites. Cette procédure judiciaire pourrait également raviver les tensions politiques intérieures si des figures influentes venaient à être mises en cause.",
+      "image": "https://s.france24.com/media/display/a4ce7030-ffdf-11f1-8a5d-dda51d11c6f2/w:1024/p:16x9/capture-67d0f293-1.png"
+    },
+    {
+      "titre": "Le paiement en ligne des contraventions est suspendu \"à titre conservatoire\" après une suspicion de cyberattaque, annonce le ministère de l'Intérieur",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-24T22:09:06+01:00",
+      "resume": "Le ministère de l'Intérieur a annoncé la suspension à titre conservatoire du paiement en ligne des contraventions. Cette décision fait suite à une suspicion de cyberattaque et de fuite de données ciblant l'Agence nationale de traitement automatisé des infractions (ANTAI). Selon les informations communiquées, jusqu'à 2,7 millions de références d'amendes pourraient être affectées par cet incident.",
+      "contexte": "La coupure temporaire d'un service public numérique vise généralement à circonscrire une faille et à empêcher l'exfiltration de données personnelles sensibles. Les cyberattaques ciblant les institutions étatiques représentent une menace croissante pour la sécurité des usagers et la continuité des services administratifs. L'analyse technique devra déterminer l'ampleur exacte de la fuite pour rétablir une plateforme sécurisée.",
+      "image": "https://www.franceinfo.fr/pictures/gxsqq5zMixw2BdpqgjJLNOh1whI/0x326:5000x3139/432x243/filters:format(jpg)/2026/12/22/6b2aa0fa7e849732482935.jpg"
+    },
+    {
+      "titre": "\"Je me suis senti extrêmement seul et impuissant\" : Ivan, victime d'une \"violente agression homophobe\" à Paris",
+      "lien": "https://france3-regions.franceinfo.fr/paris-ile-de-france/temoignage-je-me-suis-senti-extremement-seul-et-impuissant-ivan-victime-d-une-violente-agression-homophobe-a-paris-3471296.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-24T22:04:07+01:00",
+      "resume": "Un homme de 32 ans nommé Ivan a été victime d'une violente agression près de la place de la République à Paris, dans la nuit du samedi 19 décembre. Pris pour cible à plusieurs reprises par un individu inconnu, il a perdu deux dents et souffre de nombreux hématomes. La victime a précisé que son agresseur lui avait proféré plusieurs insultes homophobes au cours de l'attaque.",
+      "contexte": "Les agressions à caractère homophobe demeurent une préoccupation constante pour les associations et les forces de l'ordre dans les grandes métropoles. L'espace public nocturne est souvent le théâtre de passages à l'acte violents ciblant la communauté LGBT+. Ces faits rappellent l'importance du dépôt de plainte et de la qualification aggravante des délits commis en raison de l'orientation sexuelle.",
+      "image": "https://www.franceinfo.fr/pictures/c6dNBvQLgyRxJ27tTB-9QPb3Kd8/432x243/filters:format(jpg)/2026/12/24/6b2d54da0d8a0701871229.jpg"
     },
     {
       "titre": "\"Quatre mois, c'est trop court\" : aux Philippines, le Noël le plus long du monde commence en septembre",
       "lien": "https://www.franceinfo.fr/decouverte/noel/quatre-mois-c-est-trop-court-aux-philippines-le-noel-le-plus-long-du-monde-commence-en-septembre_8343410.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "franceinfo Monde",
-      "date": "2026-12-24T21:06:11+01:00",
-      "resume": "Les Philippines célèbrent la plus longue période de Noël au monde, les festivités débutant au mois de septembre pour se prolonger jusqu'en janvier dans certaines régions. L'archipel, qui regroupe la plus importante communauté de catholiques en Asie, associe des traditions religieuses à des attractions festives et des musées dédiés au père Noël. Ces célébrations d'une durée exceptionnelle rythment le calendrier d'une large partie du pays.",
-      "contexte": "L'importance des festivités de Noël aux Philippines découle de l'héritage colonial espagnol qui a profondément enraciné la religion catholique dans la société. Cette anticipation précoce est devenue un phénomène culturel et commercial majeur, où la musique de Noël et les décorations stimulent l'activité économique dès la fin de l'été. Ce rassemblement familial prolongé possède également une forte dimension sociale pour une population très attachée aux traditions communautaires.",
+      "date": "2026-12-24T21:40:19+01:00",
+      "resume": "Aux Philippines, les festivités liées à Noël commencent dès le mois de septembre pour s'étendre jusqu'en janvier dans certaines régions du pays. Cette période de festivités, présentée comme la plus longue du monde, comprend des traditions religieuses, des parcs d'attractions et un musée dédié au père Noël. L'archipel se distingue ainsi par sa ferveur particulière, étant le pays qui compte la plus forte population catholique en Asie.",
+      "contexte": "L'héritage de plusieurs siècles de colonisation espagnole a profondément ancré le catholicisme dans la culture populaire philippine. Cette longue célébration mêle traditions religieuses et impératifs commerciaux, rythmant la vie économique de l'archipel durant près d'un tiers de l'année. Elle représente également un moment fort de rassemblement pour la société philippine et les travailleurs expatriés rentrant au pays pour les fêtes.",
       "image": "https://www.franceinfo.fr/pictures/UE_8Z5G2fFgQMpbi3CQt_WizFxQ/0x1:1120x631/432x243/filters:format(jpg)/2026/12/24/6b2d79c1d6ea8279402169.jpg"
+    },
+    {
+      "titre": "Le BHV Marais et son antenne de Parly 2 vont définitivement fermer leurs portes le 27 décembre au soir",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html",
+      "source": "Le Monde",
+      "date": "2026-12-24T21:12:23+01:00",
+      "resume": "Le grand magasin parisien BHV Marais ainsi que son antenne située dans le centre commercial Parly 2 vont définitivement fermer le 27 décembre au soir. L'enseigne avait été placée en redressement judiciaire au début du mois de novembre après avoir essuyé plusieurs revers ces derniers mois. Elle s'apprête désormais à être placée en liquidation judiciaire.",
+      "contexte": "Cette fermeture marque un tournant pour le commerce traditionnel, fragilisé par l'essor du commerce en ligne et l'évolution des habitudes de consommation dans les grands centres urbains. Les grands magasins historiques font face à des coûts de structure élevés et à une concurrence accrue qui rendent leur modèle économique particulièrement vulnérable. Cette liquidation pose également la question de l'avenir des salariés et de la reconversion de ces vastes espaces commerciaux.",
+      "image": "https://img.lemde.fr/2026/12/24/625/0/7490/3745/644/322/60/0/f0d9b94_upload-1-h4iyc8suas0s-afp-20251006-77uy8g3-v1-highres-franceeconomy.jpg"
     },
     {
       "titre": "Bethléem a donné le coup d'envoi des célébrations de Noël, dans l'espoir de jours meilleurs",
       "lien": "https://www.franceinfo.fr/decouverte/noel/bethleem-a-donne-le-coup-d-envoi-des-celebrations-de-noel-dans-l-espoir-de-jours-meilleurs_8343407.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
       "date": "2026-12-24T21:03:39+01:00",
-      "resume": "La ville de Bethléem a ouvert ses célébrations de Noël dans l'espoir de voir des jours meilleurs. Le patriarche latin de Jérusalem doit célébrer la messe de minuit au sein de l'église de la Nativité. Ce monument est reconnu par la tradition chrétienne comme le lieu même où Jésus est né.",
-      "contexte": "Située en Cisjordanie, Bethléem revêt une importance religieuse et culturelle capitale pour les chrétiens du monde entier. Les festivités de fin d'année y sont particulièrement scrutées car elles reflètent le climat sécuritaire et politique régnant au Proche-Orient. L'organisation de ces cérémonies dans un tel contexte constitue souvent un symbole de résilience et de quête de paix pour les communautés locales.",
+      "resume": "Les célébrations de Noël ont été lancées dans la ville de Bethléem dans un climat d'espoir de jours meilleurs. Le patriarche latin de Jérusalem y est attendu pour célébrer la traditionnelle messe de minuit au sein de l'église de la Nativité. Ce lieu saint correspond, selon la tradition chrétienne, au site où est né Jésus.",
+      "contexte": "Située en Cisjordanie, Bethléem dépend largement des pèlerinages et des visiteurs internationaux pour son économie locale. Les tensions régionales persistantes au Moyen-Orient affectent régulièrement l'affluence des pèlerins et assombrissent le déroulement de ces commémorations. Les célébrations religieuses restent un symbole fort de maintien des communautés chrétiennes historiques dans la région.",
       "image": "https://www.franceinfo.fr/pictures/eHVgIt9BgoHe-0JATZL1krF416g/0x125:1200x800/432x243/filters:format(jpg)/2026/12/24/6b2d76d45debd929443053.jpg"
     },
     {
@@ -156,26 +210,17 @@
       "lien": "https://www.franceinfo.fr/faits-divers/c-est-impossible-a-imaginer-ce-que-l-on-sait-du-drame-survenu-a-pantin-ou-des-jumelles-de-3-mois-ont-ete-defenestrees_8342564.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
       "date": "2026-12-24T20:53:11+01:00",
-      "resume": "À Pantin, un drame familial s'est produit lorsqu'un homme a défenestré les deux jumelles de trois mois de son ancienne compagne. L'individu s'en est pris aux nourrissons après plusieurs mois d'absence, d'après les déclarations d'une source proche du dossier. L'auteur présumé des faits a été interpellé par la police sur place après avoir été roué de coups.",
-      "contexte": "Les passages à l'acte violents ciblant les enfants au sein du cadre familial constituent des affaires judiciaires d'une extrême gravité. Les investigations visent habituellement à reconstituer la dynamique relationnelle du couple séparé et à évaluer l'état psychologique de l'auteur au moment des faits. Ce type d'événement provoque généralement une onde de choc au sein des quartiers concernés et mobilise des cellules d'urgence médico-psychologique pour les proches.",
+      "resume": "À Pantin, un drame familial s'est produit avec la défenestration de deux jumelles âgées de 3 mois. Selon les premiers éléments de l'enquête, un homme a agressé les nourrissons de son ancienne compagne après plusieurs mois d'absence. L'auteur présumé des faits a été interpellé directement sur place après avoir été roué de coups.",
+      "contexte": "Les passages à l'acte violents visant des enfants dans le cadre de séparations conflictuelles constituent une forme extrême de violence intrafamiliale. Ce type d'événement soulève des questions sur le suivi des séparations à risque et la prévention des passages à l'acte chez les personnes présentant des contentieux violents. Les investigations judiciaires devront déterminer les motivations précises de l'agresseur et le déroulement exact des faits.",
       "image": "https://www.franceinfo.fr/pictures/RXBLOs_u1D8U6guf8iVLawUegYQ/0x32:6000x3407/432x243/filters:format(jpg)/2026/12/24/6b2ce4678f507809069911.jpg"
-    },
-    {
-      "titre": "L'ONU sert-elle encore à quelque chose ?",
-      "lien": "https://www.franceinfo.fr/monde/onu/l-onu-sert-elle-encore-a-quelque-chose_8343398.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-24T20:50:30+01:00",
-      "resume": "L'utilité de l'ONU est de plus en plus remise en cause alors que l'année 2026 compte le plus grand nombre de conflits dans le monde depuis la fondation de l'organisation. L'institution peine à maintenir la paix internationale en raison des désaccords quasi constants entre les États-Unis, la Chine et la Russie. Cette situation fragilise la légitimité et l'efficacité des mécanismes diplomatiques onusiens.",
-      "contexte": "Le fonctionnement du Conseil de sécurité de l'ONU repose sur le droit de veto de ses cinq membres permanents, ce qui bloque souvent l'adoption de résolutions en cas de rivalités géopolitiques majeures. Lorsque les grandes puissances s'opposent frontalement, l'organisation se retrouve dans l'incapacité d'agir efficacement pour prévenir ou arbitrer les crises armées. Cette paralysie relance régulièrement les discussions sur la nécessité d'une réforme profonde des institutions multilatérales nées après la Seconde Guerre mondiale.",
-      "image": "https://www.franceinfo.fr/pictures/uqGBq-8wP9ldbvfry4u0YdvTI0c/88x0:1448x765/432x243/filters:format(jpg)/2026/12/24/6b2d770bed8f5398034721.jpg"
     },
     {
       "titre": "\"Je n'arrive pas à réaliser\" : Valérie Paecht, atteinte d'un cancer du pancréas, va recevoir un accès accéléré au Rasonque",
       "lien": "https://www.franceinfo.fr/sante/cancer/je-n-arrive-pas-a-realiser-valerie-paecht-atteinte-d-un-cancer-du-pancreas-va-recevoir-un-acces-accelere-au-rasonque_8343386.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
       "date": "2026-12-24T20:41:16+01:00",
-      "resume": "Valérie Paecht, atteinte d'un cancer du pancréas, va bénéficier d'un accès accéléré au Rasonque, un traitement révolutionnaire. Cette mesure fait suite à un appel émouvant lancé au journal de 20 Heures en début de semaine pour prolonger son espérance de vie. Emmanuel Macron a confirmé le jeudi 24 décembre qu'un accord avait été formellement trouvé avec le laboratoire pharmaceutique concerné.",
-      "contexte": "L'accès aux molécules novatrices fait habituellement l'objet de procédures administratives et de négociations financières rigoureuses qui peuvent durer de nombreux mois. La médiatisation d'une situation individuelle permet parfois de débloquer des solutions d'urgence ou des autorisations d'accès précoce par décision politique. Cela met néanmoins en lumière les difficultés du système de santé à concilier l'urgence vitale des patients et les contraintes réglementaires de mise sur le marché.",
+      "resume": "Atteinte d'un cancer du pancréas, Valérie Paecht va bénéficier d'un accès accéléré au Rasonque, un traitement considéré comme révolutionnaire. La patiente avait lancé un appel public le lundi 21 décembre lors du journal télévisé de 20 heures pour demander l'accès à cette molécule susceptible de prolonger sa vie. Le président Emmanuel Macron a annoncé jeudi 24 décembre qu'un accord avait été trouvé avec le laboratoire pharmaceutique commercialisant ce médicament.",
+      "contexte": "L'accès précoce aux molécules innovantes fait souvent l'objet de longues procédures administratives et de négociations financières complexes entre les autorités de santé et l'industrie pharmaceutique. La médiatisation de situations individuelles pousse parfois le pouvoir politique à intervenir directement pour débloquer les démarches d'accès compassionnel. Ce précédent pourrait relancer le débat sur l'accélération des autorisations de mise à disposition des thérapies de pointe pour les malades en impasse thérapeutique.",
       "image": "https://www.franceinfo.fr/pictures/yhGC8Uj6c218C8LL3GGOkGpN7RI/3x0:1085x609/432x243/filters:format(jpg)/2026/12/24/6b2d723e1dcb9021701558.jpg"
     },
     {
@@ -183,45 +228,9 @@
       "lien": "https://www.franceinfo.fr/monde/cuba/donald-trump-affirme-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-contre-cuba_8343401.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
       "date": "2026-12-24T20:34:52+01:00",
-      "resume": "Donald Trump a annoncé qu'il prendrait une décision dans les prochaines semaines concernant une éventuelle intervention militaire contre Cuba. Cette déclaration intervient dans un contexte de durcissement continu de la pression américaine sur le régime de La Havane. Ces tensions se sont fortement accentuées depuis la capture du président vénézuélien Nicolas Maduro au début de l'année 2026.",
-      "contexte": "Les relations entre les États-Unis et Cuba sont historiquement conflictuelles et marquées par un embargo commercial de plusieurs décennies. L'affaiblissement d'alliés régionaux traditionnels de La Havane accentue l'isolement politique et économique de l'île caribéenne. Une menace d'intervention directe suscite de fortes inquiétudes sur la stabilité diplomatique et sécuritaire de l'ensemble de la zone latino-américaine.",
+      "resume": "Le président américain Donald Trump a déclaré qu'il prendrait une décision dans les prochaines semaines concernant une éventuelle intervention militaire contre Cuba. Cette prise de parole intervient dans un contexte de fortes tensions entre les deux pays. Washington a en effet accentué sa pression sur le régime de La Havane depuis la capture du président vénézuélien Nicolas Maduro au début de l'année 2026.",
+      "contexte": "Cuba fait face depuis des décennies à un embargo économique américain et se retrouve affaiblie par la perte de ses alliés régionaux stratégiques, notamment le Venezuela. Une intervention militaire américaine représenterait une rupture majeure dans la doctrine de sécurité dans les Caraïbes et susciterait de vives réactions sur la scène internationale. La rhétorique de la fermeté vise couramment à contraindre les gouvernements ciblés à des concessions politiques ou à accélérer un changement de régime.",
       "image": "https://www.franceinfo.fr/pictures/AT0RQMsa-xJgNKI03BVE12u05K0/0x14:1200x689/432x243/filters:format(jpg)/2026/12/24/6b2d72ef573cf044382867.jpg"
-    },
-    {
-      "titre": "Le cessez-le-feu de Noël entre la Russie et l'Ukraine globalement respecté, malgré des violations",
-      "lien": "https://www.france24.com/fr/europe/20261224-cessez-feu-noel-entre-russie-ukraine-globalement-respecte-violations-attaque-drones-missiles-europe-guerre-treve",
-      "source": "France 24 · franceinfo",
-      "date": "2026-12-24T20:34:27+01:00",
-      "resume": "Entré en vigueur le mercredi 23 décembre à l'occasion des fêtes de Noël, le cessez-le-feu temporaire entre l'Ukraine et la Russie est globalement respecté sur la ligne de front. Le président russe Vladimir Poutine a déclaré que la trêve était suivie par les deux parties malgré quelques violations mineures, des transgressions également constatées par les forces ukrainiennes. Bien que la situation reste particulièrement fragile, cette pause dans les combats apporte un soulagement moral aux troupes mobilisées.",
-      "contexte": "Les trêves temporaires conclues lors de fêtes religieuses visent généralement à offrir un répit humanitaire et logistique aux combattants sur le terrain. Toutefois, la méfiance réciproque entre les belligérants et l'absence de pourparlers de paix plus larges rendent ces accords extrêmement précaires. L'issue de cette accalmie déterminera si les affrontements reprennent avec la même intensité une fois la période des fêtes achevée.",
-      "image": "https://s.france24.com/media/display/d07ba752-ffd0-11f1-abde-93f4f5b28d02/w:1024/p:16x9/2026-12-24T171347Z-82252117-RC2GEPAWDH4Q-RTRMADP-3-CHRISTMAS-SEASON-UKRAINE.jpg"
-    },
-    {
-      "titre": "Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir",
-      "lien": "https://www.franceinfo.fr/economie/commerce/le-bhv-emblematique-grand-magasin-de-paris-fermera-definitivement-ses-portes-le-27-decembre-au-soir_8343392.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-24T20:19:04+01:00",
-      "resume": "Le grand magasin emblématique parisien BHV fermera définitivement ses portes le 27 décembre au soir. Cette cessation d'activité ne touche pas uniquement la capitale, mais concerne également l'enseigne située au centre commercial Parly 2, dans les Yvelines. C'est une enseigne historique du commerce de détail qui s'apprête ainsi à disparaître.",
-      "contexte": "Les grands magasins historiques sont confrontés depuis plusieurs années à l'essor du commerce en ligne et à des évolutions majeures des habitudes de consommation. Les charges d'exploitation élevées et les coûts immobiliers pèsent lourdement sur la viabilité économique de ces vastes espaces de vente en milieu urbain. Cette fermeture illustre les difficultés structurelles que traversent les acteurs traditionnels de la distribution face à ces mutations.",
-      "image": "https://www.franceinfo.fr/pictures/8RBagy6Up23YjQ6ngS43JK0CznQ/0x72:1024x648/432x243/filters:format(jpg)/2026/12/24/6b2d6f60239a8888986285.jpg"
-    },
-    {
-      "titre": "Le ministère de l’intérieur visé par deux piratages, dont un effectué « dans le but de servir les intérêts d’une puissance étrangère »",
-      "lien": "https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html",
-      "source": "Le Monde",
-      "date": "2026-12-24T19:58:48+01:00",
-      "resume": "Le ministère de l’Intérieur a été la cible de deux cyberattaques, dont l'une a été menée pour servir les intérêts d'une puissance étrangère. La section cyber du parquet de Paris a saisi la Direction générale de la sécurité intérieure pour enquêter sur ces intrusions. Les connexions malveillantes visaient précisément le système d'information gérant les téléphones mobiles professionnels des agents administratifs.",
-      "contexte": "Les ministères régaliens représentent des cibles stratégiques privilégiées pour des services de renseignement étatiques en quête d'informations sensibles. L'accès aux outils de gestion de flottes téléphoniques peut permettre d'obtenir des données de contact ou de préparer des actions d'espionnage plus ciblées. Cette affaire souligne l'intensification des menaces numériques et la vulnérabilité potentielle des administrations publiques face à des acteurs étrangers sophistiqués.",
-      "image": "https://img.lemde.fr/2026/12/19/500/0/6000/3000/644/322/60/0/c56a2bb_ftp-1-0ykfy4fmhqwh-2026-12-19t123106z-86580517-rc20bpaxuauj-rtrmadp-3-france-protest.JPG"
-    },
-    {
-      "titre": "\"Je me suis senti extrêmement seul et impuissant\" : Ivan, victime d'une \"violente agression homophobe\" à Paris",
-      "lien": "https://france3-regions.franceinfo.fr/paris-ile-de-france/temoignage-je-me-suis-senti-extremement-seul-et-impuissant-ivan-victime-d-une-violente-agression-homophobe-a-paris-3471296.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-24T19:53:36+01:00",
-      "resume": "Ivan, un homme âgé de 32 ans, a été victime d'une violente agression homophobe aux abords de la place de la République à Paris dans la nuit du samedi 19 décembre. Frappé à plusieurs reprises par un inconnu, il souffre d'hématomes sur l'ensemble du corps et a perdu deux dents. La victime a rapporté avoir été ciblée par des insultes à caractère homophobe au cours de l'attaque.",
-      "contexte": "Les violences fondées sur l'orientation sexuelle constituent des délits sévèrement réprimés par la loi française, prévoyant des peines aggravées en raison de leur caractère discriminatoire. Malgré les mesures de vigilance dans les zones urbaines festives, les signalements d'agressions physiques contre les personnes LGBT+ restent une réalité préoccupante pour les forces de l'ordre. Les associations soulignent régulièrement l'importance pour les victimes de porter plainte afin de faciliter l'identification des agresseurs et de documenter ces violences.",
-      "image": "https://www.franceinfo.fr/pictures/c6dNBvQLgyRxJ27tTB-9QPb3Kd8/432x243/filters:format(jpg)/2026/12/24/6b2d54da0d8a0701871229.jpg"
     }
   ],
   "culture": [
@@ -249,114 +258,114 @@
   ],
   "quiz_jour": [
     {
-      "id": "1f68dfeda3",
+      "id": "501a277cda",
       "date": "2026-12-24",
       "type": "actu",
-      "question": "Dans quel pays les festivités de Noël commencent-elles dès le mois de septembre, constituant ainsi la plus longue période de célébration au monde ?",
+      "question": "Au Sénégal, quel motif a conduit l'Ofnac à ouvrir une enquête après les déclarations d'Ousmane Sonko ?",
       "choix": [
-        "Les Philippines",
-        "L'Indonésie",
-        "La Corée du Sud",
-        "Le Viêt Nam"
+        "Une tentative de corruption subie par Ousmane Sonko lorsqu'il était Premier ministre",
+        "Une fraude électorale lors des récentes législatives",
+        "Un détournement de fonds au ministère des Finances",
+        "L'attribution illégale de marchés publics à une entreprise étrangère"
       ],
       "reponse": 0,
-      "explication": "Aux Philippines, qui regroupent la plus importante communauté catholique d'Asie, les célébrations de Noël débutent dès le mois de septembre et s'étendent parfois jusqu'en janvier.",
+      "explication": "Ousmane Sonko a affirmé avoir fait l'objet d'une tentative de corruption lorsqu'il était Premier ministre pour faciliter l'adoption de lois, ce qui a déclenché l'ouverture d'une enquête par l'Ofnac.",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261224-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-anti-corruption-apr%C3%A8s-des-propos-d-ousmane-sonko",
+      "image": "https://s.france24.com/media/display/a4ce7030-ffdf-11f1-8a5d-dda51d11c6f2/w:1024/p:16x9/capture-67d0f293-1.png"
+    },
+    {
+      "id": "8726f472c7",
+      "date": "2026-12-24",
+      "type": "actu",
+      "question": "Pour quelle raison le paiement en ligne des contraventions a-t-il été suspendu à titre conservatoire par le ministère de l'Intérieur ?",
+      "choix": [
+        "Une panne matérielle sur les serveurs informatiques",
+        "Une décision de justice suite à un recours citoyen",
+        "Une suspicion de cyberattaque et de fuite de données visant l'ANTAI",
+        "Un changement d'opérateur bancaire pour le Trésor public"
+      ],
+      "reponse": 2,
+      "explication": "Le service a été suspendu suite à des soupçons de cyberattaque et de fuite de données pouvant concerner jusqu'à 2,7 millions de références d'amendes gérées par l'ANTAI.",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/gxsqq5zMixw2BdpqgjJLNOh1whI/0x326:5000x3139/432x243/filters:format(jpg)/2026/12/22/6b2aa0fa7e849732482935.jpg"
+    },
+    {
+      "id": "9788ef6d28",
+      "date": "2026-12-24",
+      "type": "actu",
+      "question": "Dans quel pays asiatique les célébrations de Noël ont-elles la particularité de commencer dès le mois de septembre ?",
+      "choix": [
+        "En Corée du Sud",
+        "Aux Philippines",
+        "Au Vietnam",
+        "Au Japon"
+      ],
+      "reponse": 1,
+      "explication": "Aux Philippines, qui regroupent la plus importante communauté catholique d'Asie, les festivités de Noël commencent dès le mois de septembre et peuvent durer jusqu'en janvier.",
       "lien": "https://www.franceinfo.fr/decouverte/noel/quatre-mois-c-est-trop-court-aux-philippines-le-noel-le-plus-long-du-monde-commence-en-septembre_8343410.html#xtor=RSS-3-%5Bmonde%5D",
       "image": "https://www.franceinfo.fr/pictures/UE_8Z5G2fFgQMpbi3CQt_WizFxQ/0x1:1120x631/432x243/filters:format(jpg)/2026/12/24/6b2d79c1d6ea8279402169.jpg"
     },
     {
-      "id": "224ae1db03",
+      "id": "5d41c83118",
       "date": "2026-12-24",
       "type": "actu",
-      "question": "Quel grand magasin emblématique parisien doit fermer définitivement ses portes le 27 décembre ?",
+      "question": "Quel grand magasin parisien a annoncé sa fermeture définitive fin décembre avant son placement en liquidation judiciaire ?",
       "choix": [
+        "Le BHV Marais",
         "Le Bon Marché",
-        "Le Printemps Haussmann",
-        "La Samaritaine",
-        "Le BHV"
+        "Les Galeries Lafayette",
+        "Le Printemps Haussmann"
       ],
-      "reponse": 3,
-      "explication": "Le grand magasin historique BHV ferme définitivement ses portes le 27 décembre au soir, tout comme son antenne située à Parly 2.",
-      "lien": "https://www.franceinfo.fr/economie/commerce/le-bhv-emblematique-grand-magasin-de-paris-fermera-definitivement-ses-portes-le-27-decembre-au-soir_8343392.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/8RBagy6Up23YjQ6ngS43JK0CznQ/0x72:1024x648/432x243/filters:format(jpg)/2026/12/24/6b2d6f60239a8888986285.jpg"
+      "reponse": 0,
+      "explication": "Le BHV Marais et son antenne de Parly 2 ferment définitivement leurs portes le 27 décembre au soir après avoir été placés en redressement puis en liquidation judiciaire.",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html",
+      "image": "https://img.lemde.fr/2026/12/24/625/0/7490/3745/644/322/60/0/f0d9b94_upload-1-h4iyc8suas0s-afp-20251006-77uy8g3-v1-highres-franceeconomy.jpg"
     },
     {
-      "id": "433771f704",
+      "id": "815a67a1b9",
       "date": "2026-12-24",
       "type": "actu",
-      "question": "Quel traitement expérimental une patiente atteinte d'un cancer du pancréas va-t-elle recevoir en accès accéléré après l'intervention du président de la République ?",
+      "question": "Pour traiter quelle maladie la patiente Valérie Paecht a-t-elle obtenu un accès accéléré au Rasonque ?",
       "choix": [
-        "Le Remdesivir",
-        "Le Rasonque",
-        "L'Ozempic",
-        "Le Keytruda"
+        "La sclérose en plaques",
+        "La maladie d'Alzheimer",
+        "Le cancer du pancréas",
+        "La leucémie myéloïde"
       ],
-      "reponse": 1,
-      "explication": "Valérie Paecht va bénéficier d'un accès accéléré au Rasonque, après un accord formel trouvé entre l'exécutif et le laboratoire pharmaceutique.",
+      "reponse": 2,
+      "explication": "Valérie Paecht est atteinte d'un cancer du pancréas et a obtenu un accord pour accéder à cette molécule novatrice suite à un appel public.",
       "lien": "https://www.franceinfo.fr/sante/cancer/je-n-arrive-pas-a-realiser-valerie-paecht-atteinte-d-un-cancer-du-pancreas-va-recevoir-un-acces-accelere-au-rasonque_8343386.html#xtor=RSS-3-[lestitres]",
       "image": "https://www.franceinfo.fr/pictures/yhGC8Uj6c218C8LL3GGOkGpN7RI/3x0:1085x609/432x243/filters:format(jpg)/2026/12/24/6b2d723e1dcb9021701558.jpg"
     },
     {
-      "id": "63eec4dfc8",
-      "date": "2026-12-24",
-      "type": "actu",
-      "question": "Quel équipement géré par le ministère de l'Intérieur a fait l'objet d'une cyberattaque au profit d'une puissance étrangère ?",
-      "choix": [
-        "Le serveur central des cartes grises",
-        "Le fichier des personnes recherchées",
-        "Les caméras de vidéosurveillance urbaine",
-        "Les téléphones mobiles professionnels des agents"
-      ],
-      "reponse": 3,
-      "explication": "L'une des intrusions malveillantes visait précisément le système d'information gérant la flotte de téléphones mobiles professionnels des agents du ministère.",
-      "lien": "https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html",
-      "image": "https://img.lemde.fr/2026/12/19/500/0/6000/3000/644/322/60/0/c56a2bb_ftp-1-0ykfy4fmhqwh-2026-12-19t123106z-86580517-rc20bpaxuauj-rtrmadp-3-france-protest.JPG"
-    },
-    {
-      "id": "4d8fa9fb13",
-      "date": "2026-12-24",
-      "type": "actu",
-      "question": "Quelle mesure temporaire entrée en vigueur le 23 décembre a permis d'apaiser brièvement le front entre la Russie et l'Ukraine ?",
-      "choix": [
-        "Un échange général de prisonniers",
-        "Une zone d'exclusion aérienne",
-        "Le retrait des blindés lourds",
-        "Le cessez-le-feu de Noël"
-      ],
-      "reponse": 3,
-      "explication": "Un cessez-le-feu temporaire décrété à l'occasion des fêtes de Noël est entré en vigueur le mercredi 23 décembre et a été globalement respecté malgré des violations mineures.",
-      "lien": "https://www.france24.com/fr/europe/20261224-cessez-feu-noel-entre-russie-ukraine-globalement-respecte-violations-attaque-drones-missiles-europe-guerre-treve",
-      "image": "https://s.france24.com/media/display/d07ba752-ffd0-11f1-abde-93f4f5b28d02/w:1024/p:16x9/2026-12-24T171347Z-82252117-RC2GEPAWDH4Q-RTRMADP-3-CHRISTMAS-SEASON-UKRAINE.jpg"
-    },
-    {
-      "id": "ce7de0c061",
+      "id": "f106f934bc",
       "date": "2026-12-24",
       "type": "culture",
-      "question": "Quel archipel norvégien de l'océan Arctique accueille la Réserve mondiale de semences ?",
+      "question": "Quelle célèbre structure destinée à préserver la biodiversité végétale face aux catastrophes se trouve sur l'archipel norvégien du Svalbard ?",
       "choix": [
-        "Les îles Féroé",
-        "L'archipel François-Joseph",
-        "Le Svalbard",
-        "Les îles Lofoten"
+        "Le Conservatoire mondial des forêts",
+        "La Banque arctique de pollen",
+        "L'Herbier polaire international",
+        "La Réserve mondiale de semences"
       ],
-      "reponse": 2,
-      "explication": "Le Svalbard est un archipel norvégien situé au-delà du cercle polaire qui abrite une chambre forte souterraine protégeant la biodiversité végétale mondiale.",
+      "reponse": 3,
+      "explication": "L'archipel du Svalbard abrite la Réserve mondiale de semences, une chambre forte enterrée dans la glace afin de stocker des graines de cultures vivrières du monde entier.",
       "lien": "",
       "image": ""
     },
     {
-      "id": "ffb28fb6d5",
+      "id": "13ded9b581",
       "date": "2026-12-24",
       "type": "culture",
-      "question": "Sur quoi repose principalement la valeur d'une monnaie fiduciaire telle que l'euro ou le dollar ?",
+      "question": "D'après la tradition historique, quel messager grec a inspiré la création de la course du marathon ?",
       "choix": [
-        "Sur la valeur marchande du papier ou du métal utilisé",
-        "Sur la confiance accordée à l'autorité qui l'émet",
-        "Sur une réserve d'or équivalente conservée en banque",
-        "Sur les réserves de devises étrangères de l'État"
+        "Phidippidès",
+        "Léonidas",
+        "Thémistocle",
+        "Miltiade"
       ],
-      "reponse": 1,
-      "explication": "La monnaie fiduciaire ne possède pas de contrepartie matérielle directe (comme l'or) : sa valeur découle entièrement de la confiance que les agents économiques placent dans l'institution émettrice.",
+      "reponse": 0,
+      "explication": "Selon la légende, Phidippidès aurait couru de Marathon à Athènes pour annoncer la victoire militaire contre les Perses, inspirant ainsi l'épreuve sportive moderne.",
       "lien": "",
       "image": ""
     }
