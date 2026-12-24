@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
-  "mode": "morning",
-  "updated": "2026-12-24T11:44:59.900781+01:00",
+  "mode": "evening",
+  "updated": "2026-12-24T14:10:08.396093+01:00",
   "deja_presente": [
     {
       "titre": "Mort de Clint Eastwood : \"Il faisait le pont entre le cinéma classique hollywoodien et le cinéma moderne\", affirme le patron du festival de Cannes",
@@ -125,85 +125,103 @@
   ],
   "aujourdhui": [
     {
-      "titre": "Au Brésil, Noël avant l'heure : les employés ont désormais droit à deux jours de repos par semaine",
-      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261224-au-br%C3%A9sil-no%C3%ABl-avant-l-heure-les-employ%C3%A9s-ont-d%C3%A9sormais-droit-%C3%A0-deux-jours-de-repos-par-semaine",
+      "titre": "L'enseignant derrière le compte \"Marcel\", engagé auprès de la gauche radicale, porte plainte pour menaces de mort",
+      "lien": "https://www.franceinfo.fr/societe/harcelement/l-enseignant-derriere-le-compte-marcel-porte-plainte-pour-menaces-de-mort_8342870.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-24T14:02:42+01:00",
+      "resume": "L'enseignant à l'origine du compte « Marcel » sur le réseau social X, identifié à la gauche radicale, a déposé plainte à la suite de menaces de mort. Son identité ainsi que son établissement de travail avaient été rendus publics mi-novembre par un compte pro-israélien. Le militant dénonce une campagne ciblée consécutive à ses prises de position en ligne.",
+      "contexte": "La pratique consistant à révéler l'identité ou les coordonnées d'une personne en ligne sans son accord, appelée « doxing », expose fréquemment les cibles à des vagues de cyberharcèlement. La polarisation extrême des débats sur les réseaux sociaux, notamment autour du conflit au Proche-Orient, conduit de plus en plus souvent à des poursuites judiciaires pour menaces et mise en danger d'autrui.",
+      "image": "https://www.franceinfo.fr/pictures/MZzGsLqDvCm-qXoYJaGe54Y0BLU/0x421:4045x2697/432x243/filters:format(jpg)/2026/12/24/6b2d11d3954c3971489034.jpg"
+    },
+    {
+      "titre": "Une puissante tempête hivernale frappe le nord des États-Unis et perturbe les transports",
+      "lien": "https://www.franceinfo.fr/monde/usa/tempete-de-neige-aux-etats-unis/une-puissante-tempete-hivernale-frappe-le-nord-des-etats-unis-et-perturbe-les-transports_8342816.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-24T14:00:02+01:00",
+      "resume": "Une violente tempête hivernale touche actuellement le nord des États-Unis en pleine période des fêtes de fin d'année. Les autorités locales et fédérales anticipent des perturbations majeures sur les réseaux de transport routiers et aériens. Près de 50 000 vols étaient notamment programmés pour la seule journée du mercredi 23 décembre, risquant d'importants retards et annulations.",
+      "contexte": "Cette période de fin d'année correspond traditionnellement à l'un des pics de déplacements les plus intenses de l'année en Amérique du Nord. Les dépressions hivernales intenses peuvent rapidement paralyser les infrastructures aéroportuaires et les axes routiers majeurs, entraînant des répercussions économiques et logistiques en chaîne à travers tout le pays.",
+      "image": "https://www.franceinfo.fr/pictures/VgWRXYtKDboiofYybp2wBtS5L_c/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/24/6b2d00648623f513631795.png"
+    },
+    {
+      "titre": "Avant Noël, une trêve fragile dans la capitale ukrainienne",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/avant-noel-une-treve-fragile-dans-la-capitale-ukrainienne_8342891.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde · franceinfo",
+      "date": "2026-12-24T13:57:51+01:00",
+      "resume": "Un cessez-le-feu entre l'Ukraine et la Russie est entré en vigueur dans la soirée du mercredi 23 décembre pour la période de Noël. Bien que le président ukrainien Volodymyr Zelensky ait qualifié la situation globale de calme, les deux pays s'accusent mutuellement de violations de cet accord. Cette trêve demeure particulièrement fragile sur l'ensemble de la ligne de front et dans la capitale.",
+      "contexte": "Les trêves temporaires lors de conflits armés visent généralement à offrir un répit humanitaire aux populations civiles et à marquer des célébrations religieuses. Toutefois, en l'absence de mécanismes stricts de surveillance et face à une profonde défiance entre les belligérants, le respect effectif de ces cessez-le-feu reste difficile à maintenir sur le terrain.",
+      "image": "https://www.franceinfo.fr/pictures/f1rzSgZWf7ollqrVgAU6fNb6V8g/0x0:1511x849/432x243/filters:format(jpg)/2026/12/24/6b2d15288608c816794005.jpg"
+    },
+    {
+      "titre": "La police espagnole a arrêté quatre membres d'une ONG soupçonnée de financer le Hamas",
+      "lien": "https://www.franceinfo.fr/monde/espagne/la-police-espagnole-a-arrete-quatre-membres-d-une-ong-soupconnee-de-financer-le-hamas_8342882.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-24T13:55:03+01:00",
+      "resume": "Quatre membres d'une organisation non gouvernementale ont été interpellés en Espagne par les forces de police. La structure est soupçonnée par la justice de servir au financement du mouvement palestinien Hamas. De son côté, l'organisation visée a affirmé que l'ensemble de ses activités poursuivait exclusivement des objectifs humanitaires.",
+      "contexte": "Le Hamas étant classé comme organisation terroriste par l'Union européenne, toute contribution financière à son égard est pénalement répréhensible sur le sol européen. Les services de renseignement et judiciaires surveillent de près les flux financiers associatifs vers les territoires palestiniens afin de vérifier que l'aide humanitaire n'est pas détournée vers des structures armées.",
+      "image": "https://www.franceinfo.fr/pictures/t8ePfjY5K9a6Bm5gVaaR_wNxjSc/0x64:2000x1189/432x243/filters:format(jpg)/2026/12/24/6b2d15eb3f5f3184062261.jpg"
+    },
+    {
+      "titre": "\"On se fait de nouveaux amis\" : les étudiants isolés pendant les fêtes se rencontrent pour faire du sport",
+      "lien": "https://www.franceinfo.fr/societe/solitude-et-isolement/on-se-fait-de-nouveaux-amis-les-etudiants-isoles-pendant-les-fetes-se-rencontrent-pour-faire-du-sport_8342777.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-24T13:49:56+01:00",
+      "resume": "Un nouveau dispositif gratuit axé sur la pratique sportive a été mis en place pour rompre l'isolement des étudiants pendant la période des fêtes. Ce programme permet aux jeunes restés loin de leurs proches de se réunir et de nouer de nouveaux liens sociaux. Il vise à offrir une solution concrète face au sentiment de solitude ressenti sur les campus à cette période de l'année.",
+      "contexte": "La précarité et l'isolement social touchent un nombre grandissant d'étudiants, en particulier ceux éloignés de leur famille ou issus de pays étrangers qui ne peuvent voyager pour les fêtes. Les initiatives associatives ou institutionnelles cherchent à utiliser le sport comme levier de santé mentale et d'intégration collective.",
+      "image": "https://www.franceinfo.fr/pictures/4Oyq69PKzU9p4BzXbZvLz3ugGIk/0x312:6000x3687/432x243/filters:format(jpg)/2026/12/24/6b2d0d8b3b6b4322234139.jpg"
+    },
+    {
+      "titre": "\"Des jeunes ont vu les bébés tomber de l'appartement\" : à Pantin, sidération et colère après la défenestration de deux nourrissons",
+      "lien": "https://france3-regions.franceinfo.fr/paris-ile-de-france/seine-saint-denis/des-jeunes-ont-vu-les-bebes-tomber-de-l-appartement-a-pantin-sideration-et-colere-apres-la-defenestration-de-deux-nourrissons-3471107.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-24T13:45:08+01:00",
+      "resume": "À Pantin, en Seine-Saint-Denis, une vive émotion et de la colère touchent les habitants après la défenestration de deux nourrissons âgés de trois mois depuis un immeuble. Des jeunes du quartier ont été témoins directs de la chute des bébés. Un homme suspecté d'avoir projeté les deux enfants par la fenêtre a été interpellé et placé en garde à vue par les enquêteurs.",
+      "contexte": "Les drames impliquant de très jeunes enfants suscitent régulièrement une sidération immédiate au sein des quartiers touchés. Les investigations judiciaires devront déterminer l'état psychologique du suspect au moment des faits ainsi que les circonstances exactes de ce passage à l'acte intra-familial.",
+      "image": "https://www.franceinfo.fr/pictures/2kedIYC9o_zgYiBNEf7HSjyNEOw/432x243/filters:format(jpg)/2026/12/24/6b2d04351ee7e674145745.jpg"
+    },
+    {
+      "titre": "Ils recherchent leur fils Luka, 21 ans",
+      "lien": "https://www.franceinfo.fr/monde/europe/allemagne/ils-recherchent-leur-fils-luka-21-ans_8342879.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-24T13:23:51+01:00",
+      "resume": "Les parents de Luka Gaugein, un jeune Français de 21 ans, poursuivent leurs recherches pour retrouver leur fils disparu depuis une dizaine de jours. Le jeune homme a été aperçu pour la dernière fois sur le territoire allemand dans la nuit du 11 au 12 décembre. Sa famille multiplie les démarches et les appels à témoins pour obtenir des informations sur son parcours.",
+      "contexte": "Lorsqu'un ressortissant disparaît à l'étranger au sein de l'espace Schengen, la coopération policière transfrontalière s'active pour coordonner les investigations. Les premiers jours sont cruciaux pour recouper les données de géolocalisation et les témoignages afin de localiser la personne recherchée.",
+      "image": "https://www.franceinfo.fr/pictures/xpaWQhQQP2yyT1ZnN744-jueLoE/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/24/6b2d0e7544d10957783381.jpg"
+    },
+    {
+      "titre": "Un homme poignardé à mort dans le hall d'un immeuble près de Nancy",
+      "lien": "https://www.franceinfo.fr/faits-divers/un-homme-poignarde-a-mort-par-un-resident-dans-le-hall-d-un-immeuble-pres-de-nancy_8342867.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-24T13:13:58+01:00",
+      "resume": "Un homme a perdu la vie après avoir été poignardé dans le hall d'un immeuble situé dans l'agglomération de Nancy. Une seconde victime a été blessée par un coup d'arme blanche porté au niveau de la hanche. Selon les précisions apportées par le parquet de Nancy, le pronostic vital de la personne blessée n'est pas engagé.",
+      "contexte": "Les homicides à l'arme blanche dans les espaces collectifs d'immeubles résultent fréquemment de différends interpersonnels ou de tensions de voisinage qui dégénèrent. Une enquête de police judiciaire a été ouverte sous l'autorité du parquet pour établir le mobile et retrouver l'auteur des faits.",
+      "image": "https://www.franceinfo.fr/pictures/YxNv1Aiwqu9-9rZdMevKXXSM_jI/0x0:5472x3078/432x243/filters:format(jpg)/2026/12/24/6b2d0c3a18ffa397208021.jpg"
+    },
+    {
+      "titre": "\"Le racisme est un poison\" : 10 jours après l'agression de trois enfants à Lisieux, les réactions se multiplient",
+      "lien": "https://france3-regions.franceinfo.fr/normandie/calvados/lisieux/le-racisme-est-un-poisson-10-jours-apres-l-agression-de-trois-enfants-a-lisieux-les-reactions-se-multiplient-3471158.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-24T13:13:22+01:00",
+      "resume": "Une vague de condamnations politiques s'est exprimée dix jours après l'agression à caractère raciste visant trois enfants à Lisieux, dans le Calvados. Le 15 décembre, un individu au volant de son véhicule avait tenté de renverser les jeunes à la sortie de leur établissement scolaire. L'automobiliste avait auparavant proféré des insultes, imité les cris d'un singe et mimé un égorgement.",
+      "contexte": "Les agressions racistes visant directement des mineurs suscitent une vive indignation politique et sociale en France. Ces actes relancent régulièrement le débat public sur la propagation des violences d'extrême droite et la sécurisation des abords des écoles.",
+      "image": "https://www.franceinfo.fr/pictures/f8FSsTD4YRySxoAS-KjpKcC8moY/432x243/filters:format(jpg)/2026/12/24/6b2d02bc1b0c5286862452.jpg"
+    },
+    {
+      "titre": "Sommet de l'AES : la tentative de rapprochement de pays européens critiquée",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-sommet-de-l-aes-la-tentative-de-rapprochement-de-pays-europ%C3%A9ens-critiqu%C3%A9e",
       "source": "France 24",
-      "date": "2026-12-24T11:38:14+01:00",
-      "resume": "Le Brésil a instauré une réforme historique limitant la semaine de travail à 42 heures et garantissant deux jours de repos hebdomadaires sans réduction de salaire. Cette mesure, entrée en vigueur le 16 décembre, suscite des réactions mitigées entre l'espoir des salariés et les inquiétudes des commerçants face aux coûts opérationnels.",
-      "contexte": "Cette réforme s'inscrit dans une tendance mondiale visant à améliorer l'équilibre entre vie professionnelle et vie privée. Son impact économique est scruté pour déterminer si la productivité peut se maintenir malgré la réduction du temps de présence au travail.",
-      "image": "https://s.france24.com/media/display/8f449152-feb5-11f1-a6c1-b345180e84f4/w:1024/p:16x9/image00001-13.jpeg"
+      "date": "2026-12-24T13:10:34+01:00",
+      "resume": "Le troisième sommet de l'Alliance des États du Sahel (AES) s'est tenu à Ouagadougou, au Burkina Faso. Lors de cette rencontre, les dirigeants membres ont ouvertement critiqué les tentatives de rapprochement engagées par certains pays européens. Les échanges ont également porté de manière prioritaire sur les questions de défense commune et l'intégration politique et économique de l'organisation.",
+      "contexte": "Créée par les régimes militaires du Mali, du Burkina Faso et du Niger après leur rupture avec la Cédéao et la France, l'AES cherche à redéfinir ses partenariats internationaux en se tournant davantage vers des alliés comme la Russie. Ce sommet illustre la volonté de ces pays d'affirmer une souveraineté stricte face aux puissances occidentales traditionnelles dans la région du Sahel.",
+      "image": "https://s.france24.com/media/display/06646af0-ff8d-11f1-abf1-b345180e84f4/w:1024/p:16x9/Couv-SOMMET-AES.jpg"
     },
     {
-      "titre": "\"Je préfère être avec ma famille choisie\" : pourquoi certains se retrouvent entre amis pour fêter Noël",
-      "lien": "https://www.franceinfo.fr/decouverte/noel/temoignages-je-prefere-etre-avec-ma-famille-choisie-pourquoi-certains-se-retrouvent-entre-amis-pour-feter-noel_8325387.html#xtor=RSS-3-[lestitres]",
+      "titre": "\"Ce serait beaucoup mieux avec 50 000 euros de budget en plus pour la commune\" : des maires refusent la prime que leur verse l'État",
+      "lien": "https://www.franceinfo.fr/politique/ce-serait-beaucoup-mieux-avec-50-000-euros-de-budget-en-plus-pour-la-commune-des-maires-refusent-la-prime-que-leur-verse-l-etat_8342783.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-24T11:35:46+01:00",
-      "resume": "De plus en plus de Français choisissent de célébrer les fêtes de fin d'année avec une \"famille choisie\" composée d'amis plutôt qu'avec leur famille biologique. Les raisons invoquées incluent l'éloignement géographique ou le désir d'éviter les tensions relationnelles lors des repas de Noël.",
-      "contexte": "Cette évolution des traditions reflète une mutation des structures familiales et sociales. La notion de \"famille choisie\" permet à de nombreuses personnes de s'affranchir des contraintes rituelles pour privilégier des espaces de convivialité plus en phase avec leurs aspirations personnelles.",
-      "image": "https://www.franceinfo.fr/pictures/xueq1ehG_W6Y2u9mwjRXsYytJQ8/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/22/6b2a9da50807c709071373.jpg"
-    },
-    {
-      "titre": "Ukraine : après une journée de frappes russes massives, la trêve de Noël a commencé",
-      "lien": "https://www.france24.com/fr/europe/20261223-ukraine-russie-debut-treve-noel-frappes-russes-massives-poutine-zelensky",
-      "source": "France 24 · franceinfo Monde · franceinfo",
-      "date": "2026-12-24T11:30:13+01:00",
-      "resume": "La Russie et l'Ukraine ont entamé mercredi soir une trêve de Noël, prévue pour durer deux jours, malgré une intensification des bombardements russes juste avant son entrée en vigueur. Ces frappes massives, notamment à Zaporijjia et Kiev, ont causé au moins 12 morts et d'importantes coupures d'électricité. Depuis le début du cessez-le-feu, Moscou accuse déjà l'Ukraine de multiples violations via des attaques de drones et d'artillerie.",
-      "contexte": "Ces cessez-le-feu temporaires sont souvent perçus comme des pauses tactiques plutôt que des signes de désescalade durable. La méfiance mutuelle et la volonté des deux camps de ne pas paraître faibles expliquent la fragilité de ces accords, chaque partie cherchant à maintenir une pression militaire tout en évitant la responsabilité d'une rupture officielle.",
-      "image": "https://s.france24.com/media/display/632d86fc-ff21-11f1-ab8a-93f4f5b28d02/w:1024/p:16x9/AP26357591865393.jpg"
-    },
-    {
-      "titre": "\"La France de nouveau indemne\" à la grippe aviaire \"hautement pathogène\", salue Annie Genevard",
-      "lien": "https://www.franceinfo.fr/sante/maladie/grippe-aviaire/la-france-de-nouveau-indemne-a-la-grippe-aviaire-hautement-pathogene-salue-annie-genevard_8342690.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-24T11:28:46+01:00",
-      "resume": "La France a officiellement retrouvé son statut de pays indemne de grippe aviaire, selon la ministre de l'Agriculture Annie Genevard. Aucun foyer n'ayant été détecté depuis fin novembre, cette reconnaissance permet aux éleveurs de rouvrir certains marchés à l'exportation.",
-      "contexte": "Le statut sanitaire est un enjeu économique majeur pour la filière avicole française, très dépendante des échanges internationaux. L'éradication des foyers est le résultat de mesures strictes de biosécurité imposées aux exploitations pour limiter la propagation du virus.",
-      "image": "https://www.franceinfo.fr/pictures/ErWyom0EfO5I8Wv6RzI74RBmn-c/0x23:4368x2480/432x243/filters:format(jpg)/2026/12/24/6b2cf121a9261057606885.jpg"
-    },
-    {
-      "titre": "Avant la présidentielle 2027, les catholiques s’apprêtent à traverser un Noël tumultueux, entre frictions et désir de communion",
-      "lien": "https://www.lemonde.fr/societe/article/2026/12/24/avant-la-presidentielle-2027-les-catholiques-s-appretent-a-traverser-un-noel-tumultueux-entre-frictions-et-desir-de-communion_6825067_3224.html",
-      "source": "Le Monde",
-      "date": "2026-12-24T11:24:59+01:00",
-      "resume": "La communauté catholique française traverse une période de tensions à l'approche de Noël, marquées par des divergences politiques et sociales. Ce climat survient dans un contexte de fin de quinquennat marqué par des débats intenses qui divisent les familles au sein de l'Église.",
-      "contexte": "L'Église catholique en France est régulièrement confrontée à la pluralité des opinions politiques de ses fidèles, ce qui crée des frictions sur des sujets de société. Ces divisions sont amplifiées par l'approche d'échéances électorales majeures qui poussent les différentes sensibilités à s'exprimer.",
-      "image": "https://img.lemde.fr/2026/12/22/135/0/4370/2185/644/322/60/0/ffafe25_upload-1-grdoxwjvuqqz-serprix-hd.jpg"
-    },
-    {
-      "titre": "\"C'est impossible à imaginer\" : ce que l'on sait du drame survenu à Pantin, où des jumelles de 3 mois ont été défenestrées",
-      "lien": "https://www.franceinfo.fr/faits-divers/c-est-impossible-a-imaginer-ce-que-l-on-sait-du-drame-survenu-a-pantin-ou-des-jumelles-de-3-mois-ont-ete-defenestrees_8342564.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-24T11:19:13+01:00",
-      "resume": "Un drame est survenu à Pantin, où un homme a défenestré deux nourrissons, des jumelles de trois mois, appartenant à son ancienne compagne. L'agresseur a été interpellé sur les lieux après avoir été maîtrisé par des témoins.",
-      "contexte": "Les violences intrafamiliales et les féminicides restent une préoccupation majeure des autorités françaises. Les enquêtes sur de tels drames cherchent souvent à déterminer les antécédents de l'agresseur pour comprendre les failles dans le suivi des situations de conflit conjugal.",
-      "image": "https://www.franceinfo.fr/pictures/RXBLOs_u1D8U6guf8iVLawUegYQ/0x32:6000x3407/432x243/filters:format(jpg)/2026/12/24/6b2ce4678f507809069911.jpg"
-    },
-    {
-      "titre": "Haïti : des habitants bloqués par les combats, l'ONU réclame une aide urgente pour 340 000 personnes",
-      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261224-ha%C3%AFti-habitants-bloqu%C3%A9s-carrefour-onu-r%C3%A9clame-aide-urgente-nations-unies-gangs-s%C3%A9curit%C3%A9-salvador",
-      "source": "France 24",
-      "date": "2026-12-24T11:13:28+01:00",
-      "resume": "L'ONU a lancé un appel à l'aide urgente pour environ 340 000 habitants en Haïti, bloqués par des combats violents entre gangs et forces de sécurité. Les opérations militaires en cours dans la ville de Carrefour ont provoqué des déplacements massifs de population et une crise humanitaire aggravée.",
-      "contexte": "Haïti fait face à une insécurité chronique due à la domination des gangs armés sur de larges zones du territoire. L'incapacité de l'État à sécuriser les zones urbaines empêche l'acheminement de l'aide humanitaire et aggrave la précarité des populations civiles.",
-      "image": "https://s.france24.com/media/display/2e9671de-ff7a-11f1-b51b-dda51d11c6f2/w:1024/p:16x9/AP26352100284598-1.jpg"
-    },
-    {
-      "titre": "La nomination de l'archevêque de Paris en cardinal est \"une trahison par rapport\" au discours du pape, dénonce une victime de violences sexuelles dans l'Eglise",
-      "lien": "https://www.franceinfo.fr/societe/religion/pedophilie-de-l-eglise/la-nomination-de-l-archeveque-de-paris-en-cardinal-est-une-trahison-par-rapport-au-discours-du-pape-denonce-une-victime-de-violences-sexuelles-dans-l-eglise_8340593.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-24T11:08:27+01:00",
-      "resume": "Un collectif de victimes de violences sexuelles dans l'Église s'oppose à la nomination de l'archevêque de Paris, Mgr Laurent Ulrich, au rang de cardinal. Elles lui reprochent son manque d'action face aux agissements d'un prêtre condamné pour viols sur mineurs lorsqu'il était évêque de Lille en 2007.",
-      "contexte": "La question de la responsabilité des évêques dans la gestion des abus sexuels est devenue centrale dans les réformes demandées au Vatican. Les victimes exigent une plus grande transparence et une sanction exemplaire pour les responsables ecclésiastiques ayant couvert ces actes.",
-      "image": "https://www.franceinfo.fr/pictures/ZAbYb46NDfr_7pdoEi8PmkpyDvc/0x165:1800x1178/432x243/filters:format(jpg)/2026/12/22/6b2a4cbb32d2f485281917.jpg"
-    },
-    {
-      "titre": "Un an après la contestation, les Iraniens toujours étranglés par la vie chère",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-un-an-apr%C3%A8s-la-contestation-les-iraniens-toujours-%C3%A9trangl%C3%A9s-par-la-vie-ch%C3%A8re",
-      "source": "France 24",
-      "date": "2026-12-24T11:04:30+01:00",
-      "resume": "L'inflation en Iran a atteint des niveaux critiques, avec une augmentation moyenne des prix à la consommation de 80% sur un an. Certains produits alimentaires de base ont vu leurs tarifs doubler, voire tripler, aggravant les difficultés économiques des citoyens un an après le début d'importantes contestations sociales.",
-      "contexte": "La crise économique iranienne, exacerbée par les sanctions internationales et une gestion interne complexe, nourrit un mécontentement social profond. La dégradation du pouvoir d'achat est un facteur d'instabilité récurrent qui fragilise la cohésion sociale du pays.",
-      "image": "https://s.france24.com/media/display/3865041c-ff81-11f1-b79d-c96e65c7c051/w:1024/p:16x9/capture-51bd891a.jpg"
+      "date": "2026-12-24T13:05:55+01:00",
+      "resume": "L'État a versé une prime de 554 euros brut aux maires afin d'indemniser certaines missions régaliennes, telles que la gestion de l'état-civil. Ce versement ne fait toutefois pas l'unanimité parmi les élus locaux, et plusieurs d'entre eux ont annoncé leur décision d'y renoncer. Certains maires estiment que cette somme individuelle est dérisoire face aux besoins budgétaires globaux de leurs communes.",
+      "contexte": "Les relations entre l'État et les collectivités locales sont régulièrement marquées par des tensions autour de la répartition des dotations financières. De nombreux élus municipaux réclament un soutien structurel aux budgets communaux plutôt que des indemnités individuelles, alors qu'ils font face à une accumulation de charges et de normes administratives.",
+      "image": "https://www.franceinfo.fr/pictures/RVEgv_TQb0bnj_l2yp4ojzPmj88/0x221:4252x2613/432x243/filters:format(jpg)/2026/12/24/6b2d02736380a450373524.jpg"
     }
   ],
   "culture": [
@@ -229,5 +247,118 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Yuan_dynasty_banknote_with_its_printing_plate_1287.jpg/960px-Yuan_dynasty_banknote_with_its_printing_plate_1287.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     }
   ],
-  "quiz_jour": []
+  "quiz_jour": [
+    {
+      "id": "3f25d44f8f",
+      "date": "2026-12-24",
+      "type": "actu",
+      "question": "Quel impact majeur les autorités redoutent-elles en raison de la tempête hivernale touchant le nord des États-Unis fin décembre ?",
+      "choix": [
+        "L'effondrement de plusieurs ponts autoroutiers",
+        "D'importantes perturbations sur les transports routiers et aériens",
+        "Une pénurie généralisée de carburant",
+        "Des coupures massives de télécommunications"
+      ],
+      "reponse": 1,
+      "explication": "La puissante tempête hivernale menace de perturber fortement les réseaux routiers et aériens, alors que près de 50 000 vols étaient prévus pour la seule journée du mercredi 23 décembre.",
+      "lien": "https://www.franceinfo.fr/monde/usa/tempete-de-neige-aux-etats-unis/une-puissante-tempete-hivernale-frappe-le-nord-des-etats-unis-et-perturbe-les-transports_8342816.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/VgWRXYtKDboiofYybp2wBtS5L_c/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/24/6b2d00648623f513631795.png"
+    },
+    {
+      "id": "5cd37147c4",
+      "date": "2026-12-24",
+      "type": "actu",
+      "question": "Pour quel motif quatre membres d'une ONG ont-ils été interpellés par la police en Espagne ?",
+      "choix": [
+        "Soupçon de fraude fiscale à grande échelle",
+        "Trafic illégal d'œuvres d'art",
+        "Espionnage au profit d'une puissance étrangère",
+        "Soupçon de financement du Hamas"
+      ],
+      "reponse": 3,
+      "explication": "Les personnes interpellées sont soupçonnées par la justice espagnole d'utiliser leur structure non gouvernementale pour financer le mouvement palestinien Hamas.",
+      "lien": "https://www.franceinfo.fr/monde/espagne/la-police-espagnole-a-arrete-quatre-membres-d-une-ong-soupconnee-de-financer-le-hamas_8342882.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/t8ePfjY5K9a6Bm5gVaaR_wNxjSc/0x64:2000x1189/432x243/filters:format(jpg)/2026/12/24/6b2d15eb3f5f3184062261.jpg"
+    },
+    {
+      "id": "1b4e8a188d",
+      "date": "2026-12-24",
+      "type": "actu",
+      "question": "Dans quelle ville s'est déroulé le troisième sommet de l'Alliance des États du Sahel (AES) ?",
+      "choix": [
+        "Niamey",
+        "Ouagadougou",
+        "N'Djamena",
+        "Bamako"
+      ],
+      "reponse": 1,
+      "explication": "Le troisième sommet des dirigeants de l'Alliance des États du Sahel (AES) a été organisé à Ouagadougou, au Burkina Faso.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-sommet-de-l-aes-la-tentative-de-rapprochement-de-pays-europ%C3%A9ens-critiqu%C3%A9e",
+      "image": "https://s.france24.com/media/display/06646af0-ff8d-11f1-abf1-b345180e84f4/w:1024/p:16x9/Couv-SOMMET-AES.jpg"
+    },
+    {
+      "id": "01ec532f1f",
+      "date": "2026-12-24",
+      "type": "actu",
+      "question": "Quel montant brut de prime versé par l'État à certains maires suscite le refus de plusieurs élus locaux ?",
+      "choix": [
+        "150 euros",
+        "1 200 euros",
+        "2 500 euros",
+        "554 euros"
+      ],
+      "reponse": 3,
+      "explication": "L'État a versé une prime de 554 euros brut pour indemniser certaines missions régaliennes, mais plusieurs maires ont décidé d'y renoncer, la jugeant dérisoire face aux besoins de leurs communes.",
+      "lien": "https://www.franceinfo.fr/politique/ce-serait-beaucoup-mieux-avec-50-000-euros-de-budget-en-plus-pour-la-commune-des-maires-refusent-la-prime-que-leur-verse-l-etat_8342783.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/RVEgv_TQb0bnj_l2yp4ojzPmj88/0x221:4252x2613/432x243/filters:format(jpg)/2026/12/24/6b2d02736380a450373524.jpg"
+    },
+    {
+      "id": "7dbfca7c92",
+      "date": "2026-12-24",
+      "type": "actu",
+      "question": "Pour quelle raison l'enseignant animant le compte « Marcel » sur X a-t-il déposé plainte ?",
+      "choix": [
+        "Pour licenciement abusif par son établissement",
+        "Pour diffamation de la part d'un parti politique",
+        "Pour menaces de mort après la révélation de son identité",
+        "Pour usurpation d'identité en ligne"
+      ],
+      "reponse": 2,
+      "explication": "L'enseignant engagé à la gauche radicale a porté plainte pour menaces de mort après que son identité et son lieu de travail ont été divulgués sur le réseau social X.",
+      "lien": "https://www.franceinfo.fr/societe/harcelement/l-enseignant-derriere-le-compte-marcel-porte-plainte-pour-menaces-de-mort_8342870.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/MZzGsLqDvCm-qXoYJaGe54Y0BLU/0x421:4045x2697/432x243/filters:format(jpg)/2026/12/24/6b2d11d3954c3971489034.jpg"
+    },
+    {
+      "id": "36aa8e3dc0",
+      "date": "2026-12-24",
+      "type": "culture",
+      "question": "Quelle installation remarquable se trouve sur l'archipel norvégien du Svalbard ?",
+      "choix": [
+        "Le plus grand télescope sous-marin au monde",
+        "Le premier réacteur à fusion nucléaire civil",
+        "La plus ancienne station météorologique habitée",
+        "La Réserve mondiale de semences"
+      ],
+      "reponse": 3,
+      "explication": "Le Svalbard héberge la Réserve mondiale de semences, une chambre forte souterraine destinée à préserver la biodiversité végétale mondiale.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "5eccfdd308",
+      "date": "2026-12-24",
+      "type": "culture",
+      "question": "Sur quoi repose principalement la valeur d'une monnaie dite « fiduciaire » ?",
+      "choix": [
+        "Sur un panier de matières premières agricoles",
+        "Sur la valeur intrinsèque du métal qui la compose",
+        "Sur une réserve équivalente en lingots d'or",
+        "Sur la confiance accordée à l'autorité émettrice"
+      ],
+      "reponse": 3,
+      "explication": "Contrairement aux monnaies gagées sur l'or ou l'argent, la monnaie fiduciaire tire sa valeur de la confiance des utilisateurs envers l'État ou la banque centrale qui l'émet.",
+      "lien": "",
+      "image": ""
+    }
+  ]
 }
