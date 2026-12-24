@@ -1,111 +1,6 @@
 {
   "questions": [
     {
-      "id": "e9508d90e2",
-      "date": "2026-11-06",
-      "type": "actu",
-      "question": "Quel est le sujet principal du programme pour la présidentielle 2027 présenté par La France insoumise ?",
-      "choix": [
-        "La sortie de l'Union européenne",
-        "La planification écologique",
-        "La nationalisation des banques",
-        "La baisse massive des impôts"
-      ],
-      "reponse": 1,
-      "explication": "Le programme s'articule principalement autour de la planification écologique et contient 1 069 mesures.",
-      "lien": "https://www.france24.com/fr/france/20261106-france-insoumise-jean-luc-melenchon-presente-programme-presidentielle-2027-fidele-volonte-rupture-lfi"
-    },
-    {
-      "id": "9febd29915",
-      "date": "2026-11-06",
-      "type": "actu",
-      "question": "Qui était Julie Ollivier, décédée à l'âge de 28 ans ?",
-      "choix": [
-        "La première femme à avoir porté plainte pour viol contre l'animateur Cauet",
-        "Une avocate spécialisée dans les droits des femmes",
-        "Une journaliste d'investigation",
-        "Une ministre française"
-      ],
-      "reponse": 0,
-      "explication": "Julie Ollivier était reconnue comme la première femme à avoir porté plainte pour viol contre l'animateur Sébastien Cauet.",
-      "lien": "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/saone-et-loire/macon/julie-ollivier-la-premiere-femme-a-avoir-accuse-l-animateur-cauet-de-viols-s-est-suicidee-a-l-age-de-28-ans-3445449.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "fa3f86f04f",
-      "date": "2026-11-06",
-      "type": "actu",
-      "question": "Pour quelle raison un avion reliant Dublin à Rome a-t-il été dérouté vers Évreux ?",
-      "choix": [
-        "Un problème de carburant",
-        "Des conditions météorologiques extrêmes",
-        "Une panne de moteur",
-        "Une alerte à la bombe"
-      ],
-      "reponse": 3,
-      "explication": "L'avion a été dérouté vers la base aérienne d'Évreux à la suite d'une alerte à la bombe.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261106-avion-d%C3%A9rout%C3%A9-%C3%A0-%C3%A9vreux-apr%C3%A8s-une-alerte-%C3%A0-la-bombe-les-passagers-achemin%C3%A9s-vers-roissy"
-    },
-    {
-      "id": "9296d27368",
-      "date": "2026-11-06",
-      "type": "actu",
-      "question": "Quelle ville était la destination du tout premier service commercial du nouveau TGV d'Alstom ?",
-      "choix": [
-        "Marseille",
-        "Bordeaux",
-        "Lille",
-        "Lyon"
-      ],
-      "reponse": 0,
-      "explication": "Le train est parti de Paris à destination de Marseille.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261106-france-le-nouveau-tgv-d-alstom-est-enfin-sur-les-rails"
-    },
-    {
-      "id": "b31492b00a",
-      "date": "2026-11-06",
-      "type": "culture",
-      "question": "À quel personnage historique doit-on l'origine du mot « poubelle » en France ?",
-      "choix": [
-        "Eugène Poubelle, préfet de la Seine au XIXe siècle",
-        "Le maire de Paris en 1900",
-        "Un ministre de la Propreté sous Napoléon III",
-        "Un inventeur nommé Jean-Baptiste Poubelle"
-      ],
-      "reponse": 0,
-      "explication": "Le terme vient d'Eugène Poubelle, préfet de la Seine, qui a rendu obligatoire en 1883 l'utilisation d'un récipient pour les ordures ménagères.",
-      "lien": ""
-    },
-    {
-      "id": "8cb19db87d",
-      "date": "2026-11-06",
-      "type": "culture",
-      "question": "Quel poète a popularisé le concept du « calligramme » au début du XXe siècle ?",
-      "choix": [
-        "Arthur Rimbaud",
-        "Victor Hugo",
-        "Charles Baudelaire",
-        "Guillaume Apollinaire"
-      ],
-      "reponse": 3,
-      "explication": "C'est le poète Guillaume Apollinaire qui a popularisé ce genre littéraire consistant à dessiner une silhouette avec les mots du poème.",
-      "lien": ""
-    },
-    {
-      "id": "f4825a3020",
-      "date": "2026-11-06",
-      "type": "actu",
-      "question": "Qui Donald Trump a-t-il nommé au poste de directeur de cabinet ?",
-      "choix": [
-        "Stephen Miller",
-        "Un diplomate étranger",
-        "Un membre du parti démocrate",
-        "Chuck Schumer"
-      ],
-      "reponse": 0,
-      "explication": "Le texte indique que Donald Trump a nommé Stephen Miller, un conseiller connu pour sa ligne dure contre l'immigration, au poste de directeur de cabinet.",
-      "lien": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/donald-trump-promeut-comme-directeur-de-cabinet-son-conseiller-stephen-miller-representant-de-la-droite-identitaire_8271515.html#xtor=RSS-3-[lestitres]"
-    },
-    {
       "id": "ba8b1bb6e1",
       "date": "2026-11-06",
       "type": "actu",
@@ -9557,6 +9452,118 @@
       ],
       "reponse": 3,
       "explication": "Contrairement aux monnaies gagées sur l'or ou l'argent, la monnaie fiduciaire tire sa valeur de la confiance des utilisateurs envers l'État ou la banque centrale qui l'émet.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "1f68dfeda3",
+      "date": "2026-12-24",
+      "type": "actu",
+      "question": "Dans quel pays les festivités de Noël commencent-elles dès le mois de septembre, constituant ainsi la plus longue période de célébration au monde ?",
+      "choix": [
+        "Les Philippines",
+        "L'Indonésie",
+        "La Corée du Sud",
+        "Le Viêt Nam"
+      ],
+      "reponse": 0,
+      "explication": "Aux Philippines, qui regroupent la plus importante communauté catholique d'Asie, les célébrations de Noël débutent dès le mois de septembre et s'étendent parfois jusqu'en janvier.",
+      "lien": "https://www.franceinfo.fr/decouverte/noel/quatre-mois-c-est-trop-court-aux-philippines-le-noel-le-plus-long-du-monde-commence-en-septembre_8343410.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/UE_8Z5G2fFgQMpbi3CQt_WizFxQ/0x1:1120x631/432x243/filters:format(jpg)/2026/12/24/6b2d79c1d6ea8279402169.jpg"
+    },
+    {
+      "id": "224ae1db03",
+      "date": "2026-12-24",
+      "type": "actu",
+      "question": "Quel grand magasin emblématique parisien doit fermer définitivement ses portes le 27 décembre ?",
+      "choix": [
+        "Le Bon Marché",
+        "Le Printemps Haussmann",
+        "La Samaritaine",
+        "Le BHV"
+      ],
+      "reponse": 3,
+      "explication": "Le grand magasin historique BHV ferme définitivement ses portes le 27 décembre au soir, tout comme son antenne située à Parly 2.",
+      "lien": "https://www.franceinfo.fr/economie/commerce/le-bhv-emblematique-grand-magasin-de-paris-fermera-definitivement-ses-portes-le-27-decembre-au-soir_8343392.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/8RBagy6Up23YjQ6ngS43JK0CznQ/0x72:1024x648/432x243/filters:format(jpg)/2026/12/24/6b2d6f60239a8888986285.jpg"
+    },
+    {
+      "id": "433771f704",
+      "date": "2026-12-24",
+      "type": "actu",
+      "question": "Quel traitement expérimental une patiente atteinte d'un cancer du pancréas va-t-elle recevoir en accès accéléré après l'intervention du président de la République ?",
+      "choix": [
+        "Le Remdesivir",
+        "Le Rasonque",
+        "L'Ozempic",
+        "Le Keytruda"
+      ],
+      "reponse": 1,
+      "explication": "Valérie Paecht va bénéficier d'un accès accéléré au Rasonque, après un accord formel trouvé entre l'exécutif et le laboratoire pharmaceutique.",
+      "lien": "https://www.franceinfo.fr/sante/cancer/je-n-arrive-pas-a-realiser-valerie-paecht-atteinte-d-un-cancer-du-pancreas-va-recevoir-un-acces-accelere-au-rasonque_8343386.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/yhGC8Uj6c218C8LL3GGOkGpN7RI/3x0:1085x609/432x243/filters:format(jpg)/2026/12/24/6b2d723e1dcb9021701558.jpg"
+    },
+    {
+      "id": "63eec4dfc8",
+      "date": "2026-12-24",
+      "type": "actu",
+      "question": "Quel équipement géré par le ministère de l'Intérieur a fait l'objet d'une cyberattaque au profit d'une puissance étrangère ?",
+      "choix": [
+        "Le serveur central des cartes grises",
+        "Le fichier des personnes recherchées",
+        "Les caméras de vidéosurveillance urbaine",
+        "Les téléphones mobiles professionnels des agents"
+      ],
+      "reponse": 3,
+      "explication": "L'une des intrusions malveillantes visait précisément le système d'information gérant la flotte de téléphones mobiles professionnels des agents du ministère.",
+      "lien": "https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html",
+      "image": "https://img.lemde.fr/2026/12/19/500/0/6000/3000/644/322/60/0/c56a2bb_ftp-1-0ykfy4fmhqwh-2026-12-19t123106z-86580517-rc20bpaxuauj-rtrmadp-3-france-protest.JPG"
+    },
+    {
+      "id": "4d8fa9fb13",
+      "date": "2026-12-24",
+      "type": "actu",
+      "question": "Quelle mesure temporaire entrée en vigueur le 23 décembre a permis d'apaiser brièvement le front entre la Russie et l'Ukraine ?",
+      "choix": [
+        "Un échange général de prisonniers",
+        "Une zone d'exclusion aérienne",
+        "Le retrait des blindés lourds",
+        "Le cessez-le-feu de Noël"
+      ],
+      "reponse": 3,
+      "explication": "Un cessez-le-feu temporaire décrété à l'occasion des fêtes de Noël est entré en vigueur le mercredi 23 décembre et a été globalement respecté malgré des violations mineures.",
+      "lien": "https://www.france24.com/fr/europe/20261224-cessez-feu-noel-entre-russie-ukraine-globalement-respecte-violations-attaque-drones-missiles-europe-guerre-treve",
+      "image": "https://s.france24.com/media/display/d07ba752-ffd0-11f1-abde-93f4f5b28d02/w:1024/p:16x9/2026-12-24T171347Z-82252117-RC2GEPAWDH4Q-RTRMADP-3-CHRISTMAS-SEASON-UKRAINE.jpg"
+    },
+    {
+      "id": "ce7de0c061",
+      "date": "2026-12-24",
+      "type": "culture",
+      "question": "Quel archipel norvégien de l'océan Arctique accueille la Réserve mondiale de semences ?",
+      "choix": [
+        "Les îles Féroé",
+        "L'archipel François-Joseph",
+        "Le Svalbard",
+        "Les îles Lofoten"
+      ],
+      "reponse": 2,
+      "explication": "Le Svalbard est un archipel norvégien situé au-delà du cercle polaire qui abrite une chambre forte souterraine protégeant la biodiversité végétale mondiale.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "ffb28fb6d5",
+      "date": "2026-12-24",
+      "type": "culture",
+      "question": "Sur quoi repose principalement la valeur d'une monnaie fiduciaire telle que l'euro ou le dollar ?",
+      "choix": [
+        "Sur la valeur marchande du papier ou du métal utilisé",
+        "Sur la confiance accordée à l'autorité qui l'émet",
+        "Sur une réserve d'or équivalente conservée en banque",
+        "Sur les réserves de devises étrangères de l'État"
+      ],
+      "reponse": 1,
+      "explication": "La monnaie fiduciaire ne possède pas de contrepartie matérielle directe (comme l'or) : sa valeur découle entièrement de la confiance que les agents économiques placent dans l'institution émettrice.",
       "lien": "",
       "image": ""
     }
