@@ -1,382 +1,233 @@
 {
-  "date": "2026-12-23",
-  "mode": "evening",
-  "updated": "2026-12-23T23:38:55.244735+01:00",
+  "date": "2026-12-24",
+  "mode": "morning",
+  "updated": "2026-12-24T11:44:59.900781+01:00",
   "deja_presente": [
     {
-      "titre": "Le phénomène El Niño devrait rester \"très intense\" de janvier à mars, selon l'ONU",
-      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/le-phenomene-el-nino-devrait-rester-tres-intense-de-janvier-a-mars-selon-l-onu_8339864.html#xtor=RSS-3-[lestitres]",
+      "titre": "Mort de Clint Eastwood : \"Il faisait le pont entre le cinéma classique hollywoodien et le cinéma moderne\", affirme le patron du festival de Cannes",
+      "lien": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/direct-mort-de-clint-eastwood-l-homme-a-l-ecran-est-devenu-mon-ami-mon-professeur-reagit-arnold-schwarzenegger_8340941.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-22T11:26:22+01:00",
-      "resume": "L'ONU et l'Organisation météorologique mondiale prévoient que le phénomène climatique El Niño restera très intense de janvier à mars. Ce phénomène est considéré comme le plus puissant enregistré depuis 1950.",
-      "contexte": "El Niño est un réchauffement des eaux du Pacifique qui perturbe les régimes climatiques mondiaux, provoquant des sécheresses, des inondations ou des tempêtes selon les régions. Son intensité actuelle est un sujet d'inquiétude pour la sécurité alimentaire et la gestion des catastrophes naturelles.",
-      "image": "https://www.franceinfo.fr/pictures/5CmFANg9TV8MZ62w5ygL1zUPK98/0x311:6048x3713/432x243/filters:format(jpg)/2026/12/22/6b2a500161f2b575665136.jpg"
+      "date": "2026-12-23T11:28:18+01:00",
+      "resume": "Le célèbre acteur et réalisateur américain Clint Eastwood est décédé à l'âge de 96 ans. Figure incontournable du cinéma mondial, il était reconnu pour ses rôles de cow-boy et de flic, ainsi que pour sa carrière de cinéaste ayant fait le pont entre le cinéma classique hollywoodien et l'ère moderne.",
+      "contexte": "Clint Eastwood laisse derrière lui une filmographie immense qui a marqué plusieurs générations. Son décès est salué par l'ensemble de l'industrie cinématographique comme la perte d'une légende vivante, dont l'influence sur le genre du western et du film noir reste majeure.",
+      "image": "https://www.franceinfo.fr/pictures/5KeB6oxT4yyeImMzmkKNDWYSAgU/0x76:1200x751/432x243/filters:format(jpg)/2026/12/23/6b2ba22f2bbc3217934036.jpg"
     },
     {
-      "titre": "Handball : le retour des championnes d'Europe à Paris",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-handball-le-retour-des-championnes-d-europe-%C3%A0-paris",
-      "source": "France 24",
-      "date": "2026-12-22T11:18:17+01:00",
-      "resume": "L'équipe de France féminine de handball a été sacrée championne d'Europe à Katowice après une victoire en finale contre l'Allemagne (28-18). Il s'agit du deuxième titre européen de l'histoire pour les Bleues, porté par une performance remarquable de la gardienne Laura Glauser.",
-      "contexte": "Ce sacre confirme le haut niveau du handball français sur la scène internationale. Les victoires sportives de ce type renforcent la popularité des disciplines concernées et servent souvent de moteur à la pratique sportive dans le pays.",
-      "image": "https://s.france24.com/media/display/40aa6034-fdee-11f1-b6f9-dda51d11c6f2/w:1024/p:16x9/FR-20261222-101039-101233-CS.jpg"
+      "titre": "En Ukraine, des frappes russes font six morts à Zaporijjia, des missiles balistiques ciblent Kiev avant la trêve de Noël",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-des-frappes-russes-font-six-morts-et-neuf-blesses-a-zaporijjia_8340653.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo · Le Monde · France 24",
+      "date": "2026-12-23T11:25:02+01:00",
+      "resume": "L'Ukraine a subi d'importantes frappes russes dans la nuit de mardi à mercredi, faisant au moins dix morts à travers le pays, dont deux à Kiev. Ces bombardements, qualifiés de cyniques par les autorités ukrainiennes, ont également provoqué des coupures de courant. Les attaques ont eu lieu moins de 48 heures avant l'entrée en vigueur prévue d'une trêve de Noël entre Moscou et Kiev.",
+      "contexte": "Cette escalade survient dans un climat de guerre d'usure, où les infrastructures énergétiques ukrainiennes sont des cibles privilégiées par Moscou pour affaiblir la résistance civile. Malgré l'annonce d'un cessez-le-feu temporaire pour les fêtes, les hostilités restent intenses, chaque camp cherchant à marquer des points stratégiques avant la pause diplomatique et militaire.",
+      "image": "https://www.franceinfo.fr/pictures/sl0Flqz5Bvo3kVDiLNd5jZ9p5dE/0x100:1024x676/432x243/filters:format(jpg)/2026/12/22/6b2ae81294601107699901.jpg"
     },
     {
-      "titre": "Le nombre de mineurs mis en cause dans un trafic de stupéfiants a bondi de 55% sur les dix dernières années, selon un rapport de l'Office antistupéfiants",
-      "lien": "https://www.franceinfo.fr/societe/drogue/info-franceinfo-le-nombre-de-mineurs-mis-en-cause-dans-un-trafic-de-stupefiants-a-bondi-de-55-sur-les-10-dernieres-annees-selon-un-rapport-de-l-office-antistupefiants_8339189.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-22T11:16:39+01:00",
-      "resume": "Le rapport de l'Office antistupéfiants (Ofast) indique que le nombre de mineurs mis en cause dans le trafic de drogue a bondi de 55% en dix ans, avec une majorité de garçons de 16 ou 17 ans impliqués. Parallèlement, les saisies de cocaïne atteignent des niveaux inédits, soulignant l'expansion du narcotrafic en France.",
-      "contexte": "La vulnérabilité des mineurs face aux réseaux criminels est une préoccupation majeure des autorités. L'augmentation des saisies de cocaïne reflète une demande persistante et une structuration toujours plus complexe des cartels, posant un défi sécuritaire et social croissant pour les pouvoirs publics.",
-      "image": "https://www.franceinfo.fr/pictures/ASovdQbH9W2HEYg5HWR2oC0SISs/0x335:4300x2753/432x243/filters:format(jpg)/2026/08/27/6a9076706b49c347297638.jpg"
-    },
-    {
-      "titre": "Un collectif de victimes demande au pape de renoncer à nommer cardinal l'archevêque de Paris",
-      "lien": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/un-collectif-de-victimes-demande-au-pape-de-renoncer-a-nommer-cardinal-l-archeveque-de-paris_8319885.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-22T11:13:44+01:00",
-      "resume": "Un collectif de victimes de l'ex-prêtre Jacques Delfosse demande au pape de ne pas nommer l'archevêque de Paris, Laurent Ulrich, cardinal. Le collectif reproche à l'archevêque une mauvaise gestion de l'affaire concernant le religieux condamné pour deux viols.",
-      "contexte": "La gestion des affaires d'abus sexuels au sein de l'Église catholique est un sujet sensible qui mobilise régulièrement les associations de victimes. La nomination d'un cardinal est une décision pontificale qui fait souvent l'objet de débats lorsque des questions de responsabilité morale ou administrative sont soulevées.",
-      "image": "https://www.franceinfo.fr/pictures/ZAbYb46NDfr_7pdoEi8PmkpyDvc/0x165:1800x1178/432x243/filters:format(jpg)/2026/12/22/6b2a4cbb32d2f485281917.jpg"
-    },
-    {
-      "titre": "\"Une découverte magnifique\" : les tombes d'une épouse de Ramsès II et de son fils retrouvées au sud du Caire",
-      "lien": "https://www.franceinfo.fr/monde/afrique/egypte/une-decouverte-magnifique-les-tombes-d-une-epouse-de-ramses-ii-et-de-son-fils-retrouvees-au-sud-du-caire_8339183.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde · franceinfo",
-      "date": "2026-12-22T11:12:58+01:00",
-      "resume": "Des archéologues ont découvert à Saqqarah, au sud du Caire, les sarcophages en granite rose de la reine Isis-Néféret et de son fils Khâemouaset, datant de l'époque de Ramsès II. Cette trouvaille, vieille de 3 000 ans, est jugée exceptionnelle pour la compréhension des rites funéraires de l'Égypte ancienne.",
-      "contexte": "Saqqarah est un site archéologique majeur qui continue de livrer des secrets sur la vie et la mort des pharaons. De telles découvertes permettent aux historiens de mieux reconstituer la généalogie royale et les pratiques religieuses d'une civilisation qui fascine encore aujourd'hui.",
-      "image": "https://www.franceinfo.fr/pictures/M86t37OtXCsoytfIT6PFuYZRn7s/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/21/6b299e4e8cfae746788986.jpg"
-    },
-    {
-      "titre": "Marta Meszaros, grande réalisatrice hongroise, est morte",
-      "lien": "https://www.lemonde.fr/disparitions/article/2026/12/22/marta-meszaros-grande-realisatrice-hongroise-est-morte_6824489_3382.html",
+      "titre": "Joan Chelimo, marathonienne : « En Afrique de l’Est, les athlètes féminines sont des cibles parce qu’elles remettent en cause les normes de genre »",
+      "lien": "https://www.lemonde.fr/afrique/article/2026/12/23/joan-chelimo-marathonienne-en-afrique-de-l-est-les-athletes-feminines-sont-des-cibles-parce-qu-elles-remettent-en-cause-les-normes-de-genre_6824860_3212.html",
       "source": "Le Monde",
-      "date": "2026-12-22T11:10:57+01:00",
-      "resume": "La réalisatrice hongroise Marta Meszaros est décédée le 18 décembre à l'âge de 95 ans. Figure majeure du cinéma, elle avait été la première femme à remporter l'Ours d'or au Festival de Berlin en 1975, ouvrant la voie à de nombreuses cinéastes.",
-      "contexte": "Marta Meszaros est reconnue pour avoir abordé des thèmes sociaux et politiques complexes à travers une perspective féminine. Son héritage artistique a durablement influencé le cinéma européen et la lutte pour la reconnaissance des femmes réalisatrices.",
-      "image": "https://img.lemde.fr/2025/12/17/0/0/4169/2084/644/322/60/0/c8032a0_upload-1-nw8awtpg2xkv-opale-photo-men11307.jpg"
+      "date": "2026-12-23T11:00:05+01:00",
+      "resume": "La marathonienne Joan Chelimo a dénoncé, dans un entretien, la vulnérabilité des athlètes féminines en Afrique de l'Est face aux violences de genre. Elle souligne que ces sportives sont souvent ciblées en raison de leur émancipation et de leur remise en cause des normes sociales traditionnelles. Un récent féminicide d'une athlète éthiopienne a illustré cette situation alarmante.",
+      "contexte": "La réussite des femmes dans le domaine sportif, particulièrement dans des régions où les structures sociales sont très conservatrices, peut générer des réactions violentes au sein des foyers ou de la société. Ce phénomène met en lumière le combat persistant pour l'égalité des droits et la protection des femmes, y compris parmi les personnalités publiques.",
+      "image": "https://img.lemde.fr/2026/12/10/215/0/4149/2074/644/322/60/0/a52ab4d_upload-1-edutbj90wkve-2024-06-09t085613z-218109625-up1ek690otn1t-rtrmadp-3-athletics-european.JPG"
     },
     {
-      "titre": "France : une multiplication des cyberattaques en fin d'année",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-france-une-multiplication-des-cyberattaques-en-fin-d-ann%C3%A9e",
+      "titre": "Les images de SpaceX qui a réussi à récupérer les deux étages de sa mégafusée",
+      "lien": "https://www.lemonde.fr/sciences/video/2026/12/23/les-images-de-spacex-qui-a-reussi-a-recuperer-les-deux-etages-de-sa-megafusee_6824859_1650684.html",
+      "source": "Le Monde",
+      "date": "2026-12-23T10:59:18+01:00",
+      "resume": "L'entreprise SpaceX, dirigée par Elon Musk, a réussi mardi 22 décembre à récupérer les deux étages de sa mégafusée Starship. Cette prouesse technique représente une étape décisive dans le développement de fusées entièrement réutilisables. L'atterrissage réussi des composants marque un progrès significatif pour l'aérospatiale.",
+      "contexte": "La réutilisabilité est le levier principal de SpaceX pour réduire drastiquement les coûts d'accès à l'espace. En réussissant à récupérer les étages de sa fusée la plus puissante, l'entreprise renforce sa domination technologique et se rapproche de ses objectifs de missions habitées vers la Lune et Mars.",
+      "image": "https://img.lemde.fr/2026/12/23/565/0/8694/4347/644/322/60/0/1ee9480_ftp-1-efm41xedr4db-2026-12-23t055028z-1086373598-rc27dpa75uzr-rtrmadp-3-spacex-starship.JPG"
+    },
+    {
+      "titre": "Elections syndicales dans la fonction publique : la CGT reste en tête, FO et la CFDT à égalité",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/23/elections-dans-la-fonction-publique-la-cgt-reste-en-tete-fo-et-la-cfdt-a-egalite_6824858_3234.html",
+      "source": "Le Monde",
+      "date": "2026-12-23T10:46:29+01:00",
+      "resume": "Les résultats des élections syndicales dans la fonction publique ont été publiés, confirmant la première place de la CGT. FO et la CFDT arrivent à égalité pour la suite du classement. Le taux de participation des 5,3 millions d'agents s'établit à 45,8 %, marquant une légère augmentation par rapport au scrutin de 2022.",
+      "contexte": "Ces élections sont cruciales pour déterminer la représentativité syndicale et le poids de chaque organisation dans les négociations sociales avec l'État. La stabilité des résultats et la légère hausse de la participation témoignent de l'importance persistante du dialogue social au sein de l'administration publique française.",
+      "image": "https://img.lemde.fr/2026/12/02/169/0/3071/1535/644/322/60/0/12b7414_upload-1-nfj8tbjb0bs4-036-5h9a2667-millerand.jpg"
+    },
+    {
+      "titre": "Explosion en Serbie : le bilan passe à 20 morts, la Russie dément toute implication",
+      "lien": "https://www.france24.com/fr/europe/20261222-explosion-en-serbie-le-bilan-passe-%C3%A0-20-morts-la-russie-d%C3%A9ment-toute-implication",
+      "source": "France 24 · franceinfo · franceinfo Monde",
+      "date": "2026-12-23T09:44:13+01:00",
+      "resume": "L'explosion survenue le 12 décembre dans une usine d'explosifs à Baric, en Serbie, a fait 20 morts et environ 1 800 blessés selon un nouveau bilan. Si le Kremlin rejette toute implication, des responsables occidentaux cités par le New York Times estiment que l'attaque a été menée par des drones sur ordre du renseignement militaire russe. La France, par la voix de son ministre des Affaires étrangères, réclame une enquête internationale pour faire toute la lumière sur cet événement.",
+      "contexte": "La Serbie occupe une place complexe dans le paysage géopolitique européen en raison de ses liens historiques avec la Russie tout en aspirant à une intégration occidentale. Une implication directe de Moscou dans un acte de sabotage sur le sol serbe constituerait une escalade majeure et pourrait déstabiliser davantage les relations diplomatiques dans les Balkans.",
+      "image": "https://s.france24.com/media/display/beed0ef4-fd41-11f1-9e32-dda51d11c6f2/w:1024/p:16x9/7f2031deb0b525f6cd182bf27efdbd7299e2dad1.jpg"
+    },
+    {
+      "titre": "Liban : la mobilisation du Hezbollah s'intensifie, l'accès à l'aéroport de Beyrouth à nouveau bloqué",
+      "lien": "https://www.france24.com/fr/moyen-orient/20261223-liban-mobilisation-hezbollah-intensifie-acc%C3%A8s-a%C3%A9roport-beyrouth-nouveau-bloqu%C3%A9",
       "source": "France 24",
-      "date": "2026-12-22T11:10:11+01:00",
-      "resume": "La France fait face à une multiplication des cyberattaques visant notamment de grandes enseignes et des banques. Face à ces menaces, une responsable de la Banque centrale européenne a conseillé aux consommateurs de conserver une réserve d'argent liquide pour pallier d'éventuelles interruptions des systèmes de paiement.",
-      "contexte": "La dépendance accrue aux paiements numériques rend les économies vulnérables aux cyber-agressions. Cette recommandation illustre la nécessité pour les citoyens et les institutions de maintenir une résilience face aux pannes technologiques ou aux attaques malveillantes.",
-      "image": "https://s.france24.com/media/display/385ea60c-fded-11f1-b4b4-b345180e84f4/w:1024/p:16x9/FR-20261222-100827-101022-CS.jpg"
-    },
-    {
-      "titre": "Une femme de 25 ans mortellement percutée par un bus à Bordeaux, une enquête ouverte",
-      "lien": "https://www.franceinfo.fr/faits-divers/une-femme-de-25-ans-mortellement-percutee-par-un-bus-a-bordeaux-une-enquete-ouverte_8339852.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-22T11:08:39+01:00",
-      "resume": "Une femme de 25 ans est décédée mardi matin à Bordeaux après avoir été percutée par un bus. Une enquête a été ouverte pour déterminer les circonstances exactes de cet accident mortel.",
-      "contexte": "Les accidents impliquant des transports en commun en zone urbaine font systématiquement l'objet d'enquêtes judiciaires pour établir les responsabilités et prévenir de futurs drames. Ce type d'événement souligne les enjeux liés à la sécurité routière et à la cohabitation des différents modes de transport en ville.",
-      "image": "https://www.franceinfo.fr/pictures/lSvPSXpRq_-Z66Xz53xEgX3-PeM/0x327:5568x3459/432x243/filters:format(jpg)/2026/12/22/6b2a4b8faf72b558494658.jpg"
-    },
-    {
-      "titre": "Au Liban, Macron plaide pour le déploiement d'une nouvelle \"mission multinationale\" après la Finul",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-au-liban-macron-plaide-pour-le-d%C3%A9ploiement-d-une-nouvelle-mission-multinationale-apr%C3%A8s-la-finul",
-      "source": "France 24",
-      "date": "2026-12-22T11:05:51+01:00",
-      "resume": "Le président français Emmanuel Macron s'est rendu au Liban pour célébrer Noël avec les Casques bleus français. Il a plaidé pour la mise en place d'une nouvelle mission multinationale afin d'accompagner l'armée libanaise suite au retrait progressif de la Finul, afin d'éviter tout vide sécuritaire.",
-      "contexte": "Le Liban traverse une période de fortes tensions impliquant le Hezbollah et un contexte régional instable. Le maintien d'une présence internationale est souvent considéré comme un facteur de stabilité nécessaire pour soutenir la souveraineté libanaise et prévenir une escalade des conflits armés.",
-      "image": "https://s.france24.com/media/display/46e5a700-fdea-11f1-b3c4-216aed18483f/w:1024/p:16x9/FR-20261222-100145-100333-CS.jpg"
+      "date": "2026-12-23T09:43:48+01:00",
+      "resume": "Au Liban, la contestation menée par le Hezbollah s'intensifie, entraînant de nouveaux blocages routiers, notamment aux abords de l'aéroport de Beyrouth. Le mouvement pro-iranien maintient son bras de fer avec le gouvernement libanais concernant la question de son désarmement. Le chef du mouvement a réaffirmé sa volonté de poursuivre ses actions sans limite jusqu'à l'atteinte de ses objectifs.",
+      "contexte": "Le Liban traverse une crise politique et économique profonde, aggravée par l'influence du Hezbollah, qui agit comme un État dans l'État. Ces tensions bloquent régulièrement le fonctionnement du pays et empêchent la mise en œuvre des réformes structurelles nécessaires pour obtenir une aide internationale, plongeant la population dans une instabilité chronique.",
+      "image": "https://s.france24.com/media/display/4f29029c-fea6-11f1-9843-b345180e84f4/w:1024/p:16x9/AP26357253778719.jpg"
     }
   ],
   "depuis_hier": [
-    {
-      "titre": "Le Conseil d'Etat rejette un recours contre les \"placements en garde à vue massifs\" de lycéens",
-      "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-conseil-d-etat-rejette-un-recours-contre-les-placements-en-garde-a-vue-massifs-de-lyceens_8340746.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-22T23:49:57+01:00",
-      "resume": "Le Conseil d'État a rejeté un recours déposé en urgence par plusieurs associations et syndicats d'enseignants. Ces organisations contestaient la légalité des placements en garde à vue massifs de lycéens lors de récentes mobilisations. La plus haute juridiction administrative française a ainsi validé la procédure contestée.",
-      "contexte": "Ces gardes à vue s'inscrivent dans un contexte de tensions sociales marquées par des manifestations lycéennes, où les forces de l'ordre sont régulièrement amenées à gérer des débordements. Le recours visait à dénoncer une pratique jugée disproportionnée par les organisations de défense des droits, tandis que les autorités mettent en avant la nécessité de maintenir l'ordre public.",
-      "image": "https://www.franceinfo.fr/pictures/7czfqwSvWAmwrp0lSgowGjKCCf8/0x0:1024x576/432x243/filters:format(jpg)/2026/12/22/6b2afe91dc131613053813.jpg"
-    },
-    {
-      "titre": "\"S'ils ne payent pas, ils peuvent y rester des mois\" : des centaines de migrants découverts prisonniers sur des îles thaïlandaises",
-      "lien": "https://www.franceinfo.fr/faits-divers/s-ils-ne-payent-pas-ils-peuvent-y-rester-des-mois-des-centaines-de-migrants-decouverts-prisonniers-sur-des-iles-thailandaises_8340722.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-22T23:05:08+01:00",
-      "resume": "Un trafic d'êtres humains a été démantelé sur des îles inhabitées au sud de la Thaïlande, où 240 migrants originaires du Bangladesh et de Birmanie étaient retenus prisonniers. Les victimes étaient maintenues en captivité par des trafiquants tant qu'ils ne payaient pas une rançon. L'alerte a été donnée par deux migrants ayant réussi à s'échapper.",
-      "contexte": "La Thaïlande est une zone de transit majeure pour les flux migratoires en Asie du Sud-Est, souvent exploités par des réseaux criminels organisés. Ces populations vulnérables, souvent fuyant des persécutions ou la pauvreté extrême, sont fréquemment la proie de passeurs qui utilisent la géographie isolée des îles pour mener leurs activités illicites à l'abri des autorités.",
-      "image": "https://www.franceinfo.fr/pictures/Dlcf9k66cSpZgiLfqg6aoUw2Zio/48x0:1206x651/432x243/filters:format(jpg)/2026/12/22/6b2aef8449853671416697.jpg"
-    },
-    {
-      "titre": "Présidentielle 2027 : \"Aucun déplacement\" ni \"aucune réunion politique\" ne doivent être empêchés, demande le ministre de l'Intérieur aux préfets",
-      "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-22T22:58:57+01:00",
-      "resume": "Le ministre de l'Intérieur a adressé une consigne ferme aux préfets concernant la sécurité de la vie politique en vue de l'élection présidentielle de 2027. Il a ordonné qu'aucun déplacement ou réunion politique ne soit entravé et a demandé une vigilance accrue autour des permanences électorales et des sièges de campagne.",
-      "contexte": "Cette instruction vise à garantir le bon déroulement du débat démocratique dans un contexte de polarisation politique croissante. L'objectif est de prévenir toute forme de violence ou d'intimidation à l'encontre des élus et candidats, des phénomènes qui ont connu une recrudescence ces dernières années en France.",
-      "image": "https://www.franceinfo.fr/pictures/gxsqq5zMixw2BdpqgjJLNOh1whI/0x326:5000x3139/432x243/filters:format(jpg)/2026/12/22/6b2aa0fa7e849732482935.jpg"
-    },
-    {
-      "titre": "Après les incendies en Gironde et dans les Landes, que faire des milliers d'hectares de forêts calcinées ?",
-      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/incendies-en-gironde-et-dans-les-landes-que-faire-des-milliers-d-hectares-de-forets-calcinees_8340698.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-22T22:57:07+01:00",
-      "resume": "Six mois après les incendies dévastateurs en Gironde et dans les Landes, plus de 40 000 hectares de forêts restent jonchés de bois calciné. Les autorités et acteurs locaux font face au défi logistique de nettoyer ces zones avant que le bois ne se dégrade davantage. La question de la gestion et du reboisement de ces espaces naturels demeure centrale.",
-      "contexte": "Les mégafeux de l'été dernier ont marqué un tournant dans la gestion des risques forestiers en France, soulignant la vulnérabilité des massifs face au changement climatique. Le nettoyage des forêts est une étape cruciale pour limiter les risques sanitaires (parasites) et préparer la restauration des écosystèmes forestiers sinistrés.",
-      "image": "https://www.franceinfo.fr/pictures/ERt6uO5GC5JwvEZuv_JMAwX9D-Y/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/22/6b2ae6456adea779874608.jpg"
-    },
-    {
-      "titre": "Grand Paris Express : la ligne 18 devrait entrer en service au 1er trimestre 2027",
-      "lien": "https://www.franceinfo.fr/economie/transports/grand-paris-express-la-ligne-18-devrait-entrer-en-service-au-1er-trimestre-2027_8340683.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-22T22:54:26+01:00",
-      "resume": "La ligne 18 du Grand Paris Express, qui reliera Versailles à l'aéroport d'Orly, devrait entrer en service au cours du premier trimestre 2027. Ce projet de transport majeur vise à améliorer la connectivité au sud-ouest de Paris.",
-      "contexte": "Le Grand Paris Express est l'un des plus grands chantiers d'infrastructure en Europe, destiné à transformer la mobilité en Île-de-France en reliant les banlieues entre elles sans passer par le centre de Paris. La ligne 18 est stratégique pour désenclaver le pôle scientifique de Saclay et faciliter l'accès aux hubs aéroportuaires.",
-      "image": "https://www.franceinfo.fr/pictures/Z7VFe4BLZDnszB_nlLbTjZ6FaVU/0x194:4966x2987/432x243/filters:format(jpg)/2026/12/22/6b2af17493e62986935533.jpg"
-    },
-    {
-      "titre": "Gadi Eisenkot aux États-Unis : une première visite pour le nouveau Premier ministre israélien, sur fond de duel avec Benyamin Nétanyahou",
-      "lien": "https://www.franceinfo.fr/monde/israel/gadi-eisenkot-aux-etats-unis-une-premiere-visite-pour-le-nouveau-premier-ministre-israelien-sur-fond-de-duel-avec-benyamin-netanyahou_8340713.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-22T22:33:32+01:00",
-      "resume": "Le nouveau Premier ministre israélien, Gadi Eisenkot, effectue son premier déplacement aux États-Unis pour rencontrer Donald Trump en Floride. Cette visite est marquée par des tensions internes avec Benyamin Nétanyahou, qui chercherait à entraver les démarches de son successeur. L'aide militaire américaine figure au cœur des enjeux de cet entretien.",
-      "contexte": "Les relations entre Israël et les États-Unis sont fondamentales pour la sécurité régionale, et tout changement de leadership israélien suscite des ajustements diplomatiques importants. La rivalité entre Eisenkot et Nétanyahou reflète les divisions politiques profondes au sein de la classe dirigeante israélienne concernant la stratégie étrangère du pays.",
-      "image": "https://www.franceinfo.fr/pictures/yEsmMQNm5B8uGNcVEkOXzaELArs/0x16:1284x738/432x243/filters:format(jpg)/2026/12/22/6b2aec871d37d842019041.jpg"
-    },
-    {
-      "titre": "Hamza \"La Douane\" ne fera pas de stage à l'Elysée car il ne remplit pas \"les conditions d'exemplarité requises\", affirme la présidence",
-      "lien": "https://www.franceinfo.fr/politique/hamza-la-douane-ne-fera-pas-de-stage-a-l-elysee-car-il-ne-remplit-pas-les-conditions-d-exemplarite-requises_8340710.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-22T22:27:01+01:00",
-      "resume": "La présidence de la République a annoncé qu'Hamza, un collégien de 14 ans devenu célèbre sur les réseaux sociaux, ne pourra pas effectuer de stage à l'Élysée. La décision a été justifiée par le fait qu'il ne remplit pas les conditions d'exemplarité requises. Le jeune garçon avait pourtant été reçu à l'Élysée quelques jours auparavant.",
-      "contexte": "L'attention médiatique portée aux figures des réseaux sociaux pose souvent des défis aux institutions politiques. Ce refus souligne la volonté de l'Élysée de maintenir une image de réserve et de respect des protocoles institutionnels, même lorsqu'il s'agit d'initiatives visant à favoriser le lien entre les jeunes et la présidence.",
-      "image": "https://www.franceinfo.fr/pictures/LhBSfm6xMckZuaoZgYeL4PUnvaE/176x0:1575x787/432x243/filters:format(jpg)/2026/12/22/6b2aeb20f21fd941674924.png"
-    }
-  ],
-  "aujourdhui": [
-    {
-      "titre": "La trêve de Noël entre la Russie et l'Ukraine a débuté après une ultime journée de bombardement",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo · franceinfo Monde",
-      "date": "2026-12-23T23:29:15+01:00",
-      "resume": "Une trêve de Noël de deux jours entre la Russie et l'Ukraine a débuté, précédée par une ultime journée de bombardements massifs. À quelques heures du cessez-le-feu, la Russie a frappé Kiev et d'autres régions ukrainiennes avec plusieurs vagues de missiles, faisant plusieurs morts, des dizaines de blessés et provoquant des coupures de courant. Les observateurs internationaux européens restent prudents quant à la capacité de la Russie à respecter cette trêve.",
-      "contexte": "Ces cessez-le-feu temporaires sont souvent instaurés lors de fêtes religieuses pour offrir un répit humanitaire aux populations civiles et tester de timides canaux de discussion. Cependant, les belligérants intensifient régulièrement leurs offensives juste avant leur entrée en vigueur pour gagner des positions tactiques. La méfiance des observateurs s'explique par les nombreuses violations de ces accords par le passé depuis le début du conflit.",
-      "image": "https://www.franceinfo.fr/pictures/N1dov1UfvVigkE_ZTu39dLokdEI/0x312:5992x3682/432x243/filters:format(jpg)/2026/12/23/6b2c4a1332bf3292420837.jpg"
-    },
     {
       "titre": "Samarcande, la cité ouzbèke de la Route de la soie aux mille couleurs",
       "lien": "https://www.franceinfo.fr/economie/tourisme/samarcande-la-cite-ouzbeke-de-la-route-de-la-soie-aux-mille-couleurs_8342084.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "franceinfo Monde",
       "date": "2026-12-23T23:11:57+01:00",
-      "resume": "Un reportage télévisé invite à découvrir la cité historique de Samarcande en Ouzbékistan, célèbre étape de la Route de la soie. Avec ses mosquées aux coupoles bleues et ses palais étincelants, elle figure parmi les plus vieilles villes du monde et est inscrite au patrimoine mondial de l'Unesco.",
-      "contexte": "Samarcande est un carrefour historique majeur des civilisations et des échanges commerciaux entre l'Asie et l'Europe. Aujourd'hui, la mise en valeur de ce patrimoine culturel constitue un enjeu touristique et économique fort pour l'Ouzbékistan, désireux de s'ouvrir davantage aux voyageurs internationaux.",
+      "resume": "La ville de Samarcande, située en Ouzbékistan, est mise en lumière pour son importance historique sur la Route de la soie. Inscrite au patrimoine mondial de l'Unesco, cette cité millénaire est célèbre pour ses palais étincelants et ses mosquées emblématiques aux coupoles bleues.",
+      "contexte": "Samarcande demeure un centre culturel majeur d'Asie centrale, attirant les historiens et les voyageurs pour son architecture islamique préservée. Sa renommée témoigne de l'âge d'or des échanges commerciaux et culturels entre l'Orient et l'Occident au Moyen Âge.",
       "image": "https://www.franceinfo.fr/pictures/zghVz2_sMO4F-hL8DsYJP5Ve7gI/211x0:1315x621/432x243/filters:format(jpg)/2026/12/23/6b2c46ee6e14b344133890.jpg"
-    },
-    {
-      "titre": "Droits de douane : la Chine et les États-Unis prolongent leur trêve commerciale jusqu'au 10 juillet",
-      "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261223-droits-de-douane-la-chine-et-les-%C3%A9tats-unis-prolongent-leur-tr%C3%AAve-commerciale-jusqu-au-10-juillet",
-      "source": "France 24",
-      "date": "2026-12-23T23:07:51+01:00",
-      "resume": "Les États-Unis et la Chine ont convenu de prolonger leur trêve sur les droits de douane jusqu'au 10 juillet afin d'éviter des interruptions évitables à l'économie mondiale, a annoncé le secrétaire américain au Trésor. Malgré cet accord, les tensions persistent entre les deux superpuissances en raison de l'adoption par le Congrès américain de textes réglementant les exportations de puces et les importations de voitures chinoises.",
-      "contexte": "Cette guerre commerciale larguée s'inscrit dans une rivalité géopolitique et technologique globale pour la suprématie industrielle. La reconduction de la trêve montre la volonté des deux puissances de maintenir le dialogue pour ne pas pénaliser leurs chaînes d'approvisionnement, tout en continuant à protéger leurs marchés stratégiques respectifs.",
-      "image": "https://s.france24.com/media/display/3bacbca6-f8a5-11f1-a766-216aed18483f/w:1024/p:16x9/2026-12-15T161646Z-1750875999-RC2G8PARTI52-RTRMADP-3-G20-SUMMIT.jpg"
     },
     {
       "titre": "Le Kenya déclare la fin de la première épidémie d'Ebola sur son sol",
       "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261223-le-kenya-d%C3%A9clare-la-fin-de-la-premi%C3%A8re-%C3%A9pid%C3%A9mie-d-ebola-sur-son-sol",
       "source": "France 24",
       "date": "2026-12-23T22:44:19+01:00",
-      "resume": "Les autorités kényanes ont déclaré mercredi la fin de la première épidémie d'Ebola sur leur territoire, 42 jours après la sortie de l'hôpital du dernier patient recensé. Cette première vague de la maladie dans le pays a fait un total de deux morts.",
-      "contexte": "Le délai de 42 jours correspond au double de la période d'incubation maximale du virus, un seuil épidémiologique standard exigé par l'Organisation mondiale de la santé pour déclarer la fin d'une épidémie. La gestion rapide de ce type de foyer viral en Afrique de l'Est repose sur l'isolement des cas contacts et la sensibilisation des populations pour éviter une propagation à grande échelle.",
-      "image": "https://s.france24.com/media/display/8aede0a4-ff19-11f1-af05-b345180e84f4/w:1024/p:16x9/capture-2f314f74-1.png"
-    },
-    {
-      "titre": "\"C'est beaucoup trop cher\" : pourquoi certains automobilistes boudent l'autoroute A69 ?",
-      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/chantier-de-l-autoroute-a69/c-est-beaucoup-trop-cher-pourquoi-certains-automobilistes-boudent-l-autoroute-a69_8342060.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-23T22:28:41+01:00",
-      "resume": "Ouverte le 6 novembre, la nouvelle autoroute A69 entre Toulouse et Castres suscite des divisions parmi les automobilistes. Si certains saluent le gain de temps pour leurs trajets quotidiens, la grande majorité juge le tarif du péage trop cher et choisit de continuer à emprunter les réseaux secondaires nationaux et départementaux.",
-      "contexte": "L'acceptabilité des nouvelles infrastructures autoroutières concédées au secteur privé se heurte régulièrement à la question du coût pour les usagers modestes et aux préoccupations environnementales. Le report du trafic vers les routes secondaires illustre la recherche d'alternatives face à l'augmentation du coût de la vie et des déplacements.",
-      "image": "https://www.franceinfo.fr/pictures/pUOjwQ_YDmxDOLiYf-Z061jMj8k/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/23/6b2c3cf760678956632288.jpg"
-    },
-    {
-      "titre": "Le Français Paco Rassat remporte le slalom de Madonna di Campiglio, Clément Noël au pied du podium",
-      "lien": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/le-francais-paco-rassat-remporte-le-slalom-de-madonna-di-campiglio-clement-noel-au-pied-du-podium_8341931.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-23T22:25:30+01:00",
-      "resume": "Le skieur français Paco Rassat a remporté le slalom de Madonna di Campiglio en Italie, s'imposant lors de cette cinquième épreuve de la Coupe du monde après avoir été impérial lors de la première manche. Un autre Français, Clément Noël, a terminé la course au pied du podium.",
-      "contexte": "Le circuit de la Coupe du monde de ski alpin rassemble l'élite mondiale de la discipline à travers plusieurs épreuves techniques et de vitesse tout au long de l'hiver. Ces performances tricolores confirment la compétitivité de l'équipe de France masculine dans la spécialité exigeante du slalom.",
-      "image": "https://www.franceinfo.fr/pictures/YKmnGTV8Uiqlhcrwk4AnRC7KuWs/0x0:3072x1728/432x243/filters:format(jpg)/2026/12/23/6b2c3c153b2bf427512856.jpg"
-    },
-    {
-      "titre": "Un homme défenestre les jumelles de 3 mois de son ex-compagne à Pantin, leur pronostic vital engagé",
-      "lien": "https://www.franceinfo.fr/faits-divers/un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-a-pantin-leur-pronostic-vital-engage_8342003.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-23T22:24:59+01:00",
-      "resume": "Un homme a défenestré les jumelles de 3 mois de son ex-compagne à Pantin, engageant le pronostic vital des nourrissons. L'agresseur présumé a été pris à partie par les riverains et, grièvement blessé, a dû être hospitalisé.",
-      "contexte": "Ce drame s'inscrit dans les violences intrafamiliales et conjugales, un sujet de préoccupation sociétale et judiciaire majeur en France. Les réactions spontanées de la foule témoignent de l'émotion et de l'exaspération que suscitent les violences faites aux enfants et au sein du couple.",
-      "image": "https://www.franceinfo.fr/pictures/mml0z8OxU_1raeDoJxjVwYRzqhA/0x0:6000x3375/432x243/filters:format(jpg)/2026/12/23/6b2c2704b4950438080535.jpg"
+      "resume": "Les autorités kényanes ont officiellement déclaré la fin de la première épidémie d'Ebola survenue sur leur territoire. Le virus a causé la mort de deux personnes, mais aucune nouvelle contamination n'a été recensée depuis 42 jours après la sortie du dernier patient hospitalisé.",
+      "contexte": "La gestion rapide de cette épidémie souligne l'importance de la surveillance sanitaire et de la réactivité des systèmes de santé locaux pour contenir les virus hautement contagieux. La fin de l'épidémie est prononcée après une période d'observation correspondant au double de la durée maximale d'incubation du virus.",
+      "image": "https://s.france24.com/media/display/9eddb0e0-ff18-11f1-be06-93f4f5b28d02/w:1024/p:16x9/capture-2f314f74.jpg"
     },
     {
       "titre": "La diplomate guyanienne Catherine Pollard nommée secrétaire générale de l'ONU par intérim",
-      "lien": "https://www.franceinfo.fr/monde/onu/la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-de-l-onu-par-interim_8342042.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
+      "lien": "https://www.franceinfo.fr/monde/onu/la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-de-l-onu-par-interim_8342042.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
       "date": "2026-12-23T21:50:53+01:00",
-      "resume": "La diplomate guyanienne Catherine Pollard a été nommée secrétaire générale de l'ONU par intérim. Cette décision intervient alors que les grandes puissances disposant d'un droit de veto au Conseil de sécurité ne parviennent pas à se mettre d'accord sur le nom du successeur officiel d'Antonio Guterres.",
-      "contexte": "Les blocages institutionnels au sommet des Nations unies sont fréquents lorsque les intérêts géopolitiques des membres permanents du Conseil de sécurité divergent. Le recours à un intérim permet d'assurer la continuité administrative de l'organisation internationale en attendant un compromis diplomatique.",
+      "resume": "La diplomate guyanienne Catherine Pollard a été nommée secrétaire générale de l'ONU par intérim. Cette décision intervient alors que les grandes puissances membres du Conseil de sécurité, disposant d'un droit de veto, ne parviennent pas à s'accorder sur le successeur d'Antonio Guterres.",
+      "contexte": "La nomination par intérim est une solution courante à l'ONU lorsque les blocages diplomatiques entre membres permanents empêchent une élection formelle. Cela permet d'assurer la continuité administrative de l'institution internationale dans un climat de fortes tensions géopolitiques.",
       "image": "https://www.franceinfo.fr/pictures/hom6b-UFqso47MGpB0ct1zFd1ac/0x0:4889x2750/432x243/filters:format(jpg)/2026/12/23/6b2c34180f325436656763.jpg"
     },
     {
-      "titre": "Plus de 46 000 faux parfums saisis : les douanes démantèlent une usine clandestine en Île-de-France",
-      "lien": "https://www.franceinfo.fr/faits-divers/police/plus-de-46-000-faux-parfums-saisis-les-douanes-demantelent-une-usine-clandestine-en-ile-de-france_8342024.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-23T21:35:45+01:00",
-      "resume": "Les douanes françaises ont démantelé le 1er décembre une usine clandestine de fabrication de parfums contrefaits au Blanc-Mesnil, en Seine-Saint-Denis. L'intervention a permis de saisir plus de 46 000 flacons remplis ainsi que 60 000 autres prêts à être étiquetés, des produits qui présentaient des risques avérés pour la santé des consommateurs.",
-      "contexte": "La contrefaçon de produits cosmétiques et de luxe représente un vaste marché lucratif pour les réseaux criminels, échappant à toute norme sanitaire et fiscale. Les saisies douanières visent à protéger les consommateurs contre des substances potentiellement toxiques ou allergènes tout en luttant contre la concurrence déloyale.",
-      "image": "https://www.franceinfo.fr/pictures/jUDcUTe_NoV9tm-aS1SOYiwx7t0/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/23/6b2c308b439be634126924.jpg"
+      "titre": "TCHAD : la protection des enfants reste un défi majeur",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-tchad-la-protection-des-enfants-reste-un-d%C3%A9fi-majeur",
+      "source": "France 24",
+      "date": "2026-12-23T20:03:36+01:00",
+      "resume": "Le Réseau international des femmes avocates a alerté sur la situation des enfants victimes de violences au Tchad. Après une enquête menée dans quatre villes du pays, l'organisation dénonce les difficultés d'accès à la justice pour ces mineurs et exhorte les autorités à agir.",
+      "contexte": "La protection de l'enfance reste un défi structurel dans de nombreux pays en développement, où les carences institutionnelles et les pesanteurs socioculturelles freinent souvent les poursuites judiciaires. L'intervention des ONG est cruciale pour documenter ces abus et faire pression sur les gouvernements.",
+      "image": "https://s.france24.com/media/display/fd2c5a14-ff01-11f1-9646-b345180e84f4/w:1024/p:16x9/Couv-TCHAD-Protection-enfants.jpg"
     },
     {
-      "titre": "La Polynésie française placée en vigilance rouge à l’approche de la dépression tropicale Zita",
-      "lien": "https://www.lemonde.fr/planete/article/2026/12/23/la-polynesie-francaise-placee-en-vigilance-rouge-a-l-approche-de-la-depression-tropicale-zita_6824922_3244.html",
+      "titre": "Le stade, espace de lutte féministe en Iran",
+      "lien": "https://www.franceinfo.fr/monde/iran/le-stade-espace-de-lutte-feministe-en-iran_8341637.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-23T20:00:02+01:00",
+      "resume": "En Iran, l'accès des femmes aux stades de football demeure un sujet de lutte féministe, bien qu'il soit autorisé depuis 2019 sous la surveillance de la police des mœurs. Cette évolution a été marquée par le drame de la \"Blue Girl\", une supportrice décédée après avoir tenté de braver l'interdiction précédente.",
+      "contexte": "La question des droits des femmes dans l'espace public est un enjeu politique majeur en Iran, cristallisant les tensions entre une partie de la population aspirant à plus de libertés et un régime conservateur cherchant à maintenir un contrôle strict sur les mœurs.",
+      "image": "https://www.franceinfo.fr/pictures/JlF6S1Y5LkXzohoH9if6ybgX1Uo/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/23/6b2be04ae2aae381894355.jpg"
+    },
+    {
+      "titre": "\"Cela nous fait rire\" : des Russes hissent le drapeau soviétique à la frontière lituanienne avec Kaliningrad",
+      "lien": "https://www.franceinfo.fr/monde/russie/cela-nous-fait-rire-des-russes-hissent-le-drapeau-sovietique-a-la-frontiere-lituanienne-avec-kaliningrad_8341592.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-23T19:44:01+01:00",
+      "resume": "Des habitants russes ont hissé le drapeau de l'URSS à la frontière lituanienne, près de l'exclave de Kaliningrad, provoquant une réaction des Lituaniens qui ont déployé des drapeaux nationaux et ukrainiens en réponse. La situation est décrite par les résidents locaux comme une forme de provocation symbolique.",
+      "contexte": "La région de la mer Baltique est le théâtre de fortes tensions diplomatiques depuis le début de la guerre en Ukraine. L'utilisation de symboles soviétiques par la Russie est souvent interprétée comme une volonté de réaffirmer une influence historique contestée par ses voisins européens.",
+      "image": "https://www.franceinfo.fr/pictures/Naaqi1Uj-bswg2wEMCSdpKKh1ao/0x33:638x391/432x243/filters:format(jpg)/2026/12/23/6b2bdc963873a636394156.jpg"
+    }
+  ],
+  "aujourdhui": [
+    {
+      "titre": "Au Brésil, Noël avant l'heure : les employés ont désormais droit à deux jours de repos par semaine",
+      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261224-au-br%C3%A9sil-no%C3%ABl-avant-l-heure-les-employ%C3%A9s-ont-d%C3%A9sormais-droit-%C3%A0-deux-jours-de-repos-par-semaine",
+      "source": "France 24",
+      "date": "2026-12-24T11:38:14+01:00",
+      "resume": "Le Brésil a instauré une réforme historique limitant la semaine de travail à 42 heures et garantissant deux jours de repos hebdomadaires sans réduction de salaire. Cette mesure, entrée en vigueur le 16 décembre, suscite des réactions mitigées entre l'espoir des salariés et les inquiétudes des commerçants face aux coûts opérationnels.",
+      "contexte": "Cette réforme s'inscrit dans une tendance mondiale visant à améliorer l'équilibre entre vie professionnelle et vie privée. Son impact économique est scruté pour déterminer si la productivité peut se maintenir malgré la réduction du temps de présence au travail.",
+      "image": "https://s.france24.com/media/display/8f449152-feb5-11f1-a6c1-b345180e84f4/w:1024/p:16x9/image00001-13.jpeg"
+    },
+    {
+      "titre": "\"Je préfère être avec ma famille choisie\" : pourquoi certains se retrouvent entre amis pour fêter Noël",
+      "lien": "https://www.franceinfo.fr/decouverte/noel/temoignages-je-prefere-etre-avec-ma-famille-choisie-pourquoi-certains-se-retrouvent-entre-amis-pour-feter-noel_8325387.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-24T11:35:46+01:00",
+      "resume": "De plus en plus de Français choisissent de célébrer les fêtes de fin d'année avec une \"famille choisie\" composée d'amis plutôt qu'avec leur famille biologique. Les raisons invoquées incluent l'éloignement géographique ou le désir d'éviter les tensions relationnelles lors des repas de Noël.",
+      "contexte": "Cette évolution des traditions reflète une mutation des structures familiales et sociales. La notion de \"famille choisie\" permet à de nombreuses personnes de s'affranchir des contraintes rituelles pour privilégier des espaces de convivialité plus en phase avec leurs aspirations personnelles.",
+      "image": "https://www.franceinfo.fr/pictures/xueq1ehG_W6Y2u9mwjRXsYytJQ8/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/22/6b2a9da50807c709071373.jpg"
+    },
+    {
+      "titre": "Ukraine : après une journée de frappes russes massives, la trêve de Noël a commencé",
+      "lien": "https://www.france24.com/fr/europe/20261223-ukraine-russie-debut-treve-noel-frappes-russes-massives-poutine-zelensky",
+      "source": "France 24 · franceinfo Monde · franceinfo",
+      "date": "2026-12-24T11:30:13+01:00",
+      "resume": "La Russie et l'Ukraine ont entamé mercredi soir une trêve de Noël, prévue pour durer deux jours, malgré une intensification des bombardements russes juste avant son entrée en vigueur. Ces frappes massives, notamment à Zaporijjia et Kiev, ont causé au moins 12 morts et d'importantes coupures d'électricité. Depuis le début du cessez-le-feu, Moscou accuse déjà l'Ukraine de multiples violations via des attaques de drones et d'artillerie.",
+      "contexte": "Ces cessez-le-feu temporaires sont souvent perçus comme des pauses tactiques plutôt que des signes de désescalade durable. La méfiance mutuelle et la volonté des deux camps de ne pas paraître faibles expliquent la fragilité de ces accords, chaque partie cherchant à maintenir une pression militaire tout en évitant la responsabilité d'une rupture officielle.",
+      "image": "https://s.france24.com/media/display/632d86fc-ff21-11f1-ab8a-93f4f5b28d02/w:1024/p:16x9/AP26357591865393.jpg"
+    },
+    {
+      "titre": "\"La France de nouveau indemne\" à la grippe aviaire \"hautement pathogène\", salue Annie Genevard",
+      "lien": "https://www.franceinfo.fr/sante/maladie/grippe-aviaire/la-france-de-nouveau-indemne-a-la-grippe-aviaire-hautement-pathogene-salue-annie-genevard_8342690.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-24T11:28:46+01:00",
+      "resume": "La France a officiellement retrouvé son statut de pays indemne de grippe aviaire, selon la ministre de l'Agriculture Annie Genevard. Aucun foyer n'ayant été détecté depuis fin novembre, cette reconnaissance permet aux éleveurs de rouvrir certains marchés à l'exportation.",
+      "contexte": "Le statut sanitaire est un enjeu économique majeur pour la filière avicole française, très dépendante des échanges internationaux. L'éradication des foyers est le résultat de mesures strictes de biosécurité imposées aux exploitations pour limiter la propagation du virus.",
+      "image": "https://www.franceinfo.fr/pictures/ErWyom0EfO5I8Wv6RzI74RBmn-c/0x23:4368x2480/432x243/filters:format(jpg)/2026/12/24/6b2cf121a9261057606885.jpg"
+    },
+    {
+      "titre": "Avant la présidentielle 2027, les catholiques s’apprêtent à traverser un Noël tumultueux, entre frictions et désir de communion",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/24/avant-la-presidentielle-2027-les-catholiques-s-appretent-a-traverser-un-noel-tumultueux-entre-frictions-et-desir-de-communion_6825067_3224.html",
       "source": "Le Monde",
-      "date": "2026-12-23T21:29:23+01:00",
-      "resume": "La Polynésie française a été placée en vigilance rouge en raison de l'approche de la dépression tropicale Zita. Quatre atolls de cette collectivité d'outre-mer de l'océan Pacifique sont directement menacés par des vents violents, des pluies intenses et un risque élevé de submersion marine.",
-      "contexte": "Les îles du Pacifique Sud sont particulièrement exposées aux phénomènes météorologiques extrêmes lors de la saison des cyclones et des tempêtes tropicales. La vigilance rouge permet de déclencher les mesures d'urgence pour sécuriser les populations et limiter les dégâts matériels face aux risques d'inondation et de vagues submersives.",
-      "image": "https://img.lemde.fr/2025/06/26/250/0/3000/1500/644/322/60/0/f9f4daa_upload-1-ljq0omnzpfie-frame-43.jpg"
+      "date": "2026-12-24T11:24:59+01:00",
+      "resume": "La communauté catholique française traverse une période de tensions à l'approche de Noël, marquées par des divergences politiques et sociales. Ce climat survient dans un contexte de fin de quinquennat marqué par des débats intenses qui divisent les familles au sein de l'Église.",
+      "contexte": "L'Église catholique en France est régulièrement confrontée à la pluralité des opinions politiques de ses fidèles, ce qui crée des frictions sur des sujets de société. Ces divisions sont amplifiées par l'approche d'échéances électorales majeures qui poussent les différentes sensibilités à s'exprimer.",
+      "image": "https://img.lemde.fr/2026/12/22/135/0/4370/2185/644/322/60/0/ffafe25_upload-1-grdoxwjvuqqz-serprix-hd.jpg"
+    },
+    {
+      "titre": "\"C'est impossible à imaginer\" : ce que l'on sait du drame survenu à Pantin, où des jumelles de 3 mois ont été défenestrées",
+      "lien": "https://www.franceinfo.fr/faits-divers/c-est-impossible-a-imaginer-ce-que-l-on-sait-du-drame-survenu-a-pantin-ou-des-jumelles-de-3-mois-ont-ete-defenestrees_8342564.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-24T11:19:13+01:00",
+      "resume": "Un drame est survenu à Pantin, où un homme a défenestré deux nourrissons, des jumelles de trois mois, appartenant à son ancienne compagne. L'agresseur a été interpellé sur les lieux après avoir été maîtrisé par des témoins.",
+      "contexte": "Les violences intrafamiliales et les féminicides restent une préoccupation majeure des autorités françaises. Les enquêtes sur de tels drames cherchent souvent à déterminer les antécédents de l'agresseur pour comprendre les failles dans le suivi des situations de conflit conjugal.",
+      "image": "https://www.franceinfo.fr/pictures/RXBLOs_u1D8U6guf8iVLawUegYQ/0x32:6000x3407/432x243/filters:format(jpg)/2026/12/24/6b2ce4678f507809069911.jpg"
+    },
+    {
+      "titre": "Haïti : des habitants bloqués par les combats, l'ONU réclame une aide urgente pour 340 000 personnes",
+      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261224-ha%C3%AFti-habitants-bloqu%C3%A9s-carrefour-onu-r%C3%A9clame-aide-urgente-nations-unies-gangs-s%C3%A9curit%C3%A9-salvador",
+      "source": "France 24",
+      "date": "2026-12-24T11:13:28+01:00",
+      "resume": "L'ONU a lancé un appel à l'aide urgente pour environ 340 000 habitants en Haïti, bloqués par des combats violents entre gangs et forces de sécurité. Les opérations militaires en cours dans la ville de Carrefour ont provoqué des déplacements massifs de population et une crise humanitaire aggravée.",
+      "contexte": "Haïti fait face à une insécurité chronique due à la domination des gangs armés sur de larges zones du territoire. L'incapacité de l'État à sécuriser les zones urbaines empêche l'acheminement de l'aide humanitaire et aggrave la précarité des populations civiles.",
+      "image": "https://s.france24.com/media/display/2e9671de-ff7a-11f1-b51b-dda51d11c6f2/w:1024/p:16x9/AP26352100284598-1.jpg"
+    },
+    {
+      "titre": "La nomination de l'archevêque de Paris en cardinal est \"une trahison par rapport\" au discours du pape, dénonce une victime de violences sexuelles dans l'Eglise",
+      "lien": "https://www.franceinfo.fr/societe/religion/pedophilie-de-l-eglise/la-nomination-de-l-archeveque-de-paris-en-cardinal-est-une-trahison-par-rapport-au-discours-du-pape-denonce-une-victime-de-violences-sexuelles-dans-l-eglise_8340593.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-24T11:08:27+01:00",
+      "resume": "Un collectif de victimes de violences sexuelles dans l'Église s'oppose à la nomination de l'archevêque de Paris, Mgr Laurent Ulrich, au rang de cardinal. Elles lui reprochent son manque d'action face aux agissements d'un prêtre condamné pour viols sur mineurs lorsqu'il était évêque de Lille en 2007.",
+      "contexte": "La question de la responsabilité des évêques dans la gestion des abus sexuels est devenue centrale dans les réformes demandées au Vatican. Les victimes exigent une plus grande transparence et une sanction exemplaire pour les responsables ecclésiastiques ayant couvert ces actes.",
+      "image": "https://www.franceinfo.fr/pictures/ZAbYb46NDfr_7pdoEi8PmkpyDvc/0x165:1800x1178/432x243/filters:format(jpg)/2026/12/22/6b2a4cbb32d2f485281917.jpg"
+    },
+    {
+      "titre": "Un an après la contestation, les Iraniens toujours étranglés par la vie chère",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-un-an-apr%C3%A8s-la-contestation-les-iraniens-toujours-%C3%A9trangl%C3%A9s-par-la-vie-ch%C3%A8re",
+      "source": "France 24",
+      "date": "2026-12-24T11:04:30+01:00",
+      "resume": "L'inflation en Iran a atteint des niveaux critiques, avec une augmentation moyenne des prix à la consommation de 80% sur un an. Certains produits alimentaires de base ont vu leurs tarifs doubler, voire tripler, aggravant les difficultés économiques des citoyens un an après le début d'importantes contestations sociales.",
+      "contexte": "La crise économique iranienne, exacerbée par les sanctions internationales et une gestion interne complexe, nourrit un mécontentement social profond. La dégradation du pouvoir d'achat est un facteur d'instabilité récurrent qui fragilise la cohésion sociale du pays.",
+      "image": "https://s.france24.com/media/display/3865041c-ff81-11f1-b79d-c96e65c7c051/w:1024/p:16x9/capture-51bd891a.jpg"
     }
   ],
   "culture": [
     {
-      "theme": "santé et corps humain",
-      "titre": "Le rythme circadien",
-      "texte": "Le rythme circadien désigne l'ensemble des processus biologiques qui se répètent environ toutes les vingt-quatre heures dans notre organisme. Il régule notamment nos cycles de veille et de sommeil, notre température corporelle et la sécrétion de plusieurs hormones. Ce mécanisme est piloté par une horloge interne située dans une petite zone du cerveau appelée noyau suprachiasmatique. La lumière naturelle perçue par les yeux constitue le principal repère qui permet de synchroniser cette horloge sur l'alternance du jour et de la nuit. Un dérèglement prolongé de ce rythme peut entraîner des troubles de l'humeur, une fatigue chronique et des perturbations du métabolisme.",
-      "a_retenir": "Notre horloge biologique interne suit un cycle quotidien d'environ vingt-quatre heures principalement synchronisé par la lumière du jour.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Biological_clock_human-fr.svg/960px-Biological_clock_human-fr.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "theme": "géographie et pays du monde",
+      "titre": "Le Svalbard, sentinelle de l'Arctique",
+      "texte": "Le Svalbard est un archipel norvégien situé au cœur de l'océan Arctique, bien au-delà du cercle polaire. Ce territoire est célèbre pour abriter la Réserve mondiale de semences, une chambre forte enterrée destinée à protéger la biodiversité végétale en cas de catastrophe mondiale. La vie y est marquée par des conditions climatiques extrêmes et une faune emblématique, notamment l'ours polaire. La majeure partie de sa surface est recouverte par des glaciers imposants. Il s'agit de l'une des terres habitées les plus septentrionales de la planète.",
+      "a_retenir": "Le Svalbard est une terre norvégienne qui abrite le coffre-fort mondial des semences pour préserver l'agriculture future.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Topographic_map_of_Svalbard.svg/960px-Topographic_map_of_Svalbard.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
-      "theme": "vie courante (argent, droit, logement, cuisine, consommation)",
-      "titre": "L'usufruit",
-      "texte": "En droit civil, l'usufruit est le droit d'utiliser un bien appartenant à une autre personne et d'en percevoir les revenus sans en détruire la substance. Ce statut découle du démembrement de propriété, qui sépare les prérogatives entre l'usufruitier et le nu-propriétaire. Dans le cas d'un logement, l'usufruitier peut y habiter lui-même ou le mettre en location pour en percevoir les loyers. En contrepartie, il doit assurer les dépenses d'entretien courant, tandis que les réparations majeures incombent au nu-propriétaire. L'usufruit est souvent temporaire ou viager et s'éteint généralement au décès de son bénéficiaire.",
-      "a_retenir": "L'usufruit accorde l'usage et les revenus d'un bien sans conférer le droit de le vendre, qui reste réservé au nu-propriétaire.",
-      "image": ""
+      "theme": "sport",
+      "titre": "L'épreuve du marathon",
+      "texte": "Le marathon est une course de fond sur route dont la distance officielle est fixée à un peu plus de quarante-deux kilomètres. Son origine remonte à la légende de Phidippidès, un messager grec qui aurait couru de Marathon à Athènes pour annoncer la victoire contre les Perses. Cette épreuve fait partie intégrante du programme des Jeux olympiques modernes depuis leur création en 1896. Elle demande une endurance exceptionnelle et une préparation physique rigoureuse. C'est aujourd'hui une discipline populaire organisée dans les grandes villes du monde entier.",
+      "a_retenir": "Le marathon tire son nom d'une légende grecque antique et constitue l'épreuve reine de l'endurance olympique.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Stockholmmarathon_2009-start3.jpg/960px-Stockholmmarathon_2009-start3.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
-      "theme": "histoire",
-      "titre": "Le traité de Verdun",
-      "texte": "Conclu en 843, le traité de Verdun organise le partage de l'immense Empire carolingien entre les trois petits-fils de Charlemagne. Cet accord met fin à une violente guerre de succession née après la mort de leur père, Louis le Pieux. Charles le Chauve reçoit la Francie occidentale, qui préfigure les contours du futur royaume de France. Louis le Germanique hérite de la Francie orientale, berceau du monde germanique et du futur Saint-Empire. Lothaire Ier conserve quant à lui le titre impérial et une bande de terre centrale s'étendant des Pays-Bas actuels jusqu'à l'Italie. Ce découpage territorial marque une étape charnière dans la genèse de la carte politique de l'Europe moderne.",
-      "a_retenir": "Signé en 843, le traité de Verdun scelle la partition de l'empire carolingien et pose les premières bases des nations européennes.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Verdun_Treaty_843.svg/960px-Verdun_Treaty_843.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "theme": "économie",
+      "titre": "La monnaie fiduciaire",
+      "texte": "La monnaie fiduciaire est une monnaie dont la valeur ne repose pas sur une contrepartie matérielle, comme l'or ou l'argent. Elle tire sa valeur de la confiance que les utilisateurs accordent à l'autorité émettrice, généralement une banque centrale ou un État. Ce système permet une gestion flexible de la masse monétaire pour réguler l'activité économique. La plupart des devises actuelles, comme l'euro ou le dollar, fonctionnent selon ce principe. Sans cette confiance collective, la monnaie perdrait instantanément son pouvoir d'achat.",
+      "a_retenir": "La monnaie fiduciaire repose exclusivement sur la confiance des usagers envers l'institution qui l'émet.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Yuan_dynasty_banknote_with_its_printing_plate_1287.jpg/960px-Yuan_dynasty_banknote_with_its_printing_plate_1287.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     }
   ],
-  "quiz_jour": [
-    {
-      "id": "9e8dd2987f",
-      "date": "2026-12-23",
-      "type": "actu",
-      "question": "Quel événement a précédé le début de la trêve de Noël entre la Russie et l'Ukraine ?",
-      "choix": [
-        "Une ultime journée de bombardements massifs russes",
-        "Une médiation réussie de l'Union européenne",
-        "Le retrait total des troupes des deux camps",
-        "Un accord de paix définitif signé à Genève"
-      ],
-      "reponse": 0,
-      "explication": "La trêve a été précédée par des frappes de missiles russes sur Kiev et d'autres régions ukrainiennes.",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/N1dov1UfvVigkE_ZTu39dLokdEI/0x312:5992x3682/432x243/filters:format(jpg)/2026/12/23/6b2c4a1332bf3292420837.jpg"
-    },
-    {
-      "id": "5c8510bab1",
-      "date": "2026-12-23",
-      "type": "actu",
-      "question": "Dans quel pays se trouve la célèbre cité historique de Samarcande ?",
-      "choix": [
-        "Au Kazakhstan",
-        "En Ouzbékistan",
-        "Au Tadjikistan",
-        "Au Turkménistan"
-      ],
-      "reponse": 1,
-      "explication": "Samarcande est une cité ouzbèke emblématique de la Route de la soie.",
-      "lien": "https://www.franceinfo.fr/economie/tourisme/samarcande-la-cite-ouzbeke-de-la-route-de-la-soie-aux-mille-couleurs_8342084.html#xtor=RSS-3-%5Bmonde%5D",
-      "image": "https://www.franceinfo.fr/pictures/zghVz2_sMO4F-hL8DsYJP5Ve7gI/211x0:1315x621/432x243/filters:format(jpg)/2026/12/23/6b2c46ee6e14b344133890.jpg"
-    },
-    {
-      "id": "a28b727c3b",
-      "date": "2026-12-23",
-      "type": "actu",
-      "question": "Combien de morts a fait la première épidémie d'Ebola au Kenya avant qu'elle ne soit déclarée terminée ?",
-      "choix": [
-        "Zéro mort",
-        "Cinquante morts",
-        "Deux morts",
-        "Quinze morts"
-      ],
-      "reponse": 2,
-      "explication": "Cette première vague de la maladie au Kenya s'est soldée par un total de deux décès.",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261223-le-kenya-d%C3%A9clare-la-fin-de-la-premi%C3%A8re-%C3%A9pid%C3%A9mie-d-ebola-sur-son-sol",
-      "image": "https://s.france24.com/media/display/8aede0a4-ff19-11f1-af05-b345180e84f4/w:1024/p:16x9/capture-2f314f74-1.png"
-    },
-    {
-      "id": "a7bd5878e5",
-      "date": "2026-12-23",
-      "type": "actu",
-      "question": "Quel skieur français a remporté le slalom de Madonna di Campiglio en Italie ?",
-      "choix": [
-        "Paco Rassat",
-        "Cyprien Sarrazin",
-        "Alexis Pinturault",
-        "Clément Noël"
-      ],
-      "reponse": 0,
-      "explication": "Paco Rassat s'est imposé lors de cette épreuve après une première manche maîtrisée.",
-      "lien": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/le-francais-paco-rassat-remporte-le-slalom-de-madonna-di-campiglio-clement-noel-au-pied-du-podium_8341931.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/YKmnGTV8Uiqlhcrwk4AnRC7KuWs/0x0:3072x1728/432x243/filters:format(jpg)/2026/12/23/6b2c3c153b2bf427512856.jpg"
-    },
-    {
-      "id": "98678d9448",
-      "date": "2026-12-23",
-      "type": "actu",
-      "question": "Quel est le nom de la dépression tropicale qui a menacé la Polynésie française, entraînant une vigilance rouge ?",
-      "choix": [
-        "Zita",
-        "Tamarua",
-        "Melina",
-        "Garance"
-      ],
-      "reponse": 0,
-      "explication": "La Polynésie française a été placée en vigilance rouge à l'approche de la dépression tropicale Zita.",
-      "lien": "https://www.lemonde.fr/planete/article/2026/12/23/la-polynesie-francaise-placee-en-vigilance-rouge-a-l-approche-de-la-depression-tropicale-zita_6824922_3244.html",
-      "image": "https://img.lemde.fr/2025/06/26/250/0/3000/1500/644/322/60/0/f9f4daa_upload-1-ljq0omnzpfie-frame-43.jpg"
-    },
-    {
-      "id": "c70ad9f74b",
-      "date": "2026-12-23",
-      "type": "culture",
-      "question": "Quelle zone du cerveau pilote l'horloge interne qui régule le rythme circadien ?",
-      "choix": [
-        "Le cervelet",
-        "L'amygdale",
-        "L'hippocampe",
-        "Le noyau suprachiasmatique"
-      ],
-      "reponse": 3,
-      "explication": "Le rythme circadien est piloté par une horloge interne située dans le noyau suprachiasmatique.",
-      "lien": "",
-      "image": ""
-    },
-    {
-      "id": "72c306e5f7",
-      "date": "2026-12-23",
-      "type": "culture",
-      "question": "En quelle année le traité de Verdun a-t-il partagé l'Empire carolingien ?",
-      "choix": [
-        "732",
-        "800",
-        "843",
-        "987"
-      ],
-      "reponse": 2,
-      "explication": "Conclu en 843, le traité de Verdun organise le partage de l'Empire carolingien entre les petits-fils de Charlemagne.",
-      "lien": "",
-      "image": ""
-    }
-  ]
+  "quiz_jour": []
 }

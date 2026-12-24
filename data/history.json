@@ -1,82 +1,5 @@
 {
   "days": {
-    "2026-11-08": {
-      "morning_run": "2026-11-08T11:37:28.370193+01:00",
-      "morning_items": [
-        {
-          "titre": "\"Un acte criminel\": le domicile d'un policier incendié en raison de sa profession selon le ministre de l'intérieur Laurent Nuñez",
-          "lien": "https://france3-regions.franceinfo.fr/occitanie/gers/auch/un-acte-criminel-le-domicile-d-un-policier-incendie-en-raison-de-sa-profession-selon-le-ministre-de-l-interieur-laurent-nunez-3446172.html#xtor=RSS-3-[lestitres]",
-          "source": "franceinfo",
-          "date": "2026-11-08T11:31:08+01:00",
-          "resume": "Deux incendies d'origine criminelle ont été signalés ce week-end en France. À Auch, la maison d'un policier a été détruite, un acte lié à sa profession selon le ministre de l'Intérieur Laurent Nuñez. Par ailleurs, des locaux du Conseil départemental de la Charente ont été incendiés à Angoulême.",
-          "contexte": "Ces actes soulèvent des inquiétudes sur la sécurité des agents de l'État et des bâtiments publics. Les enquêtes en cours visent à identifier les auteurs et à déterminer si ces événements isolés reflètent une montée des tensions contre les institutions.",
-          "image": "https://www.franceinfo.fr/pictures/Dwsh9FdyeZ7AyNnVDPQh4jNaEKg/432x243/filters:format(jpg)/2026/11/08/6af037b717a10637139622.jpg"
-        },
-        {
-          "titre": "Quatre choses à ne pas oublier pour faire bon usage des sondages et enquêtes d'opinion en période électorale",
-          "lien": "https://www.franceinfo.fr/elections/quatre-choses-a-ne-pas-oublier-pour-faire-bon-usage-des-sondages-et-enquetes-d-opinion-en-periode-electorale_8270903.html#xtor=RSS-3-[lestitres]",
-          "source": "franceinfo",
-          "date": "2026-11-08T11:22:23+01:00",
-          "resume": "À l'approche de l'élection présidentielle, l'expert Nicolas Hubé rappelle les précautions nécessaires pour interpréter les sondages d'opinion. Il souligne qu'il est essentiel pour les citoyens de savoir lire les chiffres et de comprendre la méthodologie pour éviter les mauvaises interprétations.",
-          "contexte": "En période électorale, la multiplication des sondages peut influencer le débat public et la perception des candidats. La compréhension des marges d'erreur et des échantillons est jugée cruciale par les spécialistes pour garantir une information éclairée.",
-          "image": "https://www.franceinfo.fr/pictures/NgdX-9M3zydTtnbjuioqwcKqGKs/0x478:9186x5645/432x243/filters:format(jpg)/2026/11/06/6aee40116c20a280238590.jpg"
-        },
-        {
-          "titre": "A Cracovie, en Pologne, un assaillant tire sur des passants et tue six personnes, trois corps retrouvés à son domicile",
-          "lien": "https://www.franceinfo.fr/faits-divers/en-pologne-une-fusillade-a-cracovie-fait-cinq-morts-et-plusieurs-blesses-selon-le-porte-parole-de-la-police_8272454.html#xtor=RSS-3-[lestitres]",
-          "source": "franceinfo · France 24",
-          "date": "2026-11-08T11:17:11+01:00",
-          "resume": "Un homme a ouvert le feu sur des passants à Cracovie, en Pologne, samedi, tuant six personnes et faisant 16 blessés. Le ministre de l'Intérieur a indiqué que le suspect, dont trois autres corps ont été découverts au domicile, était vraisemblablement fasciné par des idéologies d'extrême droite. Le Premier ministre Donald Tusk a qualifié l'attaque d'acte terroriste.",
-          "contexte": "La montée de l'extrémisme est un sujet de vigilance accrue pour les autorités européennes. Cet événement tragique dans une ville touristique majeure de Pologne interroge sur la prévention de la radicalisation et la sécurité publique face à des profils isolés.",
-          "image": "https://www.franceinfo.fr/pictures/QNOOq7XAUw7mVHpRcNL0b6EMxas/0x60:1024x636/432x243/filters:format(jpg)/2026/11/07/6aef76bd1aa73040905605.jpg"
-        },
-        {
-          "titre": "Des centaines de milliers d'Ukrainiens se trouvent sans électricité après des frappes russes",
-          "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-centaines-de-milliers-d-ukrainiens-se-trouvent-sans-electricite-apres-des-frappes-russes_8273186.html#xtor=RSS-3-[lestitres]",
-          "source": "franceinfo",
-          "date": "2026-11-08T11:13:48+01:00",
-          "resume": "Des frappes russes ont ciblé les infrastructures énergétiques des régions de Dnipropetrovsk et de Kharkiv en Ukraine, dans la nuit de samedi à dimanche. Ces attaques, qui font suite à une offensive similaire la veille, privent des centaines de milliers d'habitants d'électricité.",
-          "contexte": "Le ciblage des réseaux électriques est une stratégie récurrente dans le conflit ukrainien, visant à affaiblir la résilience de la population civile et les capacités logistiques du pays à l'approche de l'hiver.",
-          "image": "https://www.franceinfo.fr/pictures/rLP8iNV9y9dvjTuFBb1SNzNh8Ds/0x105:1024x681/432x243/filters:format(jpg)/2026/11/08/6af04afd9ed6b794206062.jpg"
-        },
-        {
-          "titre": "Un séisme de magnitude 5,7 dans le centre du Japon fait plusieurs blessés",
-          "lien": "https://www.franceinfo.fr/monde/japon/un-seisme-de-magnitude-5-7-dans-le-centre-du-japon-fait-plusieurs-blesses_8273036.html#xtor=RSS-3-[lestitres]",
-          "source": "franceinfo",
-          "date": "2026-11-08T11:03:07+01:00",
-          "resume": "Un séisme de magnitude 5,7 a frappé le centre du Japon, causant plusieurs blessés. Le pays, situé à la jonction de quatre plaques tectoniques, est régulièrement exposé aux secousses sismiques et concentre près de 18 % des séismes mondiaux annuels.",
-          "contexte": "La sismicité élevée du Japon a conduit le pays à adopter des normes de construction antisismiques parmi les plus strictes au monde. Malgré ces mesures, les secousses de moyenne et forte magnitude restent un risque constant pour la population et les infrastructures.",
-          "image": "https://www.franceinfo.fr/pictures/ZPK5SItvy6TseTpUB0upYadBow0/0x30:1024x606/432x243/filters:format(jpg)/2026/11/08/6af018e7aa39f072621171.jpg"
-        },
-        {
-          "titre": "Au large du Sénégal, 21 personnes sont mortes dans le naufrage d'une pirogue de migrants",
-          "lien": "https://www.franceinfo.fr/monde/afrique/senegal/au-large-du-senegal-21-personnes-sont-mortes-dans-le-naufrage-d-une-pirogue-de-migrants_8273174.html#xtor=RSS-3-[lestitres]",
-          "source": "franceinfo",
-          "date": "2026-11-08T11:01:52+01:00",
-          "resume": "Le naufrage d'une pirogue de migrants au large du Sénégal a causé la mort de 21 personnes, selon un bilan provisoire annoncé samedi. Un seul rescapé a été retrouvé par les autorités locales.",
-          "contexte": "Le Sénégal est un point de départ fréquent pour les migrants tentant de rejoindre l'Europe par la mer. Ces traversées sont extrêmement périlleuses, et le nombre de naufrages reste élevé malgré les dispositifs de surveillance et les politiques migratoires en place.",
-          "image": "https://www.franceinfo.fr/pictures/tCpkSLAY-3nPXW6wKHgNZ1r8i2c/0x437:4200x2800/432x243/filters:format(jpg)/2026/11/08/6af046d6379ea647615467.jpg"
-        },
-        {
-          "titre": "Paraguay: le président destitué Santiago Peña placé en détention préventive",
-          "lien": "https://www.france24.com/fr/vid%C3%A9o/20261108-paraguay-le-pr%C3%A9sident-destitu%C3%A9-santiago-pe%C3%B1a-plac%C3%A9-en-d%C3%A9tention-pr%C3%A9ventive",
-          "source": "France 24",
-          "date": "2026-11-08T11:00:11+01:00",
-          "resume": "Le président destitué du Paraguay, Santiago Peña, a été placé en détention préventive samedi. Il est inculpé dans le cadre de la faillite de l'Ueno Bank, une débâcle financière ayant affecté des millions d'épargnants au cours de la semaine.",
-          "contexte": "Cette affaire illustre une crise politique et économique majeure au Paraguay. La destitution et l'inculpation d'un chef d'État marquent une instabilité institutionnelle qui, couplée à une crise bancaire, pèse lourdement sur la confiance des citoyens envers leurs dirigeants.",
-          "image": "https://s.france24.com/media/display/99a9ad2e-db58-11f1-8036-695cb59fade5/w:1024/p:16x9/FR-20261108-081835-082015-CS.jpg"
-        },
-        {
-          "titre": "Robi Morder : \"ce qu'il s'est passé en Serbie encourage cette idée du possible chez les jeunes\"",
-          "lien": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261107-robi-morder-ce-qu-il-s-est-pass%C3%A9-en-serbie-encourage-cette-id%C3%A9e-du-possible-chez-les-jeunes",
-          "source": "France 24",
-          "date": "2026-11-08T10:58:11+01:00",
-          "resume": "Une nouvelle journée de mobilisation a eu lieu samedi en France, rassemblant 146 000 manifestants selon le ministère de l'Intérieur, dont 46 000 à Paris. Ce mouvement, qui proteste contre la vie chère et porte des revendications pour la jeunesse, a donné lieu à au moins 360 interpellations. Ce rassemblement survient à deux jours d'une conférence sociale prévue à Matignon.",
-          "contexte": "Le contexte social en France est marqué par une inflation persistante et des revendications sur le pouvoir d'achat. Ces mobilisations, portées par divers acteurs sociaux, visent à faire pression sur le gouvernement avant des échéances de concertation nationale.",
-          "image": "https://s.france24.com/media/display/e5187432-dae7-11f1-9ee0-d18c5759e759/w:1024/p:16x9/Francais-2026-11-07T19-07-02-746Z.jpg"
-        }
-      ]
-    },
     "2026-11-09": {
       "morning_run": "2026-11-09T12:53:58.196240+01:00",
       "morning_items": [
@@ -3250,6 +3173,92 @@
           "image": "https://s.france24.com/media/display/4f29029c-fea6-11f1-9843-b345180e84f4/w:1024/p:16x9/AP26357253778719.jpg"
         }
       ]
+    },
+    "2026-12-24": {
+      "morning_run": "2026-12-24T11:44:59.900781+01:00",
+      "morning_items": [
+        {
+          "titre": "Au Brésil, Noël avant l'heure : les employés ont désormais droit à deux jours de repos par semaine",
+          "lien": "https://www.france24.com/fr/am%C3%A9riques/20261224-au-br%C3%A9sil-no%C3%ABl-avant-l-heure-les-employ%C3%A9s-ont-d%C3%A9sormais-droit-%C3%A0-deux-jours-de-repos-par-semaine",
+          "source": "France 24",
+          "date": "2026-12-24T11:38:14+01:00",
+          "resume": "Le Brésil a instauré une réforme historique limitant la semaine de travail à 42 heures et garantissant deux jours de repos hebdomadaires sans réduction de salaire. Cette mesure, entrée en vigueur le 16 décembre, suscite des réactions mitigées entre l'espoir des salariés et les inquiétudes des commerçants face aux coûts opérationnels.",
+          "contexte": "Cette réforme s'inscrit dans une tendance mondiale visant à améliorer l'équilibre entre vie professionnelle et vie privée. Son impact économique est scruté pour déterminer si la productivité peut se maintenir malgré la réduction du temps de présence au travail.",
+          "image": "https://s.france24.com/media/display/8f449152-feb5-11f1-a6c1-b345180e84f4/w:1024/p:16x9/image00001-13.jpeg"
+        },
+        {
+          "titre": "\"Je préfère être avec ma famille choisie\" : pourquoi certains se retrouvent entre amis pour fêter Noël",
+          "lien": "https://www.franceinfo.fr/decouverte/noel/temoignages-je-prefere-etre-avec-ma-famille-choisie-pourquoi-certains-se-retrouvent-entre-amis-pour-feter-noel_8325387.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-24T11:35:46+01:00",
+          "resume": "De plus en plus de Français choisissent de célébrer les fêtes de fin d'année avec une \"famille choisie\" composée d'amis plutôt qu'avec leur famille biologique. Les raisons invoquées incluent l'éloignement géographique ou le désir d'éviter les tensions relationnelles lors des repas de Noël.",
+          "contexte": "Cette évolution des traditions reflète une mutation des structures familiales et sociales. La notion de \"famille choisie\" permet à de nombreuses personnes de s'affranchir des contraintes rituelles pour privilégier des espaces de convivialité plus en phase avec leurs aspirations personnelles.",
+          "image": "https://www.franceinfo.fr/pictures/xueq1ehG_W6Y2u9mwjRXsYytJQ8/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/22/6b2a9da50807c709071373.jpg"
+        },
+        {
+          "titre": "Ukraine : après une journée de frappes russes massives, la trêve de Noël a commencé",
+          "lien": "https://www.france24.com/fr/europe/20261223-ukraine-russie-debut-treve-noel-frappes-russes-massives-poutine-zelensky",
+          "source": "France 24 · franceinfo Monde · franceinfo",
+          "date": "2026-12-24T11:30:13+01:00",
+          "resume": "La Russie et l'Ukraine ont entamé mercredi soir une trêve de Noël, prévue pour durer deux jours, malgré une intensification des bombardements russes juste avant son entrée en vigueur. Ces frappes massives, notamment à Zaporijjia et Kiev, ont causé au moins 12 morts et d'importantes coupures d'électricité. Depuis le début du cessez-le-feu, Moscou accuse déjà l'Ukraine de multiples violations via des attaques de drones et d'artillerie.",
+          "contexte": "Ces cessez-le-feu temporaires sont souvent perçus comme des pauses tactiques plutôt que des signes de désescalade durable. La méfiance mutuelle et la volonté des deux camps de ne pas paraître faibles expliquent la fragilité de ces accords, chaque partie cherchant à maintenir une pression militaire tout en évitant la responsabilité d'une rupture officielle.",
+          "image": "https://s.france24.com/media/display/632d86fc-ff21-11f1-ab8a-93f4f5b28d02/w:1024/p:16x9/AP26357591865393.jpg"
+        },
+        {
+          "titre": "\"La France de nouveau indemne\" à la grippe aviaire \"hautement pathogène\", salue Annie Genevard",
+          "lien": "https://www.franceinfo.fr/sante/maladie/grippe-aviaire/la-france-de-nouveau-indemne-a-la-grippe-aviaire-hautement-pathogene-salue-annie-genevard_8342690.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-24T11:28:46+01:00",
+          "resume": "La France a officiellement retrouvé son statut de pays indemne de grippe aviaire, selon la ministre de l'Agriculture Annie Genevard. Aucun foyer n'ayant été détecté depuis fin novembre, cette reconnaissance permet aux éleveurs de rouvrir certains marchés à l'exportation.",
+          "contexte": "Le statut sanitaire est un enjeu économique majeur pour la filière avicole française, très dépendante des échanges internationaux. L'éradication des foyers est le résultat de mesures strictes de biosécurité imposées aux exploitations pour limiter la propagation du virus.",
+          "image": "https://www.franceinfo.fr/pictures/ErWyom0EfO5I8Wv6RzI74RBmn-c/0x23:4368x2480/432x243/filters:format(jpg)/2026/12/24/6b2cf121a9261057606885.jpg"
+        },
+        {
+          "titre": "Avant la présidentielle 2027, les catholiques s’apprêtent à traverser un Noël tumultueux, entre frictions et désir de communion",
+          "lien": "https://www.lemonde.fr/societe/article/2026/12/24/avant-la-presidentielle-2027-les-catholiques-s-appretent-a-traverser-un-noel-tumultueux-entre-frictions-et-desir-de-communion_6825067_3224.html",
+          "source": "Le Monde",
+          "date": "2026-12-24T11:24:59+01:00",
+          "resume": "La communauté catholique française traverse une période de tensions à l'approche de Noël, marquées par des divergences politiques et sociales. Ce climat survient dans un contexte de fin de quinquennat marqué par des débats intenses qui divisent les familles au sein de l'Église.",
+          "contexte": "L'Église catholique en France est régulièrement confrontée à la pluralité des opinions politiques de ses fidèles, ce qui crée des frictions sur des sujets de société. Ces divisions sont amplifiées par l'approche d'échéances électorales majeures qui poussent les différentes sensibilités à s'exprimer.",
+          "image": "https://img.lemde.fr/2026/12/22/135/0/4370/2185/644/322/60/0/ffafe25_upload-1-grdoxwjvuqqz-serprix-hd.jpg"
+        },
+        {
+          "titre": "\"C'est impossible à imaginer\" : ce que l'on sait du drame survenu à Pantin, où des jumelles de 3 mois ont été défenestrées",
+          "lien": "https://www.franceinfo.fr/faits-divers/c-est-impossible-a-imaginer-ce-que-l-on-sait-du-drame-survenu-a-pantin-ou-des-jumelles-de-3-mois-ont-ete-defenestrees_8342564.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-24T11:19:13+01:00",
+          "resume": "Un drame est survenu à Pantin, où un homme a défenestré deux nourrissons, des jumelles de trois mois, appartenant à son ancienne compagne. L'agresseur a été interpellé sur les lieux après avoir été maîtrisé par des témoins.",
+          "contexte": "Les violences intrafamiliales et les féminicides restent une préoccupation majeure des autorités françaises. Les enquêtes sur de tels drames cherchent souvent à déterminer les antécédents de l'agresseur pour comprendre les failles dans le suivi des situations de conflit conjugal.",
+          "image": "https://www.franceinfo.fr/pictures/RXBLOs_u1D8U6guf8iVLawUegYQ/0x32:6000x3407/432x243/filters:format(jpg)/2026/12/24/6b2ce4678f507809069911.jpg"
+        },
+        {
+          "titre": "Haïti : des habitants bloqués par les combats, l'ONU réclame une aide urgente pour 340 000 personnes",
+          "lien": "https://www.france24.com/fr/am%C3%A9riques/20261224-ha%C3%AFti-habitants-bloqu%C3%A9s-carrefour-onu-r%C3%A9clame-aide-urgente-nations-unies-gangs-s%C3%A9curit%C3%A9-salvador",
+          "source": "France 24",
+          "date": "2026-12-24T11:13:28+01:00",
+          "resume": "L'ONU a lancé un appel à l'aide urgente pour environ 340 000 habitants en Haïti, bloqués par des combats violents entre gangs et forces de sécurité. Les opérations militaires en cours dans la ville de Carrefour ont provoqué des déplacements massifs de population et une crise humanitaire aggravée.",
+          "contexte": "Haïti fait face à une insécurité chronique due à la domination des gangs armés sur de larges zones du territoire. L'incapacité de l'État à sécuriser les zones urbaines empêche l'acheminement de l'aide humanitaire et aggrave la précarité des populations civiles.",
+          "image": "https://s.france24.com/media/display/2e9671de-ff7a-11f1-b51b-dda51d11c6f2/w:1024/p:16x9/AP26352100284598-1.jpg"
+        },
+        {
+          "titre": "La nomination de l'archevêque de Paris en cardinal est \"une trahison par rapport\" au discours du pape, dénonce une victime de violences sexuelles dans l'Eglise",
+          "lien": "https://www.franceinfo.fr/societe/religion/pedophilie-de-l-eglise/la-nomination-de-l-archeveque-de-paris-en-cardinal-est-une-trahison-par-rapport-au-discours-du-pape-denonce-une-victime-de-violences-sexuelles-dans-l-eglise_8340593.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-24T11:08:27+01:00",
+          "resume": "Un collectif de victimes de violences sexuelles dans l'Église s'oppose à la nomination de l'archevêque de Paris, Mgr Laurent Ulrich, au rang de cardinal. Elles lui reprochent son manque d'action face aux agissements d'un prêtre condamné pour viols sur mineurs lorsqu'il était évêque de Lille en 2007.",
+          "contexte": "La question de la responsabilité des évêques dans la gestion des abus sexuels est devenue centrale dans les réformes demandées au Vatican. Les victimes exigent une plus grande transparence et une sanction exemplaire pour les responsables ecclésiastiques ayant couvert ces actes.",
+          "image": "https://www.franceinfo.fr/pictures/ZAbYb46NDfr_7pdoEi8PmkpyDvc/0x165:1800x1178/432x243/filters:format(jpg)/2026/12/22/6b2a4cbb32d2f485281917.jpg"
+        },
+        {
+          "titre": "Un an après la contestation, les Iraniens toujours étranglés par la vie chère",
+          "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-un-an-apr%C3%A8s-la-contestation-les-iraniens-toujours-%C3%A9trangl%C3%A9s-par-la-vie-ch%C3%A8re",
+          "source": "France 24",
+          "date": "2026-12-24T11:04:30+01:00",
+          "resume": "L'inflation en Iran a atteint des niveaux critiques, avec une augmentation moyenne des prix à la consommation de 80% sur un an. Certains produits alimentaires de base ont vu leurs tarifs doubler, voire tripler, aggravant les difficultés économiques des citoyens un an après le début d'importantes contestations sociales.",
+          "contexte": "La crise économique iranienne, exacerbée par les sanctions internationales et une gestion interne complexe, nourrit un mécontentement social profond. La dégradation du pouvoir d'achat est un facteur d'instabilité récurrent qui fragilise la cohésion sociale du pays.",
+          "image": "https://s.france24.com/media/display/3865041c-ff81-11f1-b79d-c96e65c7c051/w:1024/p:16x9/capture-51bd891a.jpg"
+        }
+      ]
     }
   },
   "culture_seen": [
@@ -3435,6 +3444,9 @@
     "La question du Sahara occidental",
     "Le rythme circadien",
     "L'usufruit",
-    "Le traité de Verdun"
+    "Le traité de Verdun",
+    "Le Svalbard, sentinelle de l'Arctique",
+    "L'épreuve du marathon",
+    "La monnaie fiduciaire"
   ]
 }
