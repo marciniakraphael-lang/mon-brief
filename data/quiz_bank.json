@@ -1,111 +1,6 @@
 {
   "questions": [
     {
-      "id": "8eb3d89d86",
-      "date": "2026-11-07",
-      "type": "actu",
-      "question": "Quel écrivain, prix Goncourt, a défendu son utilisation de l'intelligence artificielle dans son livre \"L'Inconnue du quai de Javel\" ?",
-      "choix": [
-        "Philippe Jaenada",
-        "Michel Houellebecq",
-        "Emmanuel Carrère",
-        "Kamel Daoud"
-      ],
-      "reponse": 0,
-      "explication": "Philippe Jaenada a reconnu dans une lettre à l'AFP avoir utilisé l'intelligence artificielle à trois reprises pour son livre \"L'Inconnue du quai de Javel\".",
-      "lien": "https://www.franceinfo.fr/culture/livres/le-prix-goncourt-philippe-jaenada-defend-son-utilisation-amusee-et-ironique-de-l-ia-dans-une-lettre-transmise-a-l-afp_8272133.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "bfc938cb09",
-      "date": "2026-11-07",
-      "type": "actu",
-      "question": "Qui a été nommé nouveau capitaine de l'équipe de France de Coupe Davis de tennis ?",
-      "choix": [
-        "Richard Gasquet",
-        "Gilles Simon",
-        "Jo-Wilfried Tsonga",
-        "Gaël Monfils"
-      ],
-      "reponse": 3,
-      "explication": "Gaël Monfils a été nommé capitaine de l'équipe de France de Coupe Davis, succédant ainsi à Paul-Henri Mathieu.",
-      "lien": "https://www.franceinfo.fr/sports/tennis/gael-monfils-nomme-nouveau-capitaine-de-l-equipe-de-france-de-coupe-davis-de-tennis_8272202.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "47c35f82fc",
-      "date": "2026-11-07",
-      "type": "actu",
-      "question": "Dans quelle ville européenne des militants ont-ils occupé le chantier d'un centre de données Microsoft ?",
-      "choix": [
-        "Berlin",
-        "Amsterdam",
-        "Bruxelles",
-        "Dublin"
-      ],
-      "reponse": 1,
-      "explication": "L'occupation du chantier du centre de données Microsoft a eu lieu à Amsterdam par des militants opposés au projet.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261107-des-militants-occupent-le-chantier-d-un-centre-de-donn%C3%A9es-microsoft-%C3%A0-amsterdam"
-    },
-    {
-      "id": "2883060818",
-      "date": "2026-11-07",
-      "type": "culture",
-      "question": "Quel auteur britannique célèbre est décédé subitement en laissant son roman policier \"Le Mystère d'Edwin Drood\" inachevé ?",
-      "choix": [
-        "Charles Dickens",
-        "Robert Louis Stevenson",
-        "Oscar Wilde",
-        "Arthur Conan Doyle"
-      ],
-      "reponse": 0,
-      "explication": "Charles Dickens est mort avant d'avoir pu écrire la fin du \"Mystère d'Edwin Drood\", laissant derrière lui l'un des plus grands suspense irrésolus de la littérature.",
-      "lien": ""
-    },
-    {
-      "id": "7331950a02",
-      "date": "2026-11-07",
-      "type": "culture",
-      "question": "Dans la mythologie grecque, quel est le châtiment infligé à Sisyphe aux enfers ?",
-      "choix": [
-        "Pousser un immense rocher au sommet d'une montagne d'où il retombe sans cesse",
-        "Être attaché à une roue de feu qui tourne sans fin dans le ciel",
-        "Subir une faim et une soif éternelles au milieu de l'eau et des fruits",
-        "Porter le monde sur ses épaules pour l'éternité"
-      ],
-      "reponse": 0,
-      "explication": "Sisyphe est condamné à pousser éternellement un rocher au sommet d'une montagne, un effort absurde qui recommence sans cesse.",
-      "lien": ""
-    },
-    {
-      "id": "9b87b4254e",
-      "date": "2026-11-07",
-      "type": "actu",
-      "question": "Quel est le nom du programme présidentiel de Jean-Luc Mélenchon dont une nouvelle version a récemment été publiée en librairie ?",
-      "choix": [
-        "L'Aube nouvelle",
-        "L'Ère du peuple",
-        "La France en commun",
-        "L'Avenir en commun"
-      ],
-      "reponse": 3,
-      "explication": "Le programme présidentiel de Jean-Luc Mélenchon, comprenant 1 069 propositions, s'intitule « L'Avenir en commun ».",
-      "lien": "https://www.franceinfo.fr/politique/melenchon/depuis-son-meeting-au-bourget-jean-luc-melenchon-refuse-de-mettre-de-l-eau-dans-son-vin-pour-seduire-et-etre-moins-clivant_8272640.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "7eb06a42dc",
-      "date": "2026-11-07",
-      "type": "actu",
-      "question": "Dans quelle course au large le skipper Benoît Sineau a-t-il été contraint d'activer sa balise de détresse ?",
-      "choix": [
-        "Le Vendée Globe",
-        "La Solitaire du Figaro",
-        "La Route du Rhum",
-        "La Transat Jacques Vabre"
-      ],
-      "reponse": 2,
-      "explication": "Benoît Sineau participait à la Route du Rhum à la barre d'Ekinox-Rhétores lorsqu'il a déclenché sa balise de détresse.",
-      "lien": "https://www.franceinfo.fr/sports/voile/route-du-rhum/benoit-sineau-a-active-sa-balise-de-detresse-sur-la-route-du-rhum-des-concurrents-deroutes-pour-le-secourir_8272628.html#xtor=RSS-3-[lestitres]"
-    },
-    {
       "id": "0359449ac1",
       "date": "2026-11-07",
       "type": "actu",
@@ -9578,6 +9473,118 @@
       ],
       "reponse": 0,
       "explication": "Le kintsugi consiste à réparer des objets en céramique brisés en illuminant leurs fêlures avec de la laque végétale et de la poudre d'or.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "be245356dc",
+      "date": "2026-12-25",
+      "type": "actu",
+      "question": "Quel pays membre de l'OTAN a abattu un missile de croisière russe après une violation de son espace aérien ?",
+      "choix": [
+        "La Pologne",
+        "La Finlande",
+        "L'Estonie",
+        "La Norvège"
+      ],
+      "reponse": 1,
+      "explication": "L'armée de l'air finlandaise a détruit un missile russe transportant des explosifs qui avait pénétré dans son espace aérien, ce qui constitue une première pour un pays de l'OTAN.",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/25/la-finlande-abat-un-missile-russe-signe-de-la-fermete-de-l-otan-face-aux-provocations-du-kremlin_6825304_3210.html",
+      "image": "https://img.lemde.fr/2026/12/23/218/0/2599/1299/644/322/60/0/b9bb0e3_ftp-1-zrtpxs2nxnfh-6fe1992c874e46c0ab741f0273fb3a49-0-ca9c01b44db74c1ca1b2988fc8977063.jpg"
+    },
+    {
+      "id": "00855eac52",
+      "date": "2026-12-25",
+      "type": "actu",
+      "question": "Quel phénomène climatique a provoqué d'importantes coulées de boue faisant plus de 70 morts au Pérou ?",
+      "choix": [
+        "El Niño",
+        "Le vortex polaire",
+        "La mousson d'hiver",
+        "La Niña"
+      ],
+      "reponse": 0,
+      "explication": "Les intempéries et coulées de boue meurtrières survenues au Pérou et au Paraguay sont causées par le phénomène climatique El Niño.",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/25/perou-le-bilan-de-la-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino-s-alourdit-a-73-morts_6825303_3210.html",
+      "image": "https://img.lemde.fr/2026/12/25/458/0/5500/2750/644/322/60/0/b6f065f_ftp-1-aulvzhfpbohv-2026-12-25t005945z-1546605597-rc2mepat8aop-rtrmadp-3-peru-weather.JPG"
+    },
+    {
+      "id": "a461d66495",
+      "date": "2026-12-25",
+      "type": "actu",
+      "question": "Dans quel but le ministère de l'Économie a-t-il mandaté quatre économistes en prévision de la présidentielle 2027 ?",
+      "choix": [
+        "Formuler des propositions pour réduire le déficit public",
+        "Réformer le régime des retraites",
+        "Négocier une harmonisation fiscale européenne",
+        "Planifier la baisse de la TVA sur l'énergie"
+      ],
+      "reponse": 0,
+      "explication": "Bercy a chargé quatre économistes de proposer des solutions concrètes pour réduire le déficit public, souhaitant remettre les finances au cœur du débat électoral.",
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html",
+      "image": "https://img.lemde.fr/2026/12/17/666/0/8000/4000/644/322/60/0/138fbae_upload-1-jwhsykbz4r6i-jmug261216056.jpg"
+    },
+    {
+      "id": "a1c52fef8e",
+      "date": "2026-12-25",
+      "type": "actu",
+      "question": "Dans quel quotidien américain la célèbre chronique « Page Six », pionnière du « party reporting », a-t-elle vu le jour en 1977 ?",
+      "choix": [
+        "Le Washington Post",
+        "Le New York Times",
+        "Le Los Angeles Times",
+        "Le New York Post"
+      ],
+      "reponse": 3,
+      "explication": "Le style journalistique du « party reporting » a débuté en janvier 1977 avec le lancement de la « Page Six » dans le journal New York Post.",
+      "lien": "https://www.lemonde.fr/m-styles/article/2026/12/25/dans-la-presse-americaine-cinquante-ans-de-party-reporting_6825299_4497319.html",
+      "image": "https://img.lemde.fr/2026/12/18/95/0/965/482/644/322/60/0/8546d15_ftp-1-vp1erbjvm614-456402-3568449.jpg"
+    },
+    {
+      "id": "64e07994b4",
+      "date": "2026-12-25",
+      "type": "actu",
+      "question": "Quel événement survenu au mont Blanc à la fin de l'année 1956 est considéré comme l'acte fondateur du secours professionnel en montagne en France ?",
+      "choix": [
+        "L'affaire Vincendon et Henry",
+        "La catastrophe du glacier des Bossons",
+        "L'avalanche de l'aiguille du Midi",
+        "Le drame du pilier du Freney"
+      ],
+      "reponse": 0,
+      "explication": "L'agonie de onze jours des alpinistes Jean Vincendon et François Henry sur le mont Blanc en 1956 a conduit à la professionnalisation des secours en montagne.",
+      "lien": "https://www.lemonde.fr/sport/article/2026/12/25/les-70-ans-de-l-affaire-vincendon-et-henry-au-mont-blanc-drame-fondateur-du-secours-professionnel-en-montagne_6825296_3242.html",
+      "image": "https://img.lemde.fr/2026/12/24/413/0/5162/2581/644/322/60/0/c32cf55_upload-1-0jjyrgdllxdf-afp-20191203-1mq3bo-v2-highres-francemountainaccident.jpg"
+    },
+    {
+      "id": "508a620d56",
+      "date": "2026-12-25",
+      "type": "culture",
+      "question": "Par quel processus biologique la méduse Turritopsis dohrnii parvient-elle à inverser son vieillissement en cas de stress ou de blessure ?",
+      "choix": [
+        "La transdifférenciation",
+        "La parthénogenèse",
+        "La mitose régressive",
+        "L'autolyse cellulaire"
+      ],
+      "reponse": 0,
+      "explication": "Grâce à la transdifférenciation, les cellules spécialisées de cette méduse peuvent se reprogrammer en cellules primitives et reformer un polype juvénile.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "090d91bf0c",
+      "date": "2026-12-25",
+      "type": "culture",
+      "question": "Comment nomme-t-on l'art traditionnel japonais qui sublime les fêlures d'une céramique brisée avec de la laque saupoudrée d'or ?",
+      "choix": [
+        "Le kintsugi",
+        "L'origami",
+        "Le raku",
+        "L'ikebana"
+      ],
+      "reponse": 0,
+      "explication": "Le kintsugi consiste à réparer les objets cassés avec une laque recouverte de poudre d'or, mettant en valeur leurs imperfections selon la philosophie du wabi-sabi.",
       "lien": "",
       "image": ""
     }
