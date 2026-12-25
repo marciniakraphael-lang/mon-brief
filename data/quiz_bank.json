@@ -1,111 +1,6 @@
 {
   "questions": [
     {
-      "id": "0359449ac1",
-      "date": "2026-11-07",
-      "type": "actu",
-      "question": "Dans quelle ville de Pologne une attaque armée contre des passants a-t-elle fait six morts ?",
-      "choix": [
-        "Cracovie",
-        "Varsovie",
-        "Gdańsk",
-        "Wrocław"
-      ],
-      "reponse": 0,
-      "explication": "L'attaque armée, au cours de laquelle un homme a foncé en voiture avant de tirer sur des passants, a eu lieu sur une place de Cracovie.",
-      "lien": "https://www.franceinfo.fr/faits-divers/en-pologne-une-fusillade-a-cracovie-fait-cinq-morts-et-plusieurs-blesses-selon-le-porte-parole-de-la-police_8272454.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "cb47a48f09",
-      "date": "2026-11-07",
-      "type": "actu",
-      "question": "Quelle position le Parti communiste français (PCF) a-t-il adoptée à l'égard de ses députés soutenant Jean-Luc Mélenchon ?",
-      "choix": [
-        "Il a gelé leurs indemnités parlementaires",
-        "Il leur a retiré leur mandat d'élu national",
-        "Il a validé une alliance stratégique officielle",
-        "Il a estimé qu'ils se sont mis « en dehors du parti »"
-      ],
-      "reponse": 3,
-      "explication": "Le PCF a déclaré que les députés communistes soutenant publiquement La France insoumise s'étaient de fait mis « en dehors du parti ».",
-      "lien": "https://www.franceinfo.fr/politique/les-deputes-communistes-qui-soutiennent-la-france-insoumise-se-sont-mis-en-dehors-du-parti-estime-le-pcf_8272592.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "35e91e571b",
-      "date": "2026-11-07",
-      "type": "actu",
-      "question": "Quel adversaire Carlos Alcaraz affronte-t-il en finale du Masters 1000 de Paris après sa victoire contre Casper Ruud ?",
-      "choix": [
-        "Alexander Zverev",
-        "Ben Shelton",
-        "Jannik Sinner",
-        "Daniil Medvedev"
-      ],
-      "reponse": 1,
-      "explication": "Après avoir éliminé Casper Ruud en demi-finales, Carlos Alcaraz s'est qualifié pour la finale face à l'Américain Ben Shelton.",
-      "lien": "https://www.franceinfo.fr/sports/tennis/masters-1000/solide-carlos-alcaraz-rejoint-ben-shelton-en-finale-du-masters-1000-de-paris_8272580.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "8166d8ad4a",
-      "date": "2026-11-07",
-      "type": "culture",
-      "question": "Quel roman inachevé de Charles Dickens est réputé pour son mystère policier demeuré sans résolution officielle ?",
-      "choix": [
-        "De grandes espérances",
-        "Le Mystère d'Edwin Drood",
-        "Les Grandes Espérances",
-        "David Copperfield"
-      ],
-      "reponse": 1,
-      "explication": "Charles Dickens est mort avant d'achever « Le Mystère d'Edwin Drood », laissant l'intrigue et l'identité du coupable ouvertes aux spéculations.",
-      "lien": ""
-    },
-    {
-      "id": "dff6f62568",
-      "date": "2026-11-07",
-      "type": "culture",
-      "question": "De quelle région ou île l'aventurier George Psalmanazar prétendait-il être originaire lors de sa célèbre supercherie au XVIIIe siècle ?",
-      "choix": [
-        "Madagascar",
-        "L'île de Pâques",
-        "L'île de Formose",
-        "Ceylan"
-      ],
-      "reponse": 2,
-      "explication": "George Psalmanazar s'est fait passer auprès des intellectuels britanniques pour un natif de l'île de Formose (l'actuelle Taïwan), inventant sa propre langue et ses coutumes.",
-      "lien": ""
-    },
-    {
-      "id": "1603cfd0a0",
-      "date": "2026-11-07",
-      "type": "actu",
-      "question": "Quel skipper a été secouru et déclaré sain et sauf lors de la Route du Rhum après le déclenchement de sa balise de détresse ?",
-      "choix": [
-        "Benoît Sineau",
-        "Armel Le Cléac'h",
-        "François Gabart",
-        "Thomas Coville"
-      ],
-      "reponse": 0,
-      "explication": "Benoît Sineau, à la barre du voilier Ekinox-Rhétores, a activé sa balise de détresse en mer avant d'être secouru avec succès.",
-      "lien": "https://www.franceinfo.fr/sports/voile/route-du-rhum/benoit-sineau-a-active-sa-balise-de-detresse-sur-la-route-du-rhum-des-concurrents-deroutes-pour-le-secourir_8272628.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "798a32fe08",
-      "date": "2026-11-07",
-      "type": "actu",
-      "question": "Quel sommet international sur le climat la Turquie s'apprête-t-elle à accueillir ?",
-      "choix": [
-        "La COP 28",
-        "La COP 31",
-        "Le One Ocean Summit",
-        "La COP 30"
-      ],
-      "reponse": 1,
-      "explication": "La Turquie doit accueillir la COP 31, qui a pour objectif d'unir la communauté internationale face à l'urgence climatique.",
-      "lien": "https://www.franceinfo.fr/monde/turquie/tout-a-penetre-le-sol-c-est-devenu-l-enfer-quand-nos-dechets-inondent-la-turquie_8272700.html#xtor=RSS-3-%5Bgeneral%5D"
-    },
-    {
       "id": "c956a59663",
       "date": "2026-11-07",
       "type": "actu",
@@ -9585,6 +9480,118 @@
       ],
       "reponse": 0,
       "explication": "Le kintsugi consiste à réparer les objets cassés avec une laque recouverte de poudre d'or, mettant en valeur leurs imperfections selon la philosophie du wabi-sabi.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "3d00ef20f3",
+      "date": "2026-12-25",
+      "type": "actu",
+      "question": "Quel pays a annoncé avoir abattu un engin volant étant probablement un missile de croisière russe ?",
+      "choix": [
+        "L'Estonie",
+        "La Pologne",
+        "La Suède",
+        "La Finlande"
+      ],
+      "reponse": 3,
+      "explication": "L'article indique que c'est la Finlande qui a annoncé que ses forces avaient abattu un engin volant étant probablement un missile de croisière russe.",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/4mOdpQExh5dhgzU1xtClgL9fekQ/0x139:5472x3217/432x243/filters:format(jpg)/2026/12/25/6b2eabbac6504709278806.jpg"
+    },
+    {
+      "id": "61610f5da5",
+      "date": "2026-12-25",
+      "type": "actu",
+      "question": "À quelle ville les faits de défenestration de bébés rapportés dans l'actualité sont-ils associés ?",
+      "choix": [
+        "Pantin",
+        "Bordeaux",
+        "Marseille",
+        "Lyon"
+      ],
+      "reponse": 0,
+      "explication": "L'homme suspecté d'avoir défenestré ses jumelles à Pantin sera présenté à un juge d'instruction.",
+      "lien": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-sera-presente-samedi-a-un-juge-d-instruction-en-vue-de-sa-mise-en-examen_8344682.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/0Zr3sMgKB4wJXnfi5yiQShPAhf0/0x62:1200x737/432x243/filters:format(jpg)/2026/12/25/6b2edb16043ef884324317.jpg"
+    },
+    {
+      "id": "fab502c941",
+      "date": "2026-12-25",
+      "type": "actu",
+      "question": "Quel joueur français et son équipe des San Antonio Spurs ont battu les New York Knicks lors du match de Noël ?",
+      "choix": [
+        "Evan Fournier",
+        "Nicolas Batum",
+        "Victor Wembanyama",
+        "Rudy Gobert"
+      ],
+      "reponse": 2,
+      "explication": "L'article mentionne la victoire de Victor Wembanyama et des Spurs face aux Knicks.",
+      "lien": "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks",
+      "image": "https://s.france24.com/media/display/ab3c2040-00a0-11f2-9ab9-b345180e84f4/w:1024/p:16x9/AP26359692076732.jpg"
+    },
+    {
+      "id": "50e1790a27",
+      "date": "2026-12-25",
+      "type": "actu",
+      "question": "Contre quel danger majeur le roi Charles III a-t-il mis en garde lors de son discours de Noël ?",
+      "choix": [
+        "La désinformation sur les réseaux sociaux",
+        "La crise énergétique",
+        "L'intelligence artificielle",
+        "Le changement climatique"
+      ],
+      "reponse": 2,
+      "explication": "Le souverain britannique a choisi de mettre en garde contre les dangers de l'intelligence artificielle pour préserver l'humanité.",
+      "lien": "https://www.franceinfo.fr/monde/royaume-uni/roi-charles-iii/pour-son-discours-de-noel-charles-iii-rompt-avec-la-tradition-et-met-en-garde-contre-les-dangers-de-l-intelligence-artificielle_8344670.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/FcPqioSVYGzSTGc1Sk_4zL6zKLg/0x16:1010x584/432x243/filters:format(jpg)/2026/12/25/6b2ed3b8cf16d987993188.jpg"
+    },
+    {
+      "id": "69f485682e",
+      "date": "2026-12-25",
+      "type": "actu",
+      "question": "Dans quelle ville les inondations ont-elles fait au moins 115 morts selon le bilan rapporté ?",
+      "choix": [
+        "Brazzaville",
+        "Abidjan",
+        "Kinshasa",
+        "Dakar"
+      ],
+      "reponse": 2,
+      "explication": "Les inondations se sont produites à Kinshasa, en République démocratique du Congo.",
+      "lien": "https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/j-ai-tout-perdu-les-inondations-font-au-moins-115-morts-a-kinshasa-en-republique-democratique-du-congo_8344658.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/pOPFV_3Iww7J9a7AP_uysRoXoOI/0x19:877x512/432x243/filters:format(jpg)/2026/12/25/6b2ecefaadb9a806976951.jpg"
+    },
+    {
+      "id": "6a52af30d9",
+      "date": "2026-12-25",
+      "type": "culture",
+      "question": "Quel mécanisme biologique permet à la méduse 'Turritopsis dohrnii' d'inverser son vieillissement ?",
+      "choix": [
+        "La transdifférenciation",
+        "L'apoptose sélective",
+        "La photolyse cellulaire",
+        "La mitose inversée"
+      ],
+      "reponse": 0,
+      "explication": "Grâce à la transdifférenciation, les cellules adultes de cette méduse se reprogramment pour redevenir des cellules primitives.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "7b1e6f822c",
+      "date": "2026-12-25",
+      "type": "culture",
+      "question": "Que met en valeur l'art traditionnel japonais du kintsugi lorsqu'il répare de la céramique ?",
+      "choix": [
+        "Les zones restées parfaitement intactes",
+        "La symétrie parfaite des objets",
+        "Les motifs floraux d'origine",
+        "Les fêlures et cicatrices avec de la poudre d'or"
+      ],
+      "reponse": 3,
+      "explication": "Le kintsugi consiste à réparer les objets brisés en illuminant leurs cicatrices à l'aide d'une laque saupoudrée d'or.",
       "lien": "",
       "image": ""
     }

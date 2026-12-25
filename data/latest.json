@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "mode": "evening",
-  "updated": "2026-12-25T21:23:16.169757+01:00",
+  "updated": "2026-12-25T23:33:01.458859+01:00",
   "deja_presente": [
     {
       "titre": "Au Brésil, Noël avant l'heure : les employés ont désormais droit à deux jours de repos par semaine",
@@ -152,85 +152,94 @@
   ],
   "aujourdhui": [
     {
-      "titre": "La Finlande abat un missile russe, signe de la fermeté de l’OTAN face aux provocations du Kremlin",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/25/la-finlande-abat-un-missile-russe-signe-de-la-fermete-de-l-otan-face-aux-provocations-du-kremlin_6825304_3210.html",
-      "source": "Le Monde · franceinfo",
-      "date": "2026-12-25T20:45:02+01:00",
-      "resume": "L'armée de l'air finlandaise a abattu un missile de croisière transportant des explosifs et ayant violé l'espace aérien du pays, provoquant la convocation de l'ambassadeur russe par Helsinki. Cette violation et cette destruction marquent une première pour un État membre de l'OTAN. En parallèle, la France a affirmé sa détermination à accroître la pression sur la Russie pour faire cesser ses actions hostiles, alors que la trêve entre Kiev et Moscou devait s'achever vendredi soir.",
-      "contexte": "Cet incident ravive les craintes d'une escalade militaire directe entre la Russie et les pays de l'Alliance atlantique, dans le contexte persistant de la guerre en Ukraine. L'OTAN cherche à afficher une fermeté accrue face aux provocations répétées du Kremlin pour dissuader toute extension du conflit au-delà des frontières ukrainiennes.",
-      "image": "https://img.lemde.fr/2026/12/23/218/0/2599/1299/644/322/60/0/b9bb0e3_ftp-1-zrtpxs2nxnfh-6fe1992c874e46c0ab741f0273fb3a49-0-ca9c01b44db74c1ca1b2988fc8977063.jpg"
+      "titre": "Guerre en Ukraine : la France est \"déterminée à accroître la pression sur la Russie\" pour \"faire cesser ses actions hostiles\"",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo · Le Monde",
+      "date": "2026-12-25T22:52:01+01:00",
+      "resume": "La Finlande a annoncé que ses forces avaient abattu un engin volant étant probablement un missile de croisière russe transportant des explosifs, qui a violé l'espace aérien du pays. Cette interception inédite pour un pays membre de l'OTAN intervient alors que la trêve entre Kiev et Moscou devait théoriquement s'achever vendredi. Dans ce contexte, la France a réaffirmé sa détermination à accroître la pression sur la Russie pour faire cesser ses actions hostiles.",
+      "contexte": "Cet incident marque une escalade potentielle dans les tensions entre la Russie et les pays occidentaux frontaliers, plaçant les membres de l'OTAN en état de vigilance accrue. L'objectif de telles actions de défense est de protéger l'intégrité territoriale des pays alliés tout en signifiant à Moscou que toute violation de l'espace aérien ne restera pas sans réponse.",
+      "image": "https://www.franceinfo.fr/pictures/4mOdpQExh5dhgzU1xtClgL9fekQ/0x139:5472x3217/432x243/filters:format(jpg)/2026/12/25/6b2eabbac6504709278806.jpg"
     },
     {
-      "titre": "Pérou : le bilan de la coulée de boue, provoquée par des pluies liées à El Niño, s’alourdit à 73 morts",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/25/perou-le-bilan-de-la-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino-s-alourdit-a-73-morts_6825303_3210.html",
-      "source": "Le Monde · franceinfo",
-      "date": "2026-12-25T20:10:56+01:00",
-      "resume": "Les intempéries liées au phénomène climatique El Niño continuent de faire des victimes et des dégâts majeurs en Amérique du Sud. Au Pérou, le bilan des coulées de boue s'est alourdi à 73 morts. Au Paraguay, au moins 28 personnes ont péri et plus de 45 000 familles ont été touchées par des inondations massives qui doivent se poursuivre jusqu'à la fin de l'année.",
-      "contexte": "L'épisode El Niño 2026-2027 a été officiellement qualifié de plus intense jamais observé depuis le début des relevés modernes en 1950 par l'Organisation météorologique mondiale. Ce phénomène climatique périodique se traduit par un réchauffement des eaux du Pacifique tropical, entraînant des sécheresses et des précipitations extrêmes à travers le globe, et met à rude épreuve les infrastructures et les services de secours des pays touchés.",
-      "image": "https://img.lemde.fr/2026/12/25/458/0/5500/2750/644/322/60/0/b6f065f_ftp-1-aulvzhfpbohv-2026-12-25t005945z-1546605597-rc2mepat8aop-rtrmadp-3-peru-weather.JPG"
+      "titre": "L'homme suspecté d'avoir défenestré deux bébés à Pantin sera présenté samedi à un juge d'instruction en vue de sa mise en examen",
+      "lien": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-sera-presente-samedi-a-un-juge-d-instruction-en-vue-de-sa-mise-en-examen_8344682.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-25T22:11:26+01:00",
+      "resume": "L'homme suspecté d'avoir défenestré ses jumelles de trois mois à Pantin sera présenté samedi à un juge d'instruction en vue de sa mise en examen. L'un des nourrissons est décédé, tandis que le second se trouve toujours en réanimation avec un pronostic vital engagé. Le suspect nie les faits malgré des témoignages convergents le mettant formellement en cause.",
+      "contexte": "Ce drame familial a provoqué une vive émotion et soulève des questions sur la prise en charge des violences intrafamiliales et la protection de la petite enfance. L'enquête judiciaire devra déterminer les circonstances exactes des faits et l'état psychologique du mis en cause au moment du drame.",
+      "image": "https://www.franceinfo.fr/pictures/0Zr3sMgKB4wJXnfi5yiQShPAhf0/0x62:1200x737/432x243/filters:format(jpg)/2026/12/25/6b2edb16043ef884324317.jpg"
+    },
+    {
+      "titre": "Un enfant de 6 ans et sa mère en urgence absolue après avoir été percutés par deux trains à Bernay : ce que l'on sait",
+      "lien": "https://france3-regions.franceinfo.fr/normandie/eure/un-enfant-de-6-ans-et-une-femme-percutes-par-des-trains-la-circulation-sncf-interrompue-entre-bernay-et-lisieux-3471647.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-25T22:06:07+01:00",
+      "resume": "Un enfant de six ans et sa mère ont été percutés par deux trains vendredi 25 décembre 2026 sur une voie ferroviaire à Bernay, dans l'Eure. Les deux victimes se trouvent en urgence absolue. Cet accident a provoqué l'interruption immédiate du trafic de la SNCF entre Bernay et Lisieux.",
+      "contexte": "Les accidents sur les voies ferrées entraînent généralement des perturbations majeures sur le réseau de transport et nécessitent l'intervention rapide des services de secours pour la prise en charge des blessés. Les enquêtes dans ce type d'affaire cherchent à déterminer les raisons de la présence des victimes sur les voies.",
+      "image": "https://www.franceinfo.fr/pictures/oxX10pIhPctQ2SyxKuBPYEdyxUw/432x243/filters:format(jpg)/2026/12/25/6b2ea5a551c03955443114.jpg"
+    },
+    {
+      "titre": "NBA : Wembanyama et les Spurs prennent leur revanche face aux Knicks",
+      "lien": "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks",
+      "source": "France 24 · franceinfo",
+      "date": "2026-12-25T21:59:40+01:00",
+      "resume": "Les San Antonio Spurs ont battu les New York Knicks sur le score de 93 à 91 lors du traditionnel match de Noël de la NBA, vendredi. Malgré une égalisation des New-Yorkais en fin de rencontre, Victor Wembanyama et son équipe ont su faire la différence pour s'imposer. Cette victoire offre une revanche à la franchise texane, plus de six mois après sa défaite en finale.",
+      "contexte": "Les rencontres de la NBA le jour de Noël constituent un rendez-vous incontournable et très médiatisé de la saison régulière aux États-Unis. Affronter l'équipe qui les a privés du titre quelques mois plus auparavant confère à ce match une dimension symbolique forte pour les Spurs.",
+      "image": "https://s.france24.com/media/display/ab3c2040-00a0-11f2-9ab9-b345180e84f4/w:1024/p:16x9/AP26359692076732.jpg"
+    },
+    {
+      "titre": "Pour son discours de Noël, Charles III rompt avec la tradition et met en garde contre les dangers de l'intelligence artificielle",
+      "lien": "https://www.franceinfo.fr/monde/royaume-uni/roi-charles-iii/pour-son-discours-de-noel-charles-iii-rompt-avec-la-tradition-et-met-en-garde-contre-les-dangers-de-l-intelligence-artificielle_8344670.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-25T21:38:49+01:00",
+      "resume": "Pour son traditionnel message de Noël diffusé le vendredi 25 décembre, le roi Charles III a choisi de mettre en garde contre les dangers de l'intelligence artificielle. S'exprimant depuis sa résidence privée de Highgrove, le souverain britannique a appelé à préserver l'humanité face aux progrès rapides de la technologie.",
+      "contexte": "Il est fréquent que les chefs d'État profitent de leurs allocutions de fin d'année pour aborder les grands sujets sociétaux et technologiques contemporains. L'essor rapide de l'intelligence artificielle génère des interrogations mondiales sur son impact éthique et social, justifiant sa mise en avant par les autorités.",
+      "image": "https://www.franceinfo.fr/pictures/FcPqioSVYGzSTGc1Sk_4zL6zKLg/0x16:1010x584/432x243/filters:format(jpg)/2026/12/25/6b2ed3b8cf16d987993188.jpg"
+    },
+    {
+      "titre": "Au Pérou, le bilan de la coulée de boue s'alourdit et dépasse 70 morts",
+      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261225-au-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-plus-de-70-morts",
+      "source": "France 24",
+      "date": "2026-12-25T21:31:33+01:00",
+      "resume": "Au Pérou, le bilan d'une coulée de boue survenue lundi dans une localité des Andes s'est alourdi pour dépasser 70 morts, atteignant au moins 73 victimes. Une vingtaine de maisons et des véhicules ont été ensevelis, tandis que l'armée et les équipes de secours restent mobilisées pour retrouver les personnes disparues.",
+      "contexte": "Les régions montagneuses andines sont régulièrement touchées par des glissements de terrain et des coulées de boue, en particulier lors de périodes de intempéries ou de fortes pluies saisonnières. La difficulté d'accès à ces zones reculées complique souvent les opérations de secours et retarde l'établissement d'un bilan définitif.",
+      "image": "https://s.france24.com/media/display/51330748-00a1-11f2-9c71-c96e65c7c051/w:1024/p:16x9/2026-12-23T203350Z-1691633367-RC2QDPA7TXFI-RTRMADP-3-PERU-WEATHER.jpg"
+    },
+    {
+      "titre": "\"J'ai tout perdu\" : les inondations font au moins 115 morts à Kinshasa, en République démocratique du Congo",
+      "lien": "https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/j-ai-tout-perdu-les-inondations-font-au-moins-115-morts-a-kinshasa-en-republique-democratique-du-congo_8344658.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-25T21:18:19+01:00",
+      "resume": "Des pluies diluviennes abattues depuis le lundi 21 décembre sur Kinshasa, en République démocratique du Congo, ont provoqué l'effondrement de plusieurs bâtiments et la mort d'au moins 115 personnes. Les recherches se poursuivent en ce jour de Noël pour tenter de retrouver les nombreux disparus.",
+      "contexte": "Les inondations urbaines de grande ampleur dans les grandes métropoles africaines s'expliquent souvent par la rapidité de l'urbanisation, la faiblesse des infrastructures de drainage et la précarité des habitats. Ce type de catastrophe met en lumière la vulnérabilité des populations face aux événements climatiques extrêmes.",
+      "image": "https://www.franceinfo.fr/pictures/pOPFV_3Iww7J9a7AP_uysRoXoOI/0x19:877x512/432x243/filters:format(jpg)/2026/12/25/6b2ecefaadb9a806976951.jpg"
     },
     {
       "titre": "En Israël, Gadi Eisenkot veut rétablir la pratique des réunions régulières avec le chef de l'opposition, Benyamin Nétanyahou",
       "lien": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-veut-retablir-la-pratique-des-reunions-regulieres-avec-le-chef-de-l-opposition-benyamin-netanyahou_8344619.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
       "date": "2026-12-25T20:09:32+01:00",
-      "resume": "En Israël, Gadi Eisenkot a exprimé le souhait de rétablir la pratique des réunions régulières avec le chef de l'opposition, Benyamin Nétanyahou. Ce changement de position au sommet de l'État survient à la veille d'une nouvelle manifestation contre le gouvernement, appelée par l'ex-Premier ministre.",
-      "contexte": "Cette initiative intervient dans un climat politique israélien particulièrement tendu et polarisé. Les relations entre la majorité gouvernementale et l'opposition font l'objet de vifs débats, les manifestations publiques reflétant la contestation de la gestion politique et sécuritaire du pays.",
+      "resume": "En Israël, Gadi Eisenkot souhaite rétablir la pratique des réunions régulières avec le chef de l'opposition, Benyamin Nétanyahou. Ce changement de position au sommet de l'État intervient à la veille d'une nouvelle manifestation contre le gouvernement, appelée par l'ancien Premier ministre.",
+      "contexte": "Ce type d'initiative politique intervient généralement dans des contextes de forte polarisation institutionnelle et de contestation sociale. Le dialogue entre la majorité et l'opposition est souvent perçu comme un moyen d'apaiser les tensions politiques au sein du pays.",
       "image": "https://www.franceinfo.fr/pictures/09RhJlYTWpwmKqYuQ3qro4NOqVc/0x824:7914x5276/432x243/filters:format(jpg)/2026/12/25/6b2ebf1c64790768499832.jpg"
     },
     {
-      "titre": "Un enfant de 6 ans et sa mère en urgence absolue après avoir été percutés par deux trains à Bernay : ce que l'on sait",
-      "lien": "https://france3-regions.franceinfo.fr/normandie/eure/un-enfant-de-6-ans-et-une-femme-percutes-par-des-trains-la-circulation-sncf-interrompue-entre-bernay-et-lisieux-3471647.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-25T19:38:44+01:00",
-      "resume": "Un enfant de 6 ans et sa mère ont été grièvement blessés vendredi 25 décembre 2026 sur une voie ferroviaire à Bernay, dans l'Eure, après avoir été percutés par deux trains. Tous deux se trouvent en urgence absolue. Cet accident a entraîné l'interruption temporaire du trafic de la SNCF entre Bernay et Lisieux.",
-      "contexte": "Les accidents impliquant des personnes sur les voies ferrées nécessitent systématiquement une interruption immédiate du trafic pour permettre l'intervention des secours et procéder aux premières constatations de police. Ce type de drame met en lumière les risques inhérents aux infrastructures ferroviaires et la vulnérabilité des piétons aux abords des voies.",
-      "image": "https://www.franceinfo.fr/pictures/oxX10pIhPctQ2SyxKuBPYEdyxUw/432x243/filters:format(jpg)/2026/12/25/6b2ea5a551c03955443114.jpg"
+      "titre": "Madagascar : une task force mise en place pour fêter Noël en sécurité",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-madagascar-une-task-force-mise-en-place-pour-f%C3%AAter-no%C3%ABl-en-s%C3%A9curit%C3%A9",
+      "source": "France 24",
+      "date": "2026-12-25T19:13:00+01:00",
+      "resume": "À Madagascar, la police a mis en place une task force pour mener depuis deux mois une opération de sécurisation à Antananarivo afin de fêter Noël en sécurité. Cette mesure vise à contrer le banditisme saisonnier, marqué par la multiplication des attaques et des vols à main armée commis par des malfaiteurs cherchant à réunir de l'argent pour les fêtes.",
+      "contexte": "La recrudescence de la petite et moyenne délinquance pendant les périodes de fêtes est un phénomène récurrent dans de nombreuses zones urbaines confrontées à des difficultés économiques. Les autorités renforcent alors traditionnellement la présence policière pour dissuader les actes criminels.",
+      "image": "https://s.france24.com/media/display/dfae4772-008c-11f2-8668-c96e65c7c051/w:1024/p:16x9/Couv-MADAGASCAR-Noel-s%C3%A9curit%C3%A9.jpg"
     },
     {
       "titre": "Présidentielle 2027 : Bercy missionne quatre économistes pour faire des propositions concrètes afin de réduire le déficit",
       "lien": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html",
       "source": "Le Monde",
       "date": "2026-12-25T19:11:54+01:00",
-      "resume": "À l'approche de l'élection présidentielle de 2027, le ministère de l'Économie et des Finances a missionné quatre économistes pour formuler des propositions concrètes destinées à réduire le déficit public. Bercy souhaite ainsi replacer la question des finances publiques au centre des débats, estimant que le sujet est largement ignoré par les différents candidats.",
-      "contexte": "La gestion de la dette et du déficit de l'État constitue un enjeu économique majeur pour la France, particulièrement sous la surveillance des institutions européennes. À l'approche d'un scrutin présidentiel, les questions budgétaires font traditionnellement l'objet de vifs débats programmatiques sur la rigueur et les choix fiscaux.",
+      "resume": "À l'approche de l'élection présidentielle de 2027, Bercy a missionné quatre économistes pour formuler des propositions concrètes destinées à réduire le déficit public. Les ministres des comptes publics et de l'économie souhaitent ainsi replacer la question des finances publiques au centre des débats, estimant que le sujet est actuellement ignoré par la plupart des candidats.",
+      "contexte": "La gestion de la dette publique et la réduction des déficits constituent des enjeux majeurs de politique économique en France, particulièrement sous surveillance européenne. À l'approche des échéances électorales, l'intervention de com 전문가s d'experts permet de nourrir le débat public avec des solutions chiffrées.",
       "image": "https://img.lemde.fr/2026/12/17/666/0/8000/4000/644/322/60/0/138fbae_upload-1-jwhsykbz4r6i-jmug261216056.jpg"
-    },
-    {
-      "titre": "Un homme d'une soixantaine d'années meurt après une avalanche alors qu'il pratiquait le ski de randonnée, seul, dans le massif de Belledonne",
-      "lien": "https://www.franceinfo.fr/faits-divers/un-homme-d-une-soixantaine-d-annees-meurt-apres-une-avalanche-alors-qu-il-pratiquait-le-ski-de-randonnee-seul-dans-le-massif-de-belledonne_8344580.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-25T19:06:03+01:00",
-      "resume": "Un skieur de randonnée sexagénaire est décédé vendredi dans le massif de Belledonne après avoir été pris dans une avalanche alors qu'il évoluait seul. Retrouvé en matinée par les militaires du peloton de gendarmerie de haute montagne (PGHM), il se trouvait en hypothermie.",
-      "contexte": "La pratique du ski de randonnée hors des pistes balisées comporte des risques inhérents liés à l'instabilité du manteau neigeux et au déclenchement d'avalanches, en particulier en cas de pratique en solitaire où l'alerte et les secours peuvent être retardés. Les autorités rappellent régulièrement l'importance de consulter les bulletins de risque avalanche et de s'équiper de dispositifs de détection.",
-      "image": "https://www.franceinfo.fr/pictures/dwkNbLbhS8IY10LU7J7aK-dU7qk/0x277:5326x3273/432x243/filters:format(jpg)/2026/12/25/6b2eafd72f3f9643417981.jpg"
-    },
-    {
-      "titre": "Dans la presse américaine, cinquante ans de « party reporting »",
-      "lien": "https://www.lemonde.fr/m-styles/article/2026/12/25/dans-la-presse-americaine-cinquante-ans-de-party-reporting_6825299_4497319.html",
-      "source": "Le Monde",
-      "date": "2026-12-25T19:00:21+01:00",
-      "resume": "La presse américaine célèbre les cinquante ans du journalisme de type « party reporting », fondé sur un ton léger et le récit très personnel de déjeuners et de soirées mondaines. Cette approche a émergé en janvier 1977 avec le lancement de la célèbre « Page Six » dans le journal « New York Post ».",
-      "contexte": "Ce format journalistique a révolutionné la presse quotidienne en introduisant une chronique mondaine axée sur la vie des célébrités et des personnalités en vue, inspirant par la suite de nombreux autres médias à travers le monde et contribuant à l'essor de la culture people moderne.",
-      "image": "https://img.lemde.fr/2026/12/18/95/0/965/482/644/322/60/0/8546d15_ftp-1-vp1erbjvm614-456402-3568449.jpg"
-    },
-    {
-      "titre": "Les 70 ans de l’affaire Vincendon et Henry au mont Blanc, drame fondateur du secours professionnel en montagne",
-      "lien": "https://www.lemonde.fr/sport/article/2026/12/25/les-70-ans-de-l-affaire-vincendon-et-henry-au-mont-blanc-drame-fondateur-du-secours-professionnel-en-montagne_6825296_3242.html",
-      "source": "Le Monde",
-      "date": "2026-12-25T19:00:00+01:00",
-      "resume": "La France commémore les 70 ans de l'affaire Vincendon et Henry, survenue au mont Blanc à la fin de l'année 1956. L'agonie des deux alpinistes, suivie en direct depuis la vallée de Chamonix pendant onze jours, avait alors suscité une immense émotion publique et un important emballement médiatique.",
-      "contexte": "Au-delà de la tragédie humaine, cet événement a agi comme un fait fondateur pour la structuration des secours professionnels en montagne en France. Il a permis de moderniser l'organisation des opérations de sauvetage et de transformer une pratique jusque-là bénévole ou improvisée en un véritable service public spécialisé.",
-      "image": "https://img.lemde.fr/2026/12/24/413/0/5162/2581/644/322/60/0/c32cf55_upload-1-0jjyrgdllxdf-afp-20191203-1mq3bo-v2-highres-francemountainaccident.jpg"
-    },
-    {
-      "titre": "Le nouveau traitement contre le cancer du pancréas sera disponible \"début janvier\" si la Haute Autorité de Santé donne \"son feu vert\", explique la ministre de la Santé",
-      "lien": "https://www.franceinfo.fr/sante/cancer/le-nouveau-traitement-contre-le-cancer-du-pancreas-sera-disponible-debut-janvier-si-la-haute-autorite-de-sante-donne-son-feu-vert-explique-la-ministre-de-la-sante-stephanie-rist_8344568.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-25T18:59:52+01:00",
-      "resume": "La ministre de la Santé, Stéphanie Rist, a indiqué qu'un nouveau traitement contre le cancer du pancréas pourrait être disponible dès \"début janvier\", sous réserve d'un feu vert de la Haute Autorité de Santé (HAS). Elle a précisé que le laboratoire concerné avait initialement refusé de demander un accès précoce pour privilégier la procédure classique.",
-      "contexte": "L'accès aux innovations thérapeutiques en oncologie fait l'objet d'évaluations rigoureuses par les autorités de santé pour garantir à la fois l'efficacité des médicaments et la soutenabilité financière du système de Sécurité sociale. Les procédures d'accès précoce permettent parfois d'accélérer la mise à disposition de traitements vitaux pour les patients en impasse thérapeutique.",
-      "image": "https://www.franceinfo.fr/pictures/gL7WXojO_U775xKKjfMiPPep6zU/0x428:8192x5036/432x243/filters:format(jpg)/2023/08/09/64d34a941ec71_000-338n2bw.jpg"
     }
   ],
   "culture": [
@@ -258,114 +267,114 @@
   ],
   "quiz_jour": [
     {
-      "id": "be245356dc",
+      "id": "3d00ef20f3",
       "date": "2026-12-25",
       "type": "actu",
-      "question": "Quel pays membre de l'OTAN a abattu un missile de croisière russe après une violation de son espace aérien ?",
+      "question": "Quel pays a annoncé avoir abattu un engin volant étant probablement un missile de croisière russe ?",
       "choix": [
-        "La Pologne",
-        "La Finlande",
         "L'Estonie",
-        "La Norvège"
-      ],
-      "reponse": 1,
-      "explication": "L'armée de l'air finlandaise a détruit un missile russe transportant des explosifs qui avait pénétré dans son espace aérien, ce qui constitue une première pour un pays de l'OTAN.",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/25/la-finlande-abat-un-missile-russe-signe-de-la-fermete-de-l-otan-face-aux-provocations-du-kremlin_6825304_3210.html",
-      "image": "https://img.lemde.fr/2026/12/23/218/0/2599/1299/644/322/60/0/b9bb0e3_ftp-1-zrtpxs2nxnfh-6fe1992c874e46c0ab741f0273fb3a49-0-ca9c01b44db74c1ca1b2988fc8977063.jpg"
-    },
-    {
-      "id": "00855eac52",
-      "date": "2026-12-25",
-      "type": "actu",
-      "question": "Quel phénomène climatique a provoqué d'importantes coulées de boue faisant plus de 70 morts au Pérou ?",
-      "choix": [
-        "El Niño",
-        "Le vortex polaire",
-        "La mousson d'hiver",
-        "La Niña"
-      ],
-      "reponse": 0,
-      "explication": "Les intempéries et coulées de boue meurtrières survenues au Pérou et au Paraguay sont causées par le phénomène climatique El Niño.",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/25/perou-le-bilan-de-la-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino-s-alourdit-a-73-morts_6825303_3210.html",
-      "image": "https://img.lemde.fr/2026/12/25/458/0/5500/2750/644/322/60/0/b6f065f_ftp-1-aulvzhfpbohv-2026-12-25t005945z-1546605597-rc2mepat8aop-rtrmadp-3-peru-weather.JPG"
-    },
-    {
-      "id": "a461d66495",
-      "date": "2026-12-25",
-      "type": "actu",
-      "question": "Dans quel but le ministère de l'Économie a-t-il mandaté quatre économistes en prévision de la présidentielle 2027 ?",
-      "choix": [
-        "Formuler des propositions pour réduire le déficit public",
-        "Réformer le régime des retraites",
-        "Négocier une harmonisation fiscale européenne",
-        "Planifier la baisse de la TVA sur l'énergie"
-      ],
-      "reponse": 0,
-      "explication": "Bercy a chargé quatre économistes de proposer des solutions concrètes pour réduire le déficit public, souhaitant remettre les finances au cœur du débat électoral.",
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html",
-      "image": "https://img.lemde.fr/2026/12/17/666/0/8000/4000/644/322/60/0/138fbae_upload-1-jwhsykbz4r6i-jmug261216056.jpg"
-    },
-    {
-      "id": "a1c52fef8e",
-      "date": "2026-12-25",
-      "type": "actu",
-      "question": "Dans quel quotidien américain la célèbre chronique « Page Six », pionnière du « party reporting », a-t-elle vu le jour en 1977 ?",
-      "choix": [
-        "Le Washington Post",
-        "Le New York Times",
-        "Le Los Angeles Times",
-        "Le New York Post"
+        "La Pologne",
+        "La Suède",
+        "La Finlande"
       ],
       "reponse": 3,
-      "explication": "Le style journalistique du « party reporting » a débuté en janvier 1977 avec le lancement de la « Page Six » dans le journal New York Post.",
-      "lien": "https://www.lemonde.fr/m-styles/article/2026/12/25/dans-la-presse-americaine-cinquante-ans-de-party-reporting_6825299_4497319.html",
-      "image": "https://img.lemde.fr/2026/12/18/95/0/965/482/644/322/60/0/8546d15_ftp-1-vp1erbjvm614-456402-3568449.jpg"
+      "explication": "L'article indique que c'est la Finlande qui a annoncé que ses forces avaient abattu un engin volant étant probablement un missile de croisière russe.",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/4mOdpQExh5dhgzU1xtClgL9fekQ/0x139:5472x3217/432x243/filters:format(jpg)/2026/12/25/6b2eabbac6504709278806.jpg"
     },
     {
-      "id": "64e07994b4",
+      "id": "61610f5da5",
       "date": "2026-12-25",
       "type": "actu",
-      "question": "Quel événement survenu au mont Blanc à la fin de l'année 1956 est considéré comme l'acte fondateur du secours professionnel en montagne en France ?",
+      "question": "À quelle ville les faits de défenestration de bébés rapportés dans l'actualité sont-ils associés ?",
       "choix": [
-        "L'affaire Vincendon et Henry",
-        "La catastrophe du glacier des Bossons",
-        "L'avalanche de l'aiguille du Midi",
-        "Le drame du pilier du Freney"
+        "Pantin",
+        "Bordeaux",
+        "Marseille",
+        "Lyon"
       ],
       "reponse": 0,
-      "explication": "L'agonie de onze jours des alpinistes Jean Vincendon et François Henry sur le mont Blanc en 1956 a conduit à la professionnalisation des secours en montagne.",
-      "lien": "https://www.lemonde.fr/sport/article/2026/12/25/les-70-ans-de-l-affaire-vincendon-et-henry-au-mont-blanc-drame-fondateur-du-secours-professionnel-en-montagne_6825296_3242.html",
-      "image": "https://img.lemde.fr/2026/12/24/413/0/5162/2581/644/322/60/0/c32cf55_upload-1-0jjyrgdllxdf-afp-20191203-1mq3bo-v2-highres-francemountainaccident.jpg"
+      "explication": "L'homme suspecté d'avoir défenestré ses jumelles à Pantin sera présenté à un juge d'instruction.",
+      "lien": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-sera-presente-samedi-a-un-juge-d-instruction-en-vue-de-sa-mise-en-examen_8344682.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/0Zr3sMgKB4wJXnfi5yiQShPAhf0/0x62:1200x737/432x243/filters:format(jpg)/2026/12/25/6b2edb16043ef884324317.jpg"
     },
     {
-      "id": "508a620d56",
+      "id": "fab502c941",
+      "date": "2026-12-25",
+      "type": "actu",
+      "question": "Quel joueur français et son équipe des San Antonio Spurs ont battu les New York Knicks lors du match de Noël ?",
+      "choix": [
+        "Evan Fournier",
+        "Nicolas Batum",
+        "Victor Wembanyama",
+        "Rudy Gobert"
+      ],
+      "reponse": 2,
+      "explication": "L'article mentionne la victoire de Victor Wembanyama et des Spurs face aux Knicks.",
+      "lien": "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks",
+      "image": "https://s.france24.com/media/display/ab3c2040-00a0-11f2-9ab9-b345180e84f4/w:1024/p:16x9/AP26359692076732.jpg"
+    },
+    {
+      "id": "50e1790a27",
+      "date": "2026-12-25",
+      "type": "actu",
+      "question": "Contre quel danger majeur le roi Charles III a-t-il mis en garde lors de son discours de Noël ?",
+      "choix": [
+        "La désinformation sur les réseaux sociaux",
+        "La crise énergétique",
+        "L'intelligence artificielle",
+        "Le changement climatique"
+      ],
+      "reponse": 2,
+      "explication": "Le souverain britannique a choisi de mettre en garde contre les dangers de l'intelligence artificielle pour préserver l'humanité.",
+      "lien": "https://www.franceinfo.fr/monde/royaume-uni/roi-charles-iii/pour-son-discours-de-noel-charles-iii-rompt-avec-la-tradition-et-met-en-garde-contre-les-dangers-de-l-intelligence-artificielle_8344670.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/FcPqioSVYGzSTGc1Sk_4zL6zKLg/0x16:1010x584/432x243/filters:format(jpg)/2026/12/25/6b2ed3b8cf16d987993188.jpg"
+    },
+    {
+      "id": "69f485682e",
+      "date": "2026-12-25",
+      "type": "actu",
+      "question": "Dans quelle ville les inondations ont-elles fait au moins 115 morts selon le bilan rapporté ?",
+      "choix": [
+        "Brazzaville",
+        "Abidjan",
+        "Kinshasa",
+        "Dakar"
+      ],
+      "reponse": 2,
+      "explication": "Les inondations se sont produites à Kinshasa, en République démocratique du Congo.",
+      "lien": "https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/j-ai-tout-perdu-les-inondations-font-au-moins-115-morts-a-kinshasa-en-republique-democratique-du-congo_8344658.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/pOPFV_3Iww7J9a7AP_uysRoXoOI/0x19:877x512/432x243/filters:format(jpg)/2026/12/25/6b2ecefaadb9a806976951.jpg"
+    },
+    {
+      "id": "6a52af30d9",
       "date": "2026-12-25",
       "type": "culture",
-      "question": "Par quel processus biologique la méduse Turritopsis dohrnii parvient-elle à inverser son vieillissement en cas de stress ou de blessure ?",
+      "question": "Quel mécanisme biologique permet à la méduse 'Turritopsis dohrnii' d'inverser son vieillissement ?",
       "choix": [
         "La transdifférenciation",
-        "La parthénogenèse",
-        "La mitose régressive",
-        "L'autolyse cellulaire"
+        "L'apoptose sélective",
+        "La photolyse cellulaire",
+        "La mitose inversée"
       ],
       "reponse": 0,
-      "explication": "Grâce à la transdifférenciation, les cellules spécialisées de cette méduse peuvent se reprogrammer en cellules primitives et reformer un polype juvénile.",
+      "explication": "Grâce à la transdifférenciation, les cellules adultes de cette méduse se reprogramment pour redevenir des cellules primitives.",
       "lien": "",
       "image": ""
     },
     {
-      "id": "090d91bf0c",
+      "id": "7b1e6f822c",
       "date": "2026-12-25",
       "type": "culture",
-      "question": "Comment nomme-t-on l'art traditionnel japonais qui sublime les fêlures d'une céramique brisée avec de la laque saupoudrée d'or ?",
+      "question": "Que met en valeur l'art traditionnel japonais du kintsugi lorsqu'il répare de la céramique ?",
       "choix": [
-        "Le kintsugi",
-        "L'origami",
-        "Le raku",
-        "L'ikebana"
+        "Les zones restées parfaitement intactes",
+        "La symétrie parfaite des objets",
+        "Les motifs floraux d'origine",
+        "Les fêlures et cicatrices avec de la poudre d'or"
       ],
-      "reponse": 0,
-      "explication": "Le kintsugi consiste à réparer les objets cassés avec une laque recouverte de poudre d'or, mettant en valeur leurs imperfections selon la philosophie du wabi-sabi.",
+      "reponse": 3,
+      "explication": "Le kintsugi consiste à réparer les objets brisés en illuminant leurs cicatrices à l'aide d'une laque saupoudrée d'or.",
       "lien": "",
       "image": ""
     }
