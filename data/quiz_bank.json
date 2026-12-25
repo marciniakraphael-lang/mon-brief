@@ -1,111 +1,6 @@
 {
   "questions": [
     {
-      "id": "bbf4a80553",
-      "date": "2026-11-06",
-      "type": "actu",
-      "question": "Quel est le bilan de Cristiano Ronaldo avec la sélection portugaise lors de sa retraite internationale ?",
-      "choix": [
-        "234 sélections et 146 buts",
-        "150 sélections et 100 buts",
-        "180 sélections et 135 buts",
-        "200 sélections et 120 buts"
-      ],
-      "reponse": 0,
-      "explication": "Cristiano Ronaldo quitte la sélection avec un total de 234 sélections et 146 buts.",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/caf%C3%A9-des-sports/20261106-cristiano-ronaldo-portugal-fini"
-    },
-    {
-      "id": "f3bd3d43d3",
-      "date": "2026-11-06",
-      "type": "actu",
-      "question": "Quel était le nom du spectacle de la cérémonie d'ouverture des JOJ de Dakar 2026 ?",
-      "choix": [
-        "« Le Réveil de Dakar »",
-        "« Couleurs d'Afrique »",
-        "« L'Envol de Sitoé »",
-        "« Danse des Traditions »"
-      ],
-      "reponse": 2,
-      "explication": "Le spectacle d'ouverture s'intitulait « L'Envol de Sitoé » et mettait en avant la culture africaine.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261106-joj-dakar-2026-khady-niang-raconte-les-coulisses-d-une-c%C3%A9r%C3%A9monie-historique"
-    },
-    {
-      "id": "e853732696",
-      "date": "2026-11-06",
-      "type": "actu",
-      "question": "Quel terme a été utilisé pour qualifier la victoire nette des démocrates lors des élections de mi-mandat aux États-Unis ?",
-      "choix": [
-        "Vague orange",
-        "Tsunami rouge",
-        "Bluenami",
-        "Raz-de-marée républicain"
-      ],
-      "reponse": 2,
-      "explication": "La victoire des démocrates a été qualifiée de tsunami bleu ou de « Bluenami ».",
-      "lien": "https://www.franceinfo.fr/monde/usa/midterms-2018/direct-trump-quand-l-amerique-dit-stop-regardez-le-documentaire-consacre-aux-midterms-et-a-leurs-consequences_8270936.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "1261a54101",
-      "date": "2026-11-06",
-      "type": "actu",
-      "question": "Quelle association a porté plainte au Vatican contre cinq prêtres accusés de glorifier la corrida ?",
-      "choix": [
-        "WWF",
-        "Greenpeace",
-        "PETA",
-        "Fondation Brigitte Bardot"
-      ],
-      "reponse": 2,
-      "explication": "C'est l'association de défense des droits des animaux PETA qui a porté plainte au Vatican.",
-      "lien": "https://www.franceinfo.fr/monde/vatican/le-vatican-pointe-du-doigt-5-pretres-accuses-de-glorifier-la-corrida_8271230.html#xtor=RSS-3-%5Bgeneral%5D"
-    },
-    {
-      "id": "44733634a4",
-      "date": "2026-11-06",
-      "type": "culture",
-      "question": "À qui le mot « poubelle » doit-il son origine au XIXe siècle en France ?",
-      "choix": [
-        "Un ministre de l'Intérieur",
-        "Un maire de Paris",
-        "Un préfet de la Seine",
-        "Un inventeur de récipients"
-      ],
-      "reponse": 2,
-      "explication": "Le mot vient d'Eugène Poubelle, préfet de la Seine, qui a rendu obligatoire l'usage de récipients pour les ordures en 1883.",
-      "lien": ""
-    },
-    {
-      "id": "f30f03e33c",
-      "date": "2026-11-06",
-      "type": "culture",
-      "question": "Quelle entreprise a créé le format de document PDF au début des années 1990 ?",
-      "choix": [
-        "Microsoft",
-        "Google",
-        "Apple",
-        "Adobe"
-      ],
-      "reponse": 3,
-      "explication": "Le format PDF a été conçu par l'entreprise Adobe pour un partage universel des documents numériques.",
-      "lien": ""
-    },
-    {
-      "id": "a42d4858ed",
-      "date": "2026-11-07",
-      "type": "actu",
-      "question": "Quelle série a été récompensée lors de la deuxième édition des prix MeTooMedia pour sa mise en lumière des violences faites aux femmes ?",
-      "choix": [
-        "Dossier non classé",
-        "Les Secrets de l'enquête",
-        "L'Affaire Laura Stern",
-        "Justice pour toutes"
-      ],
-      "reponse": 2,
-      "explication": "La série \"L'Affaire Laura Stern\" a été récompensée aux prix MeTooMedia pour sa contribution à la compréhension des violences sexistes et sexuelles.",
-      "lien": "https://www.franceinfo.fr/culture/series/la-serie-l-affaire-laura-stern-recompensee-aux-prix-metoomedia-pour-sa-mise-en-lumiere-des-violences-faites-aux-femmes_8272211.html#xtor=RSS-3-[lestitres]"
-    },
-    {
       "id": "8eb3d89d86",
       "date": "2026-11-07",
       "type": "actu",
@@ -9571,6 +9466,118 @@
       ],
       "reponse": 0,
       "explication": "Selon la légende, Phidippidès aurait couru de Marathon à Athènes pour annoncer la victoire militaire contre les Perses, inspirant ainsi l'épreuve sportive moderne.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "de07414324",
+      "date": "2026-12-25",
+      "type": "actu",
+      "question": "Parmi ces personnalités, laquelle fait partie des dix femmes ayant marqué l'année 2026 selon une sélection de France 24 ?",
+      "choix": [
+        "Simone Veil",
+        "Angela Merkel",
+        "Deb Haaland",
+        "Ursula von der Leyen"
+      ],
+      "reponse": 2,
+      "explication": "La femme politique Deb Haaland fait partie des dix femmes mises en avant par France 24 pour l'année 2026.",
+      "lien": "https://www.france24.com/fr/culture/20261225-sophie-adenot-deb-haaland-demi-vollering-dix-femmes-marqu%C3%A9-ann%C3%A9e-2026",
+      "image": "https://s.france24.com/media/display/101bff90-f551-11f1-8966-f11af202405b/w:1024/p:16x9/mxiv9ibd.jfif"
+    },
+    {
+      "id": "264ac2d00f",
+      "date": "2026-12-25",
+      "type": "actu",
+      "question": "Quel type d'engin a été abattu en Finlande un mercredi, selon le président du pays ?",
+      "choix": [
+        "Un satellite météorologique défectueux",
+        "Un avion de ligne égaré",
+        "Un drone civil non identifié",
+        "Un missile russe avec des explosifs"
+      ],
+      "reponse": 3,
+      "explication": "Le président finlandais a indiqué que l'engin volant abattu était probablement un missile russe transportant des explosifs.",
+      "lien": "https://www.franceinfo.fr/monde/russie/l-engin-volant-abattu-mercredi-en-finlande-etait-probablement-un-missile-russe-avec-des-explosifs-selon-le-president-du-pays_8344289.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/uIaqkCbEfGkB8LnZBCVJm3F9zgw/0x93:1800x1106/432x243/filters:format(jpg)/2026/12/25/6b2e648f751d5449155641.jpg"
+    },
+    {
+      "id": "bcb4c4e9b6",
+      "date": "2026-12-25",
+      "type": "actu",
+      "question": "Quel pays a annoncé la rupture de ses relations diplomatiques avec Cuba ?",
+      "choix": [
+        "Le Venezuela",
+        "Trinité-et-Tobago",
+        "Les États-Unis",
+        "La République dominicaine"
+      ],
+      "reponse": 1,
+      "explication": "Trinité-et-Tobago a officialisé la rupture de ses relations diplomatiques avec Cuba, provoquant la réaction immédiate de la diplomatie cubaine.",
+      "lien": "https://www.franceinfo.fr/monde/cuba/trinite-et-tobago-rompt-ses-relations-diplomatiques-avec-cuba_8344025.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/te21zFhBQJUv3GoDAm2o4IfltSg/0x0:1200x675/432x243/filters:format(jpg)/2026/12/25/6b2e15ab0f0e8587003277.jpg"
+    },
+    {
+      "id": "754d9e81b0",
+      "date": "2026-12-25",
+      "type": "actu",
+      "question": "Que sont les 'cartellate', une tradition culinaire de Noël à Bari en Italie ?",
+      "choix": [
+        "Des douceurs en forme de rosaces préparées avec du vin cuit",
+        "Des petits pains briochés aux fruits confits",
+        "Des biscuits salés au parmesan",
+        "Des friandises à base de nougat"
+      ],
+      "reponse": 0,
+      "explication": "À Bari, les cartellate sont des douceurs typiques en forme de rosaces façonnées grâce à des techniques de pliage et préparées avec du vin cuit.",
+      "lien": "https://www.franceinfo.fr/monde/italie/italie-les-cartellate-une-veritable-tradition-de-noel-a-bari_8344253.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/ONVyc_HboMh3-DTeb7eCJ7T8Nmo/25x0:1360x751/432x243/filters:format(jpg)/2026/12/25/6b2e5689cb052479528597.jpg"
+    },
+    {
+      "id": "34954f6cee",
+      "date": "2026-12-25",
+      "type": "actu",
+      "question": "Dans quelle ville de l'est de la République démocratique du Congo la visite du Père Noël a-t-elle apporté un répit aux habitants malgré le contexte de guerre ?",
+      "choix": [
+        "Kinshasa",
+        "Goma",
+        "Lubumbashi",
+        "Kisangani"
+      ],
+      "reponse": 1,
+      "explication": "La ville de Goma, sous le contrôle du groupe rebelle M23, a accueilli le Père Noël pour offrir des moments de répit à la population.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-le-p%C3%A8re-no%C3%ABl-%C3%A0-goma-pour-faire-oublier-la-guerre-aux-enfants-et-aux-adultes",
+      "image": "https://s.france24.com/media/display/9f64e168-0054-11f2-b625-b345180e84f4/w:1024/p:16x9/FR-20261224-215444-215621-CS.jpg"
+    },
+    {
+      "id": "188c5a25d2",
+      "date": "2026-12-25",
+      "type": "culture",
+      "question": "Quel est le principe principal de l'effet placebo dans le domaine médical ?",
+      "choix": [
+        "Améliorer l'état de santé grâce à un traitement dépourvu de substance active",
+        "Ralentir le vieillissement cellulaire de manière définitive",
+        "Guérir une maladie grâce à une intervention chirurgicale lourde",
+        "Provoquer des effets secondaires indésirables à cause de molécules toxiques"
+      ],
+      "reponse": 0,
+      "explication": "L'effet placebo correspond à l'amélioration de l'état de santé d'un patient après l'administration d'un traitement sans substance pharmacologique active.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "6bc2d2b354",
+      "date": "2026-12-25",
+      "type": "culture",
+      "question": "Qu'est-ce que le kintsugi dans l'art traditionnel japonais ?",
+      "choix": [
+        "Une méthode de réparation de céramiques brisées avec de la laque et de la poudre d'or",
+        "Une technique de pliage de papier pour fabriquer des lanternes",
+        "Un art martial basé sur l'esquive et l'utilisation d'un sabre en bois",
+        "Une pratique de composition florale éphémère"
+      ],
+      "reponse": 0,
+      "explication": "Le kintsugi consiste à réparer des objets en céramique brisés en illuminant leurs fêlures avec de la laque végétale et de la poudre d'or.",
       "lien": "",
       "image": ""
     }
