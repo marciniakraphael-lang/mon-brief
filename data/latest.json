@@ -1,382 +1,242 @@
 {
-  "date": "2026-12-25",
-  "mode": "evening",
-  "updated": "2026-12-25T23:33:01.458859+01:00",
+  "date": "2026-12-26",
+  "mode": "morning",
+  "updated": "2026-12-26T11:24:39.956139+01:00",
   "deja_presente": [
     {
-      "titre": "Au Brésil, Noël avant l'heure : les employés ont désormais droit à deux jours de repos par semaine",
-      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261224-au-br%C3%A9sil-no%C3%ABl-avant-l-heure-les-employ%C3%A9s-ont-d%C3%A9sormais-droit-%C3%A0-deux-jours-de-repos-par-semaine",
+      "titre": "La Russie accuse l'Ukraine d'avoir violé la trêve de Noël plus de 3 000 fois",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo · France 24 · franceinfo Monde",
+      "date": "2026-12-25T11:46:25+01:00",
+      "resume": "En Ukraine, la première des trois trêves de 48 heures prévues entre Moscou et Kiev pour les fêtes de fin d'année reste globalement respectée, malgré des accusations réciproques de manquements. La Russie a notamment affirmé que les forces ukrainiennes avaient violé le cessez-le-feu plus de 3 000 fois avant son expiration prévue vendredi soir. Sur le terrain, notamment à Kherson, les militaires ukrainiens restent sur leurs gardes face aux drones russes, tout en profitant d'un répit bienvenu pour célébrer Noël en famille ou entre soldats.",
+      "contexte": "Ces cessez-le-feu temporaires sont négociés pour offrir une pause humanitaire et un soulagement moral aux troupes et aux civils après des mois d'intenses bombardements. Dans une guerre de haute intensité marquée par la défiance mutuelle, le respect scrupuleux d'une trêve est particulièrement difficile à vérifier sur une ligne de front de plusieurs centaines de kilomètres. La fin de cette période de répit fait craindre une reprise immédiate des frappes de grande ampleur de part et d'autre.",
+      "image": "https://www.franceinfo.fr/pictures/PBwO87pM3ZbPjHXZTwPacxEM4I8/0x107:1024x683/432x243/filters:format(jpg)/2026/12/25/6b2e319b2d6b2015013923.jpg"
+    },
+    {
+      "titre": "\"Harry Potter\", \"A l'est d'Eden\", \"Lucky Luke\" : pourquoi l'adaptation d'œuvres littéraires en séries a-t-elle autant la cote ?",
+      "lien": "https://www.franceinfo.fr/culture/series/harry-potter-a-l-est-d-eden-lucky-luke-pourquoi-l-adaptation-d-uvres-litteraires-en-series-a-autant-la-cote_8318034.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-25T11:36:59+01:00",
+      "resume": "Les adaptations de romans et de bandes dessinées au format série télévisée connaissent un engouement massif, illustré par des projets tirés d'œuvres comme « Harry Potter », « À l'est d'Eden » ou « Lucky Luke ». Cette tendance s'étend aussi à la littérature jeunesse avec des fictions comme « Campus Drivers ». L'industrie audiovisuelle mise sur ces créations pour des impératifs économiques et créatifs.",
+      "contexte": "Dans un marché du streaming très concurrentiel, adapter une œuvre littéraire déjà célèbre permet de capter immédiatement une communauté de fans préexistante et de réduire le risque d'échec commercial. Par ailleurs, la forme sérielle offre le temps nécessaire pour développer en détail les intrigues et la psychologie des personnages, ce que le format d'un film de deux heures ne permet pas toujours. Ce phénomène reflète une recherche constante de franchises solides par les studios et les plateformes numériques.",
+      "image": "https://www.franceinfo.fr/pictures/dEK7I6pyuBdUa10shGV5ML0dNgY/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/23/6b2b863da8a6a996470370.jpg"
+    },
+    {
+      "titre": "En République démocratique du Congo, au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
+      "lien": "https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/en-republique-democratique-du-congo-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa_8344103.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-25T11:24:52+01:00",
+      "resume": "Des pluies torrentielles ont frappé Kinshasa, la capitale de la République démocratique du Congo, provoquant la mort d'au moins 115 personnes. Selon le dernier bilan, au moins 12 autres habitants sont également portés disparus à la suite des inondations. Les voies d'évacuation d'eau de la métropole se sont révélées incapables d'absorber le déluge, se trouvant largement obstruées par des immondices.",
+      "contexte": "Ce type de catastrophe récurrente s'explique principalement par le manque d'infrastructures d'assainissement adaptées et par l'urbanisation rapide et souvent anarchique de Kinshasa. L'absence de ramassage efficace des déchets aggrave le phénomène en bouchant les canaux de drainage naturels et artificiels. L'événement souligne la vulnérabilité extrême des grandes villes d'Afrique subsaharienne face aux phénomènes météorologiques intenses accentués par le changement climatique.",
+      "image": "https://www.franceinfo.fr/pictures/2vhFrRpG90PJVDoQzzZlbwZITWA/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/25/6b2e44672e9bc017771530.jpg"
+    },
+    {
+      "titre": "Cyberattaque : Macron presse l'Iran de cesser les \"actions hostiles\" contre la France",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-cyberattaque-macron-presse-l-iran-de-cesser-les-actions-hostiles-contre-la-france",
       "source": "France 24",
-      "date": "2026-12-24T11:38:14+01:00",
-      "resume": "Le Brésil a instauré une réforme historique limitant la semaine de travail à 42 heures et garantissant deux jours de repos hebdomadaires sans réduction de salaire. Cette mesure, entrée en vigueur le 16 décembre, suscite des réactions mitigées entre l'espoir des salariés et les inquiétudes des commerçants face aux coûts opérationnels.",
-      "contexte": "Cette réforme s'inscrit dans une tendance mondiale visant à améliorer l'équilibre entre vie professionnelle et vie privée. Son impact économique est scruté pour déterminer si la productivité peut se maintenir malgré la réduction du temps de présence au travail.",
-      "image": "https://s.france24.com/media/display/8f449152-feb5-11f1-a6c1-b345180e84f4/w:1024/p:16x9/image00001-13.jpeg"
+      "date": "2026-12-25T11:17:27+01:00",
+      "resume": "Le président français Emmanuel Macron a appelé jeudi son homologue iranien, Massoud Pezeshkian, à faire cesser les « actions hostiles » visant la France. Paris soupçonne formellement Téhéran d'avoir orchestré de vastes cyberattaques en octobre dernier ayant notamment ciblé des réfrigérateurs connectés. Le président iranien a de son côté renouvelé ses démentis quant à toute implication de son pays dans ces opérations.",
+      "contexte": "Les tensions entre Paris et Téhéran sont alimentées par de multiples désaccords diplomatiques, allant du programme nucléaire iranien à la détention de ressortissants français. L'utilisation d'objets connectés du quotidien pour mener des cyberattaques permet généralement de saturer des réseaux informatiques à grande échelle tout en masquant l'origine des assaillants. Cet avertissement direct montre que les affrontements géopolitiques s'étendent désormais au cyberespace et aux infrastructures civiles connectées.",
+      "image": "https://s.france24.com/media/display/13d1ac88-004c-11f2-a2fd-b345180e84f4/w:1024/p:16x9/2026-12-19T102535Z-277191882-RC2WAPA9S7OT-RTRMADP-3-IRAN-CRISIS.jpg"
     },
     {
-      "titre": "\"Je préfère être avec ma famille choisie\" : pourquoi certains se retrouvent entre amis pour fêter Noël",
-      "lien": "https://www.franceinfo.fr/decouverte/noel/temoignages-je-prefere-etre-avec-ma-famille-choisie-pourquoi-certains-se-retrouvent-entre-amis-pour-feter-noel_8325387.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-24T11:35:46+01:00",
-      "resume": "De plus en plus de Français choisissent de célébrer les fêtes de fin d'année avec une \"famille choisie\" composée d'amis plutôt qu'avec leur famille biologique. Les raisons invoquées incluent l'éloignement géographique ou le désir d'éviter les tensions relationnelles lors des repas de Noël.",
-      "contexte": "Cette évolution des traditions reflète une mutation des structures familiales et sociales. La notion de \"famille choisie\" permet à de nombreuses personnes de s'affranchir des contraintes rituelles pour privilégier des espaces de convivialité plus en phase avec leurs aspirations personnelles.",
-      "image": "https://www.franceinfo.fr/pictures/xueq1ehG_W6Y2u9mwjRXsYytJQ8/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/22/6b2a9da50807c709071373.jpg"
-    },
-    {
-      "titre": "Ukraine : après une journée de frappes russes massives, la trêve de Noël a commencé",
-      "lien": "https://www.france24.com/fr/europe/20261223-ukraine-russie-debut-treve-noel-frappes-russes-massives-poutine-zelensky",
-      "source": "France 24 · franceinfo Monde · franceinfo",
-      "date": "2026-12-24T11:30:13+01:00",
-      "resume": "La Russie et l'Ukraine ont entamé mercredi soir une trêve de Noël, prévue pour durer deux jours, malgré une intensification des bombardements russes juste avant son entrée en vigueur. Ces frappes massives, notamment à Zaporijjia et Kiev, ont causé au moins 12 morts et d'importantes coupures d'électricité. Depuis le début du cessez-le-feu, Moscou accuse déjà l'Ukraine de multiples violations via des attaques de drones et d'artillerie.",
-      "contexte": "Ces cessez-le-feu temporaires sont souvent perçus comme des pauses tactiques plutôt que des signes de désescalade durable. La méfiance mutuelle et la volonté des deux camps de ne pas paraître faibles expliquent la fragilité de ces accords, chaque partie cherchant à maintenir une pression militaire tout en évitant la responsabilité d'une rupture officielle.",
-      "image": "https://s.france24.com/media/display/632d86fc-ff21-11f1-ab8a-93f4f5b28d02/w:1024/p:16x9/AP26357591865393.jpg"
-    },
-    {
-      "titre": "\"La France de nouveau indemne\" à la grippe aviaire \"hautement pathogène\", salue Annie Genevard",
-      "lien": "https://www.franceinfo.fr/sante/maladie/grippe-aviaire/la-france-de-nouveau-indemne-a-la-grippe-aviaire-hautement-pathogene-salue-annie-genevard_8342690.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-24T11:28:46+01:00",
-      "resume": "La France a officiellement retrouvé son statut de pays indemne de grippe aviaire, selon la ministre de l'Agriculture Annie Genevard. Aucun foyer n'ayant été détecté depuis fin novembre, cette reconnaissance permet aux éleveurs de rouvrir certains marchés à l'exportation.",
-      "contexte": "Le statut sanitaire est un enjeu économique majeur pour la filière avicole française, très dépendante des échanges internationaux. L'éradication des foyers est le résultat de mesures strictes de biosécurité imposées aux exploitations pour limiter la propagation du virus.",
-      "image": "https://www.franceinfo.fr/pictures/ErWyom0EfO5I8Wv6RzI74RBmn-c/0x23:4368x2480/432x243/filters:format(jpg)/2026/12/24/6b2cf121a9261057606885.jpg"
-    },
-    {
-      "titre": "Avant la présidentielle 2027, les catholiques s’apprêtent à traverser un Noël tumultueux, entre frictions et désir de communion",
-      "lien": "https://www.lemonde.fr/societe/article/2026/12/24/avant-la-presidentielle-2027-les-catholiques-s-appretent-a-traverser-un-noel-tumultueux-entre-frictions-et-desir-de-communion_6825067_3224.html",
-      "source": "Le Monde",
-      "date": "2026-12-24T11:24:59+01:00",
-      "resume": "La communauté catholique française traverse une période de tensions à l'approche de Noël, marquées par des divergences politiques et sociales. Ce climat survient dans un contexte de fin de quinquennat marqué par des débats intenses qui divisent les familles au sein de l'Église.",
-      "contexte": "L'Église catholique en France est régulièrement confrontée à la pluralité des opinions politiques de ses fidèles, ce qui crée des frictions sur des sujets de société. Ces divisions sont amplifiées par l'approche d'échéances électorales majeures qui poussent les différentes sensibilités à s'exprimer.",
-      "image": "https://img.lemde.fr/2026/12/22/135/0/4370/2185/644/322/60/0/ffafe25_upload-1-grdoxwjvuqqz-serprix-hd.jpg"
-    },
-    {
-      "titre": "\"C'est impossible à imaginer\" : ce que l'on sait du drame survenu à Pantin, où des jumelles de 3 mois ont été défenestrées",
-      "lien": "https://www.franceinfo.fr/faits-divers/c-est-impossible-a-imaginer-ce-que-l-on-sait-du-drame-survenu-a-pantin-ou-des-jumelles-de-3-mois-ont-ete-defenestrees_8342564.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-24T11:19:13+01:00",
-      "resume": "Un drame est survenu à Pantin, où un homme a défenestré deux nourrissons, des jumelles de trois mois, appartenant à son ancienne compagne. L'agresseur a été interpellé sur les lieux après avoir été maîtrisé par des témoins.",
-      "contexte": "Les violences intrafamiliales et les féminicides restent une préoccupation majeure des autorités françaises. Les enquêtes sur de tels drames cherchent souvent à déterminer les antécédents de l'agresseur pour comprendre les failles dans le suivi des situations de conflit conjugal.",
-      "image": "https://www.franceinfo.fr/pictures/RXBLOs_u1D8U6guf8iVLawUegYQ/0x32:6000x3407/432x243/filters:format(jpg)/2026/12/24/6b2ce4678f507809069911.jpg"
-    },
-    {
-      "titre": "Haïti : des habitants bloqués par les combats, l'ONU réclame une aide urgente pour 340 000 personnes",
-      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261224-ha%C3%AFti-habitants-bloqu%C3%A9s-carrefour-onu-r%C3%A9clame-aide-urgente-nations-unies-gangs-s%C3%A9curit%C3%A9-salvador",
+      "titre": "Premier League : l'étrange Noël de Manchester United, entre crise et festivités",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261225-premier-league-%C3%A9trange-no%C3%ABl-manchester-united-entre-crise-et-festivit%C3%A9s-haaland-arsenal-ekitike",
       "source": "France 24",
-      "date": "2026-12-24T11:13:28+01:00",
-      "resume": "L'ONU a lancé un appel à l'aide urgente pour environ 340 000 habitants en Haïti, bloqués par des combats violents entre gangs et forces de sécurité. Les opérations militaires en cours dans la ville de Carrefour ont provoqué des déplacements massifs de population et une crise humanitaire aggravée.",
-      "contexte": "Haïti fait face à une insécurité chronique due à la domination des gangs armés sur de larges zones du territoire. L'incapacité de l'État à sécuriser les zones urbaines empêche l'acheminement de l'aide humanitaire et aggrave la précarité des populations civiles.",
-      "image": "https://s.france24.com/media/display/2e9671de-ff7a-11f1-b51b-dda51d11c6f2/w:1024/p:16x9/AP26352100284598-1.jpg"
+      "date": "2026-12-25T11:14:54+01:00",
+      "resume": "Le club anglais de Manchester United a vécu un Noël contrasté en marge de la Premier League. Tout en respectant la tradition de distribution de cadeaux aux enfants hospitalisés, le club traverse une crise sportive inédite en occupant la dernière place du championnat d'Angleterre. La formation des Red Devils se retrouve ainsi en grande difficulté sportive au milieu des festivités de fin d'année.",
+      "contexte": "Manchester United, l'un des clubs de football les plus riches et titrés au monde, traverse une longue phase d'instabilité marquée par des changements réguliers d'entraîneurs et une politique de recrutement contestée. Se retrouver en position de relégable en plein milieu de saison représente une situation critique aux répercussions financières et managériales potentielles colossales. Cette crise sportive historique accentue la pression sur la direction pour redresser d'urgence la trajectoire de l'équipe.",
+      "image": "https://s.france24.com/media/display/c5cfd5c2-0047-11f2-8d96-dda51d11c6f2/w:1024/p:16x9/MAN-U-HOPITAL.jpg"
     },
     {
-      "titre": "La nomination de l'archevêque de Paris en cardinal est \"une trahison par rapport\" au discours du pape, dénonce une victime de violences sexuelles dans l'Eglise",
-      "lien": "https://www.franceinfo.fr/societe/religion/pedophilie-de-l-eglise/la-nomination-de-l-archeveque-de-paris-en-cardinal-est-une-trahison-par-rapport-au-discours-du-pape-denonce-une-victime-de-violences-sexuelles-dans-l-eglise_8340593.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-24T11:08:27+01:00",
-      "resume": "Un collectif de victimes de violences sexuelles dans l'Église s'oppose à la nomination de l'archevêque de Paris, Mgr Laurent Ulrich, au rang de cardinal. Elles lui reprochent son manque d'action face aux agissements d'un prêtre condamné pour viols sur mineurs lorsqu'il était évêque de Lille en 2007.",
-      "contexte": "La question de la responsabilité des évêques dans la gestion des abus sexuels est devenue centrale dans les réformes demandées au Vatican. Les victimes exigent une plus grande transparence et une sanction exemplaire pour les responsables ecclésiastiques ayant couvert ces actes.",
-      "image": "https://www.franceinfo.fr/pictures/ZAbYb46NDfr_7pdoEi8PmkpyDvc/0x165:1800x1178/432x243/filters:format(jpg)/2026/12/22/6b2a4cbb32d2f485281917.jpg"
+      "titre": "Bethléem a donné le coup d'envoi des célébrations de Noël, dans l'espoir de jours meilleurs",
+      "lien": "https://www.franceinfo.fr/decouverte/noel/bethleem-a-donne-le-coup-d-envoi-des-celebrations-de-noel-dans-l-espoir-de-jours-meilleurs_8343407.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo · France 24",
+      "date": "2026-12-25T11:10:32+01:00",
+      "resume": "À Bethléem, en Cisjordanie occupée, le patriarche latin de Jérusalem a présidé la traditionnelle messe de minuit en l'église de la Nativité pour marquer le début des fêtes de Noël. Les célébrations se sont déroulées devant un nombre très réduit de pèlerins en raison de la situation régionale. Lors de son homélie, le patriarche a exhorté les fidèles à ne pas laisser « la peur, l'épuisement et les blessures » guider leur avenir.",
+      "contexte": "Le berceau historique du christianisme souffre directement des retombées du conflit au Proche-Orient, qui a paralysé le tourisme religieux et les pèlerinages internationaux, moteurs économiques vitaux de la ville. Les restrictions de circulation et le climat de guerre renforcent l'isolement des communautés chrétiennes locales. Ces célébrations sous haute tension visent avant tout à maintenir l'espoir et à rappeler la présence continue de ces communautés sur place.",
+      "image": "https://www.franceinfo.fr/pictures/eHVgIt9BgoHe-0JATZL1krF416g/0x125:1200x800/432x243/filters:format(jpg)/2026/12/24/6b2d76d45debd929443053.jpg"
     },
     {
-      "titre": "Un an après la contestation, les Iraniens toujours étranglés par la vie chère",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-un-an-apr%C3%A8s-la-contestation-les-iraniens-toujours-%C3%A9trangl%C3%A9s-par-la-vie-ch%C3%A8re",
+      "titre": "Pourquoi met-on une étoile au sommet du sapin de Noël ?",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-pourquoi-%C3%A9toile-sommet-sapin-no%C3%ABl-histoire-culture-prime",
       "source": "France 24",
-      "date": "2026-12-24T11:04:30+01:00",
-      "resume": "L'inflation en Iran a atteint des niveaux critiques, avec une augmentation moyenne des prix à la consommation de 80% sur un an. Certains produits alimentaires de base ont vu leurs tarifs doubler, voire tripler, aggravant les difficultés économiques des citoyens un an après le début d'importantes contestations sociales.",
-      "contexte": "La crise économique iranienne, exacerbée par les sanctions internationales et une gestion interne complexe, nourrit un mécontentement social profond. La dégradation du pouvoir d'achat est un facteur d'instabilité récurrent qui fragilise la cohésion sociale du pays.",
-      "image": "https://s.france24.com/media/display/3865041c-ff81-11f1-b79d-c96e65c7c051/w:1024/p:16x9/capture-51bd891a.jpg"
+      "date": "2026-12-25T11:01:48+01:00",
+      "resume": "La coutume consistant à déposer une étoile au sommet du sapin de Noël demeure l'une des traditions les plus répandues lors des décorations de fin d'année. Ce geste emblématique vient généralement marquer l'achèvement de la décoration de l'arbre et l'ouverture officielle des célébrations. Les origines culturelles et religieuses de ce symbole continuent de susciter la curiosité des célébrants.",
+      "contexte": "Dans la tradition chrétienne, cette étoile symbolise traditionnellement l'étoile de Bethléem, qui aurait guidé les rois mages vers le lieu de naissance du Christ selon les récits bibliques. Au fil des siècles, cette pratique religieuse s'est largement sécularisée et intégrée aux coutumes populaires d'hiver dans de nombreux pays. Elle incarne aujourd'hui un repère visuel chaleureux et fédérateur lié à l'esprit de partage des fêtes familiales.",
+      "image": "https://s.france24.com/media/display/df6d6284-f92f-11f1-b434-c96e65c7c051/w:1024/p:16x9/Miniature-Etoile-Web.jpg"
     }
   ],
   "depuis_hier": [
-    {
-      "titre": "Aux États-Unis, une tempête gâche la fête",
-      "lien": "https://www.franceinfo.fr/monde/usa/aux-etats-unis-une-tempete-gache-la-fete_8343416.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-24T23:00:49+01:00",
-      "resume": "Une vaste tempête de neige et de blizzard frappe le nord des États-Unis depuis plusieurs jours, perturbant lourdement le réveillon de Noël. Les intempéries hivernales affectent particulièrement la circulation routière ainsi que le trafic aérien à travers tout le pays. De très nombreux voyageurs se sont ainsi retrouvés bloqués au moment des départs pour les fêtes de fin d'année.",
-      "contexte": "Ces épisodes de blizzard polaire hivernal surviennent fréquemment en Amérique du Nord lorsque des masses d'air arctique plongent vers le sud, provoquant des chutes de température brutales et de fortes chutes de neige. La période de Noël concentre les plus importants flux de déplacements de l'année, ce qui démultiplie l'impact de ces perturbations sur les transports. Ces situations d'urgence mettent régulièrement à l'épreuve les réseaux électriques et la gestion logistique des grandes plateformes aéroportuaires.",
-      "image": "https://www.franceinfo.fr/pictures/P8pi52gPEsNhiq9tXjMlWcEQrFY/0x8:1506x855/432x243/filters:format(jpg)/2026/12/24/6b2d7ca2315fb535175171.jpg"
-    },
-    {
-      "titre": "L'ONU sert-elle encore à quelque chose ?",
-      "lien": "https://www.franceinfo.fr/monde/onu/l-onu-sert-elle-encore-a-quelque-chose_8343398.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-24T22:40:24+01:00",
-      "resume": "L'utilité et le rôle de l'Organisation des Nations unies sont de plus en plus contestés alors que l'année 2026 enregistre le plus grand nombre de conflits actifs dans le monde depuis sa création. L'institution peine à imposer des solutions de paix face aux divisions profondes et persistantes entre ses principaux membres permanents. Les désaccords fréquents entre les États-Unis, la Chine et la Russie paralysent régulièrement les décisions.",
-      "contexte": "Le fonctionnement de l'ONU repose largement sur le Conseil de sécurité, où le droit de veto accordé aux cinq puissances permanentes bloque fréquemment toute intervention concertée en cas de crise majeure. La multiplication des guerres régionales et la rivalité accrue entre grandes puissances illustrent l'affaiblissement du système multilatéral instauré après 1945. Cette impasse relance régulièrement les appels internationaux à une réforme en profondeur de l'organisation pour la rendre plus représentative et opérationnelle.",
-      "image": "https://www.franceinfo.fr/pictures/uqGBq-8wP9ldbvfry4u0YdvTI0c/88x0:1448x765/432x243/filters:format(jpg)/2026/12/24/6b2d770bed8f5398034721.jpg"
-    },
-    {
-      "titre": "Sénégal: l'Ofnac ouvre une enquête anti-corruption après des propos d'Ousmane Sonko",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261224-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-anti-corruption-apr%C3%A8s-des-propos-d-ousmane-sonko",
-      "source": "France 24",
-      "date": "2026-12-24T22:25:59+01:00",
-      "resume": "Au Sénégal, l'Office national de lutte contre la corruption (Ofnac) a ouvert une enquête à la suite de révélations publiques faites par le président de l'Assemblée nationale, Ousmane Sonko. Ce dernier a affirmé lors d'une conférence de presse avoir fait l'objet d'une tentative de corruption lorsqu'il occupait les fonctions de Premier ministre, en échange de l'adoption de certains textes de loi. Il a annoncé avoir formellement saisi l'Ofnac en lui transmettant l'identité du corrupteur présumé.",
-      "contexte": "Porté au pouvoir sur des promesses de transparence, de rupture institutionnelle et d'assainissement de la vie publique, le camp d'Ousmane Sonko fait de la lutte anticorruption une priorité absolue. La transmission formelle de ce dossier à l'Ofnac vise généralement à démontrer la volonté des nouveaux dirigeants de judiciariser toute dérive, même au plus haut sommet de l'État. L'issue de cette enquête sera un test majeur pour la crédibilité des institutions judiciaires et politiques sénégalaises.",
-      "image": "https://s.france24.com/media/display/a4ce7030-ffdf-11f1-8a5d-dda51d11c6f2/w:1024/p:16x9/capture-67d0f293-1.png"
-    },
-    {
-      "titre": "Le paiement en ligne des contraventions est suspendu \"à titre conservatoire\" après une suspicion de cyberattaque, annonce le ministère de l'Intérieur",
-      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-24T22:09:06+01:00",
-      "resume": "Le ministère de l'Intérieur a ordonné la suspension « à titre conservatoire » du paiement en ligne des contraventions routières en France. Cette décision fait suite à une suspicion de cyberattaque et de fuite de données ciblant l'Agence nationale de traitement automatisé des infractions (ANTAI). Selon les premières informations, jusqu'à 2,7 millions de références d'amendes pourraient avoir été compromises.",
-      "contexte": "Les plateformes de services publics constituent des cibles privilégiées pour les cybercriminels, qui cherchent souvent à collecter des données personnelles pour organiser des escroqueries ou extorquer des rançons. La coupure temporaire du portail vise généralement à contenir la brèche, sécuriser les serveurs et évaluer précisément la fuite avant toute réouverture. Cet incident fragilise la confiance des usagers dans la dématérialisation des démarches administratives et obligera les autorités à renforcer leurs protocoles de sécurité.",
-      "image": "https://www.franceinfo.fr/pictures/gxsqq5zMixw2BdpqgjJLNOh1whI/0x326:5000x3139/432x243/filters:format(jpg)/2026/12/22/6b2aa0fa7e849732482935.jpg"
-    },
-    {
-      "titre": "\"J'ai hâte d'être l'année prochaine\" : au Porge, un réveillon au goût amer pour les sinistrés",
-      "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/incendies-et-feux-de-foret/incendies-en-gironde/j-ai-hate-d-etre-l-annee-prochaine-au-porge-un-reveillon-au-gout-amer-pour-les-sinistres_8343443.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-24T22:01:45+01:00",
-      "resume": "Dans la commune du Porge, en Gironde, les habitants sinistrés par les méga-feux de l'été ont passé un réveillon de Noël très particulier. Plusieurs familles ont dû fêter Noël dans des mobile homes après la destruction totale de leurs habitations par les flammes. Pour les soutenir dans cette épreuve, un vaste élan de solidarité locale a été mis en place pour leur apporter du réconfort.",
-      "contexte": "Les incendies de forêt historiques en Gironde ont laissé des traces matérielles et psychologiques profondes chez les populations locales dont les biens ont été réduits en cendres. Les procédures d'indemnisation et les travaux de reconstruction prennent souvent plusieurs mois, voire plusieurs années, contraignant les sinistrés à des logements de fortune prolongés. Cette situation met en lumière les conséquences concrètes et durables des catastrophes climatiques sur la vie quotidienne des citoyens.",
-      "image": "https://www.franceinfo.fr/pictures/mNBQ9hB5Idbt_Lp1OPX3C9G0hhg/0x12:1147x658/432x243/filters:format(jpg)/2026/12/24/6b2d881514912339022709.jpg"
-    },
-    {
-      "titre": "\"Quatre mois, c'est trop court\" : aux Philippines, le Noël le plus long du monde commence en septembre",
-      "lien": "https://www.franceinfo.fr/decouverte/noel/quatre-mois-c-est-trop-court-aux-philippines-le-noel-le-plus-long-du-monde-commence-en-septembre_8343410.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-24T21:40:19+01:00",
-      "resume": "Aux Philippines, les festivités de Noël s'étendent sur plus de quatre mois, démarrant dès le mois de septembre pour ne s'achever qu'en janvier dans plusieurs provinces. L'archipel propose une combinaison unique de célébrations religieuses ferventes, de parcs d'attractions thématisés et d'espaces dédiés au père Noël. Il s'agit de la plus longue période de célébration de Noël répertoriée dans le monde.",
-      "contexte": "Cette ferveur prolongée s'explique principalement par le fait que les Philippines abritent la plus importante population catholique de toute l'Asie, héritage de la colonisation espagnole. L'anticipation des fêtes dès septembre, surnommée localement la période des « mois en -bre », constitue également un puissant levier commercial et un pilier culturel d'unité familiale dans un pays marqué par une importante diaspora qui rentre pour l'occasion.",
-      "image": "https://www.franceinfo.fr/pictures/UE_8Z5G2fFgQMpbi3CQt_WizFxQ/0x1:1120x631/432x243/filters:format(jpg)/2026/12/24/6b2d79c1d6ea8279402169.jpg"
-    },
-    {
-      "titre": "Le BHV Marais et son antenne de Parly 2 vont définitivement fermer leurs portes le 27 décembre au soir",
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html",
-      "source": "Le Monde",
-      "date": "2026-12-24T21:12:23+01:00",
-      "resume": "Le grand magasin parisien le BHV Marais ainsi que son antenne située dans le centre commercial de Parly 2 fermeront définitivement leurs portes le 27 décembre au soir. L'enseigne historique, confrontée à d'importantes difficultés financières ces derniers mois, avait été placée en redressement judiciaire au début du mois de novembre. Elle s'achemine désormais vers une liquidation judiciaire définitive.",
-      "contexte": "Le secteur des grands magasins traditionnels subit depuis plusieurs années la concurrence féroce du commerce en ligne et l'évolution des habitudes de consommation urbaines. Les hausses des coûts d'exploitation et de l'énergie ont achevé de fragiliser un modèle économique déjà sous pression. Cette disparition marque un coup dur pour le paysage commercial parisien historique et pose la question de l'avenir de centaines de salariés et de vastes espaces commerciaux en centre-ville.",
-      "image": "https://img.lemde.fr/2026/12/24/625/0/7490/3745/644/322/60/0/f0d9b94_upload-1-h4iyc8suas0s-afp-20251006-77uy8g3-v1-highres-franceeconomy.jpg"
-    }
-  ],
-  "aujourdhui": [
-    {
-      "titre": "Guerre en Ukraine : la France est \"déterminée à accroître la pression sur la Russie\" pour \"faire cesser ses actions hostiles\"",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo · Le Monde",
-      "date": "2026-12-25T22:52:01+01:00",
-      "resume": "La Finlande a annoncé que ses forces avaient abattu un engin volant étant probablement un missile de croisière russe transportant des explosifs, qui a violé l'espace aérien du pays. Cette interception inédite pour un pays membre de l'OTAN intervient alors que la trêve entre Kiev et Moscou devait théoriquement s'achever vendredi. Dans ce contexte, la France a réaffirmé sa détermination à accroître la pression sur la Russie pour faire cesser ses actions hostiles.",
-      "contexte": "Cet incident marque une escalade potentielle dans les tensions entre la Russie et les pays occidentaux frontaliers, plaçant les membres de l'OTAN en état de vigilance accrue. L'objectif de telles actions de défense est de protéger l'intégrité territoriale des pays alliés tout en signifiant à Moscou que toute violation de l'espace aérien ne restera pas sans réponse.",
-      "image": "https://www.franceinfo.fr/pictures/4mOdpQExh5dhgzU1xtClgL9fekQ/0x139:5472x3217/432x243/filters:format(jpg)/2026/12/25/6b2eabbac6504709278806.jpg"
-    },
     {
       "titre": "L'homme suspecté d'avoir défenestré deux bébés à Pantin sera présenté samedi à un juge d'instruction en vue de sa mise en examen",
       "lien": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-sera-presente-samedi-a-un-juge-d-instruction-en-vue-de-sa-mise-en-examen_8344682.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
       "date": "2026-12-25T22:11:26+01:00",
-      "resume": "L'homme suspecté d'avoir défenestré ses jumelles de trois mois à Pantin sera présenté samedi à un juge d'instruction en vue de sa mise en examen. L'un des nourrissons est décédé, tandis que le second se trouve toujours en réanimation avec un pronostic vital engagé. Le suspect nie les faits malgré des témoignages convergents le mettant formellement en cause.",
-      "contexte": "Ce drame familial a provoqué une vive émotion et soulève des questions sur la prise en charge des violences intrafamiliales et la protection de la petite enfance. L'enquête judiciaire devra déterminer les circonstances exactes des faits et l'état psychologique du mis en cause au moment du drame.",
+      "resume": "Un homme suspecté d'avoir défenestré deux jumelles d'à peine 3 mois à Pantin doit être présenté samedi à un juge d'instruction en vue de sa mise en examen. L'un des bébés est décédé des suites de ses blessures, tandis que le second se trouve toujours en réanimation avec un pronostic vital engagé. Malgré des témoignages convergents le mettant en cause selon le procureur, l'intéressé nie les faits.",
+      "contexte": "Une mise en examen intervient lorsqu'un magistrat instructeur dispose d'indices graves ou concordants justifiant des poursuites pénales formelles, souvent accompagnées d'un placement en détention provisoire. L'enquête judiciaire aura pour but d'éclaircir le déroulement exact des faits, d'expertiser l'état psychique du suspect et de déterminer les circonstances familiales ou environnementales dans lesquelles s'est noué ce drame.",
       "image": "https://www.franceinfo.fr/pictures/0Zr3sMgKB4wJXnfi5yiQShPAhf0/0x62:1200x737/432x243/filters:format(jpg)/2026/12/25/6b2edb16043ef884324317.jpg"
     },
     {
-      "titre": "Un enfant de 6 ans et sa mère en urgence absolue après avoir été percutés par deux trains à Bernay : ce que l'on sait",
-      "lien": "https://france3-regions.franceinfo.fr/normandie/eure/un-enfant-de-6-ans-et-une-femme-percutes-par-des-trains-la-circulation-sncf-interrompue-entre-bernay-et-lisieux-3471647.html#xtor=RSS-3-[lestitres]",
+      "titre": "\"On sait qu'il attend quelque part, et on sera là pour aller le trouver\" : de nouvelles recherches pour retrouver Luka Gaugein",
+      "lien": "https://www.franceinfo.fr/faits-divers/on-sait-qu-il-attend-quelque-part-et-on-sera-la-pour-aller-le-trouver-de-nouvelles-recherches-pour-retrouver-luka-gaugein_8344655.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-25T22:06:07+01:00",
-      "resume": "Un enfant de six ans et sa mère ont été percutés par deux trains vendredi 25 décembre 2026 sur une voie ferroviaire à Bernay, dans l'Eure. Les deux victimes se trouvent en urgence absolue. Cet accident a provoqué l'interruption immédiate du trafic de la SNCF entre Bernay et Lisieux.",
-      "contexte": "Les accidents sur les voies ferrées entraînent généralement des perturbations majeures sur le réseau de transport et nécessitent l'intervention rapide des services de secours pour la prise en charge des blessés. Les enquêtes dans ce type d'affaire cherchent à déterminer les raisons de la présence des victimes sur les voies.",
-      "image": "https://www.franceinfo.fr/pictures/oxX10pIhPctQ2SyxKuBPYEdyxUw/432x243/filters:format(jpg)/2026/12/25/6b2ea5a551c03955443114.jpg"
-    },
-    {
-      "titre": "NBA : Wembanyama et les Spurs prennent leur revanche face aux Knicks",
-      "lien": "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks",
-      "source": "France 24 · franceinfo",
-      "date": "2026-12-25T21:59:40+01:00",
-      "resume": "Les San Antonio Spurs ont battu les New York Knicks sur le score de 93 à 91 lors du traditionnel match de Noël de la NBA, vendredi. Malgré une égalisation des New-Yorkais en fin de rencontre, Victor Wembanyama et son équipe ont su faire la différence pour s'imposer. Cette victoire offre une revanche à la franchise texane, plus de six mois après sa défaite en finale.",
-      "contexte": "Les rencontres de la NBA le jour de Noël constituent un rendez-vous incontournable et très médiatisé de la saison régulière aux États-Unis. Affronter l'équipe qui les a privés du titre quelques mois plus auparavant confère à ce match une dimension symbolique forte pour les Spurs.",
-      "image": "https://s.france24.com/media/display/ab3c2040-00a0-11f2-9ab9-b345180e84f4/w:1024/p:16x9/AP26359692076732.jpg"
+      "date": "2026-12-25T22:05:12+01:00",
+      "resume": "En Alsace, les proches de Luka Gaugein, 21 ans, organisent de nouvelles opérations de recherche pour tenter de le retrouver, près de deux semaines après sa disparition. Le jeune homme n'a plus donné de signe de vie depuis sa sortie d'un établissement de nuit. Sa famille et son entourage poursuivent leur mobilisation face à l'attente.",
+      "contexte": "Lors d'une disparition inexpliquée après une soirée festive, les premières investigations s'orientent souvent vers la vérification des données de géolocalisation téléphonique, l'exploitation de la vidéosurveillance et le ratissage des points d'eau ou zones isolées aux abords du lieu de départ, avec l'appui des forces de l'ordre.",
+      "image": "https://www.franceinfo.fr/pictures/lUqy2MUe9CopMkGfA3-Wa62WyZ8/0x102:1128x737/432x243/filters:format(jpg)/2026/12/25/6b2ecbd03392a687840059.png"
     },
     {
       "titre": "Pour son discours de Noël, Charles III rompt avec la tradition et met en garde contre les dangers de l'intelligence artificielle",
       "lien": "https://www.franceinfo.fr/monde/royaume-uni/roi-charles-iii/pour-son-discours-de-noel-charles-iii-rompt-avec-la-tradition-et-met-en-garde-contre-les-dangers-de-l-intelligence-artificielle_8344670.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "franceinfo Monde",
       "date": "2026-12-25T21:38:49+01:00",
-      "resume": "Pour son traditionnel message de Noël diffusé le vendredi 25 décembre, le roi Charles III a choisi de mettre en garde contre les dangers de l'intelligence artificielle. S'exprimant depuis sa résidence privée de Highgrove, le souverain britannique a appelé à préserver l'humanité face aux progrès rapides de la technologie.",
-      "contexte": "Il est fréquent que les chefs d'État profitent de leurs allocutions de fin d'année pour aborder les grands sujets sociétaux et technologiques contemporains. L'essor rapide de l'intelligence artificielle génère des interrogations mondiales sur son impact éthique et social, justifiant sa mise en avant par les autorités.",
+      "resume": "À l'occasion de son allocution de Noël diffusée vendredi 25 décembre, le roi Charles III s'est exprimé depuis sa résidence privée de Highgrove. Délaissant les thématiques habituelles, le monarque britannique a mis en garde contre les dérives potentielles des progrès de l'intelligence artificielle. Il a notamment appelé à préserver « cette lumière d'humanité qui réside en nous ».",
+      "contexte": "Les discours royaux de Noël constituent l'une des rares prises de parole publiques où le souverain britannique s'adresse directement aux citoyens du Royaume-Uni et du Commonwealth. Aborder des sujets de société comme l'IA illustre la volonté de la couronne de rester connectée aux grandes mutations éthiques contemporaines sans enfreindre la stricte neutralité politique qui lui est imposée.",
       "image": "https://www.franceinfo.fr/pictures/FcPqioSVYGzSTGc1Sk_4zL6zKLg/0x16:1010x584/432x243/filters:format(jpg)/2026/12/25/6b2ed3b8cf16d987993188.jpg"
     },
     {
-      "titre": "Au Pérou, le bilan de la coulée de boue s'alourdit et dépasse 70 morts",
+      "titre": "Au Pérou, le bilan de la coulée de boue s'alourdit, plus de 70 morts",
       "lien": "https://www.france24.com/fr/am%C3%A9riques/20261225-au-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-plus-de-70-morts",
       "source": "France 24",
       "date": "2026-12-25T21:31:33+01:00",
-      "resume": "Au Pérou, le bilan d'une coulée de boue survenue lundi dans une localité des Andes s'est alourdi pour dépasser 70 morts, atteignant au moins 73 victimes. Une vingtaine de maisons et des véhicules ont été ensevelis, tandis que l'armée et les équipes de secours restent mobilisées pour retrouver les personnes disparues.",
-      "contexte": "Les régions montagneuses andines sont régulièrement touchées par des glissements de terrain et des coulées de boue, en particulier lors de périodes de intempéries ou de fortes pluies saisonnières. La difficulté d'accès à ces zones reculées complique souvent les opérations de secours et retarde l'établissement d'un bilan définitif.",
+      "resume": "Au Pérou, le bilan d'une coulée de boue survenue lundi dans une localité des Andes s'est alourdi à au moins 73 morts, selon un bilan officiel. Les équipes de secours, avec l'appui de l'armée, poursuivent leurs opérations pour retrouver d'éventuelles victimes. La catastrophe a notamment enseveli une vingtaine de maisons ainsi que des véhicules.",
+      "contexte": "Les régions andines péruviennes sont régulièrement vulnérables aux glissements de terrain et aux coulées de boue lors des saisons de fortes pluies ou d'épisodes climatiques extrêmes. La précarité de l'aménagement urbain et l'isolement géographique de certains villages compliquent l'évacuation préventive et ralentissent l'acheminement des engins lourds nécessaires au déblaiement.",
       "image": "https://s.france24.com/media/display/51330748-00a1-11f2-9c71-c96e65c7c051/w:1024/p:16x9/2026-12-23T203350Z-1691633367-RC2QDPA7TXFI-RTRMADP-3-PERU-WEATHER.jpg"
-    },
-    {
-      "titre": "\"J'ai tout perdu\" : les inondations font au moins 115 morts à Kinshasa, en République démocratique du Congo",
-      "lien": "https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/j-ai-tout-perdu-les-inondations-font-au-moins-115-morts-a-kinshasa-en-republique-democratique-du-congo_8344658.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-25T21:18:19+01:00",
-      "resume": "Des pluies diluviennes abattues depuis le lundi 21 décembre sur Kinshasa, en République démocratique du Congo, ont provoqué l'effondrement de plusieurs bâtiments et la mort d'au moins 115 personnes. Les recherches se poursuivent en ce jour de Noël pour tenter de retrouver les nombreux disparus.",
-      "contexte": "Les inondations urbaines de grande ampleur dans les grandes métropoles africaines s'expliquent souvent par la rapidité de l'urbanisation, la faiblesse des infrastructures de drainage et la précarité des habitats. Ce type de catastrophe met en lumière la vulnérabilité des populations face aux événements climatiques extrêmes.",
-      "image": "https://www.franceinfo.fr/pictures/pOPFV_3Iww7J9a7AP_uysRoXoOI/0x19:877x512/432x243/filters:format(jpg)/2026/12/25/6b2ecefaadb9a806976951.jpg"
-    },
-    {
-      "titre": "En Israël, Gadi Eisenkot veut rétablir la pratique des réunions régulières avec le chef de l'opposition, Benyamin Nétanyahou",
-      "lien": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-veut-retablir-la-pratique-des-reunions-regulieres-avec-le-chef-de-l-opposition-benyamin-netanyahou_8344619.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-25T20:09:32+01:00",
-      "resume": "En Israël, Gadi Eisenkot souhaite rétablir la pratique des réunions régulières avec le chef de l'opposition, Benyamin Nétanyahou. Ce changement de position au sommet de l'État intervient à la veille d'une nouvelle manifestation contre le gouvernement, appelée par l'ancien Premier ministre.",
-      "contexte": "Ce type d'initiative politique intervient généralement dans des contextes de forte polarisation institutionnelle et de contestation sociale. Le dialogue entre la majorité et l'opposition est souvent perçu comme un moyen d'apaiser les tensions politiques au sein du pays.",
-      "image": "https://www.franceinfo.fr/pictures/09RhJlYTWpwmKqYuQ3qro4NOqVc/0x824:7914x5276/432x243/filters:format(jpg)/2026/12/25/6b2ebf1c64790768499832.jpg"
     },
     {
       "titre": "Madagascar : une task force mise en place pour fêter Noël en sécurité",
       "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-madagascar-une-task-force-mise-en-place-pour-f%C3%AAter-no%C3%ABl-en-s%C3%A9curit%C3%A9",
       "source": "France 24",
       "date": "2026-12-25T19:13:00+01:00",
-      "resume": "À Madagascar, la police a mis en place une task force pour mener depuis deux mois une opération de sécurisation à Antananarivo afin de fêter Noël en sécurité. Cette mesure vise à contrer le banditisme saisonnier, marqué par la multiplication des attaques et des vols à main armée commis par des malfaiteurs cherchant à réunir de l'argent pour les fêtes.",
-      "contexte": "La recrudescence de la petite et moyenne délinquance pendant les périodes de fêtes est un phénomène récurrent dans de nombreuses zones urbaines confrontées à des difficultés économiques. Les autorités renforcent alors traditionnellement la présence policière pour dissuader les actes criminels.",
+      "resume": "La police malgache a instauré une unité dédiée dans le cadre d'un dispositif de sécurisation de la capitale opérationnel depuis deux mois. Cette initiative vise à endiguer la recrudescence saisonnière des attaques et des vols à main armée, fréquemment perpétrés par des délinquants cherchant à se procurer des fonds pour les célébrations de fin d'année. L'objectif est de garantir le bon déroulement des fêtes de Noël.",
+      "contexte": "À Madagascar, la grande précarité économique exacerbe souvent l'insécurité urbaine, particulièrement lors des périodes festives où la circulation d'argent liquide et de biens de consommation augmente. Le déploiement de patrouilles visibles et d'unités spéciales vise à rassurer les commerçants et la population tout en dissuadant le banditisme d'opportunité.",
       "image": "https://s.france24.com/media/display/dfae4772-008c-11f2-8668-c96e65c7c051/w:1024/p:16x9/Couv-MADAGASCAR-Noel-s%C3%A9curit%C3%A9.jpg"
     },
     {
-      "titre": "Présidentielle 2027 : Bercy missionne quatre économistes pour faire des propositions concrètes afin de réduire le déficit",
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html",
+      "titre": "Les 70 ans de l’affaire Vincendon et Henry au mont Blanc, drame fondateur du secours professionnel en montagne",
+      "lien": "https://www.lemonde.fr/sport/article/2026/12/25/les-70-ans-de-l-affaire-vincendon-et-henry-au-mont-blanc-drame-fondateur-du-secours-professionnel-en-montagne_6825296_3242.html",
       "source": "Le Monde",
-      "date": "2026-12-25T19:11:54+01:00",
-      "resume": "À l'approche de l'élection présidentielle de 2027, Bercy a missionné quatre économistes pour formuler des propositions concrètes destinées à réduire le déficit public. Les ministres des comptes publics et de l'économie souhaitent ainsi replacer la question des finances publiques au centre des débats, estimant que le sujet est actuellement ignoré par la plupart des candidats.",
-      "contexte": "La gestion de la dette publique et la réduction des déficits constituent des enjeux majeurs de politique économique en France, particulièrement sous surveillance européenne. À l'approche des échéances électorales, l'intervention de com 전문가s d'experts permet de nourrir le débat public avec des solutions chiffrées.",
-      "image": "https://img.lemde.fr/2026/12/17/666/0/8000/4000/644/322/60/0/138fbae_upload-1-jwhsykbz4r6i-jmug261216056.jpg"
+      "date": "2026-12-25T19:00:00+01:00",
+      "resume": "La commémoration des 70 ans du drame du mont Blanc ayant coûté la vie aux alpinistes Vincendon et Henry rappelle les origines du secours moderne en altitude en France. À la fin de l'année 1956, leur agonie de onze jours, suivie en direct depuis Chamonix, avait bouleversé l'opinion publique. Cette tragédie a mis un terme aux rivalités entre équipes de sauveteurs bénévoles pour donner naissance à un service public de sauvetage.",
+      "contexte": "Avant cet événement marquant, l'organisation des secours en montagne dépendait largement de guides locaux ou d'initiatives privées, sans moyens lourds standardisés comme l'hélicoptère. L'émotion collective suscitée par l'échec des tentatives de sauvetage a poussé l'État français à structurer des pelotons spécialisés de gendarmerie et de police hautement entraînés et équipés.",
+      "image": "https://img.lemde.fr/2026/12/24/413/0/5162/2581/644/322/60/0/c32cf55_upload-1-0jjyrgdllxdf-afp-20191203-1mq3bo-v2-highres-francemountainaccident.jpg"
+    },
+    {
+      "titre": "Le nouveau traitement contre le cancer du pancréas sera disponible \"début janvier\" si la Haute Autorité de Santé donne \"son feu vert\", explique la ministre de la Santé",
+      "lien": "https://www.franceinfo.fr/sante/cancer/le-nouveau-traitement-contre-le-cancer-du-pancreas-sera-disponible-debut-janvier-si-la-haute-autorite-de-sante-donne-son-feu-vert-explique-la-ministre-de-la-sante-stephanie-rist_8344568.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-25T18:59:52+01:00",
+      "resume": "Un nouveau traitement contre le cancer du pancréas pourrait devenir disponible début janvier en France sous réserve du feu vert de la Haute Autorité de santé. La ministre de la Santé a précisé que le laboratoire pharmaceutique avait dans un premier temps refusé une demande d'accès précoce, privilégiant le circuit d'autorisation classique. La décision de l'autorité publique est désormais attendue.",
+      "contexte": "Le cancer du pancréas figure parmi les cancers au pronostic le plus sombre, principalement en raison de diagnostics souvent tardifs et d'un arsenal thérapeutique limité. La validation par les autorités de régulation sanitaire est indispensable pour autoriser le remboursement et la mise à disposition d'un médicament, en pesant l'efficacité clinique démontrée par rapport aux risques et aux coûts.",
+      "image": "https://www.franceinfo.fr/pictures/gL7WXojO_U775xKKjfMiPPep6zU/0x428:8192x5036/432x243/filters:format(jpg)/2023/08/09/64d34a941ec71_000-338n2bw.jpg"
+    }
+  ],
+  "aujourdhui": [
+    {
+      "titre": "EURE. Un enfant de 6 ans et sa mère grièvement blessés, percutés par deux trains : le jour d'après",
+      "lien": "https://france3-regions.franceinfo.fr/normandie/eure/un-enfant-de-6-ans-et-une-femme-percutes-par-des-trains-la-circulation-sncf-interrompue-entre-bernay-et-lisieux-3471647.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-26T11:15:20+01:00",
+      "resume": "Une femme et un enfant de 6 ans ont été grièvement blessés vendredi après avoir été percutés par deux trains à Bernay, dans l'Eure. Les deux victimes se trouvent toujours en urgence absolue au lendemain de l'accident. L'événement a entraîné l'interruption temporaire de la circulation ferroviaire sur la ligne reliant Bernay à Lisieux.",
+      "contexte": "Les accidents de personnes sur le domaine ferroviaire provoquent systématiquement des coupures de réseau pour permettre l'intervention des équipes de secours et les constatations de police. Les investigations en cours devront déterminer comment ces deux personnes se sont retrouvées sur les voies au passage des rames.",
+      "image": "https://www.franceinfo.fr/pictures/oxX10pIhPctQ2SyxKuBPYEdyxUw/432x243/filters:format(jpg)/2026/12/25/6b2ea5a551c03955443114.jpg"
+    },
+    {
+      "titre": "Le Paraguay frappé par des intempéries meurtrières liées à El Niño",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-le-paraguay-frapp%C3%A9-par-des-intemp%C3%A9ries-meurtri%C3%A8res-li%C3%A9es-%C3%A0-el-ni%C3%B1o",
+      "source": "France 24",
+      "date": "2026-12-26T11:07:34+01:00",
+      "resume": "Au Paraguay, une violente vague d'intempéries a causé la mort d'au moins 28 personnes depuis le 8 décembre. Après une première tempête accompagnée de rafales atteignant 120 km/h, le débordement des rivières a provoqué d'importantes inondations à travers le pays. Ces phénomènes météorologiques extrêmes sont directement attribués aux conséquences du phénomène climatique El Niño.",
+      "contexte": "El Niño est une anomalie thermique des eaux de l'océan Pacifique qui dérègle les circulations atmosphériques et accentue la fréquence des pluies torrentielles dans certaines régions d'Amérique du Sud. Ces crues soudaines mettent sous forte tension les infrastructures de drainage souvent vétustes et forcent des milliers de foyers riverains à quitter temporairement leur logement.",
+      "image": "https://s.france24.com/media/display/e76e99a8-010e-11f2-8982-b345180e84f4/w:1024/p:16x9/FR-20261226-080920-081108-CS.jpg"
+    },
+    {
+      "titre": "NBA : Wembanyama et les Spurs prennent leur revanche face aux Knicks",
+      "lien": "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks",
+      "source": "France 24 · franceinfo",
+      "date": "2026-12-26T11:00:18+01:00",
+      "resume": "Les San Antonio Spurs se sont imposés face aux New York Knicks sur le score de 93 à 91, vendredi lors du traditionnel Christmas Day de la NBA. Portée par Victor Wembanyama, auteur de 41 points et 13 rebonds, l'équipe texane a scellé l'écart dans les dernières minutes. Cette victoire marque la quatrième consécutive pour la franchise et fait office de revanche, six mois après leur défaite face aux New-Yorkais en finale.",
+      "contexte": "Le Christmas Day est un rendez-vous promotionnel et sportif majeur du calendrier régulier de la NBA, programmant des affiches de prestige très suivies dans le monde entier. Pour San Antonio, cette confrontation représentait une opportunité de tester sa progression face au tenant de leur précédente série de finales, tout en renforçant le statut central du jeune pivot français dans la ligue.",
+      "image": "https://s.france24.com/media/display/ab3c2040-00a0-11f2-9ab9-b345180e84f4/w:1024/p:16x9/AP26359692076732.jpg"
+    },
+    {
+      "titre": "Serbie : Radomir Saicic, le professeur de 65 ans, fait figure de grand favori",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-radomir-saicic-le-professeur-de-65-ans-fait-figure-de-grand-favori",
+      "source": "France 24",
+      "date": "2026-12-26T10:58:19+01:00",
+      "resume": "Les électeurs serbes sont appelés aux urnes dimanche pour élire leur nouveau président, dans un climat marqué par de récentes explosions industrielles ayant fait au moins vingt morts dans une usine d'armement. Le professeur Radomir Saicic, âgé de 65 ans et soutenu par la Liste étudiante majoritaire au Parlement depuis octobre, apparaît comme le grand favori du scrutin. Les causes du drame du 12 décembre demeurent à ce jour inexpliquées.",
+      "contexte": "Ce scrutin intervient après un important renouvellement du paysage politique national impulsé par des mouvements de jeunesse et de contestation civique. L'élection présidentielle servira de test pour mesurer la solidité de la nouvelle majorité parlementaire face aux défis sécuritaires et aux interrogations soulevées par les récents accidents industriels dans le pays.",
+      "image": "https://s.france24.com/media/display/2b26d946-010d-11f2-a9bb-216aed18483f/w:1024/p:16x9/FR-20261226-080555-080808-CS.jpg"
+    },
+    {
+      "titre": "Une adolescente de 15 ans disparue en Meurthe-et-Moselle, une battue organisée avec l'aide de centaines de bénévoles",
+      "lien": "https://www.franceinfo.fr/faits-divers/une-adolescente-de-15-ans-disparue-en-meurthe-et-moselle-une-battue-organisee-avec-l-aide-de-centaines-de-benevoles_8345015.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-26T10:56:57+01:00",
+      "resume": "Une battue réunissant des centaines de bénévoles a été mise en place samedi en Meurthe-et-Moselle pour localiser une adolescente de 15 ans portée disparue. Selon les informations communiquées par la sous-préfète Hélène Geronimi, la trottinette électrique ainsi que la cigarette électronique de la jeune fille ont été retrouvées lors des premières opérations. Les recherches sur le terrain se poursuivent.",
+      "contexte": "La découverte des effets personnels abandonnés sans explication constitue généralement un indice inquiétant qui incite les autorités à engager rapidement d'importants moyens terrestres. L'organisation d'une battue citoyenne encadrée permet de couvrir de vastes zones rurales ou périurbaines en un temps restreint.",
+      "image": "https://www.franceinfo.fr/pictures/mgJKEU4asX7hTLpCsRtlMlJ6WzY/0x0:6016x3384/432x243/filters:format(jpg)/2026/12/26/6b2f90fecfffd350455325.jpg"
+    },
+    {
+      "titre": "Pneus neige : pour la première fois, des automobilistes mal équipés peuvent être verbalisés dans deux départements des Alpes",
+      "lien": "https://www.franceinfo.fr/environnement/meteo/neige/pneus-neige-pour-la-premiere-fois-des-automobilistes-mal-equipes-peuvent-etre-verbalises-dans-deux-departements-des-alpes_8344976.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-26T10:46:17+01:00",
+      "resume": "Depuis la mi-décembre, les automobilistes circulant sans équipements adaptés en Savoie et dans les Hautes-Alpes s'exposent à des sanctions financières. Bien que la loi Montagne ait été adoptée en 2021, aucune verbalisation n'avait été appliquée jusqu'alors pour les conducteurs mal équipés. Cette mesure concerne spécifiquement la circulation hivernale sur les routes de ces deux départements alpins.",
+      "contexte": "L'obligation d'avoir des pneus hiver, des chaînes ou des chaussettes vise généralement à fluidifier le trafic lors des épisodes neigeux et à réduire les accidents sur les axes de montagne très fréquentés par les vacanciers. Après plusieurs saisons d'une simple période pédagogique sans amende, le passage à la répression cherche à inciter pleinement les usagers à la conformité pour éviter les blocages routiers majeurs.",
+      "image": "https://www.franceinfo.fr/pictures/GgZMyBuyhqhsMkaZMr514VnuMPM/0x260:5000x3072/432x243/filters:format(jpg)/2026/12/26/6b2f649865481927351710.jpg"
+    },
+    {
+      "titre": "Épidémie d'Ebola : plus de 7 000 morts et 14 000 cas confirmés en République démocratique du Congo",
+      "lien": "https://www.france24.com/fr/afrique/20261226-%C3%A9pid%C3%A9mie-ebola-plus-7-000-morts-14-000-cas-confirm%C3%A9s-r%C3%A9publique-d%C3%A9mocratique-du-congo",
+      "source": "France 24",
+      "date": "2026-12-26T10:44:33+01:00",
+      "resume": "La République démocratique du Congo fait face à la pire épidémie d'Ebola jamais enregistrée sur son sol, avec un bilan dépassant désormais les 7 000 morts pour plus de 14 000 cas confirmés. Les données publiées samedi par le gouvernement font état d'un taux de mortalité supérieur à 50 %. Les autorités sanitaires tentent d'endiguer la propagation du virus dans les zones touchées.",
+      "contexte": "Le virus Ebola, hautement contagieux par contact avec les fluides corporels, provoque de graves fièvres hémorragiques souvent létales en l'absence de prise en charge précoce. En RDC, la réponse médicale est fréquemment entravée par l'accès difficile aux localités isolées, les pénuries d'équipements et la méfiance de certaines communautés locales envers les équipes de riposte sanitaire.",
+      "image": "https://s.france24.com/media/display/c8138f82-010e-11f2-8275-dda51d11c6f2/w:1024/p:16x9/AP26329472702714.jpg"
+    },
+    {
+      "titre": "LeBron James devient le premier père à jouer contre son fils en NBA lors de la victoire des Sixers contre les Lakers",
+      "lien": "https://www.franceinfo.fr/sports/basket/nba/lebron-james-devient-le-premier-pere-a-jouer-contre-son-fils-en-nba-lors-de-la-victoire-des-sixers-contre-les-lakers_8345048.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-26T10:41:07+01:00",
+      "resume": "Vendredi en NBA, LeBron James, âgé de 41 ans, a affronté sur le terrain son fils aîné Bronny lors d'une rencontre entre les 76ers et les Lakers. Les deux joueurs ont partagé plusieurs minutes de jeu l'un contre l'autre. Il s'agit de la toute première confrontation de l'histoire de la ligue opposant un père et son fils en tant qu'adversaires.",
+      "contexte": "La longévité sportive de LeBron James au plus haut niveau permet d'établir des précédents statistiques inédits dans le basket professionnel nord-américain. Cet événement constitue une curiosité sportive et médiatique majeure pour la NBA, qui capitalise régulièrement sur les trajectoires familiales et les records d'endurance de ses figures emblématiques.",
+      "image": "https://www.franceinfo.fr/pictures/hY6bCROzDnuMAe6oTpBaHn44exM/0x221:961x762/432x243/filters:format(jpg)/2026/12/26/6b2f862580f1e596538009.jpg"
+    },
+    {
+      "titre": "Au Brésil, au moins 14 morts dans l'incendie d'une maison de retraite",
+      "lien": "https://www.franceinfo.fr/monde/bresil/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_8345045.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-26T10:36:09+01:00",
+      "resume": "Au moins 14 personnes ont péri dans l'incendie d'une maison de retraite située à Porto Belo, une localité portuaire du sud du Brésil. Face à l'ampleur du drame, la commune a immédiatement décrété un deuil officiel de sept jours. Les secours sont intervenus sur place pour prendre en charge les rescapés.",
+      "contexte": "Dans ce type d'établissement, l'évacuation rapide en cas de sinistre est particulièrement difficile en raison de la dépendance et de la mobilité réduite des résidents. Les enquêtes ouvertes après de tels incendies visent d'ordinaire à vérifier le respect des normes de sécurité anti-incendie, le fonctionnement des alarmes et la présence de personnel en nombre suffisant la nuit.",
+      "image": "https://www.franceinfo.fr/pictures/Z54QoD3rO9DwspbLzH_Rx5uvC7A/0x211:1200x886/432x243/filters:format(jpg)/2026/12/26/6b2f8872d3ed3144663762.jpg"
     }
   ],
   "culture": [
     {
-      "theme": "science",
-      "titre": "L'effet placebo",
-      "texte": "L'effet placebo désigne l'amélioration de l'état de santé d'un patient après l'administration d'un traitement pourtant dépourvu de substance pharmacologique active. Cette réponse thérapeutique repose sur des mécanismes psychologiques et neurobiologiques concrets, notamment la confiance envers le soignant et l'anticipation du soulagement. Lorsque le cerveau s'attend à guérir, il peut déclencher la production de véritables molécules analgésiques, telles que les endorphines. Ce phénomène est pris très au sérieux par la recherche médicale, qui l'utilise systématiquement comme point de comparaison pour évaluer l'efficacité réelle des nouveaux médicaments. Il illustre de façon spectaculaire le lien étroit entre l'activité cérébrale et les réactions physiologiques du corps.",
-      "a_retenir": "L'effet placebo démontre que la seule attente d'une guérison peut activer des processus physiologiques bien réels dans l'organisme.",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Cebocap.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+      "theme": "nature et animaux",
+      "titre": "Le blob, génie unicellulaire",
+      "texte": "Bien qu'il ressemble à un champignon, le blob n'est ni un végétal, ni un animal, mais un organisme unicellulaire géant appartenant aux mycétozoaires. Il est constitué d'une seule et même cellule pouvant s'étendre sur plusieurs mètres carrés et abritant des millions de noyaux. Totalement dépourvu de cerveau et de système nerveux, il est pourtant capable de se déplacer, de trouver le plus court chemin dans un labyrinthe et de mémoriser des informations. Il possède également une capacité remarquable de régénération, cicatrisant en quelques minutes s'il est découpé. En période de disette ou de sécheresse, il peut entrer dans un état de dormance protecteur qui lui permet de survivre pendant plusieurs années.",
+      "a_retenir": "Dépourvu de cerveau, le blob est un organisme unicellulaire capable d'apprendre, de mémoriser et d'optimiser ses déplacements.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Physarum_polycephalum_plasmodium.jpg/960px-Physarum_polycephalum_plasmodium.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
-      "theme": "nature et animaux",
-      "titre": "La méduse immortelle",
-      "texte": "Mesurant seulement quelques millimètres, la méduse Turritopsis dohrnii possède une faculté biologique tout à fait exceptionnelle dans le règne animal. Lorsqu'elle subit une blessure grave, un manque de nourriture ou un stress environnemental, elle est capable d'inverser son processus de vieillissement. Grâce à un mécanisme cellulaire appelé transdifférenciation, ses cellules adultes spécialisées se reprogramment pour redevenir des cellules primitives. L'organisme se transforme alors en un polype, qui correspond au premier stade de son développement. En répétant ce cycle indéfiniment en l'absence de maladie ou de prédation, cette méduse accède à une forme unique d'immortalité biologique.",
-      "a_retenir": "Face au danger ou au vieillissement, Turritopsis dohrnii peut inverser son horloge biologique pour redevenir un juvénile et recommencer sa vie.",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Turritopsis_dohrnii.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+      "theme": "sport",
+      "titre": "Le curling, la stratégie sur glace",
+      "texte": "Le curling est un sport d'équipe et de précision né en Écosse au cours du seizième siècle. Deux formations s'y affrontent en faisant glisser de lourdes pierres en granit poli sur une piste glacée vers une cible circulaire appelée la « maison ». La grande spécificité de la discipline réside dans l'action des balayeurs, qui frottent vigoureusement la surface devant le projectile en mouvement. Cette friction répétée réchauffe microscopiquement la glace et réduit les frottements, permettant d'influencer la trajectoire et de prolonger la course de la pierre. Souvent qualifié d'« échecs sur glace », ce sport requiert une importante réflexion tactique doublée d'une grande maîtrise physique.",
+      "a_retenir": "En balayant la glace pour en modifier les frottements, les joueurs de curling contrôlent la vitesse et la courbure de la trajectoire de la pierre.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Curling_pictogram.svg/960px-Curling_pictogram.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "theme": "arts et littérature",
-      "titre": "L'art du kintsugi",
-      "texte": "Le kintsugi est un art traditionnel japonais qui consiste à réparer les objets en céramique brisés à l'aide d'une laque végétale saupoudrée d'or en poudre. Contrairement aux pratiques de restauration qui tentent de masquer les accidents du passé, cette technique choisit d'illuminer les cicatrices de l'objet. Ce savoir-faire s'ancre dans la philosophie du wabi-sabi, qui invite à contempler la beauté des choses simples, éphémères et imparfaites. Chaque veine dorée met en valeur les fêlures et confère à la pièce restaurée une identité singulière tout en augmentant sa valeur esthétique. Au-delà de l'artisanat, le kintsugi est souvent devenu une métaphore universelle de la résilience face aux épreuves.",
-      "a_retenir": "Plutôt que de dissimuler la casse, le kintsugi transforme les brisures d'une céramique en lignes d'or précieuses pour célébrer son histoire.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Glass_Bowl%2C_Kofun_period%2C_6th_century%2C_perhaps_from_the_tomb_of_Emperor_Ankan%2C_Habikino-shi%2C_Osaka_-_Tokyo_National_Museum_-_DSC06402.JPG/960px-Glass_Bowl%2C_Kofun_period%2C_6th_century%2C_perhaps_from_the_tomb_of_Emperor_Ankan%2C_Habikino-shi%2C_Osaka_-_Tokyo_National_Museum_-_DSC06402.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "titre": "L'Oulipo et la contrainte créative",
+      "texte": "Fondé en 1960 par l'écrivain Raymond Queneau et le mathématicien François Le Lionnais, l'Oulipo rassemble des auteurs et des scientifiques désireux de renouveler la création littéraire. Son nom signifie « Ouvroir de littérature potentielle » et résume son ambition : inventer de nouvelles structures formelles inspirées par des règles strictes. L'une des figures de style emblématiques du groupe est le lipogramme, qui interdit l'emploi d'une lettre déterminée tout au long d'un texte. Georges Perec en a réalisé l'exemple le plus célèbre avec son roman La Disparition, rédigé intégralement sans la lettre « e ». Pour les oulipiens, la contrainte volontaire n'est pas un obstacle mais un déclencheur fondamental d'imagination.",
+      "a_retenir": "L'Oulipo libère la créativité littéraire en inventant des règles du jeu formelles et rigoureuses, souvent empruntées aux mathématiques.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Ambigram_Oulipo_%28disc%29.png/960px-Ambigram_Oulipo_%28disc%29.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     }
   ],
-  "quiz_jour": [
-    {
-      "id": "3d00ef20f3",
-      "date": "2026-12-25",
-      "type": "actu",
-      "question": "Quel pays a annoncé avoir abattu un engin volant étant probablement un missile de croisière russe ?",
-      "choix": [
-        "L'Estonie",
-        "La Pologne",
-        "La Suède",
-        "La Finlande"
-      ],
-      "reponse": 3,
-      "explication": "L'article indique que c'est la Finlande qui a annoncé que ses forces avaient abattu un engin volant étant probablement un missile de croisière russe.",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/4mOdpQExh5dhgzU1xtClgL9fekQ/0x139:5472x3217/432x243/filters:format(jpg)/2026/12/25/6b2eabbac6504709278806.jpg"
-    },
-    {
-      "id": "61610f5da5",
-      "date": "2026-12-25",
-      "type": "actu",
-      "question": "À quelle ville les faits de défenestration de bébés rapportés dans l'actualité sont-ils associés ?",
-      "choix": [
-        "Pantin",
-        "Bordeaux",
-        "Marseille",
-        "Lyon"
-      ],
-      "reponse": 0,
-      "explication": "L'homme suspecté d'avoir défenestré ses jumelles à Pantin sera présenté à un juge d'instruction.",
-      "lien": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-sera-presente-samedi-a-un-juge-d-instruction-en-vue-de-sa-mise-en-examen_8344682.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/0Zr3sMgKB4wJXnfi5yiQShPAhf0/0x62:1200x737/432x243/filters:format(jpg)/2026/12/25/6b2edb16043ef884324317.jpg"
-    },
-    {
-      "id": "fab502c941",
-      "date": "2026-12-25",
-      "type": "actu",
-      "question": "Quel joueur français et son équipe des San Antonio Spurs ont battu les New York Knicks lors du match de Noël ?",
-      "choix": [
-        "Evan Fournier",
-        "Nicolas Batum",
-        "Victor Wembanyama",
-        "Rudy Gobert"
-      ],
-      "reponse": 2,
-      "explication": "L'article mentionne la victoire de Victor Wembanyama et des Spurs face aux Knicks.",
-      "lien": "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks",
-      "image": "https://s.france24.com/media/display/ab3c2040-00a0-11f2-9ab9-b345180e84f4/w:1024/p:16x9/AP26359692076732.jpg"
-    },
-    {
-      "id": "50e1790a27",
-      "date": "2026-12-25",
-      "type": "actu",
-      "question": "Contre quel danger majeur le roi Charles III a-t-il mis en garde lors de son discours de Noël ?",
-      "choix": [
-        "La désinformation sur les réseaux sociaux",
-        "La crise énergétique",
-        "L'intelligence artificielle",
-        "Le changement climatique"
-      ],
-      "reponse": 2,
-      "explication": "Le souverain britannique a choisi de mettre en garde contre les dangers de l'intelligence artificielle pour préserver l'humanité.",
-      "lien": "https://www.franceinfo.fr/monde/royaume-uni/roi-charles-iii/pour-son-discours-de-noel-charles-iii-rompt-avec-la-tradition-et-met-en-garde-contre-les-dangers-de-l-intelligence-artificielle_8344670.html#xtor=RSS-3-%5Bmonde%5D",
-      "image": "https://www.franceinfo.fr/pictures/FcPqioSVYGzSTGc1Sk_4zL6zKLg/0x16:1010x584/432x243/filters:format(jpg)/2026/12/25/6b2ed3b8cf16d987993188.jpg"
-    },
-    {
-      "id": "69f485682e",
-      "date": "2026-12-25",
-      "type": "actu",
-      "question": "Dans quelle ville les inondations ont-elles fait au moins 115 morts selon le bilan rapporté ?",
-      "choix": [
-        "Brazzaville",
-        "Abidjan",
-        "Kinshasa",
-        "Dakar"
-      ],
-      "reponse": 2,
-      "explication": "Les inondations se sont produites à Kinshasa, en République démocratique du Congo.",
-      "lien": "https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/j-ai-tout-perdu-les-inondations-font-au-moins-115-morts-a-kinshasa-en-republique-democratique-du-congo_8344658.html#xtor=RSS-3-%5Bmonde%5D",
-      "image": "https://www.franceinfo.fr/pictures/pOPFV_3Iww7J9a7AP_uysRoXoOI/0x19:877x512/432x243/filters:format(jpg)/2026/12/25/6b2ecefaadb9a806976951.jpg"
-    },
-    {
-      "id": "6a52af30d9",
-      "date": "2026-12-25",
-      "type": "culture",
-      "question": "Quel mécanisme biologique permet à la méduse 'Turritopsis dohrnii' d'inverser son vieillissement ?",
-      "choix": [
-        "La transdifférenciation",
-        "L'apoptose sélective",
-        "La photolyse cellulaire",
-        "La mitose inversée"
-      ],
-      "reponse": 0,
-      "explication": "Grâce à la transdifférenciation, les cellules adultes de cette méduse se reprogramment pour redevenir des cellules primitives.",
-      "lien": "",
-      "image": ""
-    },
-    {
-      "id": "7b1e6f822c",
-      "date": "2026-12-25",
-      "type": "culture",
-      "question": "Que met en valeur l'art traditionnel japonais du kintsugi lorsqu'il répare de la céramique ?",
-      "choix": [
-        "Les zones restées parfaitement intactes",
-        "La symétrie parfaite des objets",
-        "Les motifs floraux d'origine",
-        "Les fêlures et cicatrices avec de la poudre d'or"
-      ],
-      "reponse": 3,
-      "explication": "Le kintsugi consiste à réparer les objets brisés en illuminant leurs cicatrices à l'aide d'une laque saupoudrée d'or.",
-      "lien": "",
-      "image": ""
-    }
-  ]
+  "quiz_jour": []
 }
