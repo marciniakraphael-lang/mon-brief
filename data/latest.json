@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "mode": "evening",
-  "updated": "2026-12-26T13:21:53.947513+01:00",
+  "updated": "2026-12-26T20:15:11.582244+01:00",
   "deja_presente": [
     {
       "titre": "La Russie accuse l'Ukraine d'avoir violé la trêve de Noël plus de 3 000 fois",
@@ -134,94 +134,103 @@
   ],
   "aujourdhui": [
     {
-      "titre": "Enquête ouverte, battue organisée, trottinette retrouvée... Ce que l'on sait de la disparition de Joy, une adolescente de 15 ans, en Meurthe-et-Moselle",
+      "titre": "La reprise du trafic du RER B, interrompu au sud de Paris après un incendie, repoussée à une date indéterminée",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/26/la-reprise-du-trafic-du-rer-b-interrompu-au-sud-de-paris-apres-un-incendie-repoussee-a-une-date-indeterminee_6825521_3234.html",
+      "source": "Le Monde",
+      "date": "2026-12-26T19:40:51+01:00",
+      "resume": "La reprise du trafic sur le RER B, qui avait été interrompu au sud de Paris à la suite d'un incendie, a été repoussée à une date indéterminée. La RATP avait initialement indiqué que le service pourrait reprendre au plus tôt le 28 décembre. Actuellement, sept gares situées dans les Hauts-de-Seine et en Essonne demeurent non desservies.",
+      "contexte": "Les interruptions de lignes de transports en commun de cette envergure entraînent des difficultés majeures pour les navetteurs en Île-de-France, nécessitant la mise en place de bus de substitution. Les enquêtes techniques sur les causes de l'incendie et la vérification de l'intégrité des infrastructures électriques ou de signalisation dictent généralement la durée de ces fermetures prolongées pour garantir la sécurité des usagers.",
+      "image": "https://img.lemde.fr/2025/07/30/108/0/6000/3000/644/322/60/0/4c7934d_ftp-import-images-1-5i2fvw3wzxud-5531908-01-06.jpg"
+    },
+    {
+      "titre": "Le cabinet d'avocat de Nicolas Sarkozy, François Bayrou ou Pavel Durov, victime d'une cyberattaque",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cabinet-d-avocat-de-nicolas-sarkozy-francois-bayrou-ou-pavel-durov-victime-d-une-cyberattaque_8345423.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-26T19:20:34+01:00",
+      "resume": "Le cabinet d'avocats Darrois Villey Maillot Brochier, spécialisé en droit des affaires et comptant parmi ses clients des personnalités telles que Nicolas Sarkozy, François Bayrou et Pavel Durov, a été victime d'une cyberattaque. Le cabinet a déposé plainte et a directement informé ses clients de cet incident informatique.",
+      "contexte": "Les cabinets d'avocats et les structures manipulant des données stratégiques ou judiciaires sont des cibles fréquentes pour les cybercriminels, en raison de la nature confidentielle des informations qu'ils détiennent. Ce type d'attaque soulève régulièrement des inquiétudes quant à la protection du secret professionnel et à la sécurité des systèmes d'information des instances juridiques.",
+      "image": "https://www.franceinfo.fr/pictures/W6xtiFWojhVvHyW92y81qrs6H7Y/0x204:3921x2409/432x243/filters:format(jpg)/2026/12/26/6b3004ac0d40e489500070.jpg"
+    },
+    {
+      "titre": "A Paris, 28 personnes interpellées après des dégradations lors de « manifestations sauvages », annonce la Préfecture de police",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html",
+      "source": "Le Monde",
+      "date": "2026-12-26T19:09:50+01:00",
+      "resume": "Vingt-huit personnes ont été interpellées à Paris après des dégradations commises lors de manifestations sauvages. Selon la Préfecture de police, des appels à troubler l'ordre public circulaient depuis plusieurs jours sur les réseaux sociaux afin d'organiser ces rassemblements non déclarés.",
+      "contexte": "Les manifestations non autorisées et les appels anonymes relayés en ligne compliquent la tâche des forces de l'ordre pour anticiper les débordements et sécuriser l'espace public. L'usage des réseaux sociaux pour mobiliser rapidement des contestataires est devenu une pratique courante, entraînant une adaptation des stratégies de maintien de l'ordre dans les grandes agglomérations.",
+      "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/314e68c_upload-1-cfgmolza4emd-frame-977.jpg"
+    },
+    {
+      "titre": "Enquête ouverte, battue organisée, téléphone et trottinette retrouvés... Ce que l'on sait de la disparition de Joy, une adolescente de 15 ans, en Meurthe-et-Moselle",
       "lien": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-26T13:13:07+01:00",
-      "resume": "Une adolescente de 15 ans nommée Joy a quitté son domicile de Bauzemont, près de Nancy en Meurthe-et-Moselle, dans la nuit de mercredi à jeudi. Ses parents ont signalé sa disparition jeudi matin, ce qui a conduit à l'ouverture d'une enquête pour disparition inquiétante. Une battue a également été organisée et sa trottinette a été retrouvée.",
-      "contexte": "Les premières heures d'une disparition inquiétante sont cruciales pour les enquêteurs, qui mobilisent rapidement les forces de l'ordre et organisent des battues citoyennes pour ratisser la zone. L'objectif est de retrouver des indices ou la personne saine et sauve le plus rapidement possible. Les enquêtes de ce type s'attachent à analyser l'entourage et les derniers mouvements de la personne disparue.",
+      "date": "2026-12-26T19:07:38+01:00",
+      "resume": "Une adolescente de 15 ans prénommée Joy a disparu dans la nuit de mercredi à jeudi après avoir quitté son domicile de Bauzemont, en Meurthe-et-Moselle, près de Nancy. Ses parents ont signalé son absence jeudi matin, menant à l'ouverture d'une enquête pour disparition inquiétante, à l'organisation d'une battue et à la découverte de son téléphone ainsi que de sa trottinette.",
+      "contexte": "La mobilisation rapide des proches et des autorités, matérialisée par des battues et des signalements publics, constitue une phase déterminante dans les premières heures d'une enquête pour disparition de mineur. Les investigations s'attachent généralement à exploiter les indices matériels laissés sur place, tels que les téléphones portables, pour retracer les derniers mouvements de la personne recherchée.",
       "image": "https://www.franceinfo.fr/pictures/DybG25CowuBfjkxp_Lqcbs48OvA/0x0:4591x2582/432x243/filters:format(jpg)/2026/12/26/6b2fa99330928457943991.jpg"
     },
     {
-      "titre": "Renault immobilise plus de 1 100 Alpine A390, un défaut faisant courir un risque d’incendie du moteur",
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html",
+      "titre": "Rencontre avec Mick Herron, auteur de la saga « Slow Horses » : « Ce qui m’intéresse vraiment, c’est l’échec »",
+      "lien": "https://www.lemonde.fr/livres/article/2026/12/26/rencontre-avec-mick-herron-auteur-de-la-saga-slow-horses-ce-qui-m-interesse-vraiment-c-est-l-echec_6825518_3260.html",
       "source": "Le Monde",
-      "date": "2026-12-26T13:06:23+01:00",
-      "resume": "Le constructeur automobile Renault a immobilisé plus de 1 100 exemplaires du modèle Alpine A390 en raison d'un défaut technique faisant courir un risque d'incendie du moteur. Les propriétaires de ces véhicules électriques à quatre roues motrices ont été prévenus jeudi et vendredi. L'entreprise a déclaré chercher des solutions pour les personnes concernées malgré la période des fêtes.",
-      "contexte": "Dans l'industrie automobile, la découverte d'un risque grave pour la sécurité comme un départ de feu entraîne systématiquement le rappel ou l'immobilisation préventive des véhicules concernés. Pour les constructeurs, ces situations génèrent des coûts importants et nécessitent une communication rapide afin de préserver la confiance des clients. Ce type de procédure est devenu fréquent avec la complexification des nouveaux modèles électriques.",
-      "image": "https://img.lemde.fr/2026/10/01/404/0/7850/3925/644/322/60/0/13fa393_upload-1-eoloakedjqwv-000-48bv4qw.jpg"
+      "date": "2026-12-26T19:00:01+01:00",
+      "resume": "Le romancier britannique Mick Herron, auteur de la série de livres à succès « Slow Horses », s'est confié dans un entretien sur son goût prononcé pour l'exploration de l'échec à travers ses personnages. Il met de nouveau en scène cette thématique dans son nouvel ouvrage intitulé « Les Heures secrètes ».",
+      "contexte": "L'adaptation audiovisuelle de romans d'espionnage contemporains connaît un attrait marqué auprès du public, renouvelant les codes du genre en mettant en avant des protagonistes atypiques ou marginalisés au sein des services secrets. Ce succès critique et commercial illustre la porosité croissante entre la littérature contemporaine et les grandes plateformes de streaming.",
+      "image": "https://img.lemde.fr/2026/12/22/138/0/533/266/644/322/60/0/cc95b3e_upload-1-ld8xhf70ttn5-bureau-233-bureau233-037278-001.jpg"
     },
     {
-      "titre": "\"Harry Potter\" : un retour à l'école des sorciers qui tient toutes ses promesses",
-      "lien": "https://www.franceinfo.fr/culture/series/harry-potter-un-retour-a-l-ecole-des-sorciers-qui-tient-toutes-ses-promesses_8344229.html#xtor=RSS-3-[lestitres]",
+      "titre": "Le plaidoyer de Dominique Sopo pour replacer la lutte contre le racisme au cœur des préoccupations politiques",
+      "lien": "https://www.lemonde.fr/idees/article/2026/12/26/le-plaidoyer-de-dominique-sopo-pour-replacer-la-lutte-contre-le-racisme-au-c-ur-des-preoccupations-politiques_6825519_3232.html",
+      "source": "Le Monde",
+      "date": "2026-12-26T19:00:01+01:00",
+      "resume": "Dominique Sopo, président de SOS Racisme, publie un plaidoyer intitulé « Le racisme tue toujours » pour replacer la lutte contre le racisme au centre du débat politique. Il met en garde contre les ravages de la banalisation de ce fléau et pointe du doigt l'« altérophobie » véhiculée par l'extrême droite.",
+      "contexte": "Les questions mémorielles et les débats sur le racisme occupent une place récurrente dans le paysage politique et médiatique, particulièrement à l'approche de échéances électorales ou lors de la publication d'ouvrages militants. Les associations de défense des droits humains cherchent régulièrement à alerter sur la montée des discriminations dans le discours public.",
+      "image": "https://img.lemde.fr/2026/12/22/160/0/1920/960/644/322/60/0/81d28d4_upload-1-2c29q2yss7uq-le-racisme-tue-toujours.jpg"
+    },
+    {
+      "titre": "Luka toujours introuvable : \"on est convaincus qu'il est vivant\", les recherches se poursuivent deux semaines après sa disparition",
+      "lien": "https://france3-regions.franceinfo.fr/grand-est/bas-rhin/strasbourg-0/luka-toujours-introuvable-on-est-convaincus-qu-il-est-vivant-les-recherches-se-poursuivent-deux-semaines-apres-sa-disparition-3471830.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-26T12:57:21+01:00",
-      "resume": "Les deux premiers épisodes de la série \"Harry Potter\" marquent un retour réussi à Poudlard. Ils bénéficient d'un casting convaincant et d'une mise en scène soignée qui respectent l'œuvre littéraire originale.",
-      "contexte": "L'adaptation d'œuvres littéraires à succès en séries télévisées est devenue une stratégie majeure pour les studios et les plateformes de streaming, qui cherchent à capitaliser sur une communauté de fans déjà existante. Le défi principal réside dans la capacité à retranscrire fidèlement l'univers tout en apportant une proposition artistique renouvelée pour séduire un large public. Un bon accueil critique initial est souvent déterminant pour le succès sur le long terme de ce type de franchise.",
-      "image": "https://www.franceinfo.fr/pictures/jPStq44icuYzVZUoF1IrINpXiaU/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/25/6b2e4f973cedb942133412.jpg"
+      "date": "2026-12-26T18:51:22+01:00",
+      "resume": "Les recherches se poursuivent pour retrouver Luka Gaugein, un étudiant strasbourgeois de 21 ans porté disparu depuis deux semaines après avoir été aperçu pour la dernière fois dans une discothèque à Kehl, en Allemagne, dans la nuit du 11 au 12 décembre. Malgré le temps écoulé, ses proches maintiennent leur mobilisation citoyenne et les investigations ont été étendues vers la ville de Karlsruhe ce samedi 26 décembre.",
+      "contexte": "La disparition de jeunes adultes après des soirées festives donne souvent lieu à d'importants élans de solidarité et à des mobilisations sur les réseaux sociaux pour épauler le travail des forces de police. L'élargissement de la zone de recherche géographique traduit la persistance des efforts pour explorer toutes les pistes disponibles après plusieurs jours sans signalement avéré.",
+      "image": "https://www.franceinfo.fr/pictures/COwyYaTisH4FIh_k1mkT5jPPHGQ/432x243/filters:format(jpg)/2026/12/26/6b2ffb09acb49790640647.jpg"
     },
     {
-      "titre": "Pérou, Equateur, Paraguay, Bolivie... L'Amérique latine frappée par des intempéries meurtrières aggravées par le phénomène El Niño",
-      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-perou-equateur-paraguay-bolivie-l-amerique-latine-frappee-par-des-intemperies-meurtrieres-aggravees-par-le-phenomene-el-nino_8345024.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-26T12:52:13+01:00",
-      "resume": "L'Amérique latine est frappée par des intempéries meurtrières aggravées par le phénomène climatique El Niño, touchant notamment le Pérou, l'Équateur, le Paraguay et la Bolivie avec des pluies diluviennes, des inondations et des glissements de terrain ayant fait plus d'une centaine de morts. En parallèle, la Colombie fait face depuis début décembre à des records historiques de chaleur, de sécheresse et d'incendies. Ces perturbations climatiques liées à El Niño font craindre aux autorités locales des baisses de précipitations prolongées.",
-      "contexte": "Le phénomène climatique El Niño se caractérise par un réchauffement des eaux de surface dans le Pacifique tropical, ce qui perturbe les régimes météorologiques à l'échelle mondiale. En Amérique du Sud, il provoque traditionnellement des sécheresses extrêmes dans certaines régions et des précipitations torrentielles dans d'autres. Ces événements extrêmes posent des défis majeurs pour la gestion des risques naturels, l'agriculture et l'approvisionnement en eau des populations.",
-      "image": "https://www.franceinfo.fr/pictures/r8Xr2ttFGalHR4AP5yMD_QxJEL8/0x0:5640x3172/432x243/filters:format(jpg)/2026/12/26/6b2f94232d62f394704816.jpg"
-    },
-    {
-      "titre": "La justice demande le blocage du site \"Où va ma France ?\" en raison de son contenu provoquant \"à la haine et à la discrimination raciale\"",
-      "lien": "https://www.franceinfo.fr/societe/racisme/la-justice-demande-le-blocage-du-site-ou-va-ma-france-en-raison-de-son-contenu-provoquant-a-la-haine-et-a-la-discrimination-raciale_8345162.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-26T12:51:55+01:00",
-      "resume": "La justice française demande le blocage du site internet \"Où va ma France ?\" en raison de son contenu jugé provocateur \"à la haine et à la discrimination raciale\". Selon la justice, le site utilise des indicateurs subjectifs et présente les étrangers résidant en France de manière extrêmement négative. L'administrateur du site a quant à lui dénoncé une décision de censure.",
-      "contexte": "La régulation des contenus en ligne et la lutte contre les discours de haine sur Internet font l'objet d'un cadre juridique strict en France, permettant aux autorités de bloquer ou de faire supprimer des sites jugés illégaux. Ces décisions soulignent régulièrement la tension juridique et politique entre la protection de l'ordre public et la liberté d'expression. Les administrateurs de plateformes visées invoquent souvent la censure pour contester ces mesures.",
-      "image": "https://www.franceinfo.fr/pictures/cBTrmqAWl2w4Koy5tGGezQAsM-s/0x0:4000x2250/432x243/filters:format(jpg)/2026/06/04/6a2164e372eee754008743.jpg"
-    },
-    {
-      "titre": "EN DIRECT, guerre en Ukraine : le bilan de l’attaque aérienne russe sur Kiev s’alourdit à un mort et 13 blessés",
-      "lien": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-aerienne-russe-sur-kiev-s-alourdit-a-un-mort-et-13-blesses_6823647_3210.html",
-      "source": "Le Monde · franceinfo",
-      "date": "2026-12-26T12:49:57+01:00",
-      "resume": "La Russie a mené des frappes aériennes sur l'Ukraine dès la fin de la trêve de Noël, provoquant des attaques à Kiev et Zaporijjia. Le bilan de l'attaque sur la capitale s'alourdit à au moins un ou deux morts et de nombreux blessés, tandis que les bombardements ont également coupé l'approvisionnement en eau dans une grande partie de la ville selon le maire Vitali Klitschko.",
-      "contexte": "Les frappes menées juste après la fin des périodes de cessez-le-feu ou de trêve illustrent la persistance du conflit armé en Ukraine et la stratégie de ciblage des infrastructures énergétiques et civiles par la Russie. Ces attaques visent généralement à affaiblir le moral de la population et à perturber les services essentiels en période hivernale. La défense antiaérienne ukrainienne reste mobilisée pour limiter les dégâts de ces bombardements massifs.",
-      "image": "https://img.lemde.fr/2026/12/26/219/0/5305/2652/644/322/60/0/819502f_ftp-1-zs5flj1divuz-afp-e3et29h.jpg"
-    },
-    {
-      "titre": "Retour sur la carrière de Stéphane Vilar à la créativité foisonnante avec des enregistrements inédits",
-      "lien": "https://www.franceinfo.fr/culture/musique/rock/retour-sur-la-carriere-de-stephane-vilar-a-la-creativite-foisonnante-avec-des-enregistrements-inedits_8333820.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-26T12:35:16+01:00",
-      "resume": "Stéphane Vilar, dont la carrière artistique entre musique et cinéma a connu une discrétion relative comparée à la notoriété de son père Jean Vilar, est décédé en 2022. Ses proches ont retrouvé des enregistrements inédits et ont publié cette année un double album regroupant ses différents projets créatifs.",
-      "contexte": "La valorisation posthume d'œuvres artistiques méconnues permet souvent de mettre en lumière des parcours singuliers restés dans l'ombre du grand public. La sortie d'enregistrements inédits s'inscrit dans une démarche de préservation du patrimoine culturel et familial. C'est un moyen pour les proches de faire découvrir la richesse d'une création artistique étouffée de son vivant par le manque de visibilité ou le poids d'un patronyme.",
-      "image": "https://www.franceinfo.fr/pictures/lo-BzLX6rhrj7cw2HnH1PCyyx-M/0x71:1000x633/432x243/filters:format(jpg)/2026/12/23/6b2bf9928dba3098568328.png"
-    },
-    {
-      "titre": "Le navire de guerre américain USS Hershel \"Woody\" Williams repéré au large de Cuba",
-      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba",
+      "titre": "La chanson de Noël la plus vendue au monde est... \"White Christmas\" !",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-chanson-de-no%C3%ABl-la-plus-vendue-au-monde-white-christmas-bing-crosby-irving-berlin-white-christmas-musique-culture-prime",
       "source": "France 24",
-      "date": "2026-12-26T12:07:21+01:00",
-      "resume": "Un navire de guerre américain, l'USS Hershel \"Woody\" Williams, a été repéré vendredi par les passagers d'un bateau de croisière au large de Cuba, à 12 kilomètres d'une plage située à dix heures de route de La Havane. Cette présence s'inscrit dans un contexte de multiplication des exercices militaires américains dans la région.",
-      "contexte": "La présence de navires militaires américains à proximité des côtes cubaines rappelle les tensions géopolitiques historiques et persistantes dans la mer des Caraïbes. Ces manœuvres et patrouilles sont souvent interprétées comme des démonstrations de force ou de dissuasion de la part de Washington. Les motifs précis de ces mouvements s'inscrivent généralement dans le cadre de stratégies de surveillance régionale.",
-      "image": "https://s.france24.com/media/display/05f0416a-0119-11f2-bbca-93f4f5b28d02/w:1024/p:16x9/2026-12-26T055813Z-1807321151-RC2BFPACF8Z6-RTRMADP-3-USA-DEFENCE-CUBA.jpg"
+      "date": "2026-12-26T18:38:57+01:00",
+      "resume": "Contrairement à une idée reçue très répandue attribuant ce record à Mariah Carey et son tube « All I Want For Christmas Is You », la chanson de Noël la plus vendue au monde demeure « White Christmas ».",
+      "contexte": "Les classements et les statistiques autour des chansons de fêtes de fin d'année rappellent l'impact culturel et commercial de certains standards de la musique pop et de jazz enregistrés au milieu du XXe siècle. Ces morceaux continuent de générer des revenus considérables et d'animer les playlists radiophoniques à chaque période de Noël.",
+      "image": "https://s.france24.com/media/display/775f6380-f88b-11f1-aaa4-b345180e84f4/w:1024/p:16x9/Miniature-White-Web.jpg"
     },
     {
-      "titre": "La Finlande suspecte la Russie d'une nouvelle violation de son espace aérien",
-      "lien": "https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html#xtor=RSS-3-[lestitres]",
+      "titre": "Suez visé par une cyberattaque, plusieurs sites du gestionnaire d'eau indisponibles en France",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suez-vise-par-une-cyberattaque-plusieurs-sites-du-gestionnaire-d-eau-indisponibles-en-france_8345384.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-26T12:03:05+01:00",
-      "resume": "Le ministère de la Défense finlandais a annoncé vendredi qu'un avion militaire russe était soupçonné d'avoir violé l'espace aérien du pays. L'incident se serait produit au large de Porvoo, dans le golfe de Finlande.",
-      "contexte": "Les violations suspectées de l'espace aérien par des appareils russes se sont multipliées ces dernières années dans la région de la Baltique et en Europe du Nord, sur fond de fortes tensions géopolitiques entre la Russie et les pays occidentaux. Ces incursions, réelles ou techniques, entraînent systématiquement le décollage d'avions de chasse pour intercepter et escorter l'appareil étranger. Depuis son adhésion à l'OTAN, la Finlande renforce particulièrement la surveillance de ses frontières aériennes.",
-      "image": "https://www.franceinfo.fr/pictures/OKd8Z7gE0jIaWRxZNK4NglHsRN0/0x6:1200x681/432x243/filters:format(jpg)/2026/12/26/6b2f61456cb8e591580961.jpg"
+      "date": "2026-12-26T18:35:35+01:00",
+      "resume": "Le groupe Suez fait l'objet d'une cyberattaque ayant entraîné l'indisponibilité d'au moins 27 sites internet de services d'eau en France. Des clients situés dans plusieurs municipalités, notamment à Toulouse, Orléans, Dunkerque, Valenciennes et Avignon, se trouvent concernés par ces perturbations.",
+      "contexte": "Les opérateurs d'infrastructures essentielles, incluant la gestion de l'eau et de l'énergie, constituent des cibles privilégiées pour les attaques informatiques en raison de l'impact direct de ces pannes sur la vie quotidienne des citoyens. Ces incidents soulignent les vulnérabilités persistantes des réseaux de services publics face aux menaces numériques.",
+      "image": "https://www.franceinfo.fr/pictures/uwJ9BCxxxJS-CzkqUKauxj4Hm7Q/0x0:5472x3078/432x243/filters:format(jpg)/2026/12/26/6b2ff876e7ef1422815893.jpg"
     },
     {
-      "titre": "Jay Duplass, cinéaste de la débrouille, signe son grand retour avec « The Baltimorons. Noël à Baltimore »",
-      "lien": "https://www.lemonde.fr/culture/article/2026/12/26/jay-duplass-cineaste-de-la-debrouille-signe-son-grand-retour-avec-the-baltimorons-noel-a-baltimore_6825493_3246.html",
-      "source": "Le Monde",
-      "date": "2026-12-26T12:00:12+01:00",
-      "resume": "Le cinéaste américain Jay Duplass, âgé de 53 ans et révélé dans les années 2000 pour ses films réalisés avec son frère Mark, revient avec un nouveau long-métrage intitulé « The Baltimorons. Noël à Baltimore ». Il s'agit de son premier film réalisé en solo à sortir en France.",
-      "contexte": "Le passage à la réalisation en solo pour des cinéastes issus du cinéma indépendant ou fonctionnant traditionnellement en duo marque souvent une nouvelle étape artistique dans leur carrière. Ce type de production permet d'explorer des registres personnels tout en bénéficiant de la reconnaissance acquise au fil des années. La sortie en France témoigne d'une distribution internationale pour ces œuvres d'auteur.",
-      "image": "https://img.lemde.fr/2026/12/16/313/0/3148/1574/644/322/60/0/86b7da3_upload-1-f8zlhwxffarq-afp-20261024-d4c4497-v1-highres-iplayrockycastwalksredcarpetatamericanfilminsti.jpg"
+      "titre": "Un jeune homme de 17 ans décédé lors d'une partie de chasse dans la Somme",
+      "lien": "https://france3-regions.franceinfo.fr/hauts-de-france/somme/un-jeune-homme-de-17-ans-decede-lors-d-une-partie-de-chasse-dans-la-somme-3471917.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-26T18:17:39+01:00",
+      "resume": "Un jeune homme de 17 ans a perdu la vie ce samedi 26 décembre dans la matinée lors d'une partie de chasse. Le drame s'est déroulé à Cannessières, près d'Oisement, dans le département de la Somme, et les pompiers dépêchés sur place n'ont pas pu réanimer la victime. Une enquête a été ouverte pour déterminer les circonstances exactes de l'accident.",
+      "contexte": "Les accidents survenant lors de parties de chasse relancent régulièrement le débat public sur la sécurité et la cohabitation dans les zones rurales en France. Des associations et des élus réclament périodiquement un renforcement des règles encadrant cette pratique pour limiter les risques corporels.",
+      "image": "https://www.franceinfo.fr/pictures/3D61q6bBb8pIbBX1xRNIf-hMFbE/432x243/filters:format(jpg)/2026/12/26/6b2ff381f0e09013360583.jpg"
+    },
+    {
+      "titre": "L'homme suspecté d'avoir défenestré deux bébés à Pantin mis en examen et écroué pour meurtre et tentatives de meurtre",
+      "lien": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_8345135.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo · Le Monde",
+      "date": "2026-12-26T18:14:10+01:00",
+      "resume": "Un homme de 48 ans a été mis en examen et placé en détention provisoire pour meurtre et tentatives de meurtre à la suite d'un drame survenu à Pantin. Il est soupçonné d'avoir tenté de projeter son ex-compagne par la fenêtre de leur appartement avant de s'en prendre à ses deux nourrissons jumeaux de trois mois, dont il n'est pas le père. L'un des bébés est décédé des suites de ses blessures mercredi soir, tandis que le second se trouvait toujours en soins intensifs, et le mis en cause encourt la réclusion criminelle à perpétuité.",
+      "contexte": "Les drames intrafamiliaux et les violences faites aux conjoints et aux enfants mobilisent de manière constante les services judiciaires et les associations de protection de l'enfance. Le traitement de ces affaires met en lumière la nécessité d'une prise en charge rapide des signaux de danger au sein des foyers pour prévenir les passages à l'acte mortels.",
+      "image": "https://www.franceinfo.fr/pictures/aV2Po2xbYNRJsOzZOQqxnfImjBA/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/26/6b2fc9197ac6c870420780.jpg"
     }
   ],
   "culture": [
@@ -249,114 +258,114 @@
   ],
   "quiz_jour": [
     {
-      "id": "6974bd186b",
+      "id": "7e1e02b777",
       "date": "2026-12-26",
       "type": "actu",
-      "question": "Dans quelle commune de Meurthe-et-Moselle l'adolescente prénommée Joy a-t-elle quitté son domicile avant sa disparition ?",
+      "question": "Quel réseau de transport en Île-de-France a vu la reprise de son trafic au sud de Paris repoussée à une date indéterminée suite à un incendie ?",
       "choix": [
-        "Toul",
-        "Nancy",
-        "Bauzemont",
-        "Lunéville"
-      ],
-      "reponse": 2,
-      "explication": "Joy a quitté son domicile situé à Bauzemont, près de Nancy, dans la nuit de mercredi à jeudi.",
-      "lien": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/DybG25CowuBfjkxp_Lqcbs48OvA/0x0:4591x2582/432x243/filters:format(jpg)/2026/12/26/6b2fa99330928457943991.jpg"
-    },
-    {
-      "id": "8fbbff5e25",
-      "date": "2026-12-26",
-      "type": "actu",
-      "question": "Quel constructeur automobile a dû immobiliser plus de 1 100 exemplaires du modèle Alpine A390 ?",
-      "choix": [
-        "Renault",
-        "Peugeot",
-        "DS Automobiles",
-        "Citroën"
-      ],
-      "reponse": 0,
-      "explication": "C'est le constructeur Renault qui a immobilisé ces véhicules en raison d'un risque d'incendie du moteur.",
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html",
-      "image": "https://img.lemde.fr/2026/10/01/404/0/7850/3925/644/322/60/0/13fa393_upload-1-eoloakedjqwv-000-48bv4qw.jpg"
-    },
-    {
-      "id": "142c92525f",
-      "date": "2026-12-26",
-      "type": "actu",
-      "question": "Quel phénomène climatique aggrave les intempéries meurtrières qui touchent actuellement l'Amérique latine ?",
-      "choix": [
-        "Vortex polaire",
-        "La Niña",
-        "El Niño",
-        "Canicule de l'Atlantique"
-      ],
-      "reponse": 2,
-      "explication": "Les intempéries et perturbations climatiques en Amérique latine sont aggravées par le phénomène El Niño.",
-      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-perou-equateur-paraguay-bolivie-l-amerique-latine-frappee-par-des-intemperies-meurtrieres-aggravees-par-le-phenomene-el-nino_8345024.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/r8Xr2ttFGalHR4AP5yMD_QxJEL8/0x0:5640x3172/432x243/filters:format(jpg)/2026/12/26/6b2f94232d62f394704816.jpg"
-    },
-    {
-      "id": "2b0746a4d5",
-      "date": "2026-12-26",
-      "type": "actu",
-      "question": "Pour quel motif la justice française a-t-elle demandé le blocage du site internet \"Où va ma France ?\" ?",
-      "choix": [
-        "Provocation à la haine et à la discrimination raciale",
-        "Diffusion de fausses informations médicales",
-        "Fraude fiscale et escroquerie",
-        "Contrefaçon et violation de droits d'auteur"
-      ],
-      "reponse": 0,
-      "explication": "Le site a été visé par une demande de blocage en raison de son contenu provoquant à la haine et à la discrimination raciale.",
-      "lien": "https://www.franceinfo.fr/societe/racisme/la-justice-demande-le-blocage-du-site-ou-va-ma-france-en-raison-de-son-contenu-provoquant-a-la-haine-et-a-la-discrimination-raciale_8345162.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/cBTrmqAWl2w4Koy5tGGezQAsM-s/0x0:4000x2250/432x243/filters:format(jpg)/2026/06/04/6a2164e372eee754008743.jpg"
-    },
-    {
-      "id": "b7ae16354d",
-      "date": "2026-12-26",
-      "type": "actu",
-      "question": "Quel pays a suspecté la Russie d'une nouvelle violation de son espace aérien au large de Porvoo ?",
-      "choix": [
-        "L'Estonie",
-        "La Finlande",
-        "La Suède",
-        "La Norvège"
+        "Le métro 1",
+        "Le RER B",
+        "Le RER A",
+        "Le Transilien N"
       ],
       "reponse": 1,
-      "explication": "C'est le ministère de la Défense finlandais qui a annoncé cet incident dans le golfe de Finlande.",
-      "lien": "https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/OKd8Z7gE0jIaWRxZNK4NglHsRN0/0x6:1200x681/432x243/filters:format(jpg)/2026/12/26/6b2f61456cb8e591580961.jpg"
+      "explication": "Le trafic du RER B, interrompu au sud de Paris à la suite d'un incendie, a vu sa reprise repoussée à une date indéterminée.",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/26/la-reprise-du-trafic-du-rer-b-interrompu-au-sud-de-paris-apres-un-incendie-repoussee-a-une-date-indeterminee_6825521_3234.html",
+      "image": "https://img.lemde.fr/2025/07/30/108/0/6000/3000/644/322/60/0/4c7934d_ftp-import-images-1-5i2fvw3wzxud-5531908-01-06.jpg"
     },
     {
-      "id": "a9259c5fd0",
+      "id": "f5dce26aca",
       "date": "2026-12-26",
-      "type": "culture",
-      "question": "Qu'est-ce que le « blob », cet organisme qui peut s'étendre sur plusieurs mètres carrés ?",
+      "type": "actu",
+      "question": "Quel cabinet d'avocats, comptant notamment Nicolas Sarkozy et François Bayrou parmi ses clients, a été victime d'une cyberattaque ?",
       "choix": [
-        "Un organisme unicellulaire géant",
-        "Une algue marine primitive",
-        "Un champignon géant vénéneux",
-        "Une bactérie multicellulaire"
+        "Darrois Villey Maillot Brochier",
+        "Bredin Prat",
+        "Gide Loyrette Nouel",
+        "Cleary Gottlieb"
       ],
       "reponse": 0,
-      "explication": "Le blob est un organisme unicellulaire géant appartenant aux mycétozoaires, dépourvu de cerveau mais capable de se déplacer et d'apprendre.",
+      "explication": "Il s'agit du cabinet Darrois Villey Maillot Brochier, spécialisé en droit des affaires.",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cabinet-d-avocat-de-nicolas-sarkozy-francois-bayrou-ou-pavel-durov-victime-d-une-cyberattaque_8345423.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/W6xtiFWojhVvHyW92y81qrs6H7Y/0x204:3921x2409/432x243/filters:format(jpg)/2026/12/26/6b3004ac0d40e489500070.jpg"
+    },
+    {
+      "id": "f4f5a3ef65",
+      "date": "2026-12-26",
+      "type": "actu",
+      "question": "Quelle chanson détient le record de la chanson de Noël la plus vendue au monde, devançant le tube de Mariah Carey ?",
+      "choix": [
+        "Jingle Bell Rock",
+        "Last Christmas",
+        "White Christmas",
+        "All I Want For Christmas Is You"
+      ],
+      "reponse": 2,
+      "explication": "Contrairement à l'idée reçue concernant Mariah Carey, c'est le titre « White Christmas » qui est la chanson de Noël la plus vendue au monde.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-chanson-de-no%C3%ABl-la-plus-vendue-au-monde-white-christmas-bing-crosby-irving-berlin-white-christmas-musique-culture-prime",
+      "image": "https://s.france24.com/media/display/775f6380-f88b-11f1-aaa4-b345180e84f4/w:1024/p:16x9/Miniature-White-Web.jpg"
+    },
+    {
+      "id": "ae3631650c",
+      "date": "2026-12-26",
+      "type": "actu",
+      "question": "Quel groupe gestionnaire d'eau a été visé par une cyberattaque rendant indisponibles plusieurs de ses sites en France ?",
+      "choix": [
+        "Suez",
+        "Eau de Paris",
+        "Veolia",
+        "SAUR"
+      ],
+      "reponse": 0,
+      "explication": "Le groupe Suez a fait l'objet d'une cyberattaque entraînant l'indisponibilité d'au moins 27 sites internet de services d'eau.",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suez-vise-par-une-cyberattaque-plusieurs-sites-du-gestionnaire-d-eau-indisponibles-en-france_8345384.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/uwJ9BCxxxJS-CzkqUKauxj4Hm7Q/0x0:5472x3078/432x243/filters:format(jpg)/2026/12/26/6b2ff876e7ef1422815893.jpg"
+    },
+    {
+      "id": "e462394a03",
+      "date": "2026-12-26",
+      "type": "actu",
+      "question": "À Pantin, un homme a été mis en examen après un drame impliquant des nourrissons. Quel est le lien de parenté indiqué avec ces bébés ?",
+      "choix": [
+        "Il est leur grand-père",
+        "Il est leur père biologique",
+        "Il n'est pas leur père",
+        "Il est leur oncle"
+      ],
+      "reponse": 2,
+      "explication": "L'article précise que le suspect n'est pas le père des deux nourrissons jumeaux de trois mois.",
+      "lien": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_8345135.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/aV2Po2xbYNRJsOzZOQqxnfImjBA/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/26/6b2fc9197ac6c870420780.jpg"
+    },
+    {
+      "id": "47a600e4dc",
+      "date": "2026-12-26",
+      "type": "culture",
+      "question": "Qu'est-ce que le 'blob', organisme qui intrigue les scientifiques ?",
+      "choix": [
+        "Un champignon vénéneux géant",
+        "Un organisme unicellulaire géant sans cerveau",
+        "Une algue marine bioluminescente",
+        "Une bactérie résistante aux radiations"
+      ],
+      "reponse": 1,
+      "explication": "Le blob est un organisme unicellulaire géant appartenant aux mycétozoaires, totalement dépourvu de cerveau mais capable de se déplacer et mémoriser.",
       "lien": "",
       "image": ""
     },
     {
-      "id": "fdf7ab0551",
+      "id": "d0ae2af7e7",
       "date": "2026-12-26",
       "type": "culture",
-      "question": "Dans quel roman célèbre Georges Perec a-t-il utilisé le lipogramme en s'interdisant l'emploi de la lettre « e » ?",
+      "question": "Quel auteur a écrit le roman « La Disparition » entièrement sans utiliser la lettre 'e', illustrant le concept de l'Oulipo ?",
       "choix": [
-        "W ou le Souvenir d'enfance",
-        "La Disparition",
-        "Les Choses",
-        "La Vie mode d'emploi"
+        "Albert Camus",
+        "Raymond Queneau",
+        "François Le Lionnais",
+        "Georges Perec"
       ],
-      "reponse": 1,
-      "explication": "Georges Perec a réalisé l'exemple le plus célèbre de lipogramme avec son roman La Disparition, rédigé sans la lettre « e ».",
+      "reponse": 3,
+      "explication": "Georges Perec a réalisé l'exemple le plus célèbre de lipogramme avec son roman La Disparition, rédigé intégralement sans la lettre « e ».",
       "lien": "",
       "image": ""
     }

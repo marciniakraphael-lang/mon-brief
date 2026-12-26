@@ -1,118 +1,6 @@
 {
   "questions": [
     {
-      "id": "ca05e5dabe",
-      "date": "2026-11-08",
-      "type": "actu",
-      "question": "Combien de drones et de missiles ont visé Kiev lors de la vaste vague de frappes russes de début novembre ?",
-      "choix": [
-        "100 drones et 20 missiles",
-        "172 drones et 36 missiles",
-        "250 drones et 50 missiles",
-        "72 drones et 16 missiles"
-      ],
-      "reponse": 1,
-      "explication": "La capitale ukrainienne a été la cible de 172 drones et 36 missiles, endommageant gravement les installations énergétiques.",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-kiev-visee-par-172-drones-et-36-missiles_8273060.html#xtor=RSS-3-%5Bgeneral%5D",
-      "image": "https://www.franceinfo.fr/pictures/c2L2TSQe8n0a4X6svqjSYpA5D9k/30x0:1505x830/432x243/filters:format(jpg)/2026/11/08/6af0213cdaf28716358702.jpg"
-    },
-    {
-      "id": "0bf4408655",
-      "date": "2026-11-08",
-      "type": "actu",
-      "question": "Comment le Premier ministre Donald Tusk a-t-il qualifié la fusillade survenue à Cracovie en novembre ?",
-      "choix": [
-        "Une mutinerie armée",
-        "Un règlement de comptes entre gangs",
-        "Un accident tragique",
-        "Un acte de terrorisme"
-      ],
-      "reponse": 3,
-      "explication": "Le Premier ministre polonais Donald Tusk a qualifié cette fusillade meurtrière d'acte de terrorisme, le tireur présentant une fascination pour l'extrême droite.",
-      "lien": "https://www.franceinfo.fr/faits-divers/police/fusillade-a-cracovie-donald-tusk-denonce-un-acte-de-terrorisme_8273030.html#xtor=RSS-3-%5Bgeneral%5D",
-      "image": "https://www.franceinfo.fr/pictures/yK8qx1Nubele5p4_DfAUPPEP2fI/37x0:1498x822/432x243/filters:format(jpg)/2026/11/08/6af019b0435cf840035193.jpg"
-    },
-    {
-      "id": "072ac40a87",
-      "date": "2026-11-08",
-      "type": "actu",
-      "question": "Dans quel pays d'Amérique latine le pape Léon XIV a-t-il achevé la première étape de son voyage avant de s'envoler pour l'Argentine ?",
-      "choix": [
-        "L'Uruguay",
-        "Le Paraguay",
-        "Le Chili",
-        "Le Brésil"
-      ],
-      "reponse": 0,
-      "explication": "Le pape Léon XIV a conclu la première étape de sa tournée sud-américaine en Uruguay, notamment en visitant un quartier de Montevideo.",
-      "lien": "https://www.lemonde.fr/international/article/2026/11/08/leon-xiv-en-uruguay-mariage-pauvrete-ia-et-mate-le-pape-clot-la-premiere-etape-de-son-voyage-en-amerique-latine_6808409_3210.html",
-      "image": "https://img.lemde.fr/2026/11/08/720/0/8640/4320/644/322/60/0/06a171d_ftp-1-eylbqlsogfc3-3cbd076f67f6465981cbaa1c694fc6b8-1-c47a263bf189475b967b77c2dc61644b.jpg"
-    },
-    {
-      "id": "7a892e4dd3",
-      "date": "2026-11-08",
-      "type": "culture",
-      "question": "Quel économiste du XVIIIe siècle a popularisé le concept de la « main invisible » ?",
-      "choix": [
-        "David Ricardo",
-        "Karl Marx",
-        "John Maynard Keynes",
-        "Adam Smith"
-      ],
-      "reponse": 3,
-      "explication": "Adam Smith a popularisé la main invisible pour illustrer comment l'intérêt personnel peut involontairement contribuer au bien-être de la collectivité.",
-      "lien": "",
-      "image": ""
-    },
-    {
-      "id": "dc4f297a95",
-      "date": "2026-11-08",
-      "type": "culture",
-      "question": "Quelle est la durée générale du délai de rétractation pour un achat à distance en France ?",
-      "choix": [
-        "14 jours",
-        "48 heures",
-        "30 jours",
-        "7 jours"
-      ],
-      "reponse": 0,
-      "explication": "Le droit de rétractation pour les achats à distance ou hors établissement est généralement fixé à quatorze jours calendaires.",
-      "lien": "",
-      "image": ""
-    },
-    {
-      "id": "e874ae1d37",
-      "date": "2026-11-08",
-      "type": "actu",
-      "question": "Quelle mesure incitative le gouvernement maltais propose-t-il pour réduire la saturation des routes ?",
-      "choix": [
-        "Un accès gratuit aux transports en commun",
-        "Une taxe sur les nouveaux véhicules",
-        "La suppression des places de parking en centre-ville",
-        "Une aide financière de 25 000 euros"
-      ],
-      "reponse": 3,
-      "explication": "Le gouvernement maltais propose 25 000 euros aux automobilistes qui acceptent d'abandonner leur voiture pour au moins cinq ans.",
-      "lien": "https://www.franceinfo.fr/economie/automobile/25-000-euros-pour-arreter-de-conduire_8266292.html#xtor=RSS-3-%5Bgeneral%5D",
-      "image": "https://www.franceinfo.fr/pictures/ERZYncExAKHGuqwnNVwIB8VqhMQ/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/11/03/6aea14af0dd84213448250.png"
-    },
-    {
-      "id": "b9ea4428bc",
-      "date": "2026-11-08",
-      "type": "actu",
-      "question": "Quelle règle est rappelée pour les conducteurs d'autocars afin de limiter les risques liés à la somnolence ?",
-      "choix": [
-        "Interdiction de rouler après 22h",
-        "Interdiction de rouler plus de 4h30 sans pause",
-        "Limitation de vitesse stricte à 80 km/h",
-        "Obligation d'avoir un second conducteur à bord"
-      ],
-      "reponse": 1,
-      "explication": "Le texte précise qu'il est interdit aux conducteurs de rouler plus de quatre heures et demie sans pause pour limiter la somnolence.",
-      "lien": "https://www.franceinfo.fr/faits-divers/accident/accident-mortel-dans-l-ain-quelles-sont-les-obligations-des-conducteurs-et-des-passagers-a-bord-des-autocars_8272445.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/bbobLbfk0tpDkFMpJrgJsvzq8QE/0x208:4000x2458/432x243/filters:format(jpg)/2026/11/07/6aef590f9119e648169524.jpg"
-    },
-    {
       "id": "42b241dcd1",
       "date": "2026-11-08",
       "type": "actu",
@@ -9597,6 +9485,118 @@
       ],
       "reponse": 1,
       "explication": "Georges Perec a réalisé l'exemple le plus célèbre de lipogramme avec son roman La Disparition, rédigé sans la lettre « e ».",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "7e1e02b777",
+      "date": "2026-12-26",
+      "type": "actu",
+      "question": "Quel réseau de transport en Île-de-France a vu la reprise de son trafic au sud de Paris repoussée à une date indéterminée suite à un incendie ?",
+      "choix": [
+        "Le métro 1",
+        "Le RER B",
+        "Le RER A",
+        "Le Transilien N"
+      ],
+      "reponse": 1,
+      "explication": "Le trafic du RER B, interrompu au sud de Paris à la suite d'un incendie, a vu sa reprise repoussée à une date indéterminée.",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/26/la-reprise-du-trafic-du-rer-b-interrompu-au-sud-de-paris-apres-un-incendie-repoussee-a-une-date-indeterminee_6825521_3234.html",
+      "image": "https://img.lemde.fr/2025/07/30/108/0/6000/3000/644/322/60/0/4c7934d_ftp-import-images-1-5i2fvw3wzxud-5531908-01-06.jpg"
+    },
+    {
+      "id": "f5dce26aca",
+      "date": "2026-12-26",
+      "type": "actu",
+      "question": "Quel cabinet d'avocats, comptant notamment Nicolas Sarkozy et François Bayrou parmi ses clients, a été victime d'une cyberattaque ?",
+      "choix": [
+        "Darrois Villey Maillot Brochier",
+        "Bredin Prat",
+        "Gide Loyrette Nouel",
+        "Cleary Gottlieb"
+      ],
+      "reponse": 0,
+      "explication": "Il s'agit du cabinet Darrois Villey Maillot Brochier, spécialisé en droit des affaires.",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cabinet-d-avocat-de-nicolas-sarkozy-francois-bayrou-ou-pavel-durov-victime-d-une-cyberattaque_8345423.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/W6xtiFWojhVvHyW92y81qrs6H7Y/0x204:3921x2409/432x243/filters:format(jpg)/2026/12/26/6b3004ac0d40e489500070.jpg"
+    },
+    {
+      "id": "f4f5a3ef65",
+      "date": "2026-12-26",
+      "type": "actu",
+      "question": "Quelle chanson détient le record de la chanson de Noël la plus vendue au monde, devançant le tube de Mariah Carey ?",
+      "choix": [
+        "Jingle Bell Rock",
+        "Last Christmas",
+        "White Christmas",
+        "All I Want For Christmas Is You"
+      ],
+      "reponse": 2,
+      "explication": "Contrairement à l'idée reçue concernant Mariah Carey, c'est le titre « White Christmas » qui est la chanson de Noël la plus vendue au monde.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-chanson-de-no%C3%ABl-la-plus-vendue-au-monde-white-christmas-bing-crosby-irving-berlin-white-christmas-musique-culture-prime",
+      "image": "https://s.france24.com/media/display/775f6380-f88b-11f1-aaa4-b345180e84f4/w:1024/p:16x9/Miniature-White-Web.jpg"
+    },
+    {
+      "id": "ae3631650c",
+      "date": "2026-12-26",
+      "type": "actu",
+      "question": "Quel groupe gestionnaire d'eau a été visé par une cyberattaque rendant indisponibles plusieurs de ses sites en France ?",
+      "choix": [
+        "Suez",
+        "Eau de Paris",
+        "Veolia",
+        "SAUR"
+      ],
+      "reponse": 0,
+      "explication": "Le groupe Suez a fait l'objet d'une cyberattaque entraînant l'indisponibilité d'au moins 27 sites internet de services d'eau.",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suez-vise-par-une-cyberattaque-plusieurs-sites-du-gestionnaire-d-eau-indisponibles-en-france_8345384.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/uwJ9BCxxxJS-CzkqUKauxj4Hm7Q/0x0:5472x3078/432x243/filters:format(jpg)/2026/12/26/6b2ff876e7ef1422815893.jpg"
+    },
+    {
+      "id": "e462394a03",
+      "date": "2026-12-26",
+      "type": "actu",
+      "question": "À Pantin, un homme a été mis en examen après un drame impliquant des nourrissons. Quel est le lien de parenté indiqué avec ces bébés ?",
+      "choix": [
+        "Il est leur grand-père",
+        "Il est leur père biologique",
+        "Il n'est pas leur père",
+        "Il est leur oncle"
+      ],
+      "reponse": 2,
+      "explication": "L'article précise que le suspect n'est pas le père des deux nourrissons jumeaux de trois mois.",
+      "lien": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_8345135.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/aV2Po2xbYNRJsOzZOQqxnfImjBA/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/26/6b2fc9197ac6c870420780.jpg"
+    },
+    {
+      "id": "47a600e4dc",
+      "date": "2026-12-26",
+      "type": "culture",
+      "question": "Qu'est-ce que le 'blob', organisme qui intrigue les scientifiques ?",
+      "choix": [
+        "Un champignon vénéneux géant",
+        "Un organisme unicellulaire géant sans cerveau",
+        "Une algue marine bioluminescente",
+        "Une bactérie résistante aux radiations"
+      ],
+      "reponse": 1,
+      "explication": "Le blob est un organisme unicellulaire géant appartenant aux mycétozoaires, totalement dépourvu de cerveau mais capable de se déplacer et mémoriser.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "d0ae2af7e7",
+      "date": "2026-12-26",
+      "type": "culture",
+      "question": "Quel auteur a écrit le roman « La Disparition » entièrement sans utiliser la lettre 'e', illustrant le concept de l'Oulipo ?",
+      "choix": [
+        "Albert Camus",
+        "Raymond Queneau",
+        "François Le Lionnais",
+        "Georges Perec"
+      ],
+      "reponse": 3,
+      "explication": "Georges Perec a réalisé l'exemple le plus célèbre de lipogramme avec son roman La Disparition, rédigé intégralement sans la lettre « e ».",
       "lien": "",
       "image": ""
     }
