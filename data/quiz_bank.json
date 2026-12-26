@@ -1,113 +1,6 @@
 {
   "questions": [
     {
-      "id": "c956a59663",
-      "date": "2026-11-07",
-      "type": "actu",
-      "question": "En Israël, quelle figure de l'opposition a été chargée par la présidence de former le nouveau gouvernement ?",
-      "choix": [
-        "Naftali Bennett",
-        "Yaïr Lapid",
-        "Benny Gantz",
-        "Gadi Eisenkot"
-      ],
-      "reponse": 3,
-      "explication": "Gadi Eisenkot, ancien chef d'état-major et opposant à Benyamin Nétanyahou, a été formellement chargé de réunir une majorité à la Knesset.",
-      "lien": "https://www.franceinfo.fr/monde/israel/en-israel-le-chef-de-l-opposition-a-benyamin-netanyahou-gadi-eisenkot-sera-charge-dimanche-de-former-le-prochain-gouvernement-annonce-la-presidence_8272685.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "88d8d84208",
-      "date": "2026-11-07",
-      "type": "actu",
-      "question": "À quelle personnalité du monde du sport Donald Trump a-t-il proposé le poste de porte-parole de la Maison Blanche ?",
-      "choix": [
-        "Conor McGregor",
-        "Joe Rogan",
-        "Dana White",
-        "Vince McMahon"
-      ],
-      "reponse": 2,
-      "explication": "Donald Trump a proposé ce rôle stratégique de communication à Dana White, l'actuel dirigeant de l'organisation de MMA Ultimate Fighting Championship (UFC).",
-      "lien": "https://www.franceinfo.fr/monde/usa/donald-trump-propose-le-poste-de-porte-parole-de-la-maison-blanche-a-dana-white-patron-d-une-federation-de-mma_8272667.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "ce8a3687cc",
-      "date": "2026-11-07",
-      "type": "actu",
-      "question": "Quel type de matériel a été dérobé sur plus de 500 kilomètres dans des centrales photovoltaïques du Sud-Ouest de la France ?",
-      "choix": [
-        "Des panneaux de silicium",
-        "Des batteries de stockage",
-        "Des câbles de cuivre",
-        "Des structures en aluminium"
-      ],
-      "reponse": 2,
-      "explication": "Le réseau criminel démantelé ciblait les câbles de cuivre des parcs solaires, causant un préjudice d'environ un million d'euros.",
-      "lien": "https://www.franceinfo.fr/france/nouvelle-aquitaine/gironde/cette-recrudescence-des-vols-impacte-la-production-des-parcs-500-km-de-cables-de-cuivre-derobes-dans-une-centrale-photovoltaique_8272673.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-      "id": "fb9764823a",
-      "date": "2026-11-07",
-      "type": "culture",
-      "question": "Quel roman policier de Charles Dickens est resté inachevé en raison de la mort soudaine de l'auteur ?",
-      "choix": [
-        "Le Mystère d'Edwin Drood",
-        "Un chant de Noël",
-        "De grandes espérances",
-        "La Maison d'Âpre-Vent"
-      ],
-      "reponse": 0,
-      "explication": "Charles Dickens est mort avant d'achever « Le Mystère d'Edwin Drood », laissant l'intrigue et l'identité du coupable à jamais irrésolues.",
-      "lien": ""
-    },
-    {
-      "id": "3b7e6215da",
-      "date": "2026-11-07",
-      "type": "culture",
-      "question": "De quel territoire l'imposteur George Psalmanazar s'est-il fait passer pour un autochtone au début du XVIIIe siècle ?",
-      "choix": [
-        "Madagascar",
-        "L'île de Java",
-        "L'île de Formose",
-        "L'île de Pâques"
-      ],
-      "reponse": 2,
-      "explication": "George Psalmanazar a trompé les intellectuels britanniques en prétendant venir de l'île de Formose (l'actuelle Taïwan) et en inventant sa propre langue et ses coutumes.",
-      "lien": ""
-    },
-    {
-      "id": "cac62b43c5",
-      "date": "2026-11-08",
-      "type": "actu",
-      "question": "Quel navigateur a remporté la Route du Rhum 2026 en s'emparant du record de l'épreuve ?",
-      "choix": [
-        "Armel Le Cléac'h",
-        "François Gabart",
-        "Charles Caudrelier",
-        "Tom Laperche"
-      ],
-      "reponse": 3,
-      "explication": "À 29 ans, Tom Laperche a remporté la Route du Rhum 2026 à bord de son trimaran SVR-Lazartigue, battant le record de Charles Caudrelier.",
-      "lien": "https://www.franceinfo.fr/sports/voile/route-du-rhum/tom-laperche-remporte-la-route-du-rhum-2026-et-s-empare-du-record-de-l-epreuve_8272415.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/7V2hpGeXz0jDmSd4eSD5dlfS3lM/0x32:1024x608/432x243/filters:format(jpg)/2026/11/08/6af011b4b9beb688787247.jpg"
-    },
-    {
-      "id": "0a7c878c7d",
-      "date": "2026-11-08",
-      "type": "actu",
-      "question": "Quelle est la position du ministre de l'Éducation nationale Édouard Geffray face aux contestations des lycéens et étudiants ?",
-      "choix": [
-        "Il a annulé les épreuves du baccalauréat.",
-        "Il a supprimé la plateforme Parcoursup.",
-        "Il a démissionné de ses fonctions.",
-        "Il a exclu de modifier le calendrier des épreuves du baccalauréat."
-      ],
-      "reponse": 3,
-      "explication": "Malgré les mobilisations et les blocages, le ministre a exclu de modifier le calendrier du bac tout en promettant plus de transparence sur Parcoursup.",
-      "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-il-faut-appuyer-encore-jusqu-a-ce-qu-on-obtienne-gain-de-cause-dans-l-attente-de-reponses-du-gouvernement-les-jeunes-prets-a-poursuivre-les-mobilisations_8273057.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/XPv58ayo9H6YjCQa4xT7-8__DqM/0x270:5201x3196/432x243/filters:format(jpg)/2026/11/08/6af020eb91a63870350574.jpg"
-    },
-    {
       "id": "ca05e5dabe",
       "date": "2026-11-08",
       "type": "actu",
@@ -9592,6 +9485,118 @@
       ],
       "reponse": 3,
       "explication": "Le kintsugi consiste à réparer les objets brisés en illuminant leurs cicatrices à l'aide d'une laque saupoudrée d'or.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "6974bd186b",
+      "date": "2026-12-26",
+      "type": "actu",
+      "question": "Dans quelle commune de Meurthe-et-Moselle l'adolescente prénommée Joy a-t-elle quitté son domicile avant sa disparition ?",
+      "choix": [
+        "Toul",
+        "Nancy",
+        "Bauzemont",
+        "Lunéville"
+      ],
+      "reponse": 2,
+      "explication": "Joy a quitté son domicile situé à Bauzemont, près de Nancy, dans la nuit de mercredi à jeudi.",
+      "lien": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/DybG25CowuBfjkxp_Lqcbs48OvA/0x0:4591x2582/432x243/filters:format(jpg)/2026/12/26/6b2fa99330928457943991.jpg"
+    },
+    {
+      "id": "8fbbff5e25",
+      "date": "2026-12-26",
+      "type": "actu",
+      "question": "Quel constructeur automobile a dû immobiliser plus de 1 100 exemplaires du modèle Alpine A390 ?",
+      "choix": [
+        "Renault",
+        "Peugeot",
+        "DS Automobiles",
+        "Citroën"
+      ],
+      "reponse": 0,
+      "explication": "C'est le constructeur Renault qui a immobilisé ces véhicules en raison d'un risque d'incendie du moteur.",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html",
+      "image": "https://img.lemde.fr/2026/10/01/404/0/7850/3925/644/322/60/0/13fa393_upload-1-eoloakedjqwv-000-48bv4qw.jpg"
+    },
+    {
+      "id": "142c92525f",
+      "date": "2026-12-26",
+      "type": "actu",
+      "question": "Quel phénomène climatique aggrave les intempéries meurtrières qui touchent actuellement l'Amérique latine ?",
+      "choix": [
+        "Vortex polaire",
+        "La Niña",
+        "El Niño",
+        "Canicule de l'Atlantique"
+      ],
+      "reponse": 2,
+      "explication": "Les intempéries et perturbations climatiques en Amérique latine sont aggravées par le phénomène El Niño.",
+      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-perou-equateur-paraguay-bolivie-l-amerique-latine-frappee-par-des-intemperies-meurtrieres-aggravees-par-le-phenomene-el-nino_8345024.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/r8Xr2ttFGalHR4AP5yMD_QxJEL8/0x0:5640x3172/432x243/filters:format(jpg)/2026/12/26/6b2f94232d62f394704816.jpg"
+    },
+    {
+      "id": "2b0746a4d5",
+      "date": "2026-12-26",
+      "type": "actu",
+      "question": "Pour quel motif la justice française a-t-elle demandé le blocage du site internet \"Où va ma France ?\" ?",
+      "choix": [
+        "Provocation à la haine et à la discrimination raciale",
+        "Diffusion de fausses informations médicales",
+        "Fraude fiscale et escroquerie",
+        "Contrefaçon et violation de droits d'auteur"
+      ],
+      "reponse": 0,
+      "explication": "Le site a été visé par une demande de blocage en raison de son contenu provoquant à la haine et à la discrimination raciale.",
+      "lien": "https://www.franceinfo.fr/societe/racisme/la-justice-demande-le-blocage-du-site-ou-va-ma-france-en-raison-de-son-contenu-provoquant-a-la-haine-et-a-la-discrimination-raciale_8345162.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/cBTrmqAWl2w4Koy5tGGezQAsM-s/0x0:4000x2250/432x243/filters:format(jpg)/2026/06/04/6a2164e372eee754008743.jpg"
+    },
+    {
+      "id": "b7ae16354d",
+      "date": "2026-12-26",
+      "type": "actu",
+      "question": "Quel pays a suspecté la Russie d'une nouvelle violation de son espace aérien au large de Porvoo ?",
+      "choix": [
+        "L'Estonie",
+        "La Finlande",
+        "La Suède",
+        "La Norvège"
+      ],
+      "reponse": 1,
+      "explication": "C'est le ministère de la Défense finlandais qui a annoncé cet incident dans le golfe de Finlande.",
+      "lien": "https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/OKd8Z7gE0jIaWRxZNK4NglHsRN0/0x6:1200x681/432x243/filters:format(jpg)/2026/12/26/6b2f61456cb8e591580961.jpg"
+    },
+    {
+      "id": "a9259c5fd0",
+      "date": "2026-12-26",
+      "type": "culture",
+      "question": "Qu'est-ce que le « blob », cet organisme qui peut s'étendre sur plusieurs mètres carrés ?",
+      "choix": [
+        "Un organisme unicellulaire géant",
+        "Une algue marine primitive",
+        "Un champignon géant vénéneux",
+        "Une bactérie multicellulaire"
+      ],
+      "reponse": 0,
+      "explication": "Le blob est un organisme unicellulaire géant appartenant aux mycétozoaires, dépourvu de cerveau mais capable de se déplacer et d'apprendre.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "fdf7ab0551",
+      "date": "2026-12-26",
+      "type": "culture",
+      "question": "Dans quel roman célèbre Georges Perec a-t-il utilisé le lipogramme en s'interdisant l'emploi de la lettre « e » ?",
+      "choix": [
+        "W ou le Souvenir d'enfance",
+        "La Disparition",
+        "Les Choses",
+        "La Vie mode d'emploi"
+      ],
+      "reponse": 1,
+      "explication": "Georges Perec a réalisé l'exemple le plus célèbre de lipogramme avec son roman La Disparition, rédigé sans la lettre « e ».",
       "lien": "",
       "image": ""
     }

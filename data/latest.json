@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
-  "mode": "morning",
-  "updated": "2026-12-26T11:24:39.956139+01:00",
+  "mode": "evening",
+  "updated": "2026-12-26T13:21:53.947513+01:00",
   "deja_presente": [
     {
       "titre": "La Russie accuse l'Ukraine d'avoir violé la trêve de Noël plus de 3 000 fois",
@@ -134,85 +134,94 @@
   ],
   "aujourdhui": [
     {
-      "titre": "EURE. Un enfant de 6 ans et sa mère grièvement blessés, percutés par deux trains : le jour d'après",
-      "lien": "https://france3-regions.franceinfo.fr/normandie/eure/un-enfant-de-6-ans-et-une-femme-percutes-par-des-trains-la-circulation-sncf-interrompue-entre-bernay-et-lisieux-3471647.html#xtor=RSS-3-[lestitres]",
+      "titre": "Enquête ouverte, battue organisée, trottinette retrouvée... Ce que l'on sait de la disparition de Joy, une adolescente de 15 ans, en Meurthe-et-Moselle",
+      "lien": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-26T11:15:20+01:00",
-      "resume": "Une femme et un enfant de 6 ans ont été grièvement blessés vendredi après avoir été percutés par deux trains à Bernay, dans l'Eure. Les deux victimes se trouvent toujours en urgence absolue au lendemain de l'accident. L'événement a entraîné l'interruption temporaire de la circulation ferroviaire sur la ligne reliant Bernay à Lisieux.",
-      "contexte": "Les accidents de personnes sur le domaine ferroviaire provoquent systématiquement des coupures de réseau pour permettre l'intervention des équipes de secours et les constatations de police. Les investigations en cours devront déterminer comment ces deux personnes se sont retrouvées sur les voies au passage des rames.",
-      "image": "https://www.franceinfo.fr/pictures/oxX10pIhPctQ2SyxKuBPYEdyxUw/432x243/filters:format(jpg)/2026/12/25/6b2ea5a551c03955443114.jpg"
+      "date": "2026-12-26T13:13:07+01:00",
+      "resume": "Une adolescente de 15 ans nommée Joy a quitté son domicile de Bauzemont, près de Nancy en Meurthe-et-Moselle, dans la nuit de mercredi à jeudi. Ses parents ont signalé sa disparition jeudi matin, ce qui a conduit à l'ouverture d'une enquête pour disparition inquiétante. Une battue a également été organisée et sa trottinette a été retrouvée.",
+      "contexte": "Les premières heures d'une disparition inquiétante sont cruciales pour les enquêteurs, qui mobilisent rapidement les forces de l'ordre et organisent des battues citoyennes pour ratisser la zone. L'objectif est de retrouver des indices ou la personne saine et sauve le plus rapidement possible. Les enquêtes de ce type s'attachent à analyser l'entourage et les derniers mouvements de la personne disparue.",
+      "image": "https://www.franceinfo.fr/pictures/DybG25CowuBfjkxp_Lqcbs48OvA/0x0:4591x2582/432x243/filters:format(jpg)/2026/12/26/6b2fa99330928457943991.jpg"
     },
     {
-      "titre": "Le Paraguay frappé par des intempéries meurtrières liées à El Niño",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-le-paraguay-frapp%C3%A9-par-des-intemp%C3%A9ries-meurtri%C3%A8res-li%C3%A9es-%C3%A0-el-ni%C3%B1o",
+      "titre": "Renault immobilise plus de 1 100 Alpine A390, un défaut faisant courir un risque d’incendie du moteur",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html",
+      "source": "Le Monde",
+      "date": "2026-12-26T13:06:23+01:00",
+      "resume": "Le constructeur automobile Renault a immobilisé plus de 1 100 exemplaires du modèle Alpine A390 en raison d'un défaut technique faisant courir un risque d'incendie du moteur. Les propriétaires de ces véhicules électriques à quatre roues motrices ont été prévenus jeudi et vendredi. L'entreprise a déclaré chercher des solutions pour les personnes concernées malgré la période des fêtes.",
+      "contexte": "Dans l'industrie automobile, la découverte d'un risque grave pour la sécurité comme un départ de feu entraîne systématiquement le rappel ou l'immobilisation préventive des véhicules concernés. Pour les constructeurs, ces situations génèrent des coûts importants et nécessitent une communication rapide afin de préserver la confiance des clients. Ce type de procédure est devenu fréquent avec la complexification des nouveaux modèles électriques.",
+      "image": "https://img.lemde.fr/2026/10/01/404/0/7850/3925/644/322/60/0/13fa393_upload-1-eoloakedjqwv-000-48bv4qw.jpg"
+    },
+    {
+      "titre": "\"Harry Potter\" : un retour à l'école des sorciers qui tient toutes ses promesses",
+      "lien": "https://www.franceinfo.fr/culture/series/harry-potter-un-retour-a-l-ecole-des-sorciers-qui-tient-toutes-ses-promesses_8344229.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-26T12:57:21+01:00",
+      "resume": "Les deux premiers épisodes de la série \"Harry Potter\" marquent un retour réussi à Poudlard. Ils bénéficient d'un casting convaincant et d'une mise en scène soignée qui respectent l'œuvre littéraire originale.",
+      "contexte": "L'adaptation d'œuvres littéraires à succès en séries télévisées est devenue une stratégie majeure pour les studios et les plateformes de streaming, qui cherchent à capitaliser sur une communauté de fans déjà existante. Le défi principal réside dans la capacité à retranscrire fidèlement l'univers tout en apportant une proposition artistique renouvelée pour séduire un large public. Un bon accueil critique initial est souvent déterminant pour le succès sur le long terme de ce type de franchise.",
+      "image": "https://www.franceinfo.fr/pictures/jPStq44icuYzVZUoF1IrINpXiaU/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/25/6b2e4f973cedb942133412.jpg"
+    },
+    {
+      "titre": "Pérou, Equateur, Paraguay, Bolivie... L'Amérique latine frappée par des intempéries meurtrières aggravées par le phénomène El Niño",
+      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-perou-equateur-paraguay-bolivie-l-amerique-latine-frappee-par-des-intemperies-meurtrieres-aggravees-par-le-phenomene-el-nino_8345024.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-26T12:52:13+01:00",
+      "resume": "L'Amérique latine est frappée par des intempéries meurtrières aggravées par le phénomène climatique El Niño, touchant notamment le Pérou, l'Équateur, le Paraguay et la Bolivie avec des pluies diluviennes, des inondations et des glissements de terrain ayant fait plus d'une centaine de morts. En parallèle, la Colombie fait face depuis début décembre à des records historiques de chaleur, de sécheresse et d'incendies. Ces perturbations climatiques liées à El Niño font craindre aux autorités locales des baisses de précipitations prolongées.",
+      "contexte": "Le phénomène climatique El Niño se caractérise par un réchauffement des eaux de surface dans le Pacifique tropical, ce qui perturbe les régimes météorologiques à l'échelle mondiale. En Amérique du Sud, il provoque traditionnellement des sécheresses extrêmes dans certaines régions et des précipitations torrentielles dans d'autres. Ces événements extrêmes posent des défis majeurs pour la gestion des risques naturels, l'agriculture et l'approvisionnement en eau des populations.",
+      "image": "https://www.franceinfo.fr/pictures/r8Xr2ttFGalHR4AP5yMD_QxJEL8/0x0:5640x3172/432x243/filters:format(jpg)/2026/12/26/6b2f94232d62f394704816.jpg"
+    },
+    {
+      "titre": "La justice demande le blocage du site \"Où va ma France ?\" en raison de son contenu provoquant \"à la haine et à la discrimination raciale\"",
+      "lien": "https://www.franceinfo.fr/societe/racisme/la-justice-demande-le-blocage-du-site-ou-va-ma-france-en-raison-de-son-contenu-provoquant-a-la-haine-et-a-la-discrimination-raciale_8345162.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-26T12:51:55+01:00",
+      "resume": "La justice française demande le blocage du site internet \"Où va ma France ?\" en raison de son contenu jugé provocateur \"à la haine et à la discrimination raciale\". Selon la justice, le site utilise des indicateurs subjectifs et présente les étrangers résidant en France de manière extrêmement négative. L'administrateur du site a quant à lui dénoncé une décision de censure.",
+      "contexte": "La régulation des contenus en ligne et la lutte contre les discours de haine sur Internet font l'objet d'un cadre juridique strict en France, permettant aux autorités de bloquer ou de faire supprimer des sites jugés illégaux. Ces décisions soulignent régulièrement la tension juridique et politique entre la protection de l'ordre public et la liberté d'expression. Les administrateurs de plateformes visées invoquent souvent la censure pour contester ces mesures.",
+      "image": "https://www.franceinfo.fr/pictures/cBTrmqAWl2w4Koy5tGGezQAsM-s/0x0:4000x2250/432x243/filters:format(jpg)/2026/06/04/6a2164e372eee754008743.jpg"
+    },
+    {
+      "titre": "EN DIRECT, guerre en Ukraine : le bilan de l’attaque aérienne russe sur Kiev s’alourdit à un mort et 13 blessés",
+      "lien": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-aerienne-russe-sur-kiev-s-alourdit-a-un-mort-et-13-blesses_6823647_3210.html",
+      "source": "Le Monde · franceinfo",
+      "date": "2026-12-26T12:49:57+01:00",
+      "resume": "La Russie a mené des frappes aériennes sur l'Ukraine dès la fin de la trêve de Noël, provoquant des attaques à Kiev et Zaporijjia. Le bilan de l'attaque sur la capitale s'alourdit à au moins un ou deux morts et de nombreux blessés, tandis que les bombardements ont également coupé l'approvisionnement en eau dans une grande partie de la ville selon le maire Vitali Klitschko.",
+      "contexte": "Les frappes menées juste après la fin des périodes de cessez-le-feu ou de trêve illustrent la persistance du conflit armé en Ukraine et la stratégie de ciblage des infrastructures énergétiques et civiles par la Russie. Ces attaques visent généralement à affaiblir le moral de la population et à perturber les services essentiels en période hivernale. La défense antiaérienne ukrainienne reste mobilisée pour limiter les dégâts de ces bombardements massifs.",
+      "image": "https://img.lemde.fr/2026/12/26/219/0/5305/2652/644/322/60/0/819502f_ftp-1-zs5flj1divuz-afp-e3et29h.jpg"
+    },
+    {
+      "titre": "Retour sur la carrière de Stéphane Vilar à la créativité foisonnante avec des enregistrements inédits",
+      "lien": "https://www.franceinfo.fr/culture/musique/rock/retour-sur-la-carriere-de-stephane-vilar-a-la-creativite-foisonnante-avec-des-enregistrements-inedits_8333820.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-26T12:35:16+01:00",
+      "resume": "Stéphane Vilar, dont la carrière artistique entre musique et cinéma a connu une discrétion relative comparée à la notoriété de son père Jean Vilar, est décédé en 2022. Ses proches ont retrouvé des enregistrements inédits et ont publié cette année un double album regroupant ses différents projets créatifs.",
+      "contexte": "La valorisation posthume d'œuvres artistiques méconnues permet souvent de mettre en lumière des parcours singuliers restés dans l'ombre du grand public. La sortie d'enregistrements inédits s'inscrit dans une démarche de préservation du patrimoine culturel et familial. C'est un moyen pour les proches de faire découvrir la richesse d'une création artistique étouffée de son vivant par le manque de visibilité ou le poids d'un patronyme.",
+      "image": "https://www.franceinfo.fr/pictures/lo-BzLX6rhrj7cw2HnH1PCyyx-M/0x71:1000x633/432x243/filters:format(jpg)/2026/12/23/6b2bf9928dba3098568328.png"
+    },
+    {
+      "titre": "Le navire de guerre américain USS Hershel \"Woody\" Williams repéré au large de Cuba",
+      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba",
       "source": "France 24",
-      "date": "2026-12-26T11:07:34+01:00",
-      "resume": "Au Paraguay, une violente vague d'intempéries a causé la mort d'au moins 28 personnes depuis le 8 décembre. Après une première tempête accompagnée de rafales atteignant 120 km/h, le débordement des rivières a provoqué d'importantes inondations à travers le pays. Ces phénomènes météorologiques extrêmes sont directement attribués aux conséquences du phénomène climatique El Niño.",
-      "contexte": "El Niño est une anomalie thermique des eaux de l'océan Pacifique qui dérègle les circulations atmosphériques et accentue la fréquence des pluies torrentielles dans certaines régions d'Amérique du Sud. Ces crues soudaines mettent sous forte tension les infrastructures de drainage souvent vétustes et forcent des milliers de foyers riverains à quitter temporairement leur logement.",
-      "image": "https://s.france24.com/media/display/e76e99a8-010e-11f2-8982-b345180e84f4/w:1024/p:16x9/FR-20261226-080920-081108-CS.jpg"
+      "date": "2026-12-26T12:07:21+01:00",
+      "resume": "Un navire de guerre américain, l'USS Hershel \"Woody\" Williams, a été repéré vendredi par les passagers d'un bateau de croisière au large de Cuba, à 12 kilomètres d'une plage située à dix heures de route de La Havane. Cette présence s'inscrit dans un contexte de multiplication des exercices militaires américains dans la région.",
+      "contexte": "La présence de navires militaires américains à proximité des côtes cubaines rappelle les tensions géopolitiques historiques et persistantes dans la mer des Caraïbes. Ces manœuvres et patrouilles sont souvent interprétées comme des démonstrations de force ou de dissuasion de la part de Washington. Les motifs précis de ces mouvements s'inscrivent généralement dans le cadre de stratégies de surveillance régionale.",
+      "image": "https://s.france24.com/media/display/05f0416a-0119-11f2-bbca-93f4f5b28d02/w:1024/p:16x9/2026-12-26T055813Z-1807321151-RC2BFPACF8Z6-RTRMADP-3-USA-DEFENCE-CUBA.jpg"
     },
     {
-      "titre": "NBA : Wembanyama et les Spurs prennent leur revanche face aux Knicks",
-      "lien": "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks",
-      "source": "France 24 · franceinfo",
-      "date": "2026-12-26T11:00:18+01:00",
-      "resume": "Les San Antonio Spurs se sont imposés face aux New York Knicks sur le score de 93 à 91, vendredi lors du traditionnel Christmas Day de la NBA. Portée par Victor Wembanyama, auteur de 41 points et 13 rebonds, l'équipe texane a scellé l'écart dans les dernières minutes. Cette victoire marque la quatrième consécutive pour la franchise et fait office de revanche, six mois après leur défaite face aux New-Yorkais en finale.",
-      "contexte": "Le Christmas Day est un rendez-vous promotionnel et sportif majeur du calendrier régulier de la NBA, programmant des affiches de prestige très suivies dans le monde entier. Pour San Antonio, cette confrontation représentait une opportunité de tester sa progression face au tenant de leur précédente série de finales, tout en renforçant le statut central du jeune pivot français dans la ligue.",
-      "image": "https://s.france24.com/media/display/ab3c2040-00a0-11f2-9ab9-b345180e84f4/w:1024/p:16x9/AP26359692076732.jpg"
-    },
-    {
-      "titre": "Serbie : Radomir Saicic, le professeur de 65 ans, fait figure de grand favori",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-radomir-saicic-le-professeur-de-65-ans-fait-figure-de-grand-favori",
-      "source": "France 24",
-      "date": "2026-12-26T10:58:19+01:00",
-      "resume": "Les électeurs serbes sont appelés aux urnes dimanche pour élire leur nouveau président, dans un climat marqué par de récentes explosions industrielles ayant fait au moins vingt morts dans une usine d'armement. Le professeur Radomir Saicic, âgé de 65 ans et soutenu par la Liste étudiante majoritaire au Parlement depuis octobre, apparaît comme le grand favori du scrutin. Les causes du drame du 12 décembre demeurent à ce jour inexpliquées.",
-      "contexte": "Ce scrutin intervient après un important renouvellement du paysage politique national impulsé par des mouvements de jeunesse et de contestation civique. L'élection présidentielle servira de test pour mesurer la solidité de la nouvelle majorité parlementaire face aux défis sécuritaires et aux interrogations soulevées par les récents accidents industriels dans le pays.",
-      "image": "https://s.france24.com/media/display/2b26d946-010d-11f2-a9bb-216aed18483f/w:1024/p:16x9/FR-20261226-080555-080808-CS.jpg"
-    },
-    {
-      "titre": "Une adolescente de 15 ans disparue en Meurthe-et-Moselle, une battue organisée avec l'aide de centaines de bénévoles",
-      "lien": "https://www.franceinfo.fr/faits-divers/une-adolescente-de-15-ans-disparue-en-meurthe-et-moselle-une-battue-organisee-avec-l-aide-de-centaines-de-benevoles_8345015.html#xtor=RSS-3-[lestitres]",
+      "titre": "La Finlande suspecte la Russie d'une nouvelle violation de son espace aérien",
+      "lien": "https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-26T10:56:57+01:00",
-      "resume": "Une battue réunissant des centaines de bénévoles a été mise en place samedi en Meurthe-et-Moselle pour localiser une adolescente de 15 ans portée disparue. Selon les informations communiquées par la sous-préfète Hélène Geronimi, la trottinette électrique ainsi que la cigarette électronique de la jeune fille ont été retrouvées lors des premières opérations. Les recherches sur le terrain se poursuivent.",
-      "contexte": "La découverte des effets personnels abandonnés sans explication constitue généralement un indice inquiétant qui incite les autorités à engager rapidement d'importants moyens terrestres. L'organisation d'une battue citoyenne encadrée permet de couvrir de vastes zones rurales ou périurbaines en un temps restreint.",
-      "image": "https://www.franceinfo.fr/pictures/mgJKEU4asX7hTLpCsRtlMlJ6WzY/0x0:6016x3384/432x243/filters:format(jpg)/2026/12/26/6b2f90fecfffd350455325.jpg"
+      "date": "2026-12-26T12:03:05+01:00",
+      "resume": "Le ministère de la Défense finlandais a annoncé vendredi qu'un avion militaire russe était soupçonné d'avoir violé l'espace aérien du pays. L'incident se serait produit au large de Porvoo, dans le golfe de Finlande.",
+      "contexte": "Les violations suspectées de l'espace aérien par des appareils russes se sont multipliées ces dernières années dans la région de la Baltique et en Europe du Nord, sur fond de fortes tensions géopolitiques entre la Russie et les pays occidentaux. Ces incursions, réelles ou techniques, entraînent systématiquement le décollage d'avions de chasse pour intercepter et escorter l'appareil étranger. Depuis son adhésion à l'OTAN, la Finlande renforce particulièrement la surveillance de ses frontières aériennes.",
+      "image": "https://www.franceinfo.fr/pictures/OKd8Z7gE0jIaWRxZNK4NglHsRN0/0x6:1200x681/432x243/filters:format(jpg)/2026/12/26/6b2f61456cb8e591580961.jpg"
     },
     {
-      "titre": "Pneus neige : pour la première fois, des automobilistes mal équipés peuvent être verbalisés dans deux départements des Alpes",
-      "lien": "https://www.franceinfo.fr/environnement/meteo/neige/pneus-neige-pour-la-premiere-fois-des-automobilistes-mal-equipes-peuvent-etre-verbalises-dans-deux-departements-des-alpes_8344976.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-26T10:46:17+01:00",
-      "resume": "Depuis la mi-décembre, les automobilistes circulant sans équipements adaptés en Savoie et dans les Hautes-Alpes s'exposent à des sanctions financières. Bien que la loi Montagne ait été adoptée en 2021, aucune verbalisation n'avait été appliquée jusqu'alors pour les conducteurs mal équipés. Cette mesure concerne spécifiquement la circulation hivernale sur les routes de ces deux départements alpins.",
-      "contexte": "L'obligation d'avoir des pneus hiver, des chaînes ou des chaussettes vise généralement à fluidifier le trafic lors des épisodes neigeux et à réduire les accidents sur les axes de montagne très fréquentés par les vacanciers. Après plusieurs saisons d'une simple période pédagogique sans amende, le passage à la répression cherche à inciter pleinement les usagers à la conformité pour éviter les blocages routiers majeurs.",
-      "image": "https://www.franceinfo.fr/pictures/GgZMyBuyhqhsMkaZMr514VnuMPM/0x260:5000x3072/432x243/filters:format(jpg)/2026/12/26/6b2f649865481927351710.jpg"
-    },
-    {
-      "titre": "Épidémie d'Ebola : plus de 7 000 morts et 14 000 cas confirmés en République démocratique du Congo",
-      "lien": "https://www.france24.com/fr/afrique/20261226-%C3%A9pid%C3%A9mie-ebola-plus-7-000-morts-14-000-cas-confirm%C3%A9s-r%C3%A9publique-d%C3%A9mocratique-du-congo",
-      "source": "France 24",
-      "date": "2026-12-26T10:44:33+01:00",
-      "resume": "La République démocratique du Congo fait face à la pire épidémie d'Ebola jamais enregistrée sur son sol, avec un bilan dépassant désormais les 7 000 morts pour plus de 14 000 cas confirmés. Les données publiées samedi par le gouvernement font état d'un taux de mortalité supérieur à 50 %. Les autorités sanitaires tentent d'endiguer la propagation du virus dans les zones touchées.",
-      "contexte": "Le virus Ebola, hautement contagieux par contact avec les fluides corporels, provoque de graves fièvres hémorragiques souvent létales en l'absence de prise en charge précoce. En RDC, la réponse médicale est fréquemment entravée par l'accès difficile aux localités isolées, les pénuries d'équipements et la méfiance de certaines communautés locales envers les équipes de riposte sanitaire.",
-      "image": "https://s.france24.com/media/display/c8138f82-010e-11f2-8275-dda51d11c6f2/w:1024/p:16x9/AP26329472702714.jpg"
-    },
-    {
-      "titre": "LeBron James devient le premier père à jouer contre son fils en NBA lors de la victoire des Sixers contre les Lakers",
-      "lien": "https://www.franceinfo.fr/sports/basket/nba/lebron-james-devient-le-premier-pere-a-jouer-contre-son-fils-en-nba-lors-de-la-victoire-des-sixers-contre-les-lakers_8345048.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-26T10:41:07+01:00",
-      "resume": "Vendredi en NBA, LeBron James, âgé de 41 ans, a affronté sur le terrain son fils aîné Bronny lors d'une rencontre entre les 76ers et les Lakers. Les deux joueurs ont partagé plusieurs minutes de jeu l'un contre l'autre. Il s'agit de la toute première confrontation de l'histoire de la ligue opposant un père et son fils en tant qu'adversaires.",
-      "contexte": "La longévité sportive de LeBron James au plus haut niveau permet d'établir des précédents statistiques inédits dans le basket professionnel nord-américain. Cet événement constitue une curiosité sportive et médiatique majeure pour la NBA, qui capitalise régulièrement sur les trajectoires familiales et les records d'endurance de ses figures emblématiques.",
-      "image": "https://www.franceinfo.fr/pictures/hY6bCROzDnuMAe6oTpBaHn44exM/0x221:961x762/432x243/filters:format(jpg)/2026/12/26/6b2f862580f1e596538009.jpg"
-    },
-    {
-      "titre": "Au Brésil, au moins 14 morts dans l'incendie d'une maison de retraite",
-      "lien": "https://www.franceinfo.fr/monde/bresil/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_8345045.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-26T10:36:09+01:00",
-      "resume": "Au moins 14 personnes ont péri dans l'incendie d'une maison de retraite située à Porto Belo, une localité portuaire du sud du Brésil. Face à l'ampleur du drame, la commune a immédiatement décrété un deuil officiel de sept jours. Les secours sont intervenus sur place pour prendre en charge les rescapés.",
-      "contexte": "Dans ce type d'établissement, l'évacuation rapide en cas de sinistre est particulièrement difficile en raison de la dépendance et de la mobilité réduite des résidents. Les enquêtes ouvertes après de tels incendies visent d'ordinaire à vérifier le respect des normes de sécurité anti-incendie, le fonctionnement des alarmes et la présence de personnel en nombre suffisant la nuit.",
-      "image": "https://www.franceinfo.fr/pictures/Z54QoD3rO9DwspbLzH_Rx5uvC7A/0x211:1200x886/432x243/filters:format(jpg)/2026/12/26/6b2f8872d3ed3144663762.jpg"
+      "titre": "Jay Duplass, cinéaste de la débrouille, signe son grand retour avec « The Baltimorons. Noël à Baltimore »",
+      "lien": "https://www.lemonde.fr/culture/article/2026/12/26/jay-duplass-cineaste-de-la-debrouille-signe-son-grand-retour-avec-the-baltimorons-noel-a-baltimore_6825493_3246.html",
+      "source": "Le Monde",
+      "date": "2026-12-26T12:00:12+01:00",
+      "resume": "Le cinéaste américain Jay Duplass, âgé de 53 ans et révélé dans les années 2000 pour ses films réalisés avec son frère Mark, revient avec un nouveau long-métrage intitulé « The Baltimorons. Noël à Baltimore ». Il s'agit de son premier film réalisé en solo à sortir en France.",
+      "contexte": "Le passage à la réalisation en solo pour des cinéastes issus du cinéma indépendant ou fonctionnant traditionnellement en duo marque souvent une nouvelle étape artistique dans leur carrière. Ce type de production permet d'explorer des registres personnels tout en bénéficiant de la reconnaissance acquise au fil des années. La sortie en France témoigne d'une distribution internationale pour ces œuvres d'auteur.",
+      "image": "https://img.lemde.fr/2026/12/16/313/0/3148/1574/644/322/60/0/86b7da3_upload-1-f8zlhwxffarq-afp-20261024-d4c4497-v1-highres-iplayrockycastwalksredcarpetatamericanfilminsti.jpg"
     }
   ],
   "culture": [
@@ -238,5 +247,118 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Ambigram_Oulipo_%28disc%29.png/960px-Ambigram_Oulipo_%28disc%29.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     }
   ],
-  "quiz_jour": []
+  "quiz_jour": [
+    {
+      "id": "6974bd186b",
+      "date": "2026-12-26",
+      "type": "actu",
+      "question": "Dans quelle commune de Meurthe-et-Moselle l'adolescente prénommée Joy a-t-elle quitté son domicile avant sa disparition ?",
+      "choix": [
+        "Toul",
+        "Nancy",
+        "Bauzemont",
+        "Lunéville"
+      ],
+      "reponse": 2,
+      "explication": "Joy a quitté son domicile situé à Bauzemont, près de Nancy, dans la nuit de mercredi à jeudi.",
+      "lien": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/DybG25CowuBfjkxp_Lqcbs48OvA/0x0:4591x2582/432x243/filters:format(jpg)/2026/12/26/6b2fa99330928457943991.jpg"
+    },
+    {
+      "id": "8fbbff5e25",
+      "date": "2026-12-26",
+      "type": "actu",
+      "question": "Quel constructeur automobile a dû immobiliser plus de 1 100 exemplaires du modèle Alpine A390 ?",
+      "choix": [
+        "Renault",
+        "Peugeot",
+        "DS Automobiles",
+        "Citroën"
+      ],
+      "reponse": 0,
+      "explication": "C'est le constructeur Renault qui a immobilisé ces véhicules en raison d'un risque d'incendie du moteur.",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html",
+      "image": "https://img.lemde.fr/2026/10/01/404/0/7850/3925/644/322/60/0/13fa393_upload-1-eoloakedjqwv-000-48bv4qw.jpg"
+    },
+    {
+      "id": "142c92525f",
+      "date": "2026-12-26",
+      "type": "actu",
+      "question": "Quel phénomène climatique aggrave les intempéries meurtrières qui touchent actuellement l'Amérique latine ?",
+      "choix": [
+        "Vortex polaire",
+        "La Niña",
+        "El Niño",
+        "Canicule de l'Atlantique"
+      ],
+      "reponse": 2,
+      "explication": "Les intempéries et perturbations climatiques en Amérique latine sont aggravées par le phénomène El Niño.",
+      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-perou-equateur-paraguay-bolivie-l-amerique-latine-frappee-par-des-intemperies-meurtrieres-aggravees-par-le-phenomene-el-nino_8345024.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/r8Xr2ttFGalHR4AP5yMD_QxJEL8/0x0:5640x3172/432x243/filters:format(jpg)/2026/12/26/6b2f94232d62f394704816.jpg"
+    },
+    {
+      "id": "2b0746a4d5",
+      "date": "2026-12-26",
+      "type": "actu",
+      "question": "Pour quel motif la justice française a-t-elle demandé le blocage du site internet \"Où va ma France ?\" ?",
+      "choix": [
+        "Provocation à la haine et à la discrimination raciale",
+        "Diffusion de fausses informations médicales",
+        "Fraude fiscale et escroquerie",
+        "Contrefaçon et violation de droits d'auteur"
+      ],
+      "reponse": 0,
+      "explication": "Le site a été visé par une demande de blocage en raison de son contenu provoquant à la haine et à la discrimination raciale.",
+      "lien": "https://www.franceinfo.fr/societe/racisme/la-justice-demande-le-blocage-du-site-ou-va-ma-france-en-raison-de-son-contenu-provoquant-a-la-haine-et-a-la-discrimination-raciale_8345162.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/cBTrmqAWl2w4Koy5tGGezQAsM-s/0x0:4000x2250/432x243/filters:format(jpg)/2026/06/04/6a2164e372eee754008743.jpg"
+    },
+    {
+      "id": "b7ae16354d",
+      "date": "2026-12-26",
+      "type": "actu",
+      "question": "Quel pays a suspecté la Russie d'une nouvelle violation de son espace aérien au large de Porvoo ?",
+      "choix": [
+        "L'Estonie",
+        "La Finlande",
+        "La Suède",
+        "La Norvège"
+      ],
+      "reponse": 1,
+      "explication": "C'est le ministère de la Défense finlandais qui a annoncé cet incident dans le golfe de Finlande.",
+      "lien": "https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/OKd8Z7gE0jIaWRxZNK4NglHsRN0/0x6:1200x681/432x243/filters:format(jpg)/2026/12/26/6b2f61456cb8e591580961.jpg"
+    },
+    {
+      "id": "a9259c5fd0",
+      "date": "2026-12-26",
+      "type": "culture",
+      "question": "Qu'est-ce que le « blob », cet organisme qui peut s'étendre sur plusieurs mètres carrés ?",
+      "choix": [
+        "Un organisme unicellulaire géant",
+        "Une algue marine primitive",
+        "Un champignon géant vénéneux",
+        "Une bactérie multicellulaire"
+      ],
+      "reponse": 0,
+      "explication": "Le blob est un organisme unicellulaire géant appartenant aux mycétozoaires, dépourvu de cerveau mais capable de se déplacer et d'apprendre.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "fdf7ab0551",
+      "date": "2026-12-26",
+      "type": "culture",
+      "question": "Dans quel roman célèbre Georges Perec a-t-il utilisé le lipogramme en s'interdisant l'emploi de la lettre « e » ?",
+      "choix": [
+        "W ou le Souvenir d'enfance",
+        "La Disparition",
+        "Les Choses",
+        "La Vie mode d'emploi"
+      ],
+      "reponse": 1,
+      "explication": "Georges Perec a réalisé l'exemple le plus célèbre de lipogramme avec son roman La Disparition, rédigé sans la lettre « e ».",
+      "lien": "",
+      "image": ""
+    }
+  ]
 }
