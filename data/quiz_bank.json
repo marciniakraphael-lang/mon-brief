@@ -1,102 +1,6 @@
 {
   "questions": [
     {
-      "id": "bd10b9c65f",
-      "date": "2026-11-09",
-      "type": "actu",
-      "question": "Quel montant Raphaël Glucksmann a-t-il promis pour sortir des énergies fossiles s'il est élu président ?",
-      "choix": [
-        "50 milliards d'euros",
-        "100 milliards d'euros",
-        "200 milliards d'euros",
-        "500 milliards d'euros"
-      ],
-      "reponse": 2,
-      "explication": "Le candidat a promis un plan d'investissements publics de 200 milliards d'euros sur le quinquennat pour atteindre la neutralité carbone.",
-      "lien": "https://www.france24.com/fr/france/20261109-pr%C3%A9sidentielle-glucksmann-promet-200-milliards-euros-sortie-%C3%A9nergies-fossiles",
-      "image": "https://s.france24.com/media/display/45c7d71e-dc4b-11f1-99df-a575454bc579/w:1024/p:16x9/000-D6K38DA.jpg"
-    },
-    {
-      "id": "774a7125a4",
-      "date": "2026-11-09",
-      "type": "actu",
-      "question": "Quel dinosaure dont la vente aux enchères a été stoppée par la France doit rejoindre le Muséum national d'histoire naturelle ?",
-      "choix": [
-        "Un Diplodocus",
-        "Un Tyrannosaurus rex",
-        "Un Triceratops",
-        "Un Dubreuillosaurus valesdunensis"
-      ],
-      "reponse": 3,
-      "explication": "Le gouvernement a arrêté la vente du squelette \"Dubreuillosaurus valesdunensis\" pour qu'il rejoigne les collections du Muséum national d'histoire naturelle.",
-      "lien": "https://www.franceinfo.fr/sciences/dinosaures/sa-place-est-dans-un-musee-la-france-stoppe-la-vente-aux-encheres-d-un-specimen-de-dinosaure-unique-au-monde_8274545.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/TbAaA0GXJqtVomzl1SxnH-h7Nro/0x43:823x505/432x243/filters:format(jpg)/2026/11/09/6af1cb7209600176860351.png"
-    },
-    {
-      "id": "d6abe4bf09",
-      "date": "2026-11-09",
-      "type": "actu",
-      "question": "Combien de victimes au total sont recensées dans l'affaire impliquant le jeune Polonais de 24 ans à Cracovie ?",
-      "choix": [
-        "12 morts",
-        "9 morts",
-        "3 morts",
-        "6 morts"
-      ],
-      "reponse": 1,
-      "explication": "Le suspect a tué au moins six personnes lors d'une fusillade et est également soupçonné du meurtre de trois membres de sa famille, soit un total de neuf morts.",
-      "lien": "https://www.franceinfo.fr/monde/europe/l-auteur-de-l-attentat-en-pologne-qui-a-tue-au-moins-six-personnes-a-cracovie-est-mort_8274095.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/5u-uNMAmjWmt4E2oyI-Pp5WGg0E/0x117:1024x693/432x243/filters:format(jpg)/2026/11/09/6af1685e8d9fa862201665.jpg"
-    },
-    {
-      "id": "48ca97f921",
-      "date": "2026-11-09",
-      "type": "culture",
-      "question": "Que décrit le concept de \"la tragédie des biens communs\" en économie et en écologie ?",
-      "choix": [
-        "L'enrichissement mutuel grâce au partage des richesses",
-        "La privatisation systématique de toutes les terres agricoles",
-        "L'épuisement d'une ressource partagée par l'intérêt personnel individuel",
-        "La diminution de la population mondiale face aux crises"
-      ],
-      "reponse": 2,
-      "explication": "Ce concept décrit comment des individus agissant dans leur seul intérêt personnel finissent par épuiser une ressource partagée et limitée.",
-      "lien": "",
-      "image": ""
-    },
-    {
-      "id": "09bf8031ac",
-      "date": "2026-11-09",
-      "type": "culture",
-      "question": "Quelle est la principale caractéristique de la technologie du papier (ou encre) électronique ?",
-      "choix": [
-        "Elle émet une forte lumière bleue pour la nuit",
-        "Elle consomme de l'énergie uniquement lors du changement d'affichage de la page",
-        "Elle nécessite un rétroéclairage permanent pour fonctionner",
-        "Elle ne peut afficher que des images en couleur"
-      ],
-      "reponse": 1,
-      "explication": "Le courant électrique n'est nécessaire que lors du changement de page, l'écran pouvant conserver le texte indéfiniment sans alimentation.",
-      "lien": "",
-      "image": ""
-    },
-    {
-      "id": "e1aad9fa6f",
-      "date": "2026-11-10",
-      "type": "actu",
-      "question": "Avec quel dirigeant Donald Trump s'est-il entretenu avant d'évoquer un « élan positif » vers un accord de paix avec l'Iran ?",
-      "choix": [
-        "Le premier ministre du Qatar",
-        "Le secrétaire général de l'ONU",
-        "Le président iranien",
-        "Le premier ministre israélien"
-      ],
-      "reponse": 0,
-      "explication": "Donald Trump a fait cette déclaration à la suite d'une rencontre avec le premier ministre du Qatar.",
-      "lien": "https://www.lemonde.fr/international/article/2026/11/10/donald-trump-evoque-un-elan-positif-vers-un-accord-de-paix-avec-l-iran-apres-sa-rencontre-avec-le-premier-ministre-du-qatar_6808708_3210.html",
-      "image": "https://img.lemde.fr/2026/11/09/92/0/3687/1843/644/322/60/0/b3213bf_ftp-1-mpd4h4jxtjle-878a7da22e6e44ed8d7605f9458f6cc5-0-2ba1d10be21b45c293ffe8b219cb886b.jpg"
-    },
-    {
       "id": "a2451d719a",
       "date": "2026-11-10",
       "type": "actu",
@@ -9597,6 +9501,102 @@
       ],
       "reponse": 3,
       "explication": "Prométhée a dérobé la flamme sacrée au sommet de l'Olympe pour l'offrir aux mortels, ce qui lui a valu d'être enchaîné sur un rocher.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "9add050d18",
+      "date": "2026-12-27",
+      "type": "actu",
+      "question": "À la suite d'une bousculade mortelle survenue avant l'un de ses concerts à Yaoundé, quelle décision a prise le rappeur Tiakola ?",
+      "choix": [
+        "L'arrêt définitif de sa carrière musicale",
+        "Le report de ses concerts en Europe",
+        "L'organisation d'un concert caritatif",
+        "L'annulation de sa tournée africaine"
+      ],
+      "reponse": 3,
+      "explication": "Après le drame ayant causé la mort de 21 personnes à Yaoundé, Tiakola a annoncé l'annulation de sa tournée africaine.",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261227-tiakola-annule-sa-tourn%C3%A9e-africaine-apr%C3%A8s-la-mort-de-21-personnes-avant-son-concert",
+      "image": "https://s.france24.com/media/display/a429bfbe-023b-11f2-85e6-dda51d11c6f2/w:1024/p:16x9/DN00015960-VOD-00043865-01.jpg"
+    },
+    {
+      "id": "bd56952d8e",
+      "date": "2026-12-27",
+      "type": "actu",
+      "question": "En Serbie, quelle profession exerçait Radomir Saicic avant de remporter l'élection présidentielle ?",
+      "choix": [
+        "Journaliste d'investigation",
+        "Professeur de chimie",
+        "Avocat",
+        "Médecin légiste"
+      ],
+      "reponse": 1,
+      "explication": "Radomir Saicic, soutenu par le mouvement étudiant, est un professeur de chimie et novice en politique.",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/27/en-serbie-radomir-saicic-le-candidat-des-etudiants-elu-president-selon-des-resultats-preliminaires_6825908_3210.html",
+      "image": "https://img.lemde.fr/2026/12/27/516/0/5441/2720/644/322/60/0/d562efc_ftp-1-dg6yb261nafl-afp-e3gn6t3.jpg"
+    },
+    {
+      "id": "7531664515",
+      "date": "2026-12-27",
+      "type": "actu",
+      "question": "Dans le cadre de l'enquête sur la disparition de la jeune Joy Valentin, quelle opération a été lancée à Bauzemont ?",
+      "choix": [
+        "La vidange partielle d'un canal",
+        "L'abattage d'une zone boisée",
+        "L'assèchement complet d'un étang",
+        "L'exploration d'un réseau souterrain"
+      ],
+      "reponse": 0,
+      "explication": "Les autorités ont entamé une vaste opération pour vider partiellement un canal à Bauzemont, secteur où ont été retrouvés des effets personnels de l'adolescente.",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/27/disparition-de-joy-valentin-en-meurthe-et-moselle-les-recherches-se-poursuivent-avec-une-vaste-operation-de-vidange-d-un-canal_6825864_3225.html",
+      "image": "https://img.lemde.fr/2026/12/26/0/0/4164/2082/644/322/60/0/a723cea_ftp-1-xveawlfndkc5-afp-e3f434j.jpg"
+    },
+    {
+      "id": "336d8ed695",
+      "date": "2026-12-27",
+      "type": "actu",
+      "question": "Quel type d'engin militaire russe a été abattu en Finlande à la fin du mois de décembre, selon une enquête technique ?",
+      "choix": [
+        "Un hélicoptère d'attaque Ka-52",
+        "Un missile Kh-101 chargé d'explosifs",
+        "Un drone kamikaze Shahed",
+        "Un avion de chasse Su-35"
+      ],
+      "reponse": 1,
+      "explication": "L'enquête technique a confirmé que l'engin abattu le 23 décembre en Finlande était un missile russe Kh-101 porteur d'explosifs.",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/pologne-moldavie-allemagne-ou-norvege-les-incursions-russes-se-multiplient-au-dessus-des-pays-europeens_8346302.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/5h2h4DodyEoOZ12jJOwZwXSJfL8/30x0:1252x687/432x243/filters:format(jpg)/2026/12/27/6b316b362bda0926716843.jpg"
+    },
+    {
+      "id": "6b3c3678c8",
+      "date": "2026-12-27",
+      "type": "actu",
+      "question": "Dans quelle commune s'est produit l'accident mortel de manège ayant coûté la vie à une fillette de 7 ans sur un marché de Noël ?",
+      "choix": [
+        "Montpellier",
+        "Agde",
+        "La Grande-Motte",
+        "Perpignan"
+      ],
+      "reponse": 2,
+      "explication": "Le tragique accident de manège est survenu au marché de Noël de La Grande-Motte avant que l'enfant ne soit transportée d'urgence vers Montpellier.",
+      "lien": "https://www.franceinfo.fr/faits-divers/une-enfant-de-6-ans-meurt-dans-un-accident-de-manege-au-marche-de-noel-de-la-grande-motte_8346212.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/km-fafO3Zfeiaf_hp5ApXpu1xUk/432x243/filters:format(jpg)/2026/12/27/6b311d1ed3204460789918.jpg"
+    },
+    {
+      "id": "eb53fdb2d9",
+      "date": "2026-12-27",
+      "type": "culture",
+      "question": "Dans la mythologie grecque, quelle punition Zeus inflige-t-il au Titan Prométhée pour avoir offert le feu aux mortels ?",
+      "choix": [
+        "Être précipité au fond du Tartare dans une cage enflammée",
+        "Être enchaîné sur un rocher où un aigle lui dévore chaque jour le foie",
+        "Pousser un rocher au sommet d'une montagne pour l'éternité",
+        "Être condamné à porter la voûte céleste sur ses épaules"
+      ],
+      "reponse": 1,
+      "explication": "Pour le punir d'avoir volé le feu sacré de l'Olympe, Zeus a condamné Prométhée à être enchaîné à un rocher où un aigle venait quotidiennement lui dévorer le foie.",
       "lien": "",
       "image": ""
     }

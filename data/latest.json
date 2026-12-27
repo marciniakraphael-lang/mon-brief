@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "mode": "evening",
-  "updated": "2026-12-27T20:23:38.855177+01:00",
+  "updated": "2026-12-27T22:56:12.618090+01:00",
   "deja_presente": [
     {
       "titre": "EURE. Un enfant de 6 ans et sa mère grièvement blessés, percutés par deux trains : le jour d'après",
@@ -152,103 +152,67 @@
   ],
   "aujourdhui": [
     {
+      "titre": "Tiakola annule sa tournée africaine après la mort de 21 personnes avant son concert",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261227-tiakola-annule-sa-tourn%C3%A9e-africaine-apr%C3%A8s-la-mort-de-21-personnes-avant-son-concert",
+      "source": "France 24",
+      "date": "2026-12-27T22:36:21+01:00",
+      "resume": "À Yaoundé, au Cameroun, une bousculade est survenue aux abords du stade militaire avant un concert du rappeur Tiakola. Le bilan officiel fait état de 21 personnes mortes et de 31 blessés, dont certains se trouvent dans un état critique. Face à ce drame et alors que des défaillances d'organisation sont dénoncées, l'artiste a annoncé l'annulation de sa tournée africaine.",
+      "contexte": "La gestion des foules lors de grands événements culturels représente souvent un défi majeur de sécurité lorsque les infrastructures ou les dispositifs de filtrage sont insuffisants. Les mouvements de panique ou les bousculades meurtrières se produisent généralement quand l'afflux dépasse les capacités d'accueil prévues. Cette tragédie devrait entraîner des enquêtes sur les responsabilités des organisateurs et relancer le débat sur l'encadrement des rassemblements publics dans la région.",
+      "image": "https://s.france24.com/media/display/a429bfbe-023b-11f2-85e6-dda51d11c6f2/w:1024/p:16x9/DN00015960-VOD-00043865-01.jpg"
+    },
+    {
+      "titre": "En Serbie, Radomir Saicic, le candidat des étudiants, élu président, selon des résultats préliminaires",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/27/en-serbie-radomir-saicic-le-candidat-des-etudiants-elu-president-selon-des-resultats-preliminaires_6825908_3210.html",
+      "source": "Le Monde · France 24 · franceinfo",
+      "date": "2026-12-27T22:19:04+01:00",
+      "resume": "En Serbie, le professeur de chimie Radomir Saicic a remporté l'élection présidentielle avec 86,6 % des voix selon les résultats préliminaires annoncés par la Liste étudiante. Ce novice en politique, soutenu par le mouvement étudiant entré au parlement en novembre, a revendiqué sa victoire dimanche. Le scrutin a toutefois été marqué par une très faible participation des électeurs, estimée entre 30 % et 33 %.",
+      "contexte": "Cette élection intervient après une forte mobilisation de la jeunesse et des étudiants serbes, désireux de renouveler la classe politique du pays. La très forte abstention reflète souvent une défiance généralisée envers les institutions ou des appels au boycott par une partie de l'opposition. Si cette victoire se confirme officiellement, le futur président devra composer avec une faible assise électorale pour mener ses réformes.",
+      "image": "https://img.lemde.fr/2026/12/27/516/0/5441/2720/644/322/60/0/d562efc_ftp-1-dg6yb261nafl-afp-e3gn6t3.jpg"
+    },
+    {
+      "titre": "\"Il faut le tenter\" : aux États-Unis, un couple sauve de justesse des automobilistes en train de couler dans un lac gelé",
+      "lien": "https://www.franceinfo.fr/monde/usa/il-faut-le-tenter-aux-etats-unis-un-couple-sauve-de-justesse-des-automobilistes-en-train-de-couler-dans-un-lac-gele_8346341.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-27T22:16:59+01:00",
+      "resume": "Dans l'État du Minnesota, aux États-Unis, un couple a sauvé de justesse des automobilistes piégés dans leur véhicule en train de couler. Les passagers s'étaient retrouvés coincés dans un lac gelé après avoir fait une sortie de route en pleine tempête de neige.",
+      "contexte": "Les tempêtes hivernales extrêmes en Amérique du Nord provoquent régulièrement de graves accidents de la route en raison du verglas et du manque de visibilité. Lors de chutes dans des eaux glacées, le temps de survie est extrêmement court à cause de l'hypothermie immédiate. L'intervention rapide de témoins sur place évite fréquemment une issue fatale avant l'arrivée des secours.",
+      "image": "https://www.franceinfo.fr/pictures/i4Y6yA_soWcPzXyj4EveZiR2IrI/9x0:617x342/432x243/filters:format(jpg)/2026/12/27/6b317d5307c6c357787217.jpg"
+    },
+    {
+      "titre": "Guerre en Ukraine : la russie frappe Kiev en plein jour, au moins un mort",
+      "lien": "https://www.france24.com/fr/europe/20261227-guerre-ukraine-russie-frappe-kiev-en-plein-jour-mort-arm%C3%A9e-missiles-balistiques-escalade",
+      "source": "France 24",
+      "date": "2026-12-27T22:16:33+01:00",
+      "resume": "Une frappe aérienne menée par la Russie a tué au moins une personne dimanche en plein jour dans la capitale ukrainienne, ont rapporté les autorités de Kiev. En riposte, l'Ukraine a utilisé des missiles balistiques pour frapper une usine fabriquant des composants destinés à l'armée russe.",
+      "contexte": "Les frappes russes en plein jour sur les centres urbains visent souvent à maintenir une pression constante sur les populations civiles et à saturer la défense antiaérienne adverse. En ciblant des infrastructures industrielles et militaires en territoire russe, l'Ukraine cherche de son côté à affaiblir la logistique et les capacités de production d'armement de Moscou. Cette escalade montre la volonté des deux camps de frapper au cœur des territoires respectifs.",
+      "image": "https://s.france24.com/media/display/46d40296-0238-11f2-9d88-216aed18483f/w:1024/p:16x9/AFP-20261227-E3GJ6KJ-v1-HighRes-UkraineRussiaConflictWar.jpg"
+    },
+    {
+      "titre": "Disparition de Joy Valentin en Meurthe-et-Moselle : les recherches se poursuivent avec une vaste opération de vidange d’un canal",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/27/disparition-de-joy-valentin-en-meurthe-et-moselle-les-recherches-se-poursuivent-avec-une-vaste-operation-de-vidange-d-un-canal_6825864_3225.html",
+      "source": "Le Monde · franceinfo",
+      "date": "2026-12-27T21:14:23+01:00",
+      "resume": "Dans le cadre de l'enquête sur la disparition de Joy Valentin, 15 ans, les autorités ont lancé une vaste opération pour vider partiellement un canal à Bauzemont, en Meurthe-et-Moselle. Les gendarmes avaient auparavant découvert dans ce secteur la trottinette électrique, la cigarette électronique et le téléphone portable de l'adolescente. La jeune fille n'a plus donné de signe de vie depuis la veille de Noël.",
+      "contexte": "La découverte des effets personnels d'une personne disparue au bord de l'eau oriente généralement les recherches vers l'hypothèse d'une chute accidentelle ou d'un acte délibéré lié au milieu aquatique. La vidange d'une voie d'eau permet aux enquêteurs de sonder les fonds avec précision pour retrouver des indices ou le corps de la victime. Les moyens déployés visent à lever le doute rapidement dans une zone jugée prioritaire.",
+      "image": "https://img.lemde.fr/2026/12/26/0/0/4164/2082/644/322/60/0/a723cea_ftp-1-xveawlfndkc5-afp-e3f434j.jpg"
+    },
+    {
+      "titre": "Pologne, Moldavie, Allemagne ou Norvège : les incursions russes se multiplient au-dessus des pays européens",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/pologne-moldavie-allemagne-ou-norvege-les-incursions-russes-se-multiplient-au-dessus-des-pays-europeens_8346302.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde · franceinfo",
+      "date": "2026-12-27T21:06:51+01:00",
+      "resume": "Les incursions aériennes attribuées à la Russie se multiplient au-dessus de plusieurs pays européens, notamment en Pologne, en Moldavie, en Allemagne ou en Norvège. Une enquête technique a confirmé qu'un engin volant abattu le 23 décembre en Finlande était un missile russe Kh-101 chargé d'explosifs. Quelques jours plus tard, des drones se sont également écrasés sur les territoires polonais et moldave.",
+      "contexte": "Ces incidents répétés renforcent les craintes d'un débordement ou d'une extension du conflit ukrainien vers les pays limitrophes et les membres de l'OTAN. Les trajectoires de ces projectiles s'expliquent parfois par des erreurs de guidage lors de frappes massives en Ukraine, mais elles peuvent aussi servir à tester les défenses antiaériennes occidentales. Ces violations répétées de l'espace aérien obligent les pays européens à renforcer significativement leur surveillance et leur préparation militaire.",
+      "image": "https://www.franceinfo.fr/pictures/5h2h4DodyEoOZ12jJOwZwXSJfL8/30x0:1252x687/432x243/filters:format(jpg)/2026/12/27/6b316b362bda0926716843.jpg"
+    },
+    {
       "titre": "Une enfant de 7 ans meurt dans un accident de manège au marché de Noël de La Grande-Motte",
       "lien": "https://www.franceinfo.fr/faits-divers/une-enfant-de-6-ans-meurt-dans-un-accident-de-manege-au-marche-de-noel-de-la-grande-motte_8346212.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-27T19:03:59+01:00",
-      "resume": "Une fillette de 7 ans est décédée après une chute accidentelle d'une nacelle lors d'un accident de manège au marché de Noël de La Grande-Motte. Transportée en urgence absolue en hélicoptère par les pompiers à Montpellier, elle n'a pas survécu à ses blessures.",
-      "contexte": "Les accidents sur les manèges forains, bien que statistiquement rares en raison de normes de sécurité strictes, rappellent la nécessité de contrôles rigoureux de la part des exploitants. Ce type de drame met en lumière les risques inhérents aux attractions temporaires installées lors des festivités de fin d'année.",
+      "date": "2026-12-27T20:42:10+01:00",
+      "resume": "Une fillette de 7 ans est morte dimanche après avoir chuté d'une nacelle de manège au marché de Noël de La Grande-Motte. Transportée en urgence par hélicoptère vers Montpellier, la jeune victime a succombé à ses blessures. À la suite de cet accident mortel, le propriétaire de l'attraction ainsi que la personne chargée de la sécurité ont été placés en garde à vue.",
+      "contexte": "Ce type de drame met en lumière les questions récurrentes sur les protocoles de vérification et les contrôles techniques des installations foraines itinérantes. L'enquête judiciaire aura pour but de déterminer si des défaillances matérielles ou des négligences humaines ont causé l'accident. Cet événement tragique pourrait conduire les municipalités à durcir les exigences de sécurité avant d'autoriser l'exploitation de manèges sur l'espace public.",
       "image": "https://www.franceinfo.fr/pictures/km-fafO3Zfeiaf_hp5ApXpu1xUk/432x243/filters:format(jpg)/2026/12/27/6b311d1ed3204460789918.jpg"
-    },
-    {
-      "titre": "Emmanuel Macron et la promesse perdue de lutter contre le déterminisme social",
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html",
-      "source": "Le Monde",
-      "date": "2026-12-27T19:00:05+01:00",
-      "resume": "Un article dresse le bilan du quinquennat d'Emmanuel Macron concernant la promesse de lutter contre le déterminisme social formulée en 2017. Le chef de l'État a dû faire face à de nombreuses urgences sociales, ce qui n'a pas permis d'enrayer le creusement des inégalités malgré sa volonté affichée de mettre fin à l'assignation à résidence.",
-      "contexte": "La lutte contre le déterminisme social et l'égalité des chances est un défi historique pour les gouvernements successifs en France, souvent entravée par la persistance des inégalités territoriales et économiques. Réformer l'éducation, l'emploi et l'accès aux services publics reste complexe dans un contexte de crises économiques répétées.",
-      "image": "https://img.lemde.fr/2026/12/24/640/0/5120/2560/644/322/60/0/a434b33_upload-1-5nkzioi26lvi-026846-057.jpg"
-    },
-    {
-      "titre": "EN DIRECT, guerre en Ukraine : Kiev affirme avoir abattu 127 des 161 drones russes envoyés dimanche",
-      "lien": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-kiev-affirme-avoir-abattu-127-des-161-drones-russes-envoyes-dimanche_6825724_3210.html",
-      "source": "Le Monde",
-      "date": "2026-12-27T18:51:39+01:00",
-      "resume": "L'armée de l'air ukrainienne a affirmé avoir abattu 127 des 161 drones envoyés par la Russie lors d'une attaque nocturne dimanche, tandis que Moscou a déclaré avoir intercepté de son côté 16 drones ukrainiens.",
-      "contexte": "L'utilisation massive de drones de combat est devenue centrale dans la guerre en Ukraine, servant à saturer les défenses antiaériennes adverses et à cibler les infrastructures critiques. Ces attaques et contre-attaques aériennes quotidiennes illustrent l'enlisement d'un conflit où la supériorité technologique et logistique est vitale.",
-      "image": "https://img.lemde.fr/2026/12/26/736/0/4418/2209/644/322/60/0/8ae857a_ftp-1-xhs0ls1ursvs-2026-12-26t092111z-1330373642-rc2kfpazbxrb-rtrmadp-3-ukraine-crisis-attack-kyiv.JPG"
-    },
-    {
-      "titre": "“Chaque jour compte” : contre son cancer du pancréas, Sarah lance une cagnotte pour obtenir le Rasonque",
-      "lien": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/drome/chaque-jour-compte-contre-son-cancer-du-pancreas-sarah-lance-une-cagnotte-pour-obtenir-le-rasonque-3472148.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-27T18:22:49+01:00",
-      "resume": "Sarah, une habitante de la Drôme âgée de 40 ans atteinte d'un cancer du pancréas, a lancé une cagnotte en ligne pour financer l'accès au Rasonque, un traitement encore indisponible en France. Alors que chaque semaine compte pour sa survie, la Haute Autorité de santé doit rendre son avis sur cette thérapie ce mercredi 30 décembre.",
-      "contexte": "Le coût et l'accès anticipé aux thérapies innovantes non encore remboursées ou autorisées en France poussent régulièrement des patients à se tourner vers la solidarité nationale via des cagnottes. Les délais d'évaluation par les autorités de santé constituent un enjeu majeur entre rapidité d'accès aux soins et validation de l'efficacité médicale.",
-      "image": "https://www.franceinfo.fr/pictures/Nk5l0rdJ6P9esOCbuKug500kQx4/432x243/filters:format(jpg)/2026/12/27/6b314968ec746293844713.png"
-    },
-    {
-      "titre": "Au moins 21 morts et 31 blessés au Cameroun dans une bousculade avant un concert du rappeur Tiakola",
-      "lien": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-27T18:15:04+01:00",
-      "resume": "Une bousculade survenue au Cameroun avant un concert du rappeur Tiakola a fait au moins 21 morts et 31 blessés. Profondément bouleversé par ce drame, l'artiste a immédiatement annoncé l'annulation du reste de sa tournée en Afrique.",
-      "contexte": "Les mouvements de foule lors de grands rassemblements publics ou de concerts en Afrique révèlent souvent des failles dans la gestion de la sécurité et le dimensionnement des infrastructures d'accueil. Ce type d'accident tragique conduit généralement les organisateurs à renforcer drastiquement les protocoles de contrôle des foules.",
-      "image": "https://www.franceinfo.fr/pictures/9ZYgPDgSKfPMhQtA6yZv9hFqVww/0x296:3000x1983/432x243/filters:format(jpg)/2026/12/27/6b30bc4e08145359168334.jpg"
-    },
-    {
-      "titre": "\"Elle était heureuse, pas dépressive\" : qui est Joy Valentin, la lycéenne de 15 ans disparue en Meurthe-et-Moselle la veille de Noël ?",
-      "lien": "https://www.franceinfo.fr/faits-divers/elle-etait-heureuse-pas-depressive-qui-est-joy-valentin-la-lyceenne-de-15-ans-disparue-en-meurthe-et-moselle-la-veille-de-noel_8346071.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-27T18:13:50+01:00",
-      "resume": "Le père de Joy Valentin, une lycéenne de 15 ans disparue en Meurthe-et-Moselle la veille de Noël, a pris la parole pour décrire sa fille comme une adolescente heureuse et bien dans sa tête. Excluant l'hypothèse d'une fugue, il exprime son incompréhension face aux circonstances de sa disparition nocturne.",
-      "contexte": "La disparition inquiétante d'un mineur déclenche rapidement d'importants dispositifs de recherches et des enquêtes judiciaires approfondies pour explorer toutes les pistes, de la fugue à l'acte malveillant. Les témoignages des proches sont essentiels pour orienter le travail des enquêteurs dans les premières heures.",
-      "image": "https://www.franceinfo.fr/pictures/ImlWlgpTcK5knsrk5Hy6fO6ORtg/0x0:1071x602/432x243/filters:format(jpg)/2026/12/26/6b2f7df7324f8074802534.png"
-    },
-    {
-      "titre": "Mistral AI confirme avoir été victime d'une cyberattaque, avec des intrusions dans certains de ses espaces de travail",
-      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-27T18:10:16+01:00",
-      "resume": "La startup française Mistral AI a confirmé dimanche avoir été victime d'une cyberattaque au cours du mois de novembre, ayant entraîné des intrusions dans certains de ses espaces de travail. L'entreprise spécialisée dans l'intelligence artificielle précise que l'ensemble des clients concernés a été averti par courrier électronique.",
-      "contexte": "À mesure que les entreprises technologiques et les acteurs de l'intelligence artificielle gagnent en visibilité stratégique, ils deviennent des cibles privilégiées pour les cybercriminels et les attaques étatiques. Sécuriser les espaces de travail et les données propriétaires constitue un défi permanent pour ces entreprises en forte croissance.",
-      "image": "https://www.franceinfo.fr/pictures/dHYrggyFaX1bWOcxgzM3swNOhsk/0x470:4516x3011/432x243/filters:format(jpg)/2026/12/27/6b31449b64115744204363.jpg"
-    },
-    {
-      "titre": "« Au téléphone, l’assistante sociale me demande : “Etes-vous toujours prêt à devenir papa ?” » : le jour où Jean-Michel a pleuré de joie",
-      "lien": "https://www.lemonde.fr/intimites/article/2026/12/27/au-telephone-l-assistante-sociale-me-demande-etes-vous-toujours-pret-a-devenir-papa-le-jour-ou-jean-michel-a-pleure-de-joie_6825896_6190330.html",
-      "source": "Le Monde",
-      "date": "2026-12-27T18:00:08+01:00",
-      "resume": "Jean-Michel, un infirmier de 52 ans originaire de Saint-Colomb-des-Levées dans le Maine-et-Loire, a partagé son émotion lors de l'appel téléphonique de l'assistante sociale lui confirmant l'adoption de son premier enfant, un moment décrit comme un intense bonheur.",
-      "contexte": "Le parcours d'adoption en France est un processus administratif et psychologique particulièrement long et exigeant, souvent étalé sur plusieurs années. Obtenir l'agrément puis l'arrivée d'un enfant représente donc un aboutissement émotionnel majeur pour les futurs parents.",
-      "image": "https://img.lemde.fr/2026/12/17/653/0/2158/1079/644/322/60/0/c30c63e_upload-1-sqishigexe6f-pleurer-de-joie-intimites.jpg"
-    },
-    {
-      "titre": "Raphaël Glucksmann met en garde contre les candidats qui veulent \"soumettre\" la France à Poutine après les violations de l'espace aérien finlandais",
-      "lien": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-27T17:59:02+01:00",
-      "resume": "Le candidat de Place publique Raphaël Glucksmann a mis en garde contre les personnalités politiques qui minimisent les attaques russes, évoquant notamment les violations récentes de l'espace aérien finlandais. Il a affirmé que ceux qui font mine de ne pas voir ces menaces ne sont pas aptes à diriger la France.",
-      "contexte": "Les questions de défense européenne et de posture face à la Russie s'imposent régulièrement dans le débat politique national, alimentées par les tensions géopolitiques en Europe de l'Est. L'élargissement de l'OTAN et la sécurité des pays nordiques sont devenus des marqueurs majeurs des clivages partisans.",
-      "image": "https://www.franceinfo.fr/pictures/VDUpAXUYT35WTha96um-LOyGW7w/0x0:3707x2085/432x243/filters:format(jpg)/2026/12/27/6b3123267d433090688769.jpg"
-    },
-    {
-      "titre": "Valérie Lemercier prépare une nouvelle série pour Netflix",
-      "lien": "https://www.franceinfo.fr/culture/series/valerie-lemercier-prepare-une-nouvelle-serie-pour-netflix_8346143.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-27T17:56:17+01:00",
-      "resume": "L'artiste Valérie Lemercier a annoncé dimanche qu'elle préparait une nouvelle série télévisée pour la plateforme Netflix, projet pour lequel elle officie également en tant que scénariste et actrice principale.",
-      "contexte": "L'arrivée d'artistes de renom du cinéma français sur les plateformes de streaming témoigne de la transformation profonde de l'industrie audiovisuelle et de la production de fictions. Ces collaborations permettent aux créateurs de bénéficier de budgets importants et d'une visibilité internationale instantanée.",
-      "image": "https://www.franceinfo.fr/pictures/wuqTYojoA6H5qRTp1ZeDjCzAhHE/0x158:2200x1395/432x243/filters:format(jpg)/2026/12/27/6b313dbd96d8c621725765.jpg"
-    },
-    {
-      "titre": "Frappes israéliennes au Liban : le Hezbollah promet que la mort de son chef militaire aura de \"dangereuses conséquences\" pour la région",
-      "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-frappes-israeliennes-au-liban-le-president-libanais-denonce-une-dangereuse-escalade_8345849.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-27T17:46:08+01:00",
-      "resume": "Le mouvement libanais Hezbollah a affirmé que la mort de son chef militaire Mohammad Ali Sharaf, tué dans des frappes israéliennes dans l'est du Liban, aurait de dangereuses conséquences pour la région. Ces déclarations interviennent après de nouveaux bombardements menés par l'État hébreu.",
-      "contexte": "L'escalade militaire à la frontière israélo-libanaise fait craindre un embrasement généralisé au Proche-Orient, sur fond de tensions permanentes entre Israël et l'axe pro-iranien. Les assassinats ciblés de commandants militaires majeurs entraînent traditionnellement des représailles et font monter d'un cran la confrontation armée.",
-      "image": "https://www.franceinfo.fr/pictures/fTtqtzN1kZg6OoZfp8N3Cko5_bQ/0x0:8192x4608/432x243/filters:format(jpg)/2026/12/27/6b311b76a8b70320748855.jpg"
     }
   ],
   "culture": [
@@ -276,114 +240,114 @@
   ],
   "quiz_jour": [
     {
-      "id": "a5dd5a610c",
+      "id": "9add050d18",
       "date": "2026-12-27",
       "type": "actu",
-      "question": "Quel drame s'est produit au marché de Noël de La Grande-Motte ?",
+      "question": "À la suite d'une bousculade mortelle survenue avant l'un de ses concerts à Yaoundé, quelle décision a prise le rappeur Tiakola ?",
       "choix": [
-        "Un incendie dans un chalet",
-        "Un accident de manège coûtant la vie à une fillette de 7 ans",
-        "L'effondrement de la grande roue",
-        "Une bousculade géante faisant plusieurs blessés"
+        "L'arrêt définitif de sa carrière musicale",
+        "Le report de ses concerts en Europe",
+        "L'organisation d'un concert caritatif",
+        "L'annulation de sa tournée africaine"
+      ],
+      "reponse": 3,
+      "explication": "Après le drame ayant causé la mort de 21 personnes à Yaoundé, Tiakola a annoncé l'annulation de sa tournée africaine.",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261227-tiakola-annule-sa-tourn%C3%A9e-africaine-apr%C3%A8s-la-mort-de-21-personnes-avant-son-concert",
+      "image": "https://s.france24.com/media/display/a429bfbe-023b-11f2-85e6-dda51d11c6f2/w:1024/p:16x9/DN00015960-VOD-00043865-01.jpg"
+    },
+    {
+      "id": "bd56952d8e",
+      "date": "2026-12-27",
+      "type": "actu",
+      "question": "En Serbie, quelle profession exerçait Radomir Saicic avant de remporter l'élection présidentielle ?",
+      "choix": [
+        "Journaliste d'investigation",
+        "Professeur de chimie",
+        "Avocat",
+        "Médecin légiste"
       ],
       "reponse": 1,
-      "explication": "Une fillette de 7 ans est décédée après une chute accidentelle d'une nacelle lors d'un accident de manège.",
+      "explication": "Radomir Saicic, soutenu par le mouvement étudiant, est un professeur de chimie et novice en politique.",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/27/en-serbie-radomir-saicic-le-candidat-des-etudiants-elu-president-selon-des-resultats-preliminaires_6825908_3210.html",
+      "image": "https://img.lemde.fr/2026/12/27/516/0/5441/2720/644/322/60/0/d562efc_ftp-1-dg6yb261nafl-afp-e3gn6t3.jpg"
+    },
+    {
+      "id": "7531664515",
+      "date": "2026-12-27",
+      "type": "actu",
+      "question": "Dans le cadre de l'enquête sur la disparition de la jeune Joy Valentin, quelle opération a été lancée à Bauzemont ?",
+      "choix": [
+        "La vidange partielle d'un canal",
+        "L'abattage d'une zone boisée",
+        "L'assèchement complet d'un étang",
+        "L'exploration d'un réseau souterrain"
+      ],
+      "reponse": 0,
+      "explication": "Les autorités ont entamé une vaste opération pour vider partiellement un canal à Bauzemont, secteur où ont été retrouvés des effets personnels de l'adolescente.",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/27/disparition-de-joy-valentin-en-meurthe-et-moselle-les-recherches-se-poursuivent-avec-une-vaste-operation-de-vidange-d-un-canal_6825864_3225.html",
+      "image": "https://img.lemde.fr/2026/12/26/0/0/4164/2082/644/322/60/0/a723cea_ftp-1-xveawlfndkc5-afp-e3f434j.jpg"
+    },
+    {
+      "id": "336d8ed695",
+      "date": "2026-12-27",
+      "type": "actu",
+      "question": "Quel type d'engin militaire russe a été abattu en Finlande à la fin du mois de décembre, selon une enquête technique ?",
+      "choix": [
+        "Un hélicoptère d'attaque Ka-52",
+        "Un missile Kh-101 chargé d'explosifs",
+        "Un drone kamikaze Shahed",
+        "Un avion de chasse Su-35"
+      ],
+      "reponse": 1,
+      "explication": "L'enquête technique a confirmé que l'engin abattu le 23 décembre en Finlande était un missile russe Kh-101 porteur d'explosifs.",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/pologne-moldavie-allemagne-ou-norvege-les-incursions-russes-se-multiplient-au-dessus-des-pays-europeens_8346302.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/5h2h4DodyEoOZ12jJOwZwXSJfL8/30x0:1252x687/432x243/filters:format(jpg)/2026/12/27/6b316b362bda0926716843.jpg"
+    },
+    {
+      "id": "6b3c3678c8",
+      "date": "2026-12-27",
+      "type": "actu",
+      "question": "Dans quelle commune s'est produit l'accident mortel de manège ayant coûté la vie à une fillette de 7 ans sur un marché de Noël ?",
+      "choix": [
+        "Montpellier",
+        "Agde",
+        "La Grande-Motte",
+        "Perpignan"
+      ],
+      "reponse": 2,
+      "explication": "Le tragique accident de manège est survenu au marché de Noël de La Grande-Motte avant que l'enfant ne soit transportée d'urgence vers Montpellier.",
       "lien": "https://www.franceinfo.fr/faits-divers/une-enfant-de-6-ans-meurt-dans-un-accident-de-manege-au-marche-de-noel-de-la-grande-motte_8346212.html#xtor=RSS-3-[lestitres]",
       "image": "https://www.franceinfo.fr/pictures/km-fafO3Zfeiaf_hp5ApXpu1xUk/432x243/filters:format(jpg)/2026/12/27/6b311d1ed3204460789918.jpg"
     },
     {
-      "id": "cffadb8ca2",
-      "date": "2026-12-27",
-      "type": "actu",
-      "question": "Pourquoi Sarah, habitante de la Drôme, a-t-elle lancé une cagnotte en ligne ?",
-      "choix": [
-        "Pour financer un voyage humanitaire",
-        "Pour payer ses dettes suite à un cancer",
-        "Pour s'acheter une nouvelle maison",
-        "Pour obtenir le Rasonque, un traitement contre son cancer du pancréas"
-      ],
-      "reponse": 3,
-      "explication": "Sarah a lancé une cagnotte pour financer l'accès au Rasonque, un traitement encore indisponible en France contre son cancer du pancréas.",
-      "lien": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/drome/chaque-jour-compte-contre-son-cancer-du-pancreas-sarah-lance-une-cagnotte-pour-obtenir-le-rasonque-3472148.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/Nk5l0rdJ6P9esOCbuKug500kQx4/432x243/filters:format(jpg)/2026/12/27/6b314968ec746293844713.png"
-    },
-    {
-      "id": "995f8d79ab",
-      "date": "2026-12-27",
-      "type": "actu",
-      "question": "Quel artiste a dû annuler sa tournée en Afrique suite à une bousculade mortelle au Cameroun ?",
-      "choix": [
-        "Tiakola",
-        "Gims",
-        "Niska",
-        "Aya Nakamura"
-      ],
-      "reponse": 0,
-      "explication": "Le rappeur Tiakola a annulé le reste de sa tournée après une bousculade avant son concert au Cameroun qui a fait 21 morts.",
-      "lien": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/9ZYgPDgSKfPMhQtA6yZv9hFqVww/0x296:3000x1983/432x243/filters:format(jpg)/2026/12/27/6b30bc4e08145359168334.jpg"
-    },
-    {
-      "id": "fb8dd8b65c",
-      "date": "2026-12-27",
-      "type": "actu",
-      "question": "Quelle startup française a confirmé avoir été victime d'une cyberattaque en novembre ?",
-      "choix": [
-        "Hugging Face",
-        "Mistral AI",
-        "Qwant",
-        "Ledger"
-      ],
-      "reponse": 1,
-      "explication": "La startup française Mistral AI a confirmé une cyberattaque ayant entraîné des intrusions dans ses espaces de travail.",
-      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/dHYrggyFaX1bWOcxgzM3swNOhsk/0x470:4516x3011/432x243/filters:format(jpg)/2026/12/27/6b31449b64115744204363.jpg"
-    },
-    {
-      "id": "e1b0ae7040",
-      "date": "2026-12-27",
-      "type": "actu",
-      "question": "Pour quelle plateforme de streaming Valérie Lemercier prépare-t-elle une nouvelle série ?",
-      "choix": [
-        "Disney+",
-        "Amazon Prime Video",
-        "Apple TV+",
-        "Netflix"
-      ],
-      "reponse": 3,
-      "explication": "Valérie Lemercier a annoncé préparer une nouvelle série télévisée pour la plateforme Netflix.",
-      "lien": "https://www.franceinfo.fr/culture/series/valerie-lemercier-prepare-une-nouvelle-serie-pour-netflix_8346143.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/wuqTYojoA6H5qRTp1ZeDjCzAhHE/0x158:2200x1395/432x243/filters:format(jpg)/2026/12/27/6b313dbd96d8c621725765.jpg"
-    },
-    {
-      "id": "871cb23c15",
+      "id": "9701d4b6fb",
       "date": "2026-12-27",
       "type": "culture",
-      "question": "Quelle est la particularité géographique du Liechtenstein ?",
+      "question": "Quelle est la monnaie officielle utilisée par la principauté du Liechtenstein ?",
       "choix": [
-        "Il possède la plus grande frontière d'Europe",
-        "Il est situé entièrement en Amérique du Sud",
-        "C'est l'un des rares pays doublement enclavés au monde",
-        "C'est un État insulaire"
+        "Le franc suisse",
+        "Le mark alpin",
+        "La couronne liechtensteinoise",
+        "L'euro"
       ],
-      "reponse": 2,
-      "explication": "Niché entre la Suisse et l'Autriche, le Liechtenstein ne possède pas d'accès à la mer, ce qui en fait un pays doublement enclavé.",
+      "reponse": 0,
+      "explication": "Enclavé entre la Suisse et l'Autriche, le Liechtenstein utilise officiellement le franc suisse comme monnaie.",
       "lien": "",
       "image": ""
     },
     {
-      "id": "2dda096513",
+      "id": "eb53fdb2d9",
       "date": "2026-12-27",
       "type": "culture",
-      "question": "Dans la mythologie grecque, qu'a fait Prométhée pour mériter le châtiment de Zeus ?",
+      "question": "Dans la mythologie grecque, quelle punition Zeus inflige-t-il au Titan Prométhée pour avoir offert le feu aux mortels ?",
       "choix": [
-        "Il a épousé une déesse sans permission",
-        "Il a refusé de combattre les Titans",
-        "Il a détruit le mont Olympe",
-        "Il a volé le feu sacré pour l'offrir aux hommes"
+        "Être précipité au fond du Tartare dans une cage enflammée",
+        "Être enchaîné sur un rocher où un aigle lui dévore chaque jour le foie",
+        "Pousser un rocher au sommet d'une montagne pour l'éternité",
+        "Être condamné à porter la voûte céleste sur ses épaules"
       ],
-      "reponse": 3,
-      "explication": "Prométhée a dérobé la flamme sacrée au sommet de l'Olympe pour l'offrir aux mortels, ce qui lui a valu d'être enchaîné sur un rocher.",
+      "reponse": 1,
+      "explication": "Pour le punir d'avoir volé le feu sacré de l'Olympe, Zeus a condamné Prométhée à être enchaîné à un rocher où un aigle venait quotidiennement lui dévorer le foie.",
       "lien": "",
       "image": ""
     }
