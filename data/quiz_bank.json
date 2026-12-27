@@ -1,118 +1,6 @@
 {
   "questions": [
     {
-      "id": "3b37769818",
-      "date": "2026-11-08",
-      "type": "actu",
-      "question": "Quelle chaîne de télévision fait l'objet d'une pétition ayant recueilli plus d'un million de signatures sur le site de l'Assemblée nationale ?",
-      "choix": [
-        "CNews",
-        "TF1",
-        "BFMTV",
-        "LCI"
-      ],
-      "reponse": 0,
-      "explication": "La pétition réclamant la fermeture de la chaîne de télévision CNews a dépassé le million de signatures.",
-      "lien": "https://www.franceinfo.fr/economie/medias/la-petition-appelant-a-fermer-la-chaine-cnews-a-recueilli-plus-d-un-million-de-signatures-sur-le-site-de-l-assemblee-nationale_8273738.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/lWT5ct2HHPMNygFkDlamT4Uw5S0/0x53:1024x629/432x243/filters:format(jpg)/2026/11/08/6af0da45af8b2997217327.jpg"
-    },
-    {
-      "id": "ada87759da",
-      "date": "2026-11-08",
-      "type": "actu",
-      "question": "Quel pourcentage approximatif des flux mondiaux de télécommunications est assuré par les câbles sous-marins ?",
-      "choix": [
-        "Environ 99 %",
-        "Environ 50 %",
-        "Environ 75 %",
-        "Environ 90 %"
-      ],
-      "reponse": 0,
-      "explication": "Les infrastructures critiques des câbles sous-marins assurent à elles seules le transit d'environ 99 % des flux mondiaux de télécommunications.",
-      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/la-guerre-des-cables-sous-marins-les-premieres-etapes-d-une-attaque-de-plus-grande-ampleur_8273729.html#xtor=RSS-3-%5Bgeneral%5D",
-      "image": "https://www.franceinfo.fr/pictures/Frxyyjy0yuBtQjK4Awngi9HAtj0/0x0:1920x1080/432x243/filters:format(jpg)/2026/11/08/6af0d70a0859e430600611.jpg"
-    },
-    {
-      "id": "326e7a0d42",
-      "date": "2026-11-08",
-      "type": "actu",
-      "question": "Dans quel département français des habitants ont-ils sauvé un cerf poursuivi par des chasseurs ?",
-      "choix": [
-        "La Somme",
-        "L'Oise",
-        "L'Aisne",
-        "La Seine-Maritime"
-      ],
-      "reponse": 1,
-      "explication": "Le cerf s'est réfugié dans une propriété en bordure de la forêt de Compiègne, située dans l'Oise.",
-      "lien": "https://www.franceinfo.fr/environnement/biodiversite/animaux/il-etait-apeure-il-etait-trempe-tellement-il-avait-couru-dans-l-oise-des-habitants-sauvent-un-cerf-poursuivi-par-des-chasseurs_8273693.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/MiH-n-xj0uZmcDKSMRSxyE9fJxo/0x43:1178x706/432x243/filters:format(jpg)/2026/11/08/6af0cd5c725a9203526713.png"
-    },
-    {
-      "id": "02298ccf7d",
-      "date": "2026-11-08",
-      "type": "culture",
-      "question": "Dans quelles années les neurones miroirs ont-ils été découverts chez le macaque ?",
-      "choix": [
-        "Dans les années 1980",
-        "Dans les années 1990",
-        "Dans les années 2000",
-        "Dans les années 1970"
-      ],
-      "reponse": 1,
-      "explication": "Les neurones miroirs ont été découverts dans les années 1990 par une équipe de chercheurs italiens chez le macaque.",
-      "lien": "",
-      "image": ""
-    },
-    {
-      "id": "3c1d3a48f9",
-      "date": "2026-11-08",
-      "type": "culture",
-      "question": "Au début de quel siècle la perspective linéaire a-t-elle été mise au point à Florence par Filippo Brunelleschi ?",
-      "choix": [
-        "Le XIVe siècle",
-        "Le XVIe siècle",
-        "Le XIIIe siècle",
-        "Le XVe siècle"
-      ],
-      "reponse": 3,
-      "explication": "C'est au début du XVe siècle à Florence que l'architecte Filippo Brunelleschi met au point les principes géométriques de la perspective linéaire.",
-      "lien": "",
-      "image": ""
-    },
-    {
-      "id": "91f544e64f",
-      "date": "2026-11-09",
-      "type": "actu",
-      "question": "Quelle mesure concernant le smic a été annoncée par Sébastien Lecornu lors de la conférence sociale ?",
-      "choix": [
-        "Une revalorisation exceptionnelle de 5 %",
-        "Une hausse de 1,6 % au 1er décembre",
-        "Un gel du smic jusqu'à l'année prochaine",
-        "Une hausse indexée sur l'inflation réelle"
-      ],
-      "reponse": 1,
-      "explication": "Sébastien Lecornu a annoncé une hausse de 1,6 % du smic au 1er décembre lors de la réunion avec les partenaires sociaux.",
-      "lien": "https://www.franceinfo.fr/economie/greve/direct-conference-sociale-pour-repondre-a-la-colere-le-premier-ministre-reunit-lundi-matin-les-syndicats_8273954.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/-AR2ChzLPKXYhUWa89hiU6cs0Yg/0x66:1024x642/432x243/filters:format(jpg)/2026/11/09/6af1dafe36635895263103.jpg"
-    },
-    {
-      "id": "48c4e14ff5",
-      "date": "2026-11-09",
-      "type": "actu",
-      "question": "Quel est l'âge de la victime, Inass Touloub, dite la \"petite martyre de l'A10\", au moment de sa mort en 1987 ?",
-      "choix": [
-        "2 ans",
-        "6 ans",
-        "4 ans",
-        "8 ans"
-      ],
-      "reponse": 2,
-      "explication": "Inass Touloub a été retrouvée morte à l'âge de 4 ans le 11 août 1987 le long de l'autoroute A10.",
-      "lien": "https://www.franceinfo.fr/faits-divers/martyre-de-l-a10/direct-proces-des-parents-de-la-petite-martyre-de-l-a10-la-personnalite-des-deux-accuses-au-c-ur-du-sixieme-jour-d-audience_8274377.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/A8bJr4VV_JuuFkRFGE_JrphLCQE/0x0:1024x576/432x243/filters:format(jpg)/2026/11/09/6af1a5358914e798453992.jpg"
-    },
-    {
       "id": "bd10b9c65f",
       "date": "2026-11-09",
       "type": "actu",
@@ -9597,6 +9485,118 @@
       ],
       "reponse": 3,
       "explication": "Zeus a condamné Prométhée à être enchaîné sur un rocher où un aigle venait chaque jour lui dévorer le foie en punition du vol du feu.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "a5dd5a610c",
+      "date": "2026-12-27",
+      "type": "actu",
+      "question": "Quel drame s'est produit au marché de Noël de La Grande-Motte ?",
+      "choix": [
+        "Un incendie dans un chalet",
+        "Un accident de manège coûtant la vie à une fillette de 7 ans",
+        "L'effondrement de la grande roue",
+        "Une bousculade géante faisant plusieurs blessés"
+      ],
+      "reponse": 1,
+      "explication": "Une fillette de 7 ans est décédée après une chute accidentelle d'une nacelle lors d'un accident de manège.",
+      "lien": "https://www.franceinfo.fr/faits-divers/une-enfant-de-6-ans-meurt-dans-un-accident-de-manege-au-marche-de-noel-de-la-grande-motte_8346212.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/km-fafO3Zfeiaf_hp5ApXpu1xUk/432x243/filters:format(jpg)/2026/12/27/6b311d1ed3204460789918.jpg"
+    },
+    {
+      "id": "cffadb8ca2",
+      "date": "2026-12-27",
+      "type": "actu",
+      "question": "Pourquoi Sarah, habitante de la Drôme, a-t-elle lancé une cagnotte en ligne ?",
+      "choix": [
+        "Pour financer un voyage humanitaire",
+        "Pour payer ses dettes suite à un cancer",
+        "Pour s'acheter une nouvelle maison",
+        "Pour obtenir le Rasonque, un traitement contre son cancer du pancréas"
+      ],
+      "reponse": 3,
+      "explication": "Sarah a lancé une cagnotte pour financer l'accès au Rasonque, un traitement encore indisponible en France contre son cancer du pancréas.",
+      "lien": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/drome/chaque-jour-compte-contre-son-cancer-du-pancreas-sarah-lance-une-cagnotte-pour-obtenir-le-rasonque-3472148.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/Nk5l0rdJ6P9esOCbuKug500kQx4/432x243/filters:format(jpg)/2026/12/27/6b314968ec746293844713.png"
+    },
+    {
+      "id": "995f8d79ab",
+      "date": "2026-12-27",
+      "type": "actu",
+      "question": "Quel artiste a dû annuler sa tournée en Afrique suite à une bousculade mortelle au Cameroun ?",
+      "choix": [
+        "Tiakola",
+        "Gims",
+        "Niska",
+        "Aya Nakamura"
+      ],
+      "reponse": 0,
+      "explication": "Le rappeur Tiakola a annulé le reste de sa tournée après une bousculade avant son concert au Cameroun qui a fait 21 morts.",
+      "lien": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/9ZYgPDgSKfPMhQtA6yZv9hFqVww/0x296:3000x1983/432x243/filters:format(jpg)/2026/12/27/6b30bc4e08145359168334.jpg"
+    },
+    {
+      "id": "fb8dd8b65c",
+      "date": "2026-12-27",
+      "type": "actu",
+      "question": "Quelle startup française a confirmé avoir été victime d'une cyberattaque en novembre ?",
+      "choix": [
+        "Hugging Face",
+        "Mistral AI",
+        "Qwant",
+        "Ledger"
+      ],
+      "reponse": 1,
+      "explication": "La startup française Mistral AI a confirmé une cyberattaque ayant entraîné des intrusions dans ses espaces de travail.",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/dHYrggyFaX1bWOcxgzM3swNOhsk/0x470:4516x3011/432x243/filters:format(jpg)/2026/12/27/6b31449b64115744204363.jpg"
+    },
+    {
+      "id": "e1b0ae7040",
+      "date": "2026-12-27",
+      "type": "actu",
+      "question": "Pour quelle plateforme de streaming Valérie Lemercier prépare-t-elle une nouvelle série ?",
+      "choix": [
+        "Disney+",
+        "Amazon Prime Video",
+        "Apple TV+",
+        "Netflix"
+      ],
+      "reponse": 3,
+      "explication": "Valérie Lemercier a annoncé préparer une nouvelle série télévisée pour la plateforme Netflix.",
+      "lien": "https://www.franceinfo.fr/culture/series/valerie-lemercier-prepare-une-nouvelle-serie-pour-netflix_8346143.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/wuqTYojoA6H5qRTp1ZeDjCzAhHE/0x158:2200x1395/432x243/filters:format(jpg)/2026/12/27/6b313dbd96d8c621725765.jpg"
+    },
+    {
+      "id": "871cb23c15",
+      "date": "2026-12-27",
+      "type": "culture",
+      "question": "Quelle est la particularité géographique du Liechtenstein ?",
+      "choix": [
+        "Il possède la plus grande frontière d'Europe",
+        "Il est situé entièrement en Amérique du Sud",
+        "C'est l'un des rares pays doublement enclavés au monde",
+        "C'est un État insulaire"
+      ],
+      "reponse": 2,
+      "explication": "Niché entre la Suisse et l'Autriche, le Liechtenstein ne possède pas d'accès à la mer, ce qui en fait un pays doublement enclavé.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "2dda096513",
+      "date": "2026-12-27",
+      "type": "culture",
+      "question": "Dans la mythologie grecque, qu'a fait Prométhée pour mériter le châtiment de Zeus ?",
+      "choix": [
+        "Il a épousé une déesse sans permission",
+        "Il a refusé de combattre les Titans",
+        "Il a détruit le mont Olympe",
+        "Il a volé le feu sacré pour l'offrir aux hommes"
+      ],
+      "reponse": 3,
+      "explication": "Prométhée a dérobé la flamme sacrée au sommet de l'Olympe pour l'offrir aux mortels, ce qui lui a valu d'être enchaîné sur un rocher.",
       "lien": "",
       "image": ""
     }
