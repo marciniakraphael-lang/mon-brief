@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
-  "mode": "morning",
-  "updated": "2026-12-27T11:34:33.762506+01:00",
+  "mode": "evening",
+  "updated": "2026-12-27T13:36:16.225052+01:00",
   "deja_presente": [
     {
       "titre": "EURE. Un enfant de 6 ans et sa mère grièvement blessés, percutés par deux trains : le jour d'après",
@@ -152,67 +152,112 @@
   ],
   "aujourdhui": [
     {
-      "titre": "Election présidentielle en Serbie après l'explosion près de Belgrade",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-election-pr%C3%A9sidentielle-en-serbie-apr%C3%A8s-l-explosion-pr%C3%A8s-de-belgrade",
-      "source": "France 24",
-      "date": "2026-12-27T11:28:03+01:00",
-      "resume": "Les Serbes sont appelés aux urnes dimanche pour une élection présidentielle impliquant 6,4 millions d'électeurs. Ce scrutin intervient dans un climat particulier, peu de temps après une explosion meurtrière survenue dans une usine d'explosifs près de Belgrade.",
-      "contexte": "Les élections en Serbie se déroulent dans un contexte de scrutins suivis de près en raison de la position géopolitique du pays entre l'Union européenne et la Russie. Les incidents industriels ou sécuritaires récents peuvent peser sur le débat politique et les préoccupations de la population.",
-      "image": "https://s.france24.com/media/display/1e819226-01df-11f2-a95d-c96e65c7c051/w:1024/p:16x9/2026-12-27T075534Z-2007746649-RC27GPAG67W2-RTRMADP-3-SERBIA-ELECTION-PRESIDENT.jpg"
-    },
-    {
-      "titre": "Enquête ouverte, battue organisée, téléphone et trottinette retrouvés... Ce que l'on sait de la disparition de Joy, une adolescente de 15 ans, en Meurthe-et-Moselle",
-      "lien": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo · Le Monde",
-      "date": "2026-12-27T11:23:29+01:00",
-      "resume": "Les recherches se poursuivent en Meurthe-et-Moselle pour retrouver Joy, une adolescente de 15 ans disparue dans la nuit de mercredi à jeudi après avoir quitté son domicile de Bauzemont. La gendarmerie a retrouvé ses effets personnels, notamment son téléphone, sa cigarette électronique et sa trottinette près d'un canal, amenant les enquêteurs à privilégier la thèse accidentelle.",
-      "contexte": "Face à la disparition inquiétante d'une mineure, d'importants moyens de recherche incluant des battues citoyennes et des investigations approfondies sont rapidement déployés. L'analyse des indices matériels et des lieux de découverte permet aux autorités d'orienter les pistes de l'enquête.",
-      "image": "https://www.franceinfo.fr/pictures/DybG25CowuBfjkxp_Lqcbs48OvA/0x0:4591x2582/432x243/filters:format(jpg)/2026/12/26/6b2fa99330928457943991.jpg"
-    },
-    {
-      "titre": "Le Hezbollah annonce la levée du blocage de l'aéroport de Beyrouth",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-le-hezbollah-annonce-la-lev%C3%A9e-du-blocage-de-l-a%C3%A9roport-de-beyrouth",
-      "source": "France 24 · franceinfo",
-      "date": "2026-12-27T11:09:11+01:00",
-      "resume": "Le Hezbollah a suspendu son blocage des axes menant à l'aéroport de Beyrouth à l'occasion des funérailles de son chef militaire tué dans une frappe israélienne. Dans le même temps, le Liban a dénoncé une \"dangereuse escalade\" après une nouvelle série de frappes israéliennes menées dans l'est du pays en dehors de la zone visée par les avis d'évacuation.",
-      "contexte": "Les tensions à la frontière libano-israélienne font craindre l'embrasement régional, alimentées par les affrontements récurrents entre Israël et le mouvement armé Hezbollah. Les infrastructures de transport et les zones civiles subissent régulièrement les contrecoups de ces hostilités.",
-      "image": "https://s.france24.com/media/display/154f3896-01dc-11f2-a12e-216aed18483f/w:1024/p:16x9/2026-12-26T210038Z-594486918-RC2XFPA0LRKL-RTRMADP-3-LEBANON-ISRAEL.jpg"
-    },
-    {
-      "titre": "Dans le Lot-et-Garonne, les urgences passent à la régulation 24 heures/24 dès lundi, il faudra appeler le 15 avant de s'y rendre",
-      "lien": "https://www.franceinfo.fr/sante/hopital/urgences-et-samu/dans-le-lot-et-garonne-les-urgences-passent-a-la-regulation-24-heures-24-des-lundi-il-faudra-appeler-le-15-avant-de-s-y-rendre_8345489.html#xtor=RSS-3-[lestitres]",
+      "titre": "Liban : Beyrouth fait état d'une \"série de frappes\" hors du périmètre défini par l'avertissement israélien",
+      "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-frappes-israeliennes-au-liban-le-president-libanais-denonce-une-dangereuse-escalade_8345849.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-27T11:03:43+01:00",
-      "resume": "En raison d'un manque persistant de médecins urgentistes, l'ARS a décidé que l'ensemble des services des urgences du Lot-et-Garonne passerait en régulation 24 heures sur 24 dès lundi, obligeant les patients à appeler le 15 au préalable. Parallèlement, le syndicat Samu-Urgences de France déplore une situation toujours très tendue dans les hôpitaux en raison du manque de lits et d'assistants de régulation.",
-      "contexte": "Ces difficultés dans le système de santé français s'expliquent par une surcharge chronique des services d'urgence et une pénurie de personnel médical. La régulation préalable vise à désengorger les hôpitaux en orientant les patients vers les structures les plus adaptées.",
-      "image": "https://www.franceinfo.fr/pictures/7lngtf_WlrsP42XEcPwjakQmjU0/0x59:2443x1433/432x243/filters:format(jpg)/2026/12/26/6b302065590e0473309906.jpg"
+      "date": "2026-12-27T13:32:02+01:00",
+      "resume": "L'État hébreu a mené dimanche une série de frappes dans un secteur situé dans l'est du Liban, alors que Beyrouth fait état d'attaques menées hors du périmètre défini par l'avertissement israélien préalable. Cette intervention survient après un appel des autorités israéliennes invitant les habitants à évacuer la zone touchée.",
+      "contexte": "Ces frappes s'inscrivent dans le cadre des tensions persistantes au Proche-Orient et des affrontements transfrontaliers entre Israël et le Hezbollah au Liban. L'objectif militaire affiché par Israël est généralement de neutraliser les infrastructures et les capacités opérationnelles de ses adversaires dans la région, tandis que ces actions entraînent des déplacements de population et font craindre une escalade régionale.",
+      "image": "https://www.franceinfo.fr/pictures/T6JvDhrbKYtnH8FqLqV__il1J-g/0x221:3079x1953/432x243/filters:format(jpg)/2026/12/27/6b310530a4793130639275.jpg"
     },
     {
-      "titre": "Le BHV, emblématique grand magasin parisien, vit ses dernières heures, après 170 ans d’histoire",
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html",
+      "titre": "Israël : une centaine de personnes arrêtées après de nouvelles émeutes lors d’un nouveau rassemblement contre le gouvernement de Gadi Eisenkot",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/27/israel-une-centaine-de-personnes-arretees-apres-de-nouvelles-emeutes-lors-d-un-nouveau-rassemblement-contre-le-gouvernement-de-gadi-eisenkot_6825877_3210.html",
       "source": "Le Monde",
-      "date": "2026-12-27T10:56:13+01:00",
-      "resume": "Le BHV, grand magasin parisien fondé en 1856 au 52 rue de Rivoli, ferme définitivement ses portes ce dimanche à 19 heures après 170 ans d'histoire, tout comme son antenne de Parly 2 dans les Yvelines.",
-      "contexte": "La fermeture de grands magasins historiques illustre les profondes mutations du secteur de la distribution, confronté à la concurrence du commerce en ligne et à l'évolution des habitudes de consommation urbaine. Cela marque la fin d'une époque pour le paysage commercial parisien.",
-      "image": "https://img.lemde.fr/2026/12/26/102/0/8098/4049/644/322/60/0/455648e_ftp-1-9tsa5ler2uxd-afp-e3ez79f.jpg"
+      "date": "2026-12-27T13:06:04+01:00",
+      "resume": "Une centaine de personnes ont été arrêtées à la suite de nouvelles émeutes survenues lors d'un rassemblement à Tel-Aviv contre le gouvernement. Ce troisième samedi consécutif de manifestations, initialement appelées par l'ex-premier ministre Benyamin Nétanyahou, a rassemblé des milliers de participants.",
+      "contexte": "Ce mouvement de contestation reflète les profondes divisions politiques qui traversent la société israélienne et l'opposition croissante à la conduite de la politique gouvernementale en cours. Les manifestations régulières traduisent un climat de forte tension institutionnelle et sociale, alimenté par les crises sécuritaires et les orientations prises par l'exécutif.",
+      "image": "https://img.lemde.fr/2026/12/27/514/0/5500/2750/644/322/60/0/2796537_ftp-1-3xgm8htpcdpr-2026-12-27t013340z-1571505094-rc2xfpay3j4m-rtrmadp-3-israel-protests.JPG"
     },
     {
-      "titre": "Israël : manifestations contre le gouvernement, violents heurts avec la police",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-manifestations-contre-le-gouvernement-violents-heurts-avec-la-police",
-      "source": "France 24",
-      "date": "2026-12-27T10:54:29+01:00",
-      "resume": "Une manifestation convoquée par l'ancien Premier ministre Benjamin Netanyahu à Tel-Aviv contre le nouveau gouvernement de Gadi Eisenkot a dégénéré en violents affrontements avec la police samedi soir. Ces heurts ont fait 31 blessés parmi les forces de l'ordre parmi les milliers de participants.",
-      "contexte": "La vie politique israélienne est traversée par des clivages profonds et des manifestations régulières contestant la ligne des dirigeants en place. Les rassemblements d'opposition se traduisent parfois par des tensions exacerbées dans les rues.",
-      "image": "https://s.france24.com/media/display/3e8e4cd4-01db-11f2-97e3-216aed18483f/w:1024/p:16x9/2026-12-27T013340Z-969178008-RC2WFPASAF2O-RTRMADP-3-ISRAEL-PROTESTS.jpg"
+      "titre": "Sébastien Lecornu se rendra en Guyane le 31 décembre, auprès des militaires qui luttent contre l’orpaillage illégal",
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/27/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal_6825875_823448.html",
+      "source": "Le Monde",
+      "date": "2026-12-27T13:04:40+01:00",
+      "resume": "Sébastien Lecornu se rendra en Guyane le 31 décembre pour aller à la rencontre des militaires engagés dans la lutte contre l'orpaillage illégal. Le cabinet du Premier ministre a détaillé ce déplacement qui comprendra des échanges avec les régiments mobilisés dans le cadre de l'opération Harpie, ainsi qu'une visite auprès des pompiers et des soignants à Cayenne le soir du réveillon.",
+      "contexte": "L'orpaillage illégal en Guyane représente un défi sécuritaire et environnemental majeur pour la France, entraînant la déforestation, la pollution des rivières au mercure et des violences. L'opération militaire Harpie vise à perturber les réseaux de chercheurs d'or clandestins et à protéger la souveraineté et les ressources de ce territoire ultramarin.",
+      "image": "https://img.lemde.fr/2026/12/27/262/0/1800/900/644/322/60/0/156d2da_upload-1-6hzjrabid2ru-afp-20240324-34m37fq-v5-midres-franceoverseasfrenchguianadefencecrime.jpg"
     },
     {
-      "titre": "Le traditionnel bain de Noël glacé à Prague, pour les plus courageux",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-le-traditionnel-bain-de-no%C3%ABl-glac%C3%A9-%C3%A0-prague-pour-les-plus-courageux",
+      "titre": "Un nouveau foyer de grippe aviaire détecté dans un élevage des Deux-Sèvres",
+      "lien": "https://www.franceinfo.fr/sante/maladie/grippe-aviaire/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-un-elevage-des-deux-sevres_8345996.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-27T12:56:31+01:00",
+      "resume": "Un nouveau foyer de grippe aviaire a été identifié dans un élevage des Deux-Sèvres, marquant le premier cas détecté en France depuis le 20 novembre. Cette découverte a entraîné l'abattage préventif de 20 000 volailles afin de contenir la propagation du virus.",
+      "contexte": "La grippe aviaire est une maladie virale hautement contagieuse qui touche les oiseaux sauvages et d'élevage, provoquant régulièrement des épizooties destructrices pour la filière avicole. Les mesures d'abattage préventif et de biosécurité sont systématiquement appliquées pour éviter une propagation rapide aux exploitations voisines et limiter les répercussions économiques nationales et internationales.",
+      "image": "https://www.franceinfo.fr/pictures/Pxrk0Jjo8-o6tzhigqHblcFcGRY/0x23:1709x984/432x243/filters:format(jpg)/2026/12/27/6b30fc8d6cab1922501076.jpg"
+    },
+    {
+      "titre": "L'ancienne maison du général de Gaulle classée monument historique",
+      "lien": "https://www.franceinfo.fr/culture/patrimoine/l-ancienne-maison-du-general-de-gaulle-classee-monument-historique_8345969.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-27T12:56:25+01:00",
+      "resume": "L'ancienne maison du général de Gaulle a été officiellement classée monument historique. La ministre de la Culture a indiqué que ce classement englobe également le parc, la prairie et les murs du domaine situé à Colombey-les-Deux-Églises.",
+      "contexte": "Ce classement vise à préserver et à valoriser le patrimoine mémoriel lié à l'une des figures majeures de l'histoire politique française du XXe siècle. Les lieux de mémoire de ce type permettent d'entretenir la transmission historique et accueillent régulièrement des visiteurs attachés à l'histoire nationale.",
+      "image": "https://www.franceinfo.fr/pictures/he7dGX84mjRWPYdPK8jlvbu1aJw/0x240:2500x1646/432x243/filters:format(jpg)/2026/12/27/6b30fbf36a939142784269.jpg"
+    },
+    {
+      "titre": "Le coureur de la Groupama-FDJ United Kevin Geniets agressé par un automobiliste lors d’une sortie sur route",
+      "lien": "https://www.franceinfo.fr/sports/cyclisme/le-coureur-de-la-groupama-fdj-united-kevin-geniets-violemment-agresse-par-un-automobiliste-lors-d-une-sortie-sur-route_8345987.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-27T12:54:45+01:00",
+      "resume": "Le coureur cycliste de la Groupama-FDJ United Kevin Geniets a été agressé par un automobiliste lors d'une sortie d'entraînement sur route. Le sportif luxembourgeois de 29 ans a publié une photo de l'altercation sur son compte Instagram samedi, tout en appelant à la vigilance et au respect des cyclistes.",
+      "contexte": "Les incidents et les tensions entre usagers de la route et cyclistes rappellent la vulnérabilité de ces derniers lors de leurs entraînements en extérieur. La sécurité routière des sportifs professionnels et amateurs demeure un sujet de préoccupation régulier pour les fédérations et les équipes.",
+      "image": "https://www.franceinfo.fr/pictures/qJq4Fo7chVxgdw5EhJQ_dOVuyKg/0x5:1024x581/432x243/filters:format(jpg)/2026/12/27/6b30f68b46a02438460207.jpg"
+    },
+    {
+      "titre": "Découvrez le festival de sculptures sur glace et de neige de Harbin",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-d%C3%A9couvrez-le-festival-de-sculptures-sur-glace-et-de-neige-de-harbin",
       "source": "France 24",
-      "date": "2026-12-27T10:47:37+01:00",
-      "resume": "À Prague, de nombreux nageurs courageux ont pris part à la traditionnelle baignade hivernale de Noël dans les eaux glacées de la rivière Vltava.",
-      "contexte": "Ce type de tradition festive est populaire dans plusieurs villes d'Europe centrale et de l'Est pour célébrer les fêtes de fin d'année. L'objectif est généralement de perpétuer un rituel convivial et de tester sa résistance au froid.",
-      "image": "https://s.france24.com/media/display/08b60396-01da-11f2-936f-b345180e84f4/w:1024/p:16x9/2026-12-26T131846Z-590896380-RC2MFPADIPQS-RTRMADP-3-CHRISTMAS-SEASON-CZECH-SWIMMING.jpg"
+      "date": "2026-12-27T12:38:56+01:00",
+      "resume": "Le festival de sculptures sur glace et de neige de Harbin a officiellement ouvert ses portes en Chine.",
+      "contexte": "Cet événement hivernal d'envergure internationale met en scène des structures monumentales éphémères sculptées dans la glace et la neige, attirant chaque année des millions de visiteurs. Il constitue une vitrine touristique majeure pour la région et un exploit technique d'architecture éphémère.",
+      "image": "https://s.france24.com/media/display/b240a11e-01e9-11f2-8c68-216aed18483f/w:1024/p:16x9/capture-95c05686.jpg"
+    },
+    {
+      "titre": "Trois drones détectés en Moldavie, une partie de l'espace aérien brièvement fermé",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/trois-drones-detectes-en-moldavie-une-partie-de-l-espace-aerien-brievement-ferme_8345939.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-27T12:36:14+01:00",
+      "resume": "Trois drones ont été détectés en Moldavie, entraînant une brève fermeture d'une partie de l'espace aérien du pays. Selon les autorités locales, certains fragments retrouvés dimanche présentent des ressemblances avec un drone d'attaque russe de type Geran, dérivé du modèle iranien Shahed.",
+      "contexte": "Ces incursions aériennes s'inscrivent dans le contexte de la guerre en Ukraine, les pays voisins se trouvant régulièrement exposés aux retombées des frappes ou au survol d'appareils militaires. Ce type d'incident renforce les inquiétudes concernant la sécurité de l'espace aérien des États limitrophes du conflit.",
+      "image": "https://www.franceinfo.fr/pictures/fOKf6Te8OiLgytn47eCMlcjW4TE/0x0:5880x3307/432x243/filters:format(jpg)/2026/12/27/6b30eff680a6f131300318.jpg"
+    },
+    {
+      "titre": "\"On sait que ce n'est pas une fugue\", affirme le père de Joy Valentin, l'adolescente disparue en pleine nuit en Meurthe-et-Moselle",
+      "lien": "https://www.franceinfo.fr/faits-divers/on-sait-que-ce-n-est-pas-une-fugue-affirme-le-pere-de-joy-valentin-l-adolescente-disparue-en-pleine-nuit-en-meurthe-et-moselle_8345906.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-27T12:31:17+01:00",
+      "resume": "Le père de Joy Valentin, une adolescente disparue en Meurthe-et-Moselle, a affirmé qu'il s'agissait d'une situation anormale, déclarant qu'elle n'avait jamais l'habitude de sortir en pleine nuit. Pour des raisons encore indéterminées, la jeune fille avait quitté son domicile familial à Bauzemont jeudi à 2h50.",
+      "contexte": "Les enquêtes pour disparition inquiétante de mineurs déclenchent rapidement des battues citoyennes et des recherches approfondies menées par les forces de l'ordre pour retrouver les personnes disparues. L'examen des circonstances et des fréquentations constitue la base des investigations pour comprendre le départ du domicile.",
+      "image": "https://www.franceinfo.fr/pictures/A7V_yOYEc6RxanCjcwBDcLMBJZQ/0x0:8156x4587/432x243/filters:format(jpg)/2026/12/27/6b30eacd09d16510164042.jpg"
+    },
+    {
+      "titre": "Un jeune homme de 17 ans décédé lors d'une partie de chasse dans la Somme",
+      "lien": "https://france3-regions.franceinfo.fr/hauts-de-france/somme/un-jeune-homme-de-17-ans-decede-lors-d-une-partie-de-chasse-dans-la-somme-3471917.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-27T12:18:13+01:00",
+      "resume": "Un jeune homme de 17 ans a perdu la vie lors d'une partie de chasse le samedi 26 décembre dans la matinée. Le drame s'est déroulé à Cannessières, près d'Oisement, dans la Somme, et les pompiers arrivés sur place n'ont pas pu réanimer la victime, tandis qu'une enquête a été ouverte.",
+      "contexte": "Les accidents survenus lors de parties de chasse relancent régulièrement le débat public sur la sécurité et la réglementation encadrant cette pratique en France. Les enquêtes judiciaires systématiques visent à déterminer les circonstances exactes et les éventuelles responsabilités pénales liées au tir ou au manquement aux règles de sécurité.",
+      "image": "https://www.franceinfo.fr/pictures/3D61q6bBb8pIbBX1xRNIf-hMFbE/432x243/filters:format(jpg)/2026/12/26/6b2ff381f0e09013360583.jpg"
+    },
+    {
+      "titre": "\"Ces animaux qui ont changé le monde\" : comment le poulet est parti à la conquête de la planète",
+      "lien": "https://www.franceinfo.fr/sciences/l-epopee-du-poulet_8343029.html#xtor=CS2-765-[copy]-#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-27T12:12:18+01:00",
+      "resume": "Plus de 30 milliards de poulets vivent actuellement sur Terre, un nombre quatre fois supérieur à celui des êtres humains. Ce chiffre illustre la trajectoire de cet animal, qui est passé d'un oiseau rare de la jungle à l'espèce de vertébré terrestre la plus abondante au monde.",
+      "contexte": "L'expansion démographique et géographique du poulet est intimement liée à l'histoire de l'agriculture humaine, de sa domestication ancienne à son industrialisation massive au XXe siècle pour répondre aux besoins alimentaires mondiaux.",
+      "image": "https://www.franceinfo.fr/pictures/PZwbP8zVTkNJz50wDKCUFRJ4How/0x0:1600x900/432x243/filters:format(jpg)/2026/12/18/6b24f4c1a9a63877319646.jpg"
+    },
+    {
+      "titre": "Pas toujours exemplaire dans les buts, critiqué par la presse anglaise... Gianluigi Donnarumma dans la tourmente avec Manchester City",
+      "lien": "https://www.franceinfo.fr/sports/foot/premier-league/pas-toujours-exemplaire-dans-les-buts-critique-par-la-presse-anglaise-gianluigi-donnarumma-dans-la-tourmente-avec-manchester-city_8345909.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-27T12:07:07+01:00",
+      "resume": "Le gardien italien Gianluigi Donnarumma traverse une période délicate avec Manchester City, marqué par de nouvelles critiques de la part de la presse anglaise après une bévue commise samedi lors d'une rencontre contre Newcastle.",
+      "contexte": "Dans les championnats de football très médiatisés comme la Premier League, les performances des joueurs sous contrat dans des clubs majeurs sont scrutées de près par les médias et les supporters. Les erreurs individuelles des gardiens de but font souvent l'objet d'une attention critique accrue dans la presse sportive.",
+      "image": "https://www.franceinfo.fr/pictures/KTENMEyoYWMhsTdXhyy_uTLvU_w/0x118:1200x793/432x243/filters:format(jpg)/2026/12/27/6b30f14e60572499534529.jpg"
     }
   ],
   "culture": [
@@ -238,5 +283,118 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Karga_9107.svg/960px-Karga_9107.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     }
   ],
-  "quiz_jour": []
+  "quiz_jour": [
+    {
+      "id": "58022c935c",
+      "date": "2026-12-27",
+      "type": "actu",
+      "question": "Quel ministre doit se rendre en Guyane le 31 décembre pour rencontrer les militaires luttant contre l'orpaillage illégal ?",
+      "choix": [
+        "Gérald Darmanin",
+        "Sébastien Lecornu",
+        "Bruno Le Maire",
+        "Sébastien Chenu"
+      ],
+      "reponse": 1,
+      "explication": "Sébastien Lecornu se rend en Guyane le 31 décembre pour aller à la rencontre des militaires engagés dans l'opération Harpie contre l'orpaillage illégal.",
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/27/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal_6825875_823448.html",
+      "image": "https://img.lemde.fr/2026/12/27/262/0/1800/900/644/322/60/0/156d2da_upload-1-6hzjrabid2ru-afp-20240324-34m37fq-v5-midres-franceoverseasfrenchguianadefencecrime.jpg"
+    },
+    {
+      "id": "b3c74d92ab",
+      "date": "2026-12-27",
+      "type": "actu",
+      "question": "Dans quel département français un nouveau foyer de grippe aviaire a-t-il entraîné l'abattage préventif de 20 000 volailles ?",
+      "choix": [
+        "Le Finistère",
+        "Les Deux-Sèvres",
+        "Les Landes",
+        "La Vendée"
+      ],
+      "reponse": 1,
+      "explication": "Un nouveau foyer de grippe aviaire a été identifié dans un élevage des Deux-Sèvres, conduisant à l'abattage de 20 000 volailles.",
+      "lien": "https://www.franceinfo.fr/sante/maladie/grippe-aviaire/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-un-elevage-des-deux-sevres_8345996.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/Pxrk0Jjo8-o6tzhigqHblcFcGRY/0x23:1709x984/432x243/filters:format(jpg)/2026/12/27/6b30fc8d6cab1922501076.jpg"
+    },
+    {
+      "id": "6be95117bc",
+      "date": "2026-12-27",
+      "type": "actu",
+      "question": "Dans quelle commune se trouve l'ancienne maison du général de Gaulle qui a été classée monument historique ?",
+      "choix": [
+        "Domrémy-la-Pucelle",
+        "Colombey-les-Deux-Églises",
+        "Bayonne",
+        "Vaucouleurs"
+      ],
+      "reponse": 1,
+      "explication": "L'ancienne maison du général de Gaulle située à Colombey-les-Deux-Églises a été officiellement classée monument historique.",
+      "lien": "https://www.franceinfo.fr/culture/patrimoine/l-ancienne-maison-du-general-de-gaulle-classee-monument-historique_8345969.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/he7dGX84mjRWPYdPK8jlvbu1aJw/0x240:2500x1646/432x243/filters:format(jpg)/2026/12/27/6b30fbf36a939142784269.jpg"
+    },
+    {
+      "id": "8f7b8f5b92",
+      "date": "2026-12-27",
+      "type": "actu",
+      "question": "Quel cycliste luxembourgeois de la Groupama-FDJ United a été agressé par un automobiliste lors d'une sortie d'entraînement ?",
+      "choix": [
+        "Kevin Geniets",
+        "Arthur Kluckers",
+        "Alex Kirsch",
+        "Bob Jungels"
+      ],
+      "reponse": 0,
+      "explication": "Le coureur luxembourgeois Kevin Geniets a été victime d'une agression par un automobiliste lors d'une sortie sur route.",
+      "lien": "https://www.franceinfo.fr/sports/cyclisme/le-coureur-de-la-groupama-fdj-united-kevin-geniets-violemment-agresse-par-un-automobiliste-lors-d-une-sortie-sur-route_8345987.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/qJq4Fo7chVxgdw5EhJQ_dOVuyKg/0x5:1024x581/432x243/filters:format(jpg)/2026/12/27/6b30f68b46a02438460207.jpg"
+    },
+    {
+      "id": "34957160f0",
+      "date": "2026-12-27",
+      "type": "actu",
+      "question": "Quels types de fragments de drones ont été retrouvés en Moldavie après la fermeture d'une partie de l'espace aérien ?",
+      "choix": [
+        "Des drones américains de type Reaper",
+        "Des drones russes de type Geran",
+        "Des drones israéliens de type Heron",
+        "Des drones turcs de type Bayraktar"
+      ],
+      "reponse": 1,
+      "explication": "Des fragments retrouvés en Moldavie présentent des ressemblances avec un drone d'attaque russe de type Geran, dérivé du modèle iranien Shahed.",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/trois-drones-detectes-en-moldavie-une-partie-de-l-espace-aerien-brievement-ferme_8345939.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/fOKf6Te8OiLgytn47eCMlcjW4TE/0x0:5880x3307/432x243/filters:format(jpg)/2026/12/27/6b30eff680a6f131300318.jpg"
+    },
+    {
+      "id": "9701d4b6fb",
+      "date": "2026-12-27",
+      "type": "culture",
+      "question": "Quelle est la monnaie officielle utilisée par la principauté du Liechtenstein ?",
+      "choix": [
+        "Le couronne autrichienne",
+        "La livre sterling",
+        "L'euro",
+        "Le franc suisse"
+      ],
+      "reponse": 3,
+      "explication": "Le Liechtenstein utilise le franc suisse comme monnaie officielle en plus de partager une grande partie de ses services diplomatiques avec la Suisse.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "9ffd9df057",
+      "date": "2026-12-27",
+      "type": "culture",
+      "question": "Dans la mythologie grecque, quel supplice Zeus a-t-il infligé à Prométhée pour avoir volé le feu ?",
+      "choix": [
+        "Être enseveli sous le mont Etna",
+        "Être jeté dans les profondeurs du Tartare pour l'éternité",
+        "Être forcé de porter la voûte céleste sur ses épaules",
+        "Être enchaîné sur un rocher où un aigle lui dévore le foie chaque jour"
+      ],
+      "reponse": 3,
+      "explication": "Zeus a condamné Prométhée à être enchaîné sur un rocher où un aigle venait chaque jour lui dévorer le foie en punition du vol du feu.",
+      "lien": "",
+      "image": ""
+    }
+  ]
 }
