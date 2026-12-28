@@ -1,102 +1,6 @@
 {
   "questions": [
     {
-      "id": "a2451d719a",
-      "date": "2026-11-10",
-      "type": "actu",
-      "question": "Quelle entreprise gère la réforme des heures creuses d'électricité qui adapte les plages horaires selon les saisons en France ?",
-      "choix": [
-        "EDF",
-        "Enedis",
-        "Engie",
-        "RTE"
-      ],
-      "reponse": 1,
-      "explication": "C'est le gestionnaire du réseau de distribution d'électricité Enedis qui déploie cette réforme pour 9,3 millions de clients.",
-      "lien": "https://www.lemonde.fr/planete/article/2026/11/10/heures-creuses-d-electricite-enedis-adapte-les-plages-horaires-selon-les-saisons-pour-9-3-millions-de-clients_6808707_3244.html",
-      "image": "https://img.lemde.fr/2026/11/09/356/0/2969/1484/644/322/60/0/a01382d_upload-1-tyuy5m9n2vrl-000-32jc9kf.jpg"
-    },
-    {
-      "id": "1a96c79ec3",
-      "date": "2026-11-10",
-      "type": "actu",
-      "question": "Selon une étude du laboratoire d'idées Destin Commun, quel est le principal danger perçu par les Français parmi les menaces extérieures ?",
-      "choix": [
-        "Le terrorisme",
-        "La crise économique",
-        "Les conflits armés",
-        "Le dérèglement climatique"
-      ],
-      "reponse": 3,
-      "explication": "Le dérèglement climatique est perçu par les Français comme la première menace extérieure, devançant notamment le terrorisme et la crise économique.",
-      "lien": "https://www.france24.com/fr/plan%C3%A8te/20261109-ni-la-guerre-ni-une-pand%C3%A9mie-en-france-le-d%C3%A9r%C3%A8glement-climatique-per%C3%A7ue-comme-la-premi%C3%A8re-menace",
-      "image": "https://s.france24.com/media/display/9e45da44-dc5f-11f1-9055-1beafce15fea/w:1024/p:16x9/000-C3HD7CU.jpg"
-    },
-    {
-      "id": "f59b4d6754",
-      "date": "2026-11-10",
-      "type": "actu",
-      "question": "Quel a été le point de départ du cortège parisien lors de la mobilisation dans l'Éducation nationale le 10 novembre ?",
-      "choix": [
-        "La place de la République",
-        "Le Panthéon",
-        "La place de la Bastille",
-        "La Sorbonne"
-      ],
-      "reponse": 1,
-      "explication": "Le cortège parisien de la mobilisation du 10 novembre s'est élancé depuis le Panthéon.",
-      "lien": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-du-10-novembre-etudiants-lyceens-et-enseignants-appellent-a-une-nouvelle-journee-d-action-mardi_8275703.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/xSf3aeeoA8ngPhnDNHMC5hbNWAE/0x0:1024x576/432x243/filters:format(jpg)/2026/11/10/6af302608ee41595642295.jpg"
-    },
-    {
-      "id": "83a55c30b7",
-      "date": "2026-11-10",
-      "type": "actu",
-      "question": "Dans quelle ville des enseignants ont-ils exercé leur droit de retrait après la découverte d'éléments pour des cocktails Molotov ?",
-      "choix": [
-        "Tours",
-        "Lyon",
-        "Chelles",
-        "Paris"
-      ],
-      "reponse": 0,
-      "explication": "C'est à Tours que des enseignants ont exercé leur droit de retrait suite à des menaces et à la découverte d'éléments permettant de fabriquer des cocktails Molotov.",
-      "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/jet-de-bouteille-d-essence-enquete-ouverte-ce-que-l-on-sait-de-l-agression-d-une-conseillere-regionale-devant-un-lycee-de-chelles_8276324.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/VaN9d19WfNDALSMw_9Szfq35q4U/210x0:1294x610/432x243/filters:format(jpg)/2026/11/10/6af317fe6eb5f952536032.png"
-    },
-    {
-      "id": "81b940e98e",
-      "date": "2026-11-10",
-      "type": "actu",
-      "question": "Quelle pétition a été classée en commission à l'Assemblée nationale après avoir recueilli plus d'un million de signatures ?",
-      "choix": [
-        "Contre la hausse des prix de l'énergie",
-        "Pour la suppression de CNews de l'audiovisuel français",
-        "Pour la semaine de quatre jours",
-        "Pour l'interdiction des trottinettes électriques"
-      ],
-      "reponse": 1,
-      "explication": "La pétition demandant la suppression de CNews de l'audiovisuel français a été classée en commission après avoir récolté plus d'un million de signatures.",
-      "lien": "https://www.franceinfo.fr/politique/la-petition-appelant-a-supprimer-cnews-de-l-audiovisuel-francais-classee-par-la-commission-de-l-assemblee-nationale_8276303.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/T9vUVyI6PQcWRsL_M6YDOTK690A/0x4:1024x580/432x243/filters:format(jpg)/2026/11/10/6af30a9dd820f631326094.jpg"
-    },
-    {
-      "id": "068b6aafcd",
-      "date": "2026-11-10",
-      "type": "actu",
-      "question": "Qui a qualifié de 'mise en scène politique' la procédure de destitution lancée contre lui au Congrès américain ?",
-      "choix": [
-        "Donald Trump",
-        "Le secrétaire d'État américain",
-        "Le Premier ministre du Qatar",
-        "Pete Hegseth"
-      ],
-      "reponse": 3,
-      "explication": "Pete Hegseth, ministre américain de la Défense, a qualifié la procédure de destitution à son encontre de mise en scène politique.",
-      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261110-%C3%A9tats-unis-proc%C3%A9dure-destitution-pete-hegseth-fustige-mise-en-sc%C3%A8ne-politique",
-      "image": "https://s.france24.com/media/display/52a6cec0-dcf2-11f1-b362-5f54d898a954/w:1024/p:16x9/2026-11-06T012421Z-163758692-RC20IOALR7O5-RTRMADP-3-USA-TRUMP-HEGSETH.jpg"
-    },
-    {
       "id": "96e073bdce",
       "date": "2026-11-10",
       "type": "actu",
@@ -9597,6 +9501,102 @@
       ],
       "reponse": 1,
       "explication": "Pour le punir d'avoir volé le feu sacré de l'Olympe, Zeus a condamné Prométhée à être enchaîné à un rocher où un aigle venait quotidiennement lui dévorer le foie.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "142d770092",
+      "date": "2026-12-28",
+      "type": "actu",
+      "question": "Quelles villes ont été la cible de frappes aériennes américaines menées par des chasseurs F-35 selon l'actualité récente ?",
+      "choix": [
+        "Santiago de Cuba",
+        "La Havane",
+        "Varadero",
+        "Guantánamo"
+      ],
+      "reponse": 1,
+      "explication": "Les États-Unis ont mené des frappes aériennes contre un chantier naval et des installations militaires dans le port de La Havane.",
+      "lien": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/yn2aVjxldzL3eD3jvPNV9N6hRrg/0x559:7761x4925/432x243/filters:format(jpg)/2026/12/28/6b32225f44ed3407664825.jpg"
+    },
+    {
+      "id": "3e064a4f9e",
+      "date": "2026-12-28",
+      "type": "actu",
+      "question": "Quel dirigeant a affirmé que Moscou cherche à profiter de la période des fêtes pour mener des offensives en Ukraine ?",
+      "choix": [
+        "Emmanuel Macron",
+        "Joe Biden",
+        "Volodymyr Zelensky",
+        "Vladimir Poutine"
+      ],
+      "reponse": 2,
+      "explication": "C'est le président ukrainien Volodymyr Zelensky qui a fait cette déclaration concernant la stratégie russe pendant les fêtes.",
+      "lien": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-la-prochaine-salve-russe-de-grande-ampleur-attendue-dans-les-quarante-huit-heures-selon-l-armee-ukrainienne_6825724_3210.html",
+      "image": "https://img.lemde.fr/2026/12/28/109/0/3227/1613/644/322/60/0/85c718c_ftp-1-23dinm9mdx5t-2026-12-28t090043z-396608043-rc2vgpa4c68u-rtrmadp-3-ukraine-crisis-attack-kyiv.JPG"
+    },
+    {
+      "id": "21b7439aed",
+      "date": "2026-12-28",
+      "type": "actu",
+      "question": "Dans quel cours d'eau le corps de l'adolescente Joy Valentin a-t-il été repêché en Meurthe-et-Moselle ?",
+      "choix": [
+        "Le canal de la Marne au Rhin",
+        "La Moselle",
+        "La Seine",
+        "La Meurthe"
+      ],
+      "reponse": 0,
+      "explication": "Le corps a été repêché dans le canal de la Marne au Rhin, près de Bauzemont.",
+      "lien": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/direct-disparition-de-joy-valentin-le-corps-repeche-est-tres-probablement-celui-de-l-adolescente-selon-le-procureur-adjoint-de-nancy-l-autopsie-realisee-mardi_8347175.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/ImlWlgpTcK5knsrk5Hy6fO6ORtg/0x0:1071x602/432x243/filters:format(jpg)/2026/12/26/6b2f7df7324f8074802534.png"
+    },
+    {
+      "id": "ef7e9ab882",
+      "date": "2026-12-28",
+      "type": "actu",
+      "question": "À quelle échéance électorale l'ancien président François Hollande a-t-il déclaré qu'il devrait prendre part au match ?",
+      "choix": [
+        "Les élections européennes",
+        "Les élections législatives anticipées",
+        "L'élection présidentielle de 2027",
+        "L'élection présidentielle de 2032"
+      ],
+      "reponse": 2,
+      "explication": "François Hollande a évoqué sa participation future dans le cadre de l'élection présidentielle de 2027.",
+      "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-je-vais-devoir-prendre-part-a-ce-match-affirme-francois-hollande-sans-pour-autant-annoncer-sa-candidature_6826061_6205049.html",
+      "image": "https://img.lemde.fr/2026/12/17/377/0/3000/1500/644/322/60/0/bdd2b73_upload-1-dsee7hrincc0-asurp-hommagekolinka-107897.jpg"
+    },
+    {
+      "id": "cceb5f3676",
+      "date": "2026-12-28",
+      "type": "culture",
+      "question": "Dans quelle région du monde le surf trouve-t-il ses origines historiques en tant qu'art royal et rituel spirituel ?",
+      "choix": [
+        "Dans les îles du Pacifique, notamment à Hawaï",
+        "En Polynésie française uniquement",
+        "En Californie",
+        "Sur les côtes de l'Australie"
+      ],
+      "reponse": 0,
+      "explication": "Le surf est né dans les îles du Pacifique, en particulier à Hawaï, où il possédait une forte dimension spirituelle et culturelle.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "535cb5051c",
+      "date": "2026-12-28",
+      "type": "culture",
+      "question": "Quel type d'hormones le cerveau libère-t-il principalement lors du rire pour procurer un sentiment de bien-être ?",
+      "choix": [
+        "De l'insuline",
+        "De l'adrénaline",
+        "De la cortisone",
+        "Des endorphines"
+      ],
+      "reponse": 3,
+      "explication": "Le rire stimule la libération d'endorphines, souvent appelées hormones du bonheur, qui réduisent la douleur et procurent du bien-être.",
       "lien": "",
       "image": ""
     }

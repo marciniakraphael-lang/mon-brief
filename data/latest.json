@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
-  "mode": "morning",
-  "updated": "2026-12-28T12:59:41.585438+01:00",
+  "mode": "evening",
+  "updated": "2026-12-28T16:28:54.813018+01:00",
   "deja_presente": [
     {
       "titre": "Election présidentielle en Serbie après l'explosion près de Belgrade",
@@ -98,49 +98,40 @@
   ],
   "aujourdhui": [
     {
-      "titre": "Cuba : les États-Unis frappent des cibles militaires à La Havane",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-les-%C3%A9tats-unis-frappent-des-cibles-militaires-%C3%A0-la-havane-1",
-      "source": "France 24 · franceinfo",
-      "date": "2026-12-28T12:58:49+01:00",
-      "resume": "Les États-Unis ont mené des frappes aériennes sur des cibles militaires et un chantier naval à La Havane, à Cuba, visant un programme de drones. Le président cubain Miguel Diaz-Canel a dénoncé une attaque « lâche », tout en affirmant vouloir éviter une escalade militaire malgré la fermeté affichée par Donald Trump.",
-      "contexte": "Ces frappes s'inscrivent dans un contexte de tensions diplomatiques persistantes entre Washington et le régime communiste cubain. Alors que les États-Unis cherchent à affaiblir les capacités militaires cubaines, les marges de manœuvre diplomatiques restent limitées par le refus de La Havane de modifier son système politique.",
-      "image": "https://s.france24.com/media/display/5a67e00c-02b5-11f2-b00a-216aed18483f/w:1024/p:16x9/FR-CUBA-00-00-14-16-Still002.jpg"
+      "titre": "Une installation militaire et un chantier naval visés par des chasseurs F-35… Ce que l'on sait des frappes américaines menées sur Cuba",
+      "lien": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo · Le Monde · franceinfo Monde",
+      "date": "2026-12-28T16:24:04+01:00",
+      "resume": "Lundi, les États-Unis ont mené des frappes aériennes contre des installations militaires et un chantier naval dans le port de La Havane, à Cuba, une première depuis 1961. Le président américain Donald Trump a qualifié l'opération de succès tout en menaçant de représailles plus sévères, tandis que le président cubain Miguel Diaz-Canel a dénoncé une attaque lâche. Une personne a été blessée lors de ces bombardements qui ont suscité une vague de condamnations internationales et des critiques de la part de candidats à l'élection présidentielle française.",
+      "contexte": "Ces frappes s'inscrivent dans une politique américaine de fermeté accrue contre les régimes qualifiés d'hostiles, les États-Unis accusant Cuba de servir de base à des puissances étrangères menaçantes. Cette escalade survient dans un contexte de tensions diplomatiques persistantes entre Washington et La Havane, marquées ces derniers mois par des sanctions économiques renforcées. L'événement soulève des inquiétudes quant à la stabilité régionale et à la violation du droit international, alors que les États-Unis affirment vouloir protéger leur hémisphère de toute influence étrangère.",
+      "image": "https://www.franceinfo.fr/pictures/yn2aVjxldzL3eD3jvPNV9N6hRrg/0x559:7761x4925/432x243/filters:format(jpg)/2026/12/28/6b32225f44ed3407664825.jpg"
     },
     {
-      "titre": "Canal vidé, téléphone retrouvé, thèse de l'accident privilégiée... Ce que l'on sait de la disparition de Joy Valentin, 15 ans, en Meurthe-et-Moselle",
-      "lien": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-[lestitres]",
+      "titre": "EN DIRECT, guerre en Ukraine : la prochaine salve russe de grande ampleur attendue dans les quarante-huit heures, selon l’armée ukrainienne",
+      "lien": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-la-prochaine-salve-russe-de-grande-ampleur-attendue-dans-les-quarante-huit-heures-selon-l-armee-ukrainienne_6825724_3210.html",
+      "source": "Le Monde",
+      "date": "2026-12-28T15:54:15+01:00",
+      "resume": "L'état-major ukrainien anticipe une attaque russe de grande ampleur dans les quarante-huit prochaines heures. Le président Volodymyr Zelensky a affirmé que Moscou cherche à profiter de la période des fêtes pour mener ses opérations offensives alors que l'attention internationale est réduite.",
+      "contexte": "Cette annonce s'inscrit dans la stratégie de guerre d'usure menée par la Russie contre l'Ukraine, visant régulièrement les infrastructures critiques par des bombardements massifs. La période des fêtes est souvent perçue par les autorités ukrainiennes comme un moment de vulnérabilité accrue face aux tentatives de déstabilisation psychologique et matérielle de l'adversaire.",
+      "image": "https://img.lemde.fr/2026/12/28/109/0/3227/1613/644/322/60/0/85c718c_ftp-1-23dinm9mdx5t-2026-12-28t090043z-396608043-rc2vgpa4c68u-rtrmadp-3-ukraine-crisis-attack-kyiv.JPG"
+    },
+    {
+      "titre": "Disparition de Joy Valentin : le corps repêché est \"très probablement\" celui de l'adolescente, selon le parquet de Nancy, l'autopsie réalisée mardi",
+      "lien": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/direct-disparition-de-joy-valentin-le-corps-repeche-est-tres-probablement-celui-de-l-adolescente-selon-le-procureur-adjoint-de-nancy-l-autopsie-realisee-mardi_8347175.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-28T12:43:35+01:00",
-      "resume": "Le corps de Joy Valentin, une adolescente de 15 ans portée disparue depuis la nuit du 23 au 24 décembre à Bauzemont, en Meurthe-et-Moselle, a été retrouvé dans le canal de la Marne au Rhin. L'enquête privilégie la thèse de l'accident.",
-      "contexte": "La disparition avait mobilisé des recherches intensives après que l'adolescente a quitté son domicile familial. Les autorités avaient rapidement ouvert une enquête suite au signalement de ses parents.",
-      "image": "https://www.franceinfo.fr/pictures/DybG25CowuBfjkxp_Lqcbs48OvA/0x0:4591x2582/432x243/filters:format(jpg)/2026/12/26/6b2fa99330928457943991.jpg"
+      "date": "2026-12-28T15:45:14+01:00",
+      "resume": "Un corps, identifié comme étant très probablement celui de l'adolescente de 15 ans Joy Valentin, a été repêché lundi dans le canal de la Marne au Rhin. La jeune fille avait disparu dans la nuit du 23 au 24 décembre à Bauzemont, en Meurthe-et-Moselle. Une autopsie a été programmée pour mardi afin de confirmer les circonstances du décès, bien que la piste accidentelle demeure privilégiée par le parquet de Nancy.",
+      "contexte": "La disparition de l'adolescente avait déclenché d'importantes recherches dans le secteur de Nancy suite à l'alerte donnée par ses parents. La découverte du corps met fin à plusieurs jours d'incertitude dans cette affaire, les autorités cherchant désormais à établir précisément les causes de ce drame.",
+      "image": "https://www.franceinfo.fr/pictures/ImlWlgpTcK5knsrk5Hy6fO6ORtg/0x0:1071x602/432x243/filters:format(jpg)/2026/12/26/6b2f7df7324f8074802534.png"
     },
     {
-      "titre": "Clap de fin pour le BHV de Paris après 170 ans d’existence",
-      "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/clap-de-fin-pour-le-bhv-de-paris-apres-170-ans-d-existence_8346026.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-28T12:43:08+01:00",
-      "resume": "Le grand magasin parisien BHV a définitivement fermé ses portes ce dimanche 27 décembre, après 170 ans d'existence. Placé en liquidation judiciaire faute de repreneur, l'enseigne laisse 650 salariés sans emploi.",
-      "contexte": "La chute du magasin a été précipitée par une baisse de fréquentation et des difficultés financières structurelles, aggravées par un partenariat commercial avec la plateforme Shein. Cette fermeture marque la fin d'une institution commerciale historique de la capitale.",
-      "image": "https://www.franceinfo.fr/pictures/2nF4WTgCwfIDA_M2QhLEPCXoLOw/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/27/6b3106ecf2aa6402175422.jpg"
-    },
-    {
-      "titre": "Des déplacements privés de Vladimir Poutine peuvent être localisés grâce aux données sportives de ses gardes du corps sur l'application Strava, selon \"Le Monde\"",
-      "lien": "https://www.franceinfo.fr/monde/russie/vladimir-poutine/des-deplacements-prives-de-vladimir-poutine-peuvent-etre-localises-grace-aux-donnees-sportives-de-ses-gardes-du-corps-sur-l-application-strava-selon-le-monde_8346869.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-28T12:27:04+01:00",
-      "resume": "Une enquête du journal Le Monde révèle que les déplacements privés de Vladimir Poutine peuvent être suivis grâce aux données sportives publiées sur l'application Strava par ses gardes du corps. Ces informations exposent des failles de sécurité et des doutes sur la propriété de villas de luxe.",
-      "contexte": "L'utilisation d'applications connectées par le personnel de sécurité constitue une vulnérabilité numérique majeure pour les personnalités hautement protégées. Ce type de fuite de données permet aux journalistes et analystes de reconstituer des trajets officiellement tenus secrets.",
-      "image": "https://www.franceinfo.fr/pictures/YtIgwIhag6B95k-KffELPXzDVVQ/0x261:5000x3073/432x243/filters:format(jpg)/2026/12/28/6b32393960d2d134409763.jpg"
-    },
-    {
-      "titre": "En Nouvelle-Calédonie, des centaines de convives réunis pour un réveillon solidaire",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/outre-mer/20261228-nouvelle-cal%C3%A9donie-centaines-convives-r%C3%A9unis-r%C3%A9veillon-solidaire",
-      "source": "France 24",
-      "date": "2026-12-28T12:14:11+01:00",
-      "resume": "En Nouvelle-Calédonie, environ 300 personnes ont participé au réveillon solidaire du « bougna du cœur » dans l'agglomération de la Vallée-du-Tir. Cet événement annuel permet de partager le plat traditionnel kanak, le bougna, dans un esprit de convivialité.",
-      "contexte": "Organisé depuis huit ans, ce rassemblement vise à renforcer les liens sociaux et la solidarité au sein de la communauté calédonienne pendant la période de Noël.",
-      "image": "https://s.france24.com/media/display/fe61cff0-02ac-11f2-8151-93f4f5b28d02/w:1024/p:16x9/capture-bc078198.jpg"
+      "titre": "Présidentielle 2027 : « Je vais devoir prendre part à ce match », affirme François Hollande sans pour autant annoncer sa candidature",
+      "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-je-vais-devoir-prendre-part-a-ce-match-affirme-francois-hollande-sans-pour-autant-annoncer-sa-candidature_6826061_6205049.html",
+      "source": "Le Monde",
+      "date": "2026-12-28T15:27:14+01:00",
+      "resume": "L'ancien président de la République François Hollande a déclaré dans un podcast qu'il se sentait obligé de prendre part à l'élection présidentielle de 2027. S'il n'a pas formellement annoncé sa candidature, il a précisé rester en réserve de la République sans toutefois définir la forme que prendrait son engagement.",
+      "contexte": "Ces déclarations alimentent les spéculations sur le paysage politique français à l'approche de l'échéance électorale de 2027. François Hollande, qui a quitté l'Élysée en 2017, maintient une présence médiatique régulière tout en entretenant le flou sur un éventuel retour dans la compétition présidentielle.",
+      "image": "https://img.lemde.fr/2026/12/17/377/0/3000/1500/644/322/60/0/bdd2b73_upload-1-dsee7hrincc0-asurp-hommagekolinka-107897.jpg"
     }
   ],
   "culture": [
@@ -166,5 +157,102 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Northern_Lights_timelapse.gif?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     }
   ],
-  "quiz_jour": []
+  "quiz_jour": [
+    {
+      "id": "142d770092",
+      "date": "2026-12-28",
+      "type": "actu",
+      "question": "Quelles villes ont été la cible de frappes aériennes américaines menées par des chasseurs F-35 selon l'actualité récente ?",
+      "choix": [
+        "Santiago de Cuba",
+        "La Havane",
+        "Varadero",
+        "Guantánamo"
+      ],
+      "reponse": 1,
+      "explication": "Les États-Unis ont mené des frappes aériennes contre un chantier naval et des installations militaires dans le port de La Havane.",
+      "lien": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/yn2aVjxldzL3eD3jvPNV9N6hRrg/0x559:7761x4925/432x243/filters:format(jpg)/2026/12/28/6b32225f44ed3407664825.jpg"
+    },
+    {
+      "id": "3e064a4f9e",
+      "date": "2026-12-28",
+      "type": "actu",
+      "question": "Quel dirigeant a affirmé que Moscou cherche à profiter de la période des fêtes pour mener des offensives en Ukraine ?",
+      "choix": [
+        "Emmanuel Macron",
+        "Joe Biden",
+        "Volodymyr Zelensky",
+        "Vladimir Poutine"
+      ],
+      "reponse": 2,
+      "explication": "C'est le président ukrainien Volodymyr Zelensky qui a fait cette déclaration concernant la stratégie russe pendant les fêtes.",
+      "lien": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-la-prochaine-salve-russe-de-grande-ampleur-attendue-dans-les-quarante-huit-heures-selon-l-armee-ukrainienne_6825724_3210.html",
+      "image": "https://img.lemde.fr/2026/12/28/109/0/3227/1613/644/322/60/0/85c718c_ftp-1-23dinm9mdx5t-2026-12-28t090043z-396608043-rc2vgpa4c68u-rtrmadp-3-ukraine-crisis-attack-kyiv.JPG"
+    },
+    {
+      "id": "21b7439aed",
+      "date": "2026-12-28",
+      "type": "actu",
+      "question": "Dans quel cours d'eau le corps de l'adolescente Joy Valentin a-t-il été repêché en Meurthe-et-Moselle ?",
+      "choix": [
+        "Le canal de la Marne au Rhin",
+        "La Moselle",
+        "La Seine",
+        "La Meurthe"
+      ],
+      "reponse": 0,
+      "explication": "Le corps a été repêché dans le canal de la Marne au Rhin, près de Bauzemont.",
+      "lien": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/direct-disparition-de-joy-valentin-le-corps-repeche-est-tres-probablement-celui-de-l-adolescente-selon-le-procureur-adjoint-de-nancy-l-autopsie-realisee-mardi_8347175.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/ImlWlgpTcK5knsrk5Hy6fO6ORtg/0x0:1071x602/432x243/filters:format(jpg)/2026/12/26/6b2f7df7324f8074802534.png"
+    },
+    {
+      "id": "ef7e9ab882",
+      "date": "2026-12-28",
+      "type": "actu",
+      "question": "À quelle échéance électorale l'ancien président François Hollande a-t-il déclaré qu'il devrait prendre part au match ?",
+      "choix": [
+        "Les élections européennes",
+        "Les élections législatives anticipées",
+        "L'élection présidentielle de 2027",
+        "L'élection présidentielle de 2032"
+      ],
+      "reponse": 2,
+      "explication": "François Hollande a évoqué sa participation future dans le cadre de l'élection présidentielle de 2027.",
+      "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-je-vais-devoir-prendre-part-a-ce-match-affirme-francois-hollande-sans-pour-autant-annoncer-sa-candidature_6826061_6205049.html",
+      "image": "https://img.lemde.fr/2026/12/17/377/0/3000/1500/644/322/60/0/bdd2b73_upload-1-dsee7hrincc0-asurp-hommagekolinka-107897.jpg"
+    },
+    {
+      "id": "cceb5f3676",
+      "date": "2026-12-28",
+      "type": "culture",
+      "question": "Dans quelle région du monde le surf trouve-t-il ses origines historiques en tant qu'art royal et rituel spirituel ?",
+      "choix": [
+        "Dans les îles du Pacifique, notamment à Hawaï",
+        "En Polynésie française uniquement",
+        "En Californie",
+        "Sur les côtes de l'Australie"
+      ],
+      "reponse": 0,
+      "explication": "Le surf est né dans les îles du Pacifique, en particulier à Hawaï, où il possédait une forte dimension spirituelle et culturelle.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "535cb5051c",
+      "date": "2026-12-28",
+      "type": "culture",
+      "question": "Quel type d'hormones le cerveau libère-t-il principalement lors du rire pour procurer un sentiment de bien-être ?",
+      "choix": [
+        "De l'insuline",
+        "De l'adrénaline",
+        "De la cortisone",
+        "Des endorphines"
+      ],
+      "reponse": 3,
+      "explication": "Le rire stimule la libération d'endorphines, souvent appelées hormones du bonheur, qui réduisent la douleur et procurent du bien-être.",
+      "lien": "",
+      "image": ""
+    }
+  ]
 }
