@@ -1,73 +1,5 @@
 {
   "days": {
-    "2026-11-13": {
-      "morning_run": "2026-11-13T12:18:45.059538+01:00",
-      "morning_items": [
-        {
-          "titre": "Guerre en Ukraine : Poutine, maître du jeu dans le processus de négociation ?",
-          "lien": "https://www.france24.com/fr/vid%C3%A9o/20261113-guerre-en-ukraine-poutine-ma%C3%AEtre-du-jeu-dans-le-processus-de-n%C3%A9gociation",
-          "source": "France 24 · franceinfo · Le Monde",
-          "date": "2026-11-13T12:15:30+01:00",
-          "resume": "Des émissaires de Donald Trump ont entamé des pourparlers en Irlande avec le président ukrainien Volodymyr Zelensky après avoir rencontré Vladimir Poutine. Parallèlement, la Russie exige de connaître les intentions européennes avant d'autoriser la participation de représentants de l'UE aux futures négociations, une condition rejetée par la cheffe de la diplomatie européenne, Kaja Kallas.",
-          "contexte": "Ces échanges marquent une phase diplomatique intense visant à définir les contours d'un éventuel cessez-le-feu en Ukraine. Les autorités européennes craignent que la Russie n'utilise le processus de négociation pour diviser les alliés occidentaux et imposer ses propres conditions de sécurité.",
-          "image": "https://s.france24.com/media/display/745e4bc4-df4f-11f1-8c18-29048b396e03/w:1024/p:16x9/FR-20261113-100744-101210-CS.jpg"
-        },
-        {
-          "titre": "Les cendres de l'écrivain Miguel Angel Asturias, mort en 1974, sont arrivées au Guatemala",
-          "lien": "https://www.franceinfo.fr/culture/livres/les-cendres-de-l-ecrivain-miguel-angel-asturias-mort-en-1974-sont-arrivees-au-guatemala_8280740.html#xtor=RSS-3-%5Bmonde%5D",
-          "source": "franceinfo Monde",
-          "date": "2026-11-13T12:09:58+01:00",
-          "resume": "Les cendres de l'écrivain guatémaltèque Miguel Angel Asturias, lauréat du prix Nobel de littérature décédé en 1974, ont été rapatriées au Guatemala depuis la France. Elles seront inhumées dans le principal complexe culturel du pays qui porte son nom.",
-          "contexte": "Le rapatriement des restes de personnalités historiques est souvent une démarche visant à renforcer l'identité nationale et à rendre hommage à l'héritage culturel des grandes figures littéraires d'un pays.",
-          "image": "https://www.franceinfo.fr/pictures/VMfcrL1RaBAaWz6QMt76G2VU3y0/0x93:2400x1443/432x243/filters:format(jpg)/2026/11/13/6af6e14aa41e8600143005.jpg"
-        },
-        {
-          "titre": "A la COP31, \"103 grands groupes pollueurs\" ont envoyé des délégations pour peser sur les négociations, dénoncent des ONG",
-          "lien": "https://www.franceinfo.fr/environnement/crise-climatique/cop-climat/acteurs-des-energies-fossiles-banques-geants-de-la-tech-a-la-cop31-103-grands-groupes-pollueurs-ont-envoye-des-delegations-pour-peser-sur-les-negociations-denoncent-des-ong_8280710.html#xtor=RSS-3-[lestitres]",
-          "source": "franceinfo",
-          "date": "2026-11-13T12:02:41+01:00",
-          "resume": "Une coalition d'ONG, intitulée \"Kick big polluters out\", dénonce la présence de 103 délégations issues de grands groupes pollueurs lors de la COP31. Ces organisations accusent ces entreprises de chercher activement à entraver les négociations et à bloquer les politiques climatiques.",
-          "contexte": "La participation des industries fossiles aux sommets sur le climat est un sujet récurrent de controverse. Les ONG estiment qu'il existe un conflit d'intérêts majeur entre les objectifs de réduction des émissions et les intérêts économiques des groupes énergétiques.",
-          "image": "https://www.franceinfo.fr/pictures/BqHP4MGmoPPImVXjKKD10MU3wx8/0x53:1024x629/432x243/filters:format(jpg)/2026/11/13/6af6ed602b2ce329868515.jpg"
-        },
-        {
-          "titre": "En direct : Microsoft peine à rétablir Outlook, des entreprises et des écoles affectées",
-          "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261112-une-panne-mondiale-affecte-la-messagerie-outlook-de-microsoft",
-          "source": "France 24 · franceinfo",
-          "date": "2026-11-13T11:56:44+01:00",
-          "resume": "Une panne majeure affecte les services Microsoft, dont Outlook, Teams et l'assistant Copilot, dans 74 pays et territoires à travers l'Asie-Pacifique, l'Europe et les États-Unis. Cet incident technique, l'un des plus importants pour le groupe ces dernières années, perturbe le fonctionnement d'entreprises, d'écoles, de services de santé et de transports. Microsoft a officiellement écarté la piste d'une cyberattaque ou d'une action malveillante.",
-          "contexte": "Ces pannes soulignent la dépendance critique des infrastructures modernes, publiques comme privées, aux solutions cloud d'un nombre restreint de géants technologiques. Lorsque ces services tombent, les répercussions sont immédiates et mondiales, posant des questions sur la résilience des systèmes numériques et la nécessité de solutions de secours.",
-          "image": "https://s.france24.com/media/display/f7e0b76a-df37-11f1-a593-f71d22e7fea9/w:1024/p:16x9/063-2304840770.jpg"
-        },
-        {
-          "titre": "Le patron de Nvidia démissionne sur fond d'adultères et d'espionnage",
-          "lien": "https://www.franceinfo.fr/internet/le-patron-de-nvidia-demissionne-sur-fond-d-adulteres-et-d-espionnage_8280098.html#xtor=RSS-3-%5Bmonde%5D",
-          "source": "franceinfo Monde · franceinfo",
-          "date": "2026-11-13T11:46:02+01:00",
-          "resume": "Jensen Huang, patron de Nvidia, a démissionné ce jeudi 12 novembre après la révélation d'une relation extraconjugale avec une femme soupçonnée d'espionnage pour le compte de la Chine. À la suite de ce scandale, l'ancien dirigeant de cette entreprise majeure de l'intelligence artificielle a été convoqué pour témoigner devant le Sénat américain en décembre.",
-          "contexte": "La démission d'un dirigeant de ce calibre pour des raisons de sécurité nationale et de moralité personnelle est un événement rare qui fragilise la gouvernance d'une entreprise stratégique. L'implication potentielle d'espionnage lié à la Chine soulève des enjeux géopolitiques et de sécurité technologique cruciaux aux États-Unis.",
-          "image": "https://www.franceinfo.fr/pictures/LR53kMjiySxjVUyYTPSUkvJmIOk/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/11/12/6af6303bd7aa7901687856.jpg"
-        },
-        {
-          "titre": "Derrière l’image : en Colombie, la communication controversée du président d’extrême droite",
-          "lien": "https://www.france24.com/fr/%C3%A9missions/les-observateurs/20261113-derri%C3%A8re-image-colombie-communication-controversee-president-extreme-droite-abelardo-de-la-espriella",
-          "source": "France 24",
-          "date": "2026-11-13T11:40:39+01:00",
-          "resume": "La communication du président colombien Abelardo de la Espriella, au pouvoir depuis août, suscite de vives polémiques. Ses mises en scène de transferts de détenus et de bombardements, ainsi que ses discours devant des sacs mortuaires, sont critiqués pour leur caractère provocateur et leur mise en avant de la force.",
-          "contexte": "La stratégie de communication d'un chef d'État d'extrême droite peut viser à asseoir une image d'autorité et de fermeté face à l'insécurité, quitte à heurter une partie de l'opinion publique nationale et internationale.",
-          "image": "https://s.france24.com/media/display/0502e730-df4a-11f1-9547-29048b396e03/w:1024/p:16x9/Chronique-vignette-horizontale.jpg"
-        },
-        {
-          "titre": "Pascale Weeks, autrice culinaire : « Une recette doit être pensée et partagée pour que les gens puissent la réussir »",
-          "lien": "https://www.lemonde.fr/le-monde-passe-a-table/article/2026/11/13/pascale-weeks-autrice-culinaire-une-recette-doit-etre-pensee-et-partagee-pour-que-les-gens-puissent-la-reussir_6809311_6082232.html",
-          "source": "Le Monde",
-          "date": "2026-11-13T11:30:08+01:00",
-          "resume": "L'autrice culinaire Pascale Weeks, pionnière des blogs de cuisine en France avec son site lancé il y a vingt-deux ans, partage sa vision de la transmission gastronomique. Elle souligne l'importance de concevoir des recettes accessibles et pensées pour être partagées par le plus grand nombre.",
-          "contexte": "L'évolution de la cuisine en ligne a transformé la manière dont les particuliers apprennent à cuisiner, passant des livres traditionnels aux blogs et plateformes collaboratives qui privilégient l'échange d'astuces simples.",
-          "image": "https://img.lemde.fr/2026/11/05/450/0/1200/600/644/322/60/0/442ef4d_ftp-1-cakpl842ixbj-450913-3535593.jpg"
-        }
-      ]
-    },
     "2026-11-14": {
       "morning_run": "2026-11-14T11:44:04.362144+01:00",
       "morning_items": [
@@ -3187,10 +3119,77 @@
           "image": "https://s.france24.com/media/display/fe61cff0-02ac-11f2-8151-93f4f5b28d02/w:1024/p:16x9/capture-bc078198.jpg"
         }
       ]
+    },
+    "2026-12-29": {
+      "morning_run": "2026-12-29T12:24:30.275454+01:00",
+      "morning_items": [
+        {
+          "titre": "Marquinhos, capitaine du PSG, victime d'un cambriolage à son domicile dans les Yvelines",
+          "lien": "https://www.franceinfo.fr/sports/foot/psg/le-domicile-du-capitaine-du-psg-marquinhos-dans-les-yvelines-victime-d-un-cambriolage_8348504.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-29T12:13:55+01:00",
+          "resume": "Le capitaine du Paris Saint-Germain, Marquinhos, a été victime d'un cambriolage à son domicile situé dans les Yvelines dans la nuit du 25 au 26 décembre. Le parquet de Versailles a ouvert une enquête pour des faits de vol par effraction en réunion.",
+          "contexte": "Les footballeurs professionnels sont fréquemment la cible de cambriolages à leur domicile, souvent caractérisés par une effraction en bande organisée. Ce phénomène récurrent interroge sur la sécurité des personnalités publiques et la capacité des réseaux criminels à cibler des résidences privées.",
+          "image": "https://www.franceinfo.fr/pictures/Q93nMxFPepJllj1Gkxk-6uc5GLE/0x27:5126x2910/432x243/filters:format(jpg)/2026/12/29/6b3395b9bd8cb894910565.jpg"
+        },
+        {
+          "titre": "États-Unis - Cuba : le retour d'un bras de fer historique",
+          "lien": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261228-usa-cuba-le-retour-d-un-bras-de-fer-historique",
+          "source": "France 24 · franceinfo · franceinfo Monde",
+          "date": "2026-12-29T12:13:47+01:00",
+          "resume": "Dans la nuit du 27 au 28 décembre, les États-Unis ont mené des frappes militaires contre des installations à La Havane, Cuba, invoquant une menace sécuritaire que le président cubain Miguel Diaz-Canel conteste. Cet événement a provoqué une rupture des relations diplomatiques entre les deux pays et a suscité de vives critiques internationales, notamment de la part de la France et du Mexique, qui appellent au respect du droit international. Parallèlement, une guerre de désinformation sur les réseaux sociaux a débuté avec la circulation de fausses images liées à ces bombardements.",
+          "contexte": "Ces frappes marquent une escalade majeure dans un conflit historique de près de 70 ans entre Washington et La Havane. La situation soulève des questions sur l'équilibre des forces géopolitiques et le respect du droit international, alors que les tensions diplomatiques s'intensifient entre les alliés des deux puissances. Le Mexique, en rompant avec sa tradition de non-ingérence, souligne l'inquiétude régionale face à cette démonstration de force.",
+          "image": "https://s.france24.com/media/display/a963f9e4-030e-11f2-b2d5-b345180e84f4/w:1024/p:16x9/JT00025183-VOD-00062158-CS2200.jpg"
+        },
+        {
+          "titre": "Disparition de Joy Valentin : un corps, \"très probablement\" celui de l'adolescente, a été retrouvé lors de fouilles dans le canal de la Marne",
+          "lien": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/disparition-de-joy-valentin-un-corps-a-ete-retrouve-lors-de-fouilles-dans-le-canal-de-la-marne_8347073.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-29T12:12:35+01:00",
+          "resume": "Un corps, identifié comme étant celui de Joy Valentin, une adolescente de 15 ans disparue depuis la nuit du 23 au 24 décembre à Bauzemont, a été retrouvé lundi dans le canal de la Marne au Rhin. La découverte a eu lieu suite à une opération de vidange du canal lancée pour les besoins de l'enquête. Un dispositif d'écoute et de soutien psychologique sera mis en place au lycée de la jeune fille à la rentrée.",
+          "contexte": "La disparition de l'adolescente avait mobilisé d'importantes recherches en Meurthe-et-Moselle. La confirmation de son décès met un terme à l'incertitude entourant cette affaire, déclenchant une vive émotion dans son entourage et au sein de son établissement scolaire, où des mesures d'accompagnement sont désormais prévues.",
+          "image": "https://www.franceinfo.fr/pictures/4og1WLJp3P21G7oLDEvt6lJZ7vw/0x0:1200x675/432x243/filters:format(jpg)/2026/12/28/6b324a90392bb578370167.jpg"
+        },
+        {
+          "titre": "\"The Last Pickpocket in New York\" : John Turturro bouleversant en détrousseur de génie embringué dans une sale affaire",
+          "lien": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/the-last-pickpocket-in-new-york-john-turturro-bouleversant-en-detrousseur-de-genie-embringue-dans-une-sale-affaire_8347466.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-29T12:09:21+01:00",
+          "resume": "Le film 'The Last Pickpocket in New York', réalisé par Noah Segan, met en scène John Turturro dans le rôle d'un pickpocket à l'ancienne. Le long-métrage est décrit comme un hommage à la ville de New York et une réflexion sur la fin d'une époque.",
+          "contexte": "Le cinéma utilise souvent la figure du criminel ou du marginal pour explorer les mutations sociales et urbaines. Ce film est présenté comme une œuvre nostalgique interrogeant les évolutions de la métropole new-yorkaise.",
+          "image": "https://www.franceinfo.fr/pictures/vyRNd-zINWPF_E5eMr5wqSvpP5E/0x136:1600x1036/432x243/filters:format(jpg)/2026/12/28/6b329c25f0832811992062.jpeg"
+        },
+        {
+          "titre": "Une nouvelle attaque russe fait trois morts à Zaporijjia, dans le sud de l'Ukraine",
+          "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-nouvelle-attaque-russe-fait-trois-morts-a-zaporijjia-dans-le-sud-de-l-ukraine_8348477.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-29T11:57:45+01:00",
+          "resume": "La ville de Zaporijjia, dans le sud de l'Ukraine, a subi une nouvelle attaque russe ayant causé la mort de trois personnes. La cité, située à proximité immédiate des positions russes, est régulièrement la cible de bombardements depuis le début du conflit.",
+          "contexte": "Cette attaque s'inscrit dans la continuité des frappes russes visant des zones urbaines ukrainiennes pour maintenir une pression militaire constante. Elle illustre la dangerosité persistante pour les civils vivant à proximité de la ligne de front.",
+          "image": "https://www.franceinfo.fr/pictures/ttwVqNgmvrFEYZWd-Z_08_59-1A/0x80:4300x2499/432x243/filters:format(jpg)/2026/12/29/6b33920902cfe198073385.jpg"
+        },
+        {
+          "titre": "En images : 2026, l'année où l'IA est (vraiment) entrée dans nos vies",
+          "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261229-en-images-2026-ann%C3%A9e-o%C3%B9-ia-est-vraiment-entr%C3%A9e-dans-nos-vies-intelligence-artificielle-tech",
+          "source": "France 24",
+          "date": "2026-12-29T11:51:31+01:00",
+          "resume": "Un bilan de l'année 2026 souligne l'intégration massive de l'intelligence artificielle dans la vie quotidienne. Cette technologie a marqué l'année par une expansion rapide dans de nombreux secteurs, allant du plus trivial au plus complexe.",
+          "contexte": "L'évolution rapide de l'IA transforme structurellement les usages numériques, le travail et la création. Cette omniprésence croissante pose des enjeux éthiques et sociétaux majeurs sur la place de la machine dans les activités humaines.",
+          "image": "https://s.france24.com/media/display/726e21e6-0375-11f2-b97e-c96e65c7c051/w:1024/p:16x9/Miniature-Web.png"
+        },
+        {
+          "titre": "Le gouvernement annonce un gel des tarifs en 2027 pour les usagers des lignes POLT et Paris-Clermont-Ferrand",
+          "lien": "https://www.franceinfo.fr/economie/transports/sncf/le-gouvernement-annonce-un-gel-des-tarifs-en-2027-pour-les-usagers-des-lignes-polt-et-paris-clermont-ferrand_8348444.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2026-12-29T11:46:08+01:00",
+          "resume": "Le gouvernement a annoncé un gel des tarifs ferroviaires pour 2027 concernant les usagers des lignes POLT et Paris-Clermont-Ferrand. Cette décision signifie que la hausse de l'inflation de 1,9 % ne sera pas répercutée sur les usagers pour la deuxième année consécutive.",
+          "contexte": "Cette mesure vise à soutenir le pouvoir d'achat des usagers du train face à l'inflation. Elle s'inscrit dans une politique de régulation tarifaire sur des lignes considérées comme essentielles pour le désenclavement des territoires.",
+          "image": "https://www.franceinfo.fr/pictures/bXDtjs3eW3LznTOXuVx1g5Xm8bs/0x221:4252x2613/432x243/filters:format(jpg)/2026/12/29/6b338f3b14099500495646.jpg"
+        }
+      ]
     }
   },
   "culture_seen": [
-    "La boîte de Pandore",
     "L'étonnante régénération du foie",
     "Voir le ciel, c'est regarder le passé",
     "L'effet Veblen",
@@ -3387,6 +3386,9 @@
     "Les incroyables facultés du corbeau",
     "L'histoire du surf",
     "La physiologie du rire",
-    "Le mécanisme des aurores polaires"
+    "Le mécanisme des aurores polaires",
+    "La date de durabilité minimale",
+    "La technologie RFID",
+    "La bioluminescence"
   ]
 }
