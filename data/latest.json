@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "mode": "evening",
-  "updated": "2026-12-29T15:28:29.332867+01:00",
+  "updated": "2026-12-29T22:41:57.547188+01:00",
   "deja_presente": [
     {
       "titre": "Cuba : les États-Unis frappent des cibles militaires à La Havane",
@@ -80,67 +80,76 @@
   ],
   "aujourdhui": [
     {
-      "titre": "L'Algérie se repositionne dans le Sahel",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-l-alg%C3%A9rie-se-repositionne-dans-le-sahel",
-      "source": "France 24",
-      "date": "2026-12-29T15:15:45+01:00",
-      "resume": "L'Algérie a réuni les chefs de la diplomatie du Niger et du Tchad afin de renouer le dialogue et d'apaiser les tensions dans la région du Sahel. Cette initiative diplomatique permet également à Alger de servir ses propres ambitions sécuritaires et économiques. Les discussions visent à stabiliser une zone confrontée à de multiples défis géopolitiques.",
-      "contexte": "Le Sahel est une zone de forte instabilité marquée par des crises politiques et des menaces sécuritaires, où plusieurs puissances régionales et internationales tentent d'accroître leur influence. Pour l'Algérie, le maintien du dialogue avec ses voisins du sud est un enjeu crucial de sécurité nationale et de contrôle des flux frontaliers. L'objectif est généralement de prévenir l'extension des conflits et de renforcer sa position de médiateur incontournable dans la sous-région.",
-      "image": "https://s.france24.com/media/display/8534335e-0390-11f2-bf38-b345180e84f4/w:1024/p:16x9/COUV-ALGERIE-AU-TCHAD-ET-AU-NIGER.jpg"
+      "titre": "La Chine part à la conquête des sports d'hiver",
+      "lien": "https://www.franceinfo.fr/monde/chine/la-chine-part-a-la-conquete-des-sports-d-hiver_8349077.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-29T22:23:56+01:00",
+      "resume": "La Chine connaît un essor spectaculaire des sports d'hiver, comptant déjà 748 stations et 26 millions de skieurs. Cet engouement est encouragé par des subventions publiques et la gratuité pour certains écoliers. Pékin cherche à démocratiser le ski et à former de futurs champions pour les Jeux olympiques.",
+      "contexte": "Le développement des sports d'hiver en Chine s'inscrit dans la stratégie de l'État de promouvoir la santé publique, de stimuler le tourisme intérieur et de bâtir une nation sportive puissante après les Jeux olympiques d'hiver de Pékin en 2022. L'objectif est généralement de créer une nouvelle économie de services autour de la montagne, même si cela nécessite d'importants investissements en infrastructures, notamment pour la neige artificielle dans des régions arides.",
+      "image": "https://www.franceinfo.fr/pictures/NJckHrKGsZnoFOZF_mXmitEHKAk/0x33:1349x791/432x243/filters:format(jpg)/2026/12/29/6b34247c02edf965928872.jpg"
     },
     {
-      "titre": "Figure importante du narcotrafic, détenu dans un quartier de haute sécurité… Qui est Mouez Kattoursi, qui s'est volatilisé après avoir été remis en liberté surveillée ?",
-      "lien": "https://www.franceinfo.fr/faits-divers/figure-importante-du-narcotrafic-detenu-dans-un-quartier-de-haute-securite-qui-est-mouez-kattoursi-qui-s-est-volatilise-apres-avoir-ete-remis-en-liberte-surveillee_8348540.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-29T15:11:11+01:00",
-      "resume": "Un important narcotrafiquant français, détenu dans un quartier de haute sécurité, s'est volatilisé après avoir été remis en liberté surveillée le 10 décembre à la suite d'une erreur des juges. Bien qu'il fût équipé d'un bracelet électronique, il n'a plus donné signe de vie depuis le 26 décembre. Les autorités recherchent activement cet individu considéré comme l'un des plus majeurs du milieu criminel français.",
-      "contexte": "Ce type d'incident met en lumière les failles administratives ou techniques parfois constatées dans l'application des mesures de sûreté et de contrôle des détenus dangereux. La surveillance par bracelet électronique vise à concilier le suivi des personnes condamnées ou prévenues avec la gestion de la surpopulation carcérale, mais sa fiabilité dépend du respect strict des protocoles et de la réactivité des autorités en cas de rupture de signal. Une évasion de cette nature entraîne généralement des enquêtes internes pour déterminer l'origine de l'erreur judiciaire.",
-      "image": "https://www.franceinfo.fr/pictures/qGfZS3Dj2IY0irpNVvxhIqASq_E/0x240:4608x2832/432x243/filters:format(jpg)/2026/12/29/6b33ab29b4b75726317954.jpg"
-    },
-    {
-      "titre": "Disparition de Joy Valentin : l'autopsie confirme l'origine accidentelle de la mort, des analyses biologiques toujours en cours",
-      "lien": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/disparition-de-joy-valentin-l-autopsie-confirme-l-origine-accidentelle-de-la-mort-des-analyses-biologiques-toujours-en-cours_8348651.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-29T15:06:17+01:00",
-      "resume": "Les analyses complémentaires menées par le parquet de Nancy ont confirmé l'origine accidentelle de la mort de Joy Valentin, dont la disparition avait été signalée en Meurthe-et-Moselle. Des analyses biologiques sont toujours en cours afin de confirmer de manière certaine que le corps retrouvé est bien celui de la jeune fille de 15 ans. L'enquête se poursuit pour établir l'ensemble des circonstances du drame.",
-      "contexte": "La découverte d'un corps et la confirmation d'une mort accidentelle mettent fin à l'angoisse des recherches tout en ouvrant la phase des expertises médico-légales. Ces examens approfondis sont indispensables pour acter officiellement l'identité de la victime et clore le volet judiciaire des investigations. Ce dossier avait suscité une forte émotion locale et une attention médiatique soutenue.",
-      "image": "https://www.franceinfo.fr/pictures/7KZluJeLFbAhzOqSt5E_DWUAYB8/0x595:8256x5239/432x243/filters:format(jpg)/2026/12/29/6b33bf9ad6792878139554.jpg"
-    },
-    {
-      "titre": "REPORTAGE. \"Aucune guerre n'a libéré un pays et sa population\" : à New York, ces Américains désapprouvent les frappes à Cuba",
-      "lien": "https://www.franceinfo.fr/monde/cuba/reportage-aucune-guerre-n-a-libere-un-pays-et-sa-population-a-new-york-ces-americains-desapprouvent-les-frappes-a-cuba_8348222.html#xtor=RSS-3-%5Bmonde%5D",
+      "titre": "VIDEO. Après les frappes américaines, Cuba tourne au ralenti",
+      "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/apres-les-frappes-americaines-cuba-tourne-au-ralenti_8349014.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "franceinfo Monde · franceinfo · France 24",
-      "date": "2026-12-29T15:04:35+01:00",
-      "resume": "Des frappes militaires américaines ont touché le port de La Havane à Cuba le lundi 28 décembre, ciblant un programme de développement de drones et des infrastructures militaires selon le président Donald Trump. Cette intervention a provoqué des réactions contrastées à travers le monde : des Cubains exilés à Miami ont célébré l'action, tandis qu'à New York et dans d'autres pays, des voix s'élèvent pour la désapprouver. La présidente mexicaine Claudia Sheinbaum a exigé le respect sans condition de la souveraineté de Cuba, et le gouvernement allemand a adopté une position réservée en questionnant la légalité de l'intervention au regard du droit international.",
-      "contexte": "Ces frappes s'inscrivent dans un climat de tensions géopolitiques accrues et rappellent l'antagonisme historique persistant entre les États-Unis et Cuba, pays soumis à un embargo américain de longue date. Les interventions militaires unilatérales soulèlent régulièrement des débats complexes sur leur conformité avec la Charte des Nations unies et le droit international. Pour les alliés des États-Unis, comme l'Allemagne, la gestion de ces crises diplomatiques nécessite de trouver un équilibre entre solidarité avec Washington et respect des règles multilatérales.",
-      "image": "https://www.franceinfo.fr/pictures/XR7FCEY5b37Dnq3f4KKBUNfy5hE/0x142:2738x1682/432x243/filters:format(jpg)/2026/12/29/6b33573b1bc96791884726.jpg"
+      "date": "2026-12-29T22:09:34+01:00",
+      "resume": "Cuba tourne au ralenti dans des rues désertes et sous tension après les frappes américaines du 28 décembre. Face à cette situation, le Conseil de sécurité de l'ONU s'est réuni en urgence, tandis que La Havane a appelé l'organisation à empêcher toute nouvelle agression des États-Unis. Pour justifier ces frappes, Donald Trump a partagé des images de drones cubains, qualifiées de menace pour la sécurité nationale par le secrétaire d'État Marco Rubio, bien que l'analyse montre des appareils de fabrication sommaire.",
+      "contexte": "Ces frappes marquent une escalade majeure dans les relations historiquement tendues entre Washington et La Havane, sur fond de sanctions économiques et d'accusations mutuelles concernant la sécurité régionale. L'action de l'ONU reste toutefois limitée par la structure même de son Conseil de sécurité, où les membres permanents disposent d'un droit de veto, ce qui paralyse souvent la prise de décision face aux interventions des grandes puissances.",
+      "image": "https://www.franceinfo.fr/pictures/-HYSp1R1JahaO5B44RNY4e-nFTo/63x0:1298x695/432x243/filters:format(jpg)/2026/12/29/6b34121aa6f16112018637.jpg"
     },
     {
-      "titre": "Turquie : un immeuble de 11 étages s'effondre à Istanbul",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-turquie-un-immeuble-de-11-%C3%A9tages-s-effondre-%C3%A0-istanbul",
-      "source": "France 24",
-      "date": "2026-12-29T14:59:16+01:00",
-      "resume": "Un immeuble résidentiel de 11 étages s'est effondré le 28 décembre 2026 sur une autoroute à Istanbul en Turquie, suite à une démolition qui a mal tourné. Le bâtiment s'est écroulé directement sur la voie au lieu de s'affaisser latéralement comme prévu initialement. Aucun blessé n'est à déplorer, mais plusieurs véhicules situés à proximité ont été endommagés. Les autorités ont ouvert une enquête et les opérations de déblaiement sont en cours.",
-      "contexte": "Les opérations de démolition contrôlée d'immeubles de grande hauteur en milieu urbain dense comportent des risques techniques importants et nécessitent des calculs d'ingénierie précis. Lorsqu'un tel incident survient, il met en cause les protocoles de sécurité et la planification du chantier par les entreprises prestataires. Les enquêtes administratives et judiciaires cherchent généralement à identifier les dysfonctionnements à l'origine de l'effondrement imprévu.",
-      "image": "https://s.france24.com/media/display/4a9ab868-038f-11f2-8bef-595a5dbdf734/w:1024/p:16x9/turquie-istanbul.jpg"
-    },
-    {
-      "titre": "Guerre en Ukraine : au moins trois personnes tuées à Soumy",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-guerre-en-ukraine-au-moins-trois-personnes-tu%C3%A9es-%C3%A0-soumy",
-      "source": "France 24",
-      "date": "2026-12-29T14:49:36+01:00",
-      "resume": "Des frappes russes menées à l'aide de drones ont fait au moins trois morts dans la ville de Chostka, située dans la région de Soumy au nord-est de l'Ukraine, à une quarantaine de kilomètres de la frontière russe. L'attaque, survenue le lundi 28 décembre au soir, a piégé des civils sous les décombres de deux sites distincts. Ces bombardements interviennent alors que Kiev redoute une intensification des offensives russes à l'approche d'une éventuelle trêve pour le Nouvel An.",
-      "contexte": "La région de Soumy, frontalière de la Russie, est régulièrement la cible de bombardements et d'incursions dans le cadre de la guerre en Ukraine. Les frappes contre des zones résidentielles ou urbaines visent souvent à maintenir la pression sur les infrastructures et le moral de la population ukrainienne. Les craintes d'une recrudescence des attaques avant des échéances symboliques comme les fêtes de fin d'année sont un schéma récurrent dans ce conflit prolongé.",
-      "image": "https://s.france24.com/media/display/8c214158-038a-11f2-ad4a-dda51d11c6f2/w:1024/p:16x9/FR-20261229-120747-121114-CS.jpg"
-    },
-    {
-      "titre": "\"Ça tire de partout\" : à Toulouse, les habitants du quartier Empalot vivent dans la peur des balles perdues",
-      "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/ca-tire-de-partout-a-toulouse-les-habitants-d-empalot-vivent-dans-la-peur-des-balles-perdues_8348594.html#xtor=RSS-3-[lestitres]",
+      "titre": "Le navigateur Kevin Escoffier, condamné pour agressions sexuelles, renonce à faire appel",
+      "lien": "https://www.franceinfo.fr/societe/harcelement-sexuel/le-navigateur-kevin-escoffier-condamne-pour-agressions-sexuelles-renonce-a-faire-appel_8349056.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-29T14:48:37+01:00",
-      "resume": "La cité d'Empalot à Toulouse est le théâtre de violences récurrentes liées au trafic de drogue, avec trois fusillades recensées en l'espace de quatre jours. Dimanche, une nouvelle fusillade sur une place commerçante a fait deux blessés, dont une passante touchée par une balle perdue. Les habitants de ce quartier vivent dans la peur constante de se retrouver sous les tirs.",
-      "contexte": "Les règlements de comptes sur fond de trafic de stupéfiants touchent régulièrement certains quartiers sensibles de grandes villes françaises, posant un défi majeur de sécurité publique. La présence d'armes à feu et la multiplication des tirs en zones habitées augmentent dramatiquement le risque de blesser des riverains innocents, transformant des espaces publics en zones à haut risque. Les autorités locales déploient généralement des renforts policiers et des opérations de contrôle pour tenter de reprendre le contrôle de ces territoires.",
-      "image": "https://www.franceinfo.fr/pictures/iASW7VMkKI-HBVvVO7LbB7_UYlU/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/29/6b33b30f41228833494622.jpg"
+      "date": "2026-12-29T21:46:43+01:00",
+      "resume": "Le skipper breton Kevin Escoffier a renoncé à faire appel de sa condamnation prononcée mi-décembre. Il avait écopé de deux ans de prison avec sursis pour des agressions sexuelles commises sur deux femmes, des accusations qu'il avait rejetées lors de son audience.",
+      "contexte": "Cette affaire s'inscrit dans le cadre d'une libération de la parole et d'une prise de conscience judiciaire accrue concernant les violences sexistes et sexuelles dans le milieu sportif en France. Les condamnations de figures publiques du sport mettent en lumière la nécessité pour les institutions et les fédérations de mieux accompagner les victimes et de sanctionner les comportements délictueux.",
+      "image": "https://www.franceinfo.fr/pictures/uvMItS9UQv4o50HXH6-AvkB4fXU/0x0:5907x3322/432x243/filters:format(jpg)/2026/12/29/6b341ad55b952492416475.jpg"
+    },
+    {
+      "titre": "Violences conjugales : au Royaume-Uni, un homme condamné à 11 ans grâce à un geste discret d'appel à l'aide",
+      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/violences-conjugales-au-royaume-uni-un-homme-condamne-a-11-ans-grace-a-un-geste-discret-d-appel-a-l-aide_8349023.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-29T21:33:44+01:00",
+      "resume": "Un homme a été condamné à 11 ans de prison au Royaume-Uni pour des faits de violences conjugales grâce à une cliente qui a repéré un geste discret d'appel à la aide. La victime avait réalisé le signe de la main normalisé consistant à ouvrir la paume, replier le pouce puis rabattre les autres doigts en poing.",
+      "contexte": "Ce geste universel d'alerte, popularisé pour permettre aux victimes de violences domestiques de signaler leur détresse en silence, s'avère particulièrement utile lorsque la victime est surveillée par son agresseur. Sa diffusion à grande échelle montre l'importance de la sensibilisation du grand public pour repérer ces signaux et alerter rapidement les forces de l'ordre.",
+      "image": "https://www.franceinfo.fr/pictures/s2Bhf94-wVIq5ZIE_qz5wIqDlsc/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/29/6b3415f86e729578851897.jpg"
+    },
+    {
+      "titre": "Le jeu vidéo de navigation Virtual Regatta victime d'une cyberattaque, des données personnelles des joueurs dérobées",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-jeu-video-de-navigation-virtual-regatta-victime-d-une-cyberattaque-des-donnees-personnelles-des-joueurs-derobees_8349047.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-29T21:30:33+01:00",
+      "resume": "Le jeu vidéo de navigation Virtual Regatta a été la cible d'une cyberattaque entre dimanche et lundi. Des données personnelles de joueurs, telles que les adresses e-mail, les pseudos et le pays d'origine, ont été dérobées selon l'éditeur du jeu.",
+      "contexte": "Les plateformes de jeux en ligne et les applications grand public sont des cibles fréquentes pour les cybercriminels en raison de la quantité de données personnelles qu'elles stockent. Ce type d'intrusion vise généralement à récupérer des informations revendables sur le dark web ou à mener des campagnes de phishing ciblées contre les utilisateurs.",
+      "image": "https://www.franceinfo.fr/pictures/ctT3v_L2mH3zJhe__JS7JwDFjhI/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/29/6b34172a2e961544274803.jpg"
+    },
+    {
+      "titre": "Sébastien Lecornu souhaite que la question du logement soit au cœur de la campagne présidentielle",
+      "lien": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/sebastien-lecornu-souhaite-que-la-question-du-logement-soit-au-c-ur-de-la-campagne-presidentielle_8349005.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-29T21:23:30+01:00",
+      "resume": "Le Premier ministre Sébastien Lecornu souhaite que la question du logement devienne centrale dans la campagne présidentielle. Cette déclaration intervient après l'échec de la recherche d'un compromis sur un texte visant à lutter contre la crise du logement, le chef du gouvernement espérant voir une loi votée avant la fin de l'hiver.",
+      "contexte": "La crise du logement en France se caractérise par des difficultés d'accès à la propriété, une pénurie de biens locatifs et une hausse des coûts pour les ménages, exacerbées par la situation économique. Le sujet est un enjeu politique majeur car il touche directement au pouvoir d'achat et aux conditions de vie des citoyens.",
+      "image": "https://www.franceinfo.fr/pictures/-XnZxxY2rF9JYfrBdqcNAvm7n3k/0x486:9341x5740/432x243/filters:format(jpg)/2026/12/29/6b3413c2098d3742483032.jpg"
+    },
+    {
+      "titre": "Missile russe abattu en Finlande : Vladimir Poutine a présenté ses excuses, selon Helsinki",
+      "lien": "https://www.franceinfo.fr/monde/russie/missile-russe-abattu-en-finlande-vladimir-poutine-a-presente-ses-excuses-selon-helsinki_8348753.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-29T21:00:01+01:00",
+      "resume": "Vladimir Poutine a présenté ses excuses à la Finlande après qu'un missile russe a violé l'espace aérien de ce pays cinq jours plus tôt. Selon Helsinki, le président russe a reconnu l'incident lors d'un échange lundi 28 décembre, tout en invoquant une « défaillance technique ».",
+      "contexte": "Depuis l'adhésion de la Finlande à l'OTAN, les tensions frontalières et les incidents liés à la sécurité aérienne font l'objet d'une vigilance accrue de la part des pays nordiques. Les violations d'espace aérien, qu'elles soient accidentelles ou délibérées, sont gérées diplomatiquement pour éviter toute escalade militaire directe entre la Russie et l'Alliance atlantique.",
+      "image": "https://www.franceinfo.fr/pictures/wKEDOYdPkJuHpE9iwbEtK_PBp2U/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/29/6b33d70954326081342834.jpg"
+    },
+    {
+      "titre": "Geckos, perroquets, félins… Le trafic d'espèces sauvage est en pleine expansion",
+      "lien": "https://www.franceinfo.fr/environnement/biodiversite/animaux/geckos-perroquets-felins-le-trafic-d-especes-sauvage-est-en-pleine-expansion_8348993.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-29T20:58:07+01:00",
+      "resume": "Le trafic d'espèces sauvages, incluant des geckos, des perroquets et des félins, est en pleine expansion et alimenté par la popularité des nouveaux animaux de compagnie. Convoités par des collectionneurs, ces animaux transitent par des réseaux criminels internationaux. En France, les douanes multiplient les saisies face aux risques que fait peser ce trafic sur la biodiversité et la santé publique.",
+      "contexte": "Le commerce illégal d'animaux sauvages est l'un des trafics mondiaux les plus lucratifs, aux côtés des armes et de la drogue. Il est favorisé par la mondialisation des échanges et la vente en ligne, menaçant la survie de nombreuses espèces protégées et augmentant les risques de transmission de zoonoses.",
+      "image": "https://www.franceinfo.fr/pictures/n4Ql3nQ0RLYtdyqTYPas4jl_Jn4/139x0:1437x730/432x243/filters:format(jpg)/2026/12/29/6b340ca814edd582952834.jpg"
     }
   ],
   "culture": [
@@ -168,84 +177,84 @@
   ],
   "quiz_jour": [
     {
-      "id": "25096fa12c",
+      "id": "3aa6faf713",
       "date": "2026-12-29",
       "type": "actu",
-      "question": "Quels pays du Sahel l'Algérie a-t-elle conviés lors d'une initiative diplomatique pour renouer le dialogue ?",
+      "question": "Combien de skieurs la Chine compte-t-elle dans le cadre de son essor des sports d'hiver ?",
       "choix": [
-        "Le Mali et la Mauritanie",
-        "Le Burkina Faso et le Soudan",
-        "Le Sénégal et le Niger",
-        "Le Niger et le Tchad"
+        "60 millions",
+        "12 millions",
+        "45 millions",
+        "26 millions"
       ],
       "reponse": 3,
-      "explication": "L'Algérie a réuni les chefs de la diplomatie du Niger et du Tchad pour tenter d'apaiser les tensions dans la région.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-l-alg%C3%A9rie-se-repositionne-dans-le-sahel",
-      "image": "https://s.france24.com/media/display/8534335e-0390-11f2-bf38-b345180e84f4/w:1024/p:16x9/COUV-ALGERIE-AU-TCHAD-ET-AU-NIGER.jpg"
+      "explication": "La Chine connaît un essor spectaculaire des sports d'hiver et compte déjà 26 millions de skieurs et 748 stations.",
+      "lien": "https://www.franceinfo.fr/monde/chine/la-chine-part-a-la-conquete-des-sports-d-hiver_8349077.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/NJckHrKGsZnoFOZF_mXmitEHKAk/0x33:1349x791/432x243/filters:format(jpg)/2026/12/29/6b34247c02edf965928872.jpg"
     },
     {
-      "id": "1d752b3bce",
+      "id": "b3a06f814f",
       "date": "2026-12-29",
       "type": "actu",
-      "question": "Pour quelle raison le narcotrafiquant Mouez Kattoursi avait-il été remis en liberté surveillée avant de disparaître ?",
+      "question": "Au Royaume-Uni, quel geste de détresse standardisé a permis de secourir une victime de violences conjugales ?",
       "choix": [
-        "Une erreur commise par les juges",
-        "Une décision médicale d'urgence",
-        "Une libération conditionnelle pour bonne conduite",
-        "Une fin définitive de sa peine de prison"
+        "Ouvrir la paume, replier le pouce puis rabattre les autres doigts en poing",
+        "Croiser les bras sur la poitrine en fermant les yeux",
+        "Lever la main droite en pointant deux doigts vers le bas",
+        "Faire un cercle avec le pouce et l'index trois fois consécutives"
       ],
       "reponse": 0,
-      "explication": "Mouez Kattoursi avait été placé sous contrôle avec un bracelet électronique à la suite d'une erreur des juges, avant de couper tout contact.",
-      "lien": "https://www.franceinfo.fr/faits-divers/figure-importante-du-narcotrafic-detenu-dans-un-quartier-de-haute-securite-qui-est-mouez-kattoursi-qui-s-est-volatilise-apres-avoir-ete-remis-en-liberte-surveillee_8348540.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/qGfZS3Dj2IY0irpNVvxhIqASq_E/0x240:4608x2832/432x243/filters:format(jpg)/2026/12/29/6b33ab29b4b75726317954.jpg"
+      "explication": "La victime a utilisé le signe discret consistant à ouvrir la paume, replier le pouce et refermer les autres doigts dessus.",
+      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/violences-conjugales-au-royaume-uni-un-homme-condamne-a-11-ans-grace-a-un-geste-discret-d-appel-a-l-aide_8349023.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/s2Bhf94-wVIq5ZIE_qz5wIqDlsc/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/29/6b3415f86e729578851897.jpg"
     },
     {
-      "id": "fb8e295fe7",
+      "id": "a25a3d8e32",
       "date": "2026-12-29",
       "type": "actu",
-      "question": "Selon l'administration américaine, que ciblaient en priorité les frappes militaires menées au port de La Havane à Cuba ?",
+      "question": "Quel jeu vidéo de navigation a récemment subi une cyberattaque ayant entraîné le vol de données personnelles de joueurs ?",
       "choix": [
-        "Des raffineries de pétrole",
-        "Des stations de télécommunication civile",
-        "Des navires marchands sous embargo",
-        "Un programme de drones et des infrastructures militaires"
+        "Sea of Thieves",
+        "World of Warships",
+        "Virtual Regatta",
+        "Sailaway"
       ],
-      "reponse": 3,
-      "explication": "Le président Donald Trump a affirmé que les frappes visaient un programme de développement de drones et des installations militaires.",
-      "lien": "https://www.franceinfo.fr/monde/cuba/reportage-aucune-guerre-n-a-libere-un-pays-et-sa-population-a-new-york-ces-americains-desapprouvent-les-frappes-a-cuba_8348222.html#xtor=RSS-3-%5Bmonde%5D",
-      "image": "https://www.franceinfo.fr/pictures/XR7FCEY5b37Dnq3f4KKBUNfy5hE/0x142:2738x1682/432x243/filters:format(jpg)/2026/12/29/6b33573b1bc96791884726.jpg"
+      "reponse": 2,
+      "explication": "Le jeu vidéo de navigation en ligne Virtual Regatta a été victime d'une cyberattaque ciblant les adresses e-mail, pseudos et pays d'origine de ses utilisateurs.",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-jeu-video-de-navigation-virtual-regatta-victime-d-une-cyberattaque-des-donnees-personnelles-des-joueurs-derobees_8349047.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/ctT3v_L2mH3zJhe__JS7JwDFjhI/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/29/6b34172a2e961544274803.jpg"
     },
     {
-      "id": "b61ec35fab",
+      "id": "3317768128",
       "date": "2026-12-29",
       "type": "actu",
-      "question": "À Istanbul, quel événement inattendu s'est produit lors de la démolition d'un immeuble de 11 étages ?",
+      "question": "Quelle explication a été invoquée par Vladimir Poutine après la violation de l'espace aérien finlandais par un missile russe ?",
       "choix": [
-        "Il s'est écroulé directement sur une autoroute",
-        "Il a basculé dans les eaux du Bosphore",
-        "Il a détruit une station de métro souterraine",
-        "Il a pris feu avant de s'effondrer sur une école"
+        "Une défaillance technique",
+        "Un acte de piratage informatique",
+        "Une erreur de guidage par satellite",
+        "Des conditions météorologiques extrêmes"
       ],
       "reponse": 0,
-      "explication": "Le bâtiment devait s'affaisser sur le côté, mais la manœuvre a échoué et il est tombé sur les voies d'une autoroute voisine.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-turquie-un-immeuble-de-11-%C3%A9tages-s-effondre-%C3%A0-istanbul",
-      "image": "https://s.france24.com/media/display/4a9ab868-038f-11f2-8bef-595a5dbdf734/w:1024/p:16x9/turquie-istanbul.jpg"
+      "explication": "Le président russe a présenté ses excuses à Helsinki en expliquant que l'incident était dû à une « défaillance technique ».",
+      "lien": "https://www.franceinfo.fr/monde/russie/missile-russe-abattu-en-finlande-vladimir-poutine-a-presente-ses-excuses-selon-helsinki_8348753.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/wKEDOYdPkJuHpE9iwbEtK_PBp2U/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/29/6b33d70954326081342834.jpg"
     },
     {
-      "id": "3c491d341a",
+      "id": "6e69cadde9",
       "date": "2026-12-29",
       "type": "actu",
-      "question": "Dans quelle région d'Ukraine au moins trois personnes ont-elles péri lors de frappes russes par drones fin décembre ?",
+      "question": "Selon les constats des douanes, qu'est-ce qui alimente particulièrement l'essor du trafic d'animaux sauvages ?",
       "choix": [
-        "La région d'Odessa",
-        "La région de Soumy",
-        "La région de Kherson",
-        "La région de Zaporijia"
+        "La recherche biomédicale en laboratoire",
+        "Le remplacement du bétail agricole traditionnel",
+        "La popularité des nouveaux animaux de compagnie et les collectionneurs",
+        "La demande exclusive de l'industrie cosmétique"
       ],
-      "reponse": 1,
-      "explication": "Les attaques ont touché la ville de Chostka, située dans la région de Soumy au nord-est de l'Ukraine.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-guerre-en-ukraine-au-moins-trois-personnes-tu%C3%A9es-%C3%A0-soumy",
-      "image": "https://s.france24.com/media/display/8c214158-038a-11f2-ad4a-dda51d11c6f2/w:1024/p:16x9/FR-20261229-120747-121114-CS.jpg"
+      "reponse": 2,
+      "explication": "Le trafic est en pleine expansion en raison de la convoitise des collectionneurs et de l'attrait pour les nouveaux animaux de compagnie (geckos, perroquets, félins).",
+      "lien": "https://www.franceinfo.fr/environnement/biodiversite/animaux/geckos-perroquets-felins-le-trafic-d-especes-sauvage-est-en-pleine-expansion_8348993.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/n4Ql3nQ0RLYtdyqTYPas4jl_Jn4/139x0:1437x730/432x243/filters:format(jpg)/2026/12/29/6b340ca814edd582952834.jpg"
     },
     {
       "id": "a10ee3f009",
@@ -253,29 +262,29 @@
       "type": "culture",
       "question": "Sur un emballage alimentaire, quelle mention correspond à la date de durabilité minimale (DDM) ?",
       "choix": [
-        "« Date limite impérative »",
-        "« Fin de garantie fraîcheur »",
+        "« À consommer impérativement avant le »",
         "« À consommer de préférence avant le »",
-        "« À consommer jusqu'au »"
+        "« À consommer jusqu'au »",
+        "« Date limite de vente »"
       ],
-      "reponse": 2,
-      "explication": "La formule « à consommer de préférence avant le » indique la DDM ; au-delà, l'aliment peut perdre en goût sans présenter de danger pour la santé.",
+      "reponse": 1,
+      "explication": "La formule « à consommer de préférence avant le » indique la DDM. Passé ce délai, l'aliment peut perdre en qualité mais reste sain et propre à la consommation.",
       "lien": "",
       "image": ""
     },
     {
-      "id": "fc7c0d85a6",
+      "id": "705fd5dbd6",
       "date": "2026-12-29",
       "type": "culture",
-      "question": "Comment fonctionnent les puces RFID dites « passives », couramment utilisées dans les badges ou les cartes de transport ?",
+      "question": "Dans le phénomène de bioluminescence, quelle enzyme permet l'oxydation de la molécule émettrice de lumière ?",
       "choix": [
-        "Elles intègrent une pile miniature au lithium",
-        "Elles captent l'énergie du champ électromagnétique émis par le lecteur",
-        "Elles se rechargent grâce à des micro-cellules solaires",
-        "Elles sont alimentées par la chaleur corporelle de l'utilisateur"
+        "La phosphotase",
+        "L'amylase",
+        "La mélanine",
+        "La luciférase"
       ],
-      "reponse": 1,
-      "explication": "Ne disposant pas de batterie, les puces RFID passives s'activent en utilisant l'énergie générée par le champ électromagnétique du lecteur.",
+      "reponse": 3,
+      "explication": "La bioluminescence résulte de l'oxydation d'une molécule appelée luciférine sous l'action catalytique de l'enzyme luciférase.",
       "lien": "",
       "image": ""
     }

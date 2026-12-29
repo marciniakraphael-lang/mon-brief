@@ -1,102 +1,6 @@
 {
   "questions": [
     {
-      "id": "0da2fa797b",
-      "date": "2026-11-11",
-      "type": "actu",
-      "question": "Quel pays a vu environ 300 écoles évacuées à la suite d'alertes à la bombe ?",
-      "choix": [
-        "L'Allemagne",
-        "L'Espagne",
-        "L'Italie",
-        "La France"
-      ],
-      "reponse": 2,
-      "explication": "Rien qu'en Italie, environ 300 établissements scolaires ont reçu des courriels menaçants, entraînant des évacuations massives.",
-      "lien": "https://www.franceinfo.fr/monde/europe/direct-des-centaines-d-ecoles-visees-par-des-alertes-a-la-bombe-en-italie-en-irlande-et-au-royaume-uni-de-nombreux-etablissements-evacues_8277773.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/VeG_EeE9ZBT_7sHHd0bylctedS4/0x0:7166x4030/432x243/filters:format(jpg)/2026/11/11/6af45c991c7c7560617729.jpg"
-    },
-    {
-      "id": "dceba96dfb",
-      "date": "2026-11-11",
-      "type": "actu",
-      "question": "Quelle armée étrangère a frappé le quartier général d'un des principaux gangs en Haïti ?",
-      "choix": [
-        "L'armée américaine",
-        "L'armée salvadorienne",
-        "L'armée canadienne",
-        "L'armée française"
-      ],
-      "reponse": 1,
-      "explication": "L'armée salvadorienne a mené une opération pour détruire le QG d'un des principaux gangs en Haïti, une intervention saluée par les autorités locales.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261111-ha%C3%AFti-l-arm%C3%A9e-salvadorienne-frappe-le-qg-d-un-des-principaux-gangs-du-pays",
-      "image": "https://s.france24.com/media/display/c6f97ce6-ddc9-11f1-af32-f71d22e7fea9/w:1024/p:16x9/Haiti-Bukele-10.png"
-    },
-    {
-      "id": "3acbe71e78",
-      "date": "2026-11-11",
-      "type": "actu",
-      "question": "Par qui l'auteur et acteur britannique David Walliams est-il accusé ?",
-      "choix": [
-        "De plagiat littéraire",
-        "De prédation sexuelle",
-        "De diffamation",
-        "De fraude fiscale"
-      ],
-      "reponse": 1,
-      "explication": "David Walliams est visé par des accusations de prédation sexuelle émanant de plusieurs femmes.",
-      "lien": "https://www.franceinfo.fr/culture/livres/l-auteur-et-acteur-britannique-david-walliams-est-accuse-de-predation-sexuelle_8277683.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/xpkQ6lN-FUPnDCGAdutDiRGb7Zs/0x285:5472x3363/432x243/filters:format(jpg)/2026/11/11/6af45052f0b34810310787.jpg"
-    },
-    {
-      "id": "314021785d",
-      "date": "2026-11-11",
-      "type": "actu",
-      "question": "Selon le PDG de Coopérative U, des ruptures ponctuelles d'approvisionnement ont touché quelles stations-service ?",
-      "choix": [
-        "Dans le nord-est de la France",
-        "En Corse",
-        "En Île-de-France",
-        "Dans le sud-ouest de la France"
-      ],
-      "reponse": 0,
-      "explication": "Le PDG de Coopérative U a signalé des difficultés et des ruptures ponctuelles dans plusieurs stations-service du nord-est de la France.",
-      "lien": "https://www.franceinfo.fr/economie/transports/prix-des-carburants/certaines-stations-essences-peuvent-etre-en-rupture-ponctuelle-dans-le-nord-est-de-la-france-alerte-le-pdg-de-cooperative-u_8277749.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/dNQ8ZXnn2PFlEdQh7RqW1_KZb0s/0x105:1024x681/432x243/filters:format(jpg)/2026/09/18/6aad17ffd09da314414610.jpg"
-    },
-    {
-      "id": "92d8cd25f7",
-      "date": "2026-11-11",
-      "type": "culture",
-      "question": "Quel athlète a révolutionné le saut en hauteur aux Jeux olympiques de 1968 avec sa technique du saut dorsal ?",
-      "choix": [
-        "Carl Lewis",
-        "Dick Fosbury",
-        "Bob Beamon",
-        "Sergey Bubka"
-      ],
-      "reponse": 1,
-      "explication": "L'Américain Dick Fosbury a surpris le monde en passant la barre le dos tourné, inventant le 'Fosbury-flop'.",
-      "lien": "",
-      "image": ""
-    },
-    {
-      "id": "b7bda4a80e",
-      "date": "2026-11-11",
-      "type": "culture",
-      "question": "Qu'appelle-t-on le 'blob' dans le domaine biologique ?",
-      "choix": [
-        "Une bactérie aquatique",
-        "Un amibozoaire unicellulaire géant",
-        "Un virus marin",
-        "Un champignon parasite"
-      ],
-      "reponse": 1,
-      "explication": "Le blob est un être vivant fascinant classé parmi les amibozoaires, constitué d'une seule cellule géante dotée de millions de noyaux.",
-      "lien": "",
-      "image": ""
-    },
-    {
       "id": "d218c2b78d",
       "date": "2026-11-11",
       "type": "actu",
@@ -9597,6 +9501,102 @@
       ],
       "reponse": 1,
       "explication": "Ne disposant pas de batterie, les puces RFID passives s'activent en utilisant l'énergie générée par le champ électromagnétique du lecteur.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "3aa6faf713",
+      "date": "2026-12-29",
+      "type": "actu",
+      "question": "Combien de skieurs la Chine compte-t-elle dans le cadre de son essor des sports d'hiver ?",
+      "choix": [
+        "60 millions",
+        "12 millions",
+        "45 millions",
+        "26 millions"
+      ],
+      "reponse": 3,
+      "explication": "La Chine connaît un essor spectaculaire des sports d'hiver et compte déjà 26 millions de skieurs et 748 stations.",
+      "lien": "https://www.franceinfo.fr/monde/chine/la-chine-part-a-la-conquete-des-sports-d-hiver_8349077.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/NJckHrKGsZnoFOZF_mXmitEHKAk/0x33:1349x791/432x243/filters:format(jpg)/2026/12/29/6b34247c02edf965928872.jpg"
+    },
+    {
+      "id": "b3a06f814f",
+      "date": "2026-12-29",
+      "type": "actu",
+      "question": "Au Royaume-Uni, quel geste de détresse standardisé a permis de secourir une victime de violences conjugales ?",
+      "choix": [
+        "Ouvrir la paume, replier le pouce puis rabattre les autres doigts en poing",
+        "Croiser les bras sur la poitrine en fermant les yeux",
+        "Lever la main droite en pointant deux doigts vers le bas",
+        "Faire un cercle avec le pouce et l'index trois fois consécutives"
+      ],
+      "reponse": 0,
+      "explication": "La victime a utilisé le signe discret consistant à ouvrir la paume, replier le pouce et refermer les autres doigts dessus.",
+      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/violences-conjugales-au-royaume-uni-un-homme-condamne-a-11-ans-grace-a-un-geste-discret-d-appel-a-l-aide_8349023.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/s2Bhf94-wVIq5ZIE_qz5wIqDlsc/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/29/6b3415f86e729578851897.jpg"
+    },
+    {
+      "id": "a25a3d8e32",
+      "date": "2026-12-29",
+      "type": "actu",
+      "question": "Quel jeu vidéo de navigation a récemment subi une cyberattaque ayant entraîné le vol de données personnelles de joueurs ?",
+      "choix": [
+        "Sea of Thieves",
+        "World of Warships",
+        "Virtual Regatta",
+        "Sailaway"
+      ],
+      "reponse": 2,
+      "explication": "Le jeu vidéo de navigation en ligne Virtual Regatta a été victime d'une cyberattaque ciblant les adresses e-mail, pseudos et pays d'origine de ses utilisateurs.",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-jeu-video-de-navigation-virtual-regatta-victime-d-une-cyberattaque-des-donnees-personnelles-des-joueurs-derobees_8349047.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/ctT3v_L2mH3zJhe__JS7JwDFjhI/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/29/6b34172a2e961544274803.jpg"
+    },
+    {
+      "id": "3317768128",
+      "date": "2026-12-29",
+      "type": "actu",
+      "question": "Quelle explication a été invoquée par Vladimir Poutine après la violation de l'espace aérien finlandais par un missile russe ?",
+      "choix": [
+        "Une défaillance technique",
+        "Un acte de piratage informatique",
+        "Une erreur de guidage par satellite",
+        "Des conditions météorologiques extrêmes"
+      ],
+      "reponse": 0,
+      "explication": "Le président russe a présenté ses excuses à Helsinki en expliquant que l'incident était dû à une « défaillance technique ».",
+      "lien": "https://www.franceinfo.fr/monde/russie/missile-russe-abattu-en-finlande-vladimir-poutine-a-presente-ses-excuses-selon-helsinki_8348753.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/wKEDOYdPkJuHpE9iwbEtK_PBp2U/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/29/6b33d70954326081342834.jpg"
+    },
+    {
+      "id": "6e69cadde9",
+      "date": "2026-12-29",
+      "type": "actu",
+      "question": "Selon les constats des douanes, qu'est-ce qui alimente particulièrement l'essor du trafic d'animaux sauvages ?",
+      "choix": [
+        "La recherche biomédicale en laboratoire",
+        "Le remplacement du bétail agricole traditionnel",
+        "La popularité des nouveaux animaux de compagnie et les collectionneurs",
+        "La demande exclusive de l'industrie cosmétique"
+      ],
+      "reponse": 2,
+      "explication": "Le trafic est en pleine expansion en raison de la convoitise des collectionneurs et de l'attrait pour les nouveaux animaux de compagnie (geckos, perroquets, félins).",
+      "lien": "https://www.franceinfo.fr/environnement/biodiversite/animaux/geckos-perroquets-felins-le-trafic-d-especes-sauvage-est-en-pleine-expansion_8348993.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/n4Ql3nQ0RLYtdyqTYPas4jl_Jn4/139x0:1437x730/432x243/filters:format(jpg)/2026/12/29/6b340ca814edd582952834.jpg"
+    },
+    {
+      "id": "705fd5dbd6",
+      "date": "2026-12-29",
+      "type": "culture",
+      "question": "Dans le phénomène de bioluminescence, quelle enzyme permet l'oxydation de la molécule émettrice de lumière ?",
+      "choix": [
+        "La phosphotase",
+        "L'amylase",
+        "La mélanine",
+        "La luciférase"
+      ],
+      "reponse": 3,
+      "explication": "La bioluminescence résulte de l'oxydation d'une molécule appelée luciférine sous l'action catalytique de l'enzyme luciférase.",
       "lien": "",
       "image": ""
     }
