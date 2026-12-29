@@ -1,118 +1,6 @@
 {
   "questions": [
     {
-      "id": "aa9def8fb1",
-      "date": "2026-11-10",
-      "type": "actu",
-      "question": "Quel incident a marqué la journée de mobilisation lycéenne à Chelles ?",
-      "choix": [
-        "L'incendie volontaire d'un lycée.",
-        "L'agression d'une élue qui a été aspergée d'essence.",
-        "La démission collective des représentants des parents d'élèves.",
-        "Le blocage total des accès à la ville par les élèves."
-      ],
-      "reponse": 1,
-      "explication": "Le résumé mentionne explicitement qu'une élue a été aspergée d'essence lors de cette journée.",
-      "lien": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-du-10-novembre-etudiants-lyceens-et-enseignants-appellent-a-une-nouvelle-journee-d-action-mardi_8275703.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/9OSG0G6pghHcW3pPIUx_8Mq2Ofo/0x0:1024x576/432x243/filters:format(jpg)/2026/11/10/6af3635396875123315625.jpg"
-    },
-    {
-      "id": "7cf5071cee",
-      "date": "2026-11-10",
-      "type": "actu",
-      "question": "Quels facteurs expliquent la baisse du prix du carburant en France selon l'article ?",
-      "choix": [
-        "La découverte de nouveaux gisements de pétrole en Europe.",
-        "La chute du cours du pétrole et la mise en vente des réserves stratégiques.",
-        "La baisse des taxes gouvernementales sur les produits pétroliers.",
-        "La baisse de la demande mondiale due à une récession globale."
-      ],
-      "reponse": 1,
-      "explication": "La baisse est attribuée au cours du pétrole repassé sous les 90 dollars et à l'utilisation des réserves stratégiques.",
-      "lien": "https://www.franceinfo.fr/economie/automobile/essence/si-l-on-garde-les-memes-tendances-l-essence-repasse-enfin-sous-la-barre-des-deux-euros-mais-pour-combien-de-temps_8276915.html#xtor=RSS-3-%5Bmonde%5D",
-      "image": "https://www.franceinfo.fr/pictures/GTBu4YIOl8jUf1EtgW5KRKU-vwo/76x0:1156x607/432x243/filters:format(jpg)/2026/11/10/6af3825bc8f18695828604.jpg"
-    },
-    {
-      "id": "ef2d261a92",
-      "date": "2026-11-10",
-      "type": "actu",
-      "question": "Quelle est la cause principale avancée pour le carambolage mortel en Bulgarie ?",
-      "choix": [
-        "Des conditions météorologiques difficiles marquées par un épais brouillard.",
-        "Une manifestation qui a bloqué l'autoroute.",
-        "Un problème de signalisation routière défectueuse.",
-        "Une défaillance technique sur un poids lourd."
-      ],
-      "reponse": 0,
-      "explication": "L'article précise que l'accident a eu lieu dans des conditions météorologiques marquées par un épais brouillard.",
-      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/un-carambolage-fait-au-moins-11-morts-et-51-blesses-en-bulgarie_8276918.html#xtor=RSS-3-%5Bmonde%5D",
-      "image": "https://www.franceinfo.fr/pictures/FNZ0bqpaMI4SMcc_Em0FL2_vvTE/0x0:1920x1080/432x243/filters:format(jpg)/2026/11/10/6af380b8d7aeb629220783.jpg"
-    },
-    {
-      "id": "deef31914b",
-      "date": "2026-11-10",
-      "type": "actu",
-      "question": "Quel est l'objectif principal affiché par Éric Zemmour en officialisant sa candidature ?",
-      "choix": [
-        "Renforcer les liens diplomatiques avec les pays voisins.",
-        "Enrayer le déclin de la France et préserver son identité.",
-        "Réformer le système éducatif national.",
-        "Augmenter le pouvoir d'achat des classes moyennes."
-      ],
-      "reponse": 1,
-      "explication": "Éric Zemmour a déclaré vouloir 'enrayer le déclin' de la France et préserver son identité.",
-      "lien": "https://www.france24.com/fr/france/20261110-%C3%A9ric-zemmour-confirme-candidature-pr%C3%A9sidentielle-enrayer-d%C3%A9clin",
-      "image": "https://s.france24.com/media/display/60ba3c06-dd40-11f1-8771-3f371022a770/w:1024/p:16x9/AP21339640501013.jpg"
-    },
-    {
-      "id": "1432542302",
-      "date": "2026-11-10",
-      "type": "culture",
-      "question": "Quel est le principe fondamental du judo selon Jigoro Kano ?",
-      "choix": [
-        "La maîtrise exclusive des techniques de frappe à mains nues.",
-        "La force physique brute et la vitesse d'exécution.",
-        "Le combat systématique au sol sans aucune projection.",
-        "L'utilisation de la force de l'adversaire pour le déséquilibrer."
-      ],
-      "reponse": 3,
-      "explication": "Le judo repose sur l'utilisation de la force de l'adversaire plutôt que sur la confrontation brute.",
-      "lien": "",
-      "image": ""
-    },
-    {
-      "id": "fdd16d625b",
-      "date": "2026-11-10",
-      "type": "culture",
-      "question": "Quelle est la caractéristique principale d'un haïku ?",
-      "choix": [
-        "C'est un long poème narratif racontant une légende.",
-        "Il est composé de cinq segments de phrases complexes.",
-        "Il doit obligatoirement rimer avec le vers suivant.",
-        "C'est une forme poétique très courte invitant à la contemplation."
-      ],
-      "reponse": 3,
-      "explication": "Le haïku est une forme poétique japonaise extrêmement courte invitant à la contemplation immédiate.",
-      "lien": "",
-      "image": ""
-    },
-    {
-      "id": "153385af19",
-      "date": "2026-11-11",
-      "type": "actu",
-      "question": "Quelle entreprise a été condamnée à une amende par la justice brésilienne pour traitement inégal lors de la présidentielle ?",
-      "choix": [
-        "TikTok",
-        "Google",
-        "Meta",
-        "X (anciennement Twitter)"
-      ],
-      "reponse": 2,
-      "explication": "La justice brésilienne a infligé une amende à Meta pour un traitement jugé inégal entre les candidats lors de la campagne présidentielle.",
-      "lien": "https://www.franceinfo.fr/monde/bresil/la-justice-bresilienne-a-inflige-une-amende-a-meta-pour-traitement-inegal-entre-lula-et-flavio-bolsonaro-lors-de-la-presidentielle_8277806.html#xtor=RSS-3-%5Bmonde%5D",
-      "image": "https://www.franceinfo.fr/pictures/f7MJlWKvt1OTyIfD-Al1e3oK-qM/0x106:1024x682/432x243/filters:format(jpg)/2026/11/11/6af466bb4cbf8101869230.jpg"
-    },
-    {
       "id": "0da2fa797b",
       "date": "2026-11-11",
       "type": "actu",
@@ -9599,6 +9487,118 @@
       "explication": "Selon l'article, ce sont l'ONU, la Chine, l'Iran et la Russie qui ont qualifié ces frappes d'agression et de violation.",
       "lien": "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-donald-trump-etats-unis-cuba-condamnation-monde-appels-dialogue-onu-ue-colombie-argentin-chine-russie-iran-france-italie-espagne-bresil-canada-mexique-allemagne",
       "image": "https://s.france24.com/media/display/ec42c39e-0304-11f2-a6be-93f4f5b28d02/w:1024/p:16x9/2026-12-28T211732Z-1018090528-RC2NGPATW1Z5-RTRMADP-3-CUBA-CRISIS-USA.jpg"
+    },
+    {
+      "id": "25096fa12c",
+      "date": "2026-12-29",
+      "type": "actu",
+      "question": "Quels pays du Sahel l'Algérie a-t-elle conviés lors d'une initiative diplomatique pour renouer le dialogue ?",
+      "choix": [
+        "Le Mali et la Mauritanie",
+        "Le Burkina Faso et le Soudan",
+        "Le Sénégal et le Niger",
+        "Le Niger et le Tchad"
+      ],
+      "reponse": 3,
+      "explication": "L'Algérie a réuni les chefs de la diplomatie du Niger et du Tchad pour tenter d'apaiser les tensions dans la région.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-l-alg%C3%A9rie-se-repositionne-dans-le-sahel",
+      "image": "https://s.france24.com/media/display/8534335e-0390-11f2-bf38-b345180e84f4/w:1024/p:16x9/COUV-ALGERIE-AU-TCHAD-ET-AU-NIGER.jpg"
+    },
+    {
+      "id": "1d752b3bce",
+      "date": "2026-12-29",
+      "type": "actu",
+      "question": "Pour quelle raison le narcotrafiquant Mouez Kattoursi avait-il été remis en liberté surveillée avant de disparaître ?",
+      "choix": [
+        "Une erreur commise par les juges",
+        "Une décision médicale d'urgence",
+        "Une libération conditionnelle pour bonne conduite",
+        "Une fin définitive de sa peine de prison"
+      ],
+      "reponse": 0,
+      "explication": "Mouez Kattoursi avait été placé sous contrôle avec un bracelet électronique à la suite d'une erreur des juges, avant de couper tout contact.",
+      "lien": "https://www.franceinfo.fr/faits-divers/figure-importante-du-narcotrafic-detenu-dans-un-quartier-de-haute-securite-qui-est-mouez-kattoursi-qui-s-est-volatilise-apres-avoir-ete-remis-en-liberte-surveillee_8348540.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/qGfZS3Dj2IY0irpNVvxhIqASq_E/0x240:4608x2832/432x243/filters:format(jpg)/2026/12/29/6b33ab29b4b75726317954.jpg"
+    },
+    {
+      "id": "fb8e295fe7",
+      "date": "2026-12-29",
+      "type": "actu",
+      "question": "Selon l'administration américaine, que ciblaient en priorité les frappes militaires menées au port de La Havane à Cuba ?",
+      "choix": [
+        "Des raffineries de pétrole",
+        "Des stations de télécommunication civile",
+        "Des navires marchands sous embargo",
+        "Un programme de drones et des infrastructures militaires"
+      ],
+      "reponse": 3,
+      "explication": "Le président Donald Trump a affirmé que les frappes visaient un programme de développement de drones et des installations militaires.",
+      "lien": "https://www.franceinfo.fr/monde/cuba/reportage-aucune-guerre-n-a-libere-un-pays-et-sa-population-a-new-york-ces-americains-desapprouvent-les-frappes-a-cuba_8348222.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/XR7FCEY5b37Dnq3f4KKBUNfy5hE/0x142:2738x1682/432x243/filters:format(jpg)/2026/12/29/6b33573b1bc96791884726.jpg"
+    },
+    {
+      "id": "b61ec35fab",
+      "date": "2026-12-29",
+      "type": "actu",
+      "question": "À Istanbul, quel événement inattendu s'est produit lors de la démolition d'un immeuble de 11 étages ?",
+      "choix": [
+        "Il s'est écroulé directement sur une autoroute",
+        "Il a basculé dans les eaux du Bosphore",
+        "Il a détruit une station de métro souterraine",
+        "Il a pris feu avant de s'effondrer sur une école"
+      ],
+      "reponse": 0,
+      "explication": "Le bâtiment devait s'affaisser sur le côté, mais la manœuvre a échoué et il est tombé sur les voies d'une autoroute voisine.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-turquie-un-immeuble-de-11-%C3%A9tages-s-effondre-%C3%A0-istanbul",
+      "image": "https://s.france24.com/media/display/4a9ab868-038f-11f2-8bef-595a5dbdf734/w:1024/p:16x9/turquie-istanbul.jpg"
+    },
+    {
+      "id": "3c491d341a",
+      "date": "2026-12-29",
+      "type": "actu",
+      "question": "Dans quelle région d'Ukraine au moins trois personnes ont-elles péri lors de frappes russes par drones fin décembre ?",
+      "choix": [
+        "La région d'Odessa",
+        "La région de Soumy",
+        "La région de Kherson",
+        "La région de Zaporijia"
+      ],
+      "reponse": 1,
+      "explication": "Les attaques ont touché la ville de Chostka, située dans la région de Soumy au nord-est de l'Ukraine.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-guerre-en-ukraine-au-moins-trois-personnes-tu%C3%A9es-%C3%A0-soumy",
+      "image": "https://s.france24.com/media/display/8c214158-038a-11f2-ad4a-dda51d11c6f2/w:1024/p:16x9/FR-20261229-120747-121114-CS.jpg"
+    },
+    {
+      "id": "a10ee3f009",
+      "date": "2026-12-29",
+      "type": "culture",
+      "question": "Sur un emballage alimentaire, quelle mention correspond à la date de durabilité minimale (DDM) ?",
+      "choix": [
+        "« Date limite impérative »",
+        "« Fin de garantie fraîcheur »",
+        "« À consommer de préférence avant le »",
+        "« À consommer jusqu'au »"
+      ],
+      "reponse": 2,
+      "explication": "La formule « à consommer de préférence avant le » indique la DDM ; au-delà, l'aliment peut perdre en goût sans présenter de danger pour la santé.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "fc7c0d85a6",
+      "date": "2026-12-29",
+      "type": "culture",
+      "question": "Comment fonctionnent les puces RFID dites « passives », couramment utilisées dans les badges ou les cartes de transport ?",
+      "choix": [
+        "Elles intègrent une pile miniature au lithium",
+        "Elles captent l'énergie du champ électromagnétique émis par le lecteur",
+        "Elles se rechargent grâce à des micro-cellules solaires",
+        "Elles sont alimentées par la chaleur corporelle de l'utilisateur"
+      ],
+      "reponse": 1,
+      "explication": "Ne disposant pas de batterie, les puces RFID passives s'activent en utilisant l'énergie générée par le champ électromagnétique du lecteur.",
+      "lien": "",
+      "image": ""
     }
   ]
 }
