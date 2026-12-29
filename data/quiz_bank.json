@@ -1,70 +1,6 @@
 {
   "questions": [
     {
-      "id": "96e073bdce",
-      "date": "2026-11-10",
-      "type": "actu",
-      "question": "Pourquoi les centres de données (data centers) font-ils l'objet de mobilisations de la part de certaines associations ?",
-      "choix": [
-        "Ils menacent la sécurité des données personnelles",
-        "Ils génèrent trop de bruit en zone urbaine",
-        "Ils remplacent les espaces verts",
-        "Ils consomment fortement de l'eau et de l'électricité"
-      ],
-      "reponse": 3,
-      "explication": "Les centres de données sont pointés du doigt pour leur forte consommation en eau et en électricité.",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/parlons-en-les-invit%C3%A9s/20261110-centres-de-donn%C3%A9es-le-coup-de-chaud",
-      "image": "https://s.france24.com/media/display/ad0b65ce-dcf7-11f1-8052-f71d22e7fea9/w:1024/p:16x9/FRAN261110-1000-Live-CS1000.jpg"
-    },
-    {
-      "id": "06e67dfcb4",
-      "date": "2026-11-10",
-      "type": "culture",
-      "question": "Par qui le judo a-t-il été fondé au Japon à la fin du XIXe siècle ?",
-      "choix": [
-        "Mas Oyama",
-        "Morihei Ueshiba",
-        "Jigoro Kano",
-        "Gichin Funakoshi"
-      ],
-      "reponse": 2,
-      "explication": "Le judo a été fondé au Japon par Jigoro Kano afin de transformer le jujitsu en une méthode éducative et physique globale.",
-      "lien": "",
-      "image": ""
-    },
-    {
-      "id": "0658f97813",
-      "date": "2026-11-10",
-      "type": "culture",
-      "question": "Quel économiste a développé la théorie de l'avantage comparatif fondant le libre-échange mondial ?",
-      "choix": [
-        "John Maynard Keynes",
-        "Adam Smith",
-        "David Ricardo",
-        "Karl Marx"
-      ],
-      "reponse": 2,
-      "explication": "C'est David Ricardo qui a développé la théorie de l'avantage comparatif, expliquant les bienfaits de la spécialisation dans le commerce international.",
-      "lien": "",
-      "image": ""
-    },
-    {
-      "id": "a341956fb7",
-      "date": "2026-11-10",
-      "type": "actu",
-      "question": "Quel stratagème a utilisé un fonctionnaire britannique pour frauder l'administration de 400 000 euros ?",
-      "choix": [
-        "Il a créé de fausses entreprises pour facturer des services fictifs aux ministères.",
-        "Il a détourné des fonds de pension publics.",
-        "Il a falsifié des diplômes pour obtenir des postes à haute responsabilité.",
-        "Il a cumulé huit emplois simultanés en se faisant passer pour un salarié invisible."
-      ],
-      "reponse": 3,
-      "explication": "Le fonctionnaire a profité de la période de pandémie pour cumuler huit emplois en étant un 'salarié invisible'.",
-      "lien": "https://www.franceinfo.fr/monde/royaume-uni/un-fonctionnaire-britannique-fraude-en-cumulant-8-salaires_8276792.html#xtor=RSS-3-%5Bmonde%5D",
-      "image": "https://www.franceinfo.fr/pictures/LKdgVhCSsrVcN4QwcqVp5UY6y48/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/11/10/6af358dc916a8648592519.png"
-    },
-    {
       "id": "aa9def8fb1",
       "date": "2026-11-10",
       "type": "actu",
@@ -9599,6 +9535,70 @@
       "explication": "Le rire stimule la libération d'endorphines, souvent appelées hormones du bonheur, qui réduisent la douleur et procurent du bien-être.",
       "lien": "",
       "image": ""
+    },
+    {
+      "id": "0ad64712c9",
+      "date": "2026-12-29",
+      "type": "actu",
+      "question": "Quel lieu précis a été visé à Cuba lors des frappes menées par les États-Unis sous la présidence de Donald Trump ?",
+      "choix": [
+        "Une raffinerie de pétrole à Cienfuegos",
+        "Une base aérienne à Santiago de Cuba",
+        "Un aéroport international près de Varadero",
+        "Des cibles militaires dans le port de La Havane"
+      ],
+      "reponse": 3,
+      "explication": "Le texte indique que les frappes américaines ont visé des cibles militaires situées dans le port de La Havane.",
+      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-donald-trump-etats-unis-cuba-condamnation-monde-appels-dialogue-onu-ue-colombie-argentin-chine-russie-iran-france-italie-espagne-bresil-canada-mexique-allemagne",
+      "image": "https://s.france24.com/media/display/ec42c39e-0304-11f2-a6be-93f4f5b28d02/w:1024/p:16x9/2026-12-28T211732Z-1018090528-RC2NGPATW1Z5-RTRMADP-3-CUBA-CRISIS-USA.jpg"
+    },
+    {
+      "id": "ae93abfc02",
+      "date": "2026-12-29",
+      "type": "actu",
+      "question": "Quels pays ont publiquement apporté leur soutien à l'opération militaire américaine menée à Cuba ?",
+      "choix": [
+        "Le Brésil et le Mexique",
+        "Le Chili et le Pérou",
+        "L'Argentine et la Colombie",
+        "Le Canada et l'Espagne"
+      ],
+      "reponse": 2,
+      "explication": "D'après l'article, les gouvernements argentin et colombien ont publiquement soutenu cette opération militaire.",
+      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-donald-trump-etats-unis-cuba-condamnation-monde-appels-dialogue-onu-ue-colombie-argentin-chine-russie-iran-france-italie-espagne-bresil-canada-mexique-allemagne",
+      "image": "https://s.france24.com/media/display/ec42c39e-0304-11f2-a6be-93f4f5b28d02/w:1024/p:16x9/2026-12-28T211732Z-1018090528-RC2NGPATW1Z5-RTRMADP-3-CUBA-CRISIS-USA.jpg"
+    },
+    {
+      "id": "2c1a7f4301",
+      "date": "2026-12-29",
+      "type": "actu",
+      "question": "Quelle a été la réaction diplomatique de l'Union européenne, du Canada, de la France et de l'Espagne aux frappes américaines ?",
+      "choix": [
+        "Une rupture immédiate de leurs relations diplomatiques",
+        "Un appel à la retenue",
+        "Un soutien logistique aux forces américaines",
+        "La mise en place de sanctions économiques conjointes"
+      ],
+      "reponse": 1,
+      "explication": "Le résumé précise que l'Union européenne, le Canada, la France et l'Espagne ont plutôt appelé à la retenue.",
+      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-donald-trump-etats-unis-cuba-condamnation-monde-appels-dialogue-onu-ue-colombie-argentin-chine-russie-iran-france-italie-espagne-bresil-canada-mexique-allemagne",
+      "image": "https://s.france24.com/media/display/ec42c39e-0304-11f2-a6be-93f4f5b28d02/w:1024/p:16x9/2026-12-28T211732Z-1018090528-RC2NGPATW1Z5-RTRMADP-3-CUBA-CRISIS-USA.jpg"
+    },
+    {
+      "id": "67068b2630",
+      "date": "2026-12-29",
+      "type": "actu",
+      "question": "Parmi ces acteurs, lesquels ont qualifié les frappes américaines sur Cuba d'« agression » et de « violation » ?",
+      "choix": [
+        "L'ONU, la Chine, l'Iran et la Russie",
+        "La France, le Canada et l'Espagne",
+        "L'Argentine, la Colombie et le Brésil",
+        "L'OTAN, le Japon et la Corée du Sud"
+      ],
+      "reponse": 0,
+      "explication": "Selon l'article, ce sont l'ONU, la Chine, l'Iran et la Russie qui ont qualifié ces frappes d'agression et de violation.",
+      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-donald-trump-etats-unis-cuba-condamnation-monde-appels-dialogue-onu-ue-colombie-argentin-chine-russie-iran-france-italie-espagne-bresil-canada-mexique-allemagne",
+      "image": "https://s.france24.com/media/display/ec42c39e-0304-11f2-a6be-93f4f5b28d02/w:1024/p:16x9/2026-12-28T211732Z-1018090528-RC2NGPATW1Z5-RTRMADP-3-CUBA-CRISIS-USA.jpg"
     }
   ]
 }

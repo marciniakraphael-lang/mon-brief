@@ -1,258 +1,85 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "mode": "evening",
-  "updated": "2026-12-28T16:28:54.813018+01:00",
-  "deja_presente": [
-    {
-      "titre": "Election présidentielle en Serbie après l'explosion près de Belgrade",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-election-pr%C3%A9sidentielle-en-serbie-apr%C3%A8s-l-explosion-pr%C3%A8s-de-belgrade",
-      "source": "France 24",
-      "date": "2026-12-27T11:28:03+01:00",
-      "resume": "Les Serbes sont appelés aux urnes dimanche pour une élection présidentielle impliquant 6,4 millions d'électeurs. Ce scrutin intervient dans un climat particulier, peu de temps après une explosion meurtrière survenue dans une usine d'explosifs près de Belgrade.",
-      "contexte": "Les élections en Serbie se déroulent dans un contexte de scrutins suivis de près en raison de la position géopolitique du pays entre l'Union européenne et la Russie. Les incidents industriels ou sécuritaires récents peuvent peser sur le débat politique et les préoccupations de la population.",
-      "image": "https://s.france24.com/media/display/1e819226-01df-11f2-a95d-c96e65c7c051/w:1024/p:16x9/2026-12-27T075534Z-2007746649-RC27GPAG67W2-RTRMADP-3-SERBIA-ELECTION-PRESIDENT.jpg"
-    },
-    {
-      "titre": "Enquête ouverte, battue organisée, téléphone et trottinette retrouvés... Ce que l'on sait de la disparition de Joy, une adolescente de 15 ans, en Meurthe-et-Moselle",
-      "lien": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo · Le Monde",
-      "date": "2026-12-27T11:23:29+01:00",
-      "resume": "Les recherches se poursuivent en Meurthe-et-Moselle pour retrouver Joy, une adolescente de 15 ans disparue dans la nuit de mercredi à jeudi après avoir quitté son domicile de Bauzemont. La gendarmerie a retrouvé ses effets personnels, notamment son téléphone, sa cigarette électronique et sa trottinette près d'un canal, amenant les enquêteurs à privilégier la thèse accidentelle.",
-      "contexte": "Face à la disparition inquiétante d'une mineure, d'importants moyens de recherche incluant des battues citoyennes et des investigations approfondies sont rapidement déployés. L'analyse des indices matériels et des lieux de découverte permet aux autorités d'orienter les pistes de l'enquête.",
-      "image": "https://www.franceinfo.fr/pictures/DybG25CowuBfjkxp_Lqcbs48OvA/0x0:4591x2582/432x243/filters:format(jpg)/2026/12/26/6b2fa99330928457943991.jpg"
-    },
-    {
-      "titre": "Le Hezbollah annonce la levée du blocage de l'aéroport de Beyrouth",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-le-hezbollah-annonce-la-lev%C3%A9e-du-blocage-de-l-a%C3%A9roport-de-beyrouth",
-      "source": "France 24 · franceinfo",
-      "date": "2026-12-27T11:09:11+01:00",
-      "resume": "Le Hezbollah a suspendu son blocage des axes menant à l'aéroport de Beyrouth à l'occasion des funérailles de son chef militaire tué dans une frappe israélienne. Dans le même temps, le Liban a dénoncé une \"dangereuse escalade\" après une nouvelle série de frappes israéliennes menées dans l'est du pays en dehors de la zone visée par les avis d'évacuation.",
-      "contexte": "Les tensions à la frontière libano-israélienne font craindre l'embrasement régional, alimentées par les affrontements récurrents entre Israël et le mouvement armé Hezbollah. Les infrastructures de transport et les zones civiles subissent régulièrement les contrecoups de ces hostilités.",
-      "image": "https://s.france24.com/media/display/154f3896-01dc-11f2-a12e-216aed18483f/w:1024/p:16x9/2026-12-26T210038Z-594486918-RC2XFPA0LRKL-RTRMADP-3-LEBANON-ISRAEL.jpg"
-    },
-    {
-      "titre": "Dans le Lot-et-Garonne, les urgences passent à la régulation 24 heures/24 dès lundi, il faudra appeler le 15 avant de s'y rendre",
-      "lien": "https://www.franceinfo.fr/sante/hopital/urgences-et-samu/dans-le-lot-et-garonne-les-urgences-passent-a-la-regulation-24-heures-24-des-lundi-il-faudra-appeler-le-15-avant-de-s-y-rendre_8345489.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-27T11:03:43+01:00",
-      "resume": "En raison d'un manque persistant de médecins urgentistes, l'ARS a décidé que l'ensemble des services des urgences du Lot-et-Garonne passerait en régulation 24 heures sur 24 dès lundi, obligeant les patients à appeler le 15 au préalable. Parallèlement, le syndicat Samu-Urgences de France déplore une situation toujours très tendue dans les hôpitaux en raison du manque de lits et d'assistants de régulation.",
-      "contexte": "Ces difficultés dans le système de santé français s'expliquent par une surcharge chronique des services d'urgence et une pénurie de personnel médical. La régulation préalable vise à désengorger les hôpitaux en orientant les patients vers les structures les plus adaptées.",
-      "image": "https://www.franceinfo.fr/pictures/7lngtf_WlrsP42XEcPwjakQmjU0/0x59:2443x1433/432x243/filters:format(jpg)/2026/12/26/6b302065590e0473309906.jpg"
-    },
-    {
-      "titre": "Le BHV, emblématique grand magasin parisien, vit ses dernières heures, après 170 ans d’histoire",
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html",
-      "source": "Le Monde",
-      "date": "2026-12-27T10:56:13+01:00",
-      "resume": "Le BHV, grand magasin parisien fondé en 1856 au 52 rue de Rivoli, ferme définitivement ses portes ce dimanche à 19 heures après 170 ans d'histoire, tout comme son antenne de Parly 2 dans les Yvelines.",
-      "contexte": "La fermeture de grands magasins historiques illustre les profondes mutations du secteur de la distribution, confronté à la concurrence du commerce en ligne et à l'évolution des habitudes de consommation urbaine. Cela marque la fin d'une époque pour le paysage commercial parisien.",
-      "image": "https://img.lemde.fr/2026/12/26/102/0/8098/4049/644/322/60/0/455648e_ftp-1-9tsa5ler2uxd-afp-e3ez79f.jpg"
-    },
-    {
-      "titre": "Israël : manifestations contre le gouvernement, violents heurts avec la police",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-manifestations-contre-le-gouvernement-violents-heurts-avec-la-police",
-      "source": "France 24",
-      "date": "2026-12-27T10:54:29+01:00",
-      "resume": "Une manifestation convoquée par l'ancien Premier ministre Benjamin Netanyahu à Tel-Aviv contre le nouveau gouvernement de Gadi Eisenkot a dégénéré en violents affrontements avec la police samedi soir. Ces heurts ont fait 31 blessés parmi les forces de l'ordre parmi les milliers de participants.",
-      "contexte": "La vie politique israélienne est traversée par des clivages profonds et des manifestations régulières contestant la ligne des dirigeants en place. Les rassemblements d'opposition se traduisent parfois par des tensions exacerbées dans les rues.",
-      "image": "https://s.france24.com/media/display/3e8e4cd4-01db-11f2-97e3-216aed18483f/w:1024/p:16x9/2026-12-27T013340Z-969178008-RC2WFPASAF2O-RTRMADP-3-ISRAEL-PROTESTS.jpg"
-    },
-    {
-      "titre": "Le traditionnel bain de Noël glacé à Prague, pour les plus courageux",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-le-traditionnel-bain-de-no%C3%ABl-glac%C3%A9-%C3%A0-prague-pour-les-plus-courageux",
-      "source": "France 24",
-      "date": "2026-12-27T10:47:37+01:00",
-      "resume": "À Prague, de nombreux nageurs courageux ont pris part à la traditionnelle baignade hivernale de Noël dans les eaux glacées de la rivière Vltava.",
-      "contexte": "Ce type de tradition festive est populaire dans plusieurs villes d'Europe centrale et de l'Est pour célébrer les fêtes de fin d'année. L'objectif est généralement de perpétuer un rituel convivial et de tester sa résistance au froid.",
-      "image": "https://s.france24.com/media/display/08b60396-01da-11f2-936f-b345180e84f4/w:1024/p:16x9/2026-12-26T131846Z-590896380-RC2MFPADIPQS-RTRMADP-3-CHRISTMAS-SEASON-CZECH-SWIMMING.jpg"
-    }
-  ],
-  "depuis_hier": [
-    {
-      "titre": "Pologne, Moldavie, Allemagne ou Norvège : les incursions russes se multiplient au-dessus des pays européens",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/pologne-moldavie-allemagne-ou-norvege-les-incursions-russes-se-multiplient-au-dessus-des-pays-europeens_8346302.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-27T23:37:01+01:00",
-      "resume": "Plusieurs incursions aériennes attribuées à la Russie ont été signalées ces derniers jours en Europe. Un missile a survolé la Finlande le 23 décembre, suivi de la chute de drones en Pologne le 26 décembre et en Moldavie le 27 décembre.",
-      "contexte": "Ces incidents surviennent dans un climat de tension extrême lié à la guerre en Ukraine. Ils alimentent les craintes des pays européens frontaliers quant à une possible extension du conflit sur le continent.",
-      "image": "https://www.franceinfo.fr/pictures/5h2h4DodyEoOZ12jJOwZwXSJfL8/30x0:1252x687/432x243/filters:format(jpg)/2026/12/27/6b316b362bda0926716843.jpg"
-    },
-    {
-      "titre": "\"De la neige s'apparentant à des giboulées\" : quelles régions pourront être concernées par des chutes de neige autour du Nouvel An ?",
-      "lien": "https://www.franceinfo.fr/environnement/meteo/de-la-neige-s-apparentant-a-des-giboulees-quelles-regions-pourront-etre-concernees-par-des-chutes-de-neige-autour-du-nouvel-an_8345984.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-27T16:01:51+01:00",
-      "resume": "Les prévisions météorologiques annoncent une vague de froid pour la fin de l'année 2026 en France. Des chutes de neige sont possibles autour du jour de l'An, principalement sur les côtes de la Manche et les zones en altitude.",
-      "contexte": "Ce phénomène, qualifié de giboulées, est lié à une descente d'air froid sur le pays. La vigilance est recommandée pour les déplacements durant la période des fêtes de fin d'année.",
-      "image": "https://www.franceinfo.fr/pictures/JqKTmnBFq5K0X3zXzNpuInYdato/0x0:2835x1594/432x243/filters:format(jpg)/2018/12/15/phpN7z8oB.jpg"
-    },
-    {
-      "titre": "Volodymyr Zelensky affirme que l'Ukraine a frappé une usine en Russie pour la première fois avec son missile balistique FP-7",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-que-l-ukraine-a-frappe-une-usine-en-russie-pour-la-premiere-fois-avec-son-missile-balistique-fp-7_8346053.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-27T15:35:01+01:00",
-      "resume": "Le président Volodymyr Zelensky a annoncé que l'Ukraine a frappé une usine en Russie pour la première fois en utilisant son propre missile balistique, le FP-7. Kiev cherche ainsi à diversifier ses capacités de frappe face à la dépendance aux systèmes occidentaux.",
-      "contexte": "Cette évolution marque une volonté de l'Ukraine d'accroître son autonomie militaire en produisant ses propres vecteurs. L'objectif est de pallier les limites des systèmes actuels, parfois jugés trop facilement interceptables par la défense russe.",
-      "image": "https://www.franceinfo.fr/pictures/Zx73hrVUqj82WfhVGvfPkNCZqCc/0x15:4648x2629/432x243/filters:format(jpg)/2026/12/27/6b3116b1515b9580398864.jpg"
-    }
-  ],
+  "updated": "2026-12-29T02:32:44.868304+01:00",
+  "deja_presente": [],
+  "depuis_hier": [],
   "aujourdhui": [
     {
-      "titre": "Une installation militaire et un chantier naval visés par des chasseurs F-35… Ce que l'on sait des frappes américaines menées sur Cuba",
-      "lien": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo · Le Monde · franceinfo Monde",
-      "date": "2026-12-28T16:24:04+01:00",
-      "resume": "Lundi, les États-Unis ont mené des frappes aériennes contre des installations militaires et un chantier naval dans le port de La Havane, à Cuba, une première depuis 1961. Le président américain Donald Trump a qualifié l'opération de succès tout en menaçant de représailles plus sévères, tandis que le président cubain Miguel Diaz-Canel a dénoncé une attaque lâche. Une personne a été blessée lors de ces bombardements qui ont suscité une vague de condamnations internationales et des critiques de la part de candidats à l'élection présidentielle française.",
-      "contexte": "Ces frappes s'inscrivent dans une politique américaine de fermeté accrue contre les régimes qualifiés d'hostiles, les États-Unis accusant Cuba de servir de base à des puissances étrangères menaçantes. Cette escalade survient dans un contexte de tensions diplomatiques persistantes entre Washington et La Havane, marquées ces derniers mois par des sanctions économiques renforcées. L'événement soulève des inquiétudes quant à la stabilité régionale et à la violation du droit international, alors que les États-Unis affirment vouloir protéger leur hémisphère de toute influence étrangère.",
-      "image": "https://www.franceinfo.fr/pictures/yn2aVjxldzL3eD3jvPNV9N6hRrg/0x559:7761x4925/432x243/filters:format(jpg)/2026/12/28/6b32225f44ed3407664825.jpg"
-    },
-    {
-      "titre": "EN DIRECT, guerre en Ukraine : la prochaine salve russe de grande ampleur attendue dans les quarante-huit heures, selon l’armée ukrainienne",
-      "lien": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-la-prochaine-salve-russe-de-grande-ampleur-attendue-dans-les-quarante-huit-heures-selon-l-armee-ukrainienne_6825724_3210.html",
-      "source": "Le Monde",
-      "date": "2026-12-28T15:54:15+01:00",
-      "resume": "L'état-major ukrainien anticipe une attaque russe de grande ampleur dans les quarante-huit prochaines heures. Le président Volodymyr Zelensky a affirmé que Moscou cherche à profiter de la période des fêtes pour mener ses opérations offensives alors que l'attention internationale est réduite.",
-      "contexte": "Cette annonce s'inscrit dans la stratégie de guerre d'usure menée par la Russie contre l'Ukraine, visant régulièrement les infrastructures critiques par des bombardements massifs. La période des fêtes est souvent perçue par les autorités ukrainiennes comme un moment de vulnérabilité accrue face aux tentatives de déstabilisation psychologique et matérielle de l'adversaire.",
-      "image": "https://img.lemde.fr/2026/12/28/109/0/3227/1613/644/322/60/0/85c718c_ftp-1-23dinm9mdx5t-2026-12-28t090043z-396608043-rc2vgpa4c68u-rtrmadp-3-ukraine-crisis-attack-kyiv.JPG"
-    },
-    {
-      "titre": "Disparition de Joy Valentin : le corps repêché est \"très probablement\" celui de l'adolescente, selon le parquet de Nancy, l'autopsie réalisée mardi",
-      "lien": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/direct-disparition-de-joy-valentin-le-corps-repeche-est-tres-probablement-celui-de-l-adolescente-selon-le-procureur-adjoint-de-nancy-l-autopsie-realisee-mardi_8347175.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-28T15:45:14+01:00",
-      "resume": "Un corps, identifié comme étant très probablement celui de l'adolescente de 15 ans Joy Valentin, a été repêché lundi dans le canal de la Marne au Rhin. La jeune fille avait disparu dans la nuit du 23 au 24 décembre à Bauzemont, en Meurthe-et-Moselle. Une autopsie a été programmée pour mardi afin de confirmer les circonstances du décès, bien que la piste accidentelle demeure privilégiée par le parquet de Nancy.",
-      "contexte": "La disparition de l'adolescente avait déclenché d'importantes recherches dans le secteur de Nancy suite à l'alerte donnée par ses parents. La découverte du corps met fin à plusieurs jours d'incertitude dans cette affaire, les autorités cherchant désormais à établir précisément les causes de ce drame.",
-      "image": "https://www.franceinfo.fr/pictures/ImlWlgpTcK5knsrk5Hy6fO6ORtg/0x0:1071x602/432x243/filters:format(jpg)/2026/12/26/6b2f7df7324f8074802534.png"
-    },
-    {
-      "titre": "Présidentielle 2027 : « Je vais devoir prendre part à ce match », affirme François Hollande sans pour autant annoncer sa candidature",
-      "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-je-vais-devoir-prendre-part-a-ce-match-affirme-francois-hollande-sans-pour-autant-annoncer-sa-candidature_6826061_6205049.html",
-      "source": "Le Monde",
-      "date": "2026-12-28T15:27:14+01:00",
-      "resume": "L'ancien président de la République François Hollande a déclaré dans un podcast qu'il se sentait obligé de prendre part à l'élection présidentielle de 2027. S'il n'a pas formellement annoncé sa candidature, il a précisé rester en réserve de la République sans toutefois définir la forme que prendrait son engagement.",
-      "contexte": "Ces déclarations alimentent les spéculations sur le paysage politique français à l'approche de l'échéance électorale de 2027. François Hollande, qui a quitté l'Élysée en 2017, maintient une présence médiatique régulière tout en entretenant le flou sur un éventuel retour dans la compétition présidentielle.",
-      "image": "https://img.lemde.fr/2026/12/17/377/0/3000/1500/644/322/60/0/bdd2b73_upload-1-dsee7hrincc0-asurp-hommagekolinka-107897.jpg"
+      "titre": "Les frappes de Donald Trump sur Cuba condamnées à travers le monde, de nombreux appels au dialogue",
+      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-donald-trump-etats-unis-cuba-condamnation-monde-appels-dialogue-onu-ue-colombie-argentin-chine-russie-iran-france-italie-espagne-bresil-canada-mexique-allemagne",
+      "source": "France 24",
+      "date": "2026-12-29T01:46:20+01:00",
+      "resume": "Selon France 24, les États-Unis ont mené des frappes contre des cibles militaires situées dans le port de La Havane, à Cuba. Cette intervention a immédiatement provoqué de nombreuses réactions diplomatiques à l'échelle internationale. L'ONU, la Chine, l'Iran et la Russie ont qualifié ces frappes d'agression et de violation, tandis que l'Union européenne, le Canada, la France et l'Espagne ont plutôt appelé à la retenue. À l'inverse, les gouvernements argentin et colombien ont publiquement apporté leur soutien à cette opération militaire américaine.",
+      "contexte": "Les relations entre Washington et La Havane sont historiquement marquées par de profondes tensions politiques et des sanctions économiques imposées de longue date. Le recours direct à des frappes militaires représente une escalade inhabituelle qui ravive les fractures géopolitiques en Amérique latine et sur la scène internationale. De tels événements risquent d'accroître l'instabilité régionale et de compliquer durablement les voies de négociations diplomatiques.",
+      "image": "https://s.france24.com/media/display/ec42c39e-0304-11f2-a6be-93f4f5b28d02/w:1024/p:16x9/2026-12-28T211732Z-1018090528-RC2NGPATW1Z5-RTRMADP-3-CUBA-CRISIS-USA.jpg"
     }
   ],
-  "culture": [
-    {
-      "theme": "sport",
-      "titre": "L'histoire du surf",
-      "texte": "Né dans les îles du Pacifique, notamment à Hawaï, le surf était à l'origine bien plus qu'un simple loisir. C'était un art royal et un rituel spirituel où les chefs démontraient leur courage et leur habileté sur les vagues. Les planches étaient taillées à même le bois des arbres sacrés, ce qui conférait à cette pratique une dimension profondément culturelle. Interdiction temporaire fut faite par les missionnaires occidentaux au dix-neuvième siècle, jugeant l'activité trop frivole ou indécente. Heureusement, le surf a connu une immense renaissance au vingtième siècle grâce à des figures légendaires comme Duke Kahanamoku, qui a contribué à le faire connaître dans le monde entier.",
-      "a_retenir": "Autrefois rituel royal à Hawaï, le surf a conquis la planète après une période de déclin.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/2010_mavericks_competition_edit1.jpg/960px-2010_mavericks_competition_edit1.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "theme": "santé et corps humain",
-      "titre": "La physiologie du rire",
-      "texte": "Le rire est une réaction physique complexe propre à l'être humain qui mobilise de nombreux muscles du visage et du corps. Lorsqu'on rit, le cerveau libère des endorphines, souvent appelées hormones du bonheur, qui procurent un sentiment de bien-être et réduisent la douleur. Cette formidable mécanique permet également de stimuler le système immunitaire et d'améliorer la circulation sanguine en oxygénant les poumons. Sur le plan social, le rire joue un rôle clé dans la cohésion des groupes et la communication entre les individus. C'est une véritable thérapie naturelle, gratuite et instantanée, accessible à tous.",
-      "a_retenir": "Rire libère des endorphines, stimule le système immunitaire et renforce les liens sociaux.",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/16032023-7R404899_CHU_Rennes_Janssen.jpg/960px-16032023-7R404899_CHU_Rennes_Janssen.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "theme": "science",
-      "titre": "Le mécanisme des aurores polaires",
-      "texte": "Les aurores polaires, qu'elles soient boréales ou australes, sont des spectacles lumineux fascinants qui se produisent dans les hautes latitudes de la Terre. Elles naissent lorsque des particules chargées éjectées par le Soleil, formant le vent solaire, entrent en collision avec la haute atmosphère terrestre. Le champ magnétique de notre planète canalise ces particules vers les pôles nord et sud. En percutant les atomes d'oxygène et d'azote présents dans l'air, ces flux d'énergie libèrent de la lumière aux couleurs changeantes, le plus souvent vertes ou roses. Ce phénomène met en évidence l'interaction invisible mais constante entre notre planète et son étoile.",
-      "a_retenir": "Les aurores polaires naissent de la collision entre les particules solaires et le champ magnétique terrestre.",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Northern_Lights_timelapse.gif?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    }
-  ],
+  "culture": [],
   "quiz_jour": [
     {
-      "id": "142d770092",
-      "date": "2026-12-28",
+      "id": "0ad64712c9",
+      "date": "2026-12-29",
       "type": "actu",
-      "question": "Quelles villes ont été la cible de frappes aériennes américaines menées par des chasseurs F-35 selon l'actualité récente ?",
+      "question": "Quel lieu précis a été visé à Cuba lors des frappes menées par les États-Unis sous la présidence de Donald Trump ?",
       "choix": [
-        "Santiago de Cuba",
-        "La Havane",
-        "Varadero",
-        "Guantánamo"
-      ],
-      "reponse": 1,
-      "explication": "Les États-Unis ont mené des frappes aériennes contre un chantier naval et des installations militaires dans le port de La Havane.",
-      "lien": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/yn2aVjxldzL3eD3jvPNV9N6hRrg/0x559:7761x4925/432x243/filters:format(jpg)/2026/12/28/6b32225f44ed3407664825.jpg"
-    },
-    {
-      "id": "3e064a4f9e",
-      "date": "2026-12-28",
-      "type": "actu",
-      "question": "Quel dirigeant a affirmé que Moscou cherche à profiter de la période des fêtes pour mener des offensives en Ukraine ?",
-      "choix": [
-        "Emmanuel Macron",
-        "Joe Biden",
-        "Volodymyr Zelensky",
-        "Vladimir Poutine"
-      ],
-      "reponse": 2,
-      "explication": "C'est le président ukrainien Volodymyr Zelensky qui a fait cette déclaration concernant la stratégie russe pendant les fêtes.",
-      "lien": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-la-prochaine-salve-russe-de-grande-ampleur-attendue-dans-les-quarante-huit-heures-selon-l-armee-ukrainienne_6825724_3210.html",
-      "image": "https://img.lemde.fr/2026/12/28/109/0/3227/1613/644/322/60/0/85c718c_ftp-1-23dinm9mdx5t-2026-12-28t090043z-396608043-rc2vgpa4c68u-rtrmadp-3-ukraine-crisis-attack-kyiv.JPG"
-    },
-    {
-      "id": "21b7439aed",
-      "date": "2026-12-28",
-      "type": "actu",
-      "question": "Dans quel cours d'eau le corps de l'adolescente Joy Valentin a-t-il été repêché en Meurthe-et-Moselle ?",
-      "choix": [
-        "Le canal de la Marne au Rhin",
-        "La Moselle",
-        "La Seine",
-        "La Meurthe"
-      ],
-      "reponse": 0,
-      "explication": "Le corps a été repêché dans le canal de la Marne au Rhin, près de Bauzemont.",
-      "lien": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/direct-disparition-de-joy-valentin-le-corps-repeche-est-tres-probablement-celui-de-l-adolescente-selon-le-procureur-adjoint-de-nancy-l-autopsie-realisee-mardi_8347175.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/ImlWlgpTcK5knsrk5Hy6fO6ORtg/0x0:1071x602/432x243/filters:format(jpg)/2026/12/26/6b2f7df7324f8074802534.png"
-    },
-    {
-      "id": "ef7e9ab882",
-      "date": "2026-12-28",
-      "type": "actu",
-      "question": "À quelle échéance électorale l'ancien président François Hollande a-t-il déclaré qu'il devrait prendre part au match ?",
-      "choix": [
-        "Les élections européennes",
-        "Les élections législatives anticipées",
-        "L'élection présidentielle de 2027",
-        "L'élection présidentielle de 2032"
-      ],
-      "reponse": 2,
-      "explication": "François Hollande a évoqué sa participation future dans le cadre de l'élection présidentielle de 2027.",
-      "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-je-vais-devoir-prendre-part-a-ce-match-affirme-francois-hollande-sans-pour-autant-annoncer-sa-candidature_6826061_6205049.html",
-      "image": "https://img.lemde.fr/2026/12/17/377/0/3000/1500/644/322/60/0/bdd2b73_upload-1-dsee7hrincc0-asurp-hommagekolinka-107897.jpg"
-    },
-    {
-      "id": "cceb5f3676",
-      "date": "2026-12-28",
-      "type": "culture",
-      "question": "Dans quelle région du monde le surf trouve-t-il ses origines historiques en tant qu'art royal et rituel spirituel ?",
-      "choix": [
-        "Dans les îles du Pacifique, notamment à Hawaï",
-        "En Polynésie française uniquement",
-        "En Californie",
-        "Sur les côtes de l'Australie"
-      ],
-      "reponse": 0,
-      "explication": "Le surf est né dans les îles du Pacifique, en particulier à Hawaï, où il possédait une forte dimension spirituelle et culturelle.",
-      "lien": "",
-      "image": ""
-    },
-    {
-      "id": "535cb5051c",
-      "date": "2026-12-28",
-      "type": "culture",
-      "question": "Quel type d'hormones le cerveau libère-t-il principalement lors du rire pour procurer un sentiment de bien-être ?",
-      "choix": [
-        "De l'insuline",
-        "De l'adrénaline",
-        "De la cortisone",
-        "Des endorphines"
+        "Une raffinerie de pétrole à Cienfuegos",
+        "Une base aérienne à Santiago de Cuba",
+        "Un aéroport international près de Varadero",
+        "Des cibles militaires dans le port de La Havane"
       ],
       "reponse": 3,
-      "explication": "Le rire stimule la libération d'endorphines, souvent appelées hormones du bonheur, qui réduisent la douleur et procurent du bien-être.",
-      "lien": "",
-      "image": ""
+      "explication": "Le texte indique que les frappes américaines ont visé des cibles militaires situées dans le port de La Havane.",
+      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-donald-trump-etats-unis-cuba-condamnation-monde-appels-dialogue-onu-ue-colombie-argentin-chine-russie-iran-france-italie-espagne-bresil-canada-mexique-allemagne",
+      "image": "https://s.france24.com/media/display/ec42c39e-0304-11f2-a6be-93f4f5b28d02/w:1024/p:16x9/2026-12-28T211732Z-1018090528-RC2NGPATW1Z5-RTRMADP-3-CUBA-CRISIS-USA.jpg"
+    },
+    {
+      "id": "ae93abfc02",
+      "date": "2026-12-29",
+      "type": "actu",
+      "question": "Quels pays ont publiquement apporté leur soutien à l'opération militaire américaine menée à Cuba ?",
+      "choix": [
+        "Le Brésil et le Mexique",
+        "Le Chili et le Pérou",
+        "L'Argentine et la Colombie",
+        "Le Canada et l'Espagne"
+      ],
+      "reponse": 2,
+      "explication": "D'après l'article, les gouvernements argentin et colombien ont publiquement soutenu cette opération militaire.",
+      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-donald-trump-etats-unis-cuba-condamnation-monde-appels-dialogue-onu-ue-colombie-argentin-chine-russie-iran-france-italie-espagne-bresil-canada-mexique-allemagne",
+      "image": "https://s.france24.com/media/display/ec42c39e-0304-11f2-a6be-93f4f5b28d02/w:1024/p:16x9/2026-12-28T211732Z-1018090528-RC2NGPATW1Z5-RTRMADP-3-CUBA-CRISIS-USA.jpg"
+    },
+    {
+      "id": "2c1a7f4301",
+      "date": "2026-12-29",
+      "type": "actu",
+      "question": "Quelle a été la réaction diplomatique de l'Union européenne, du Canada, de la France et de l'Espagne aux frappes américaines ?",
+      "choix": [
+        "Une rupture immédiate de leurs relations diplomatiques",
+        "Un appel à la retenue",
+        "Un soutien logistique aux forces américaines",
+        "La mise en place de sanctions économiques conjointes"
+      ],
+      "reponse": 1,
+      "explication": "Le résumé précise que l'Union européenne, le Canada, la France et l'Espagne ont plutôt appelé à la retenue.",
+      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-donald-trump-etats-unis-cuba-condamnation-monde-appels-dialogue-onu-ue-colombie-argentin-chine-russie-iran-france-italie-espagne-bresil-canada-mexique-allemagne",
+      "image": "https://s.france24.com/media/display/ec42c39e-0304-11f2-a6be-93f4f5b28d02/w:1024/p:16x9/2026-12-28T211732Z-1018090528-RC2NGPATW1Z5-RTRMADP-3-CUBA-CRISIS-USA.jpg"
+    },
+    {
+      "id": "67068b2630",
+      "date": "2026-12-29",
+      "type": "actu",
+      "question": "Parmi ces acteurs, lesquels ont qualifié les frappes américaines sur Cuba d'« agression » et de « violation » ?",
+      "choix": [
+        "L'ONU, la Chine, l'Iran et la Russie",
+        "La France, le Canada et l'Espagne",
+        "L'Argentine, la Colombie et le Brésil",
+        "L'OTAN, le Japon et la Corée du Sud"
+      ],
+      "reponse": 0,
+      "explication": "Selon l'article, ce sont l'ONU, la Chine, l'Iran et la Russie qui ont qualifié ces frappes d'agression et de violation.",
+      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-donald-trump-etats-unis-cuba-condamnation-monde-appels-dialogue-onu-ue-colombie-argentin-chine-russie-iran-france-italie-espagne-bresil-canada-mexique-allemagne",
+      "image": "https://s.france24.com/media/display/ec42c39e-0304-11f2-a6be-93f4f5b28d02/w:1024/p:16x9/2026-12-28T211732Z-1018090528-RC2NGPATW1Z5-RTRMADP-3-CUBA-CRISIS-USA.jpg"
     }
   ]
 }
