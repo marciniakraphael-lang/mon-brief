@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "mode": "evening",
-  "updated": "2026-12-30T14:36:52.450554+01:00",
+  "updated": "2026-12-30T22:01:24.567586+01:00",
   "deja_presente": [
     {
       "titre": "Marquinhos, capitaine du PSG, victime d'un cambriolage à son domicile dans les Yvelines",
@@ -125,94 +125,103 @@
   ],
   "aujourdhui": [
     {
-      "titre": "Alain Jérôme, figure emblématique de l'émission mythique \"Les Dossiers de l'Ecran\", est mort à 90 ans",
-      "lien": "https://www.franceinfo.fr/culture/tv/alain-jerome-figure-emblematique-de-l-emission-mythique-les-dossiers-de-l-ecran-est-mort-a-90-ans_8349986.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-30T14:31:11+01:00",
-      "resume": "Le journaliste et animateur Alain Jérôme est mort à l'âge de 90 ans. Il était notamment connu pour avoir animé l'émission historique \"Les Dossiers de l'Écran\" de ses débuts sur l'ORTF en 1967 jusqu'à sa dernière diffusion sur Antenne 2 en 1991.",
-      "contexte": "Cette émission a marqué l'histoire de la télévision française en associant la diffusion d'un film à un débat en direct sur des sujets de société majeurs. La disparition de cette figure de l'audiovisuel public rappelle une époque pionnière du journalisme de débat à la télévision.",
-      "image": "https://www.franceinfo.fr/pictures/EaBPAtMMbxiGd1rZ3ZgmVsbiW3o/0x46:1024x622/432x243/filters:format(jpg)/2026/12/30/6b350794dce60127724946.jpg"
-    },
-    {
-      "titre": "\"C'est le peuple qui souffre et c'est terrible\" : à Miami, les timides critiques de la communauté cubaine après les frappes américaines sur La Havane",
-      "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/reportage-c-est-le-peuple-qui-souffre-et-c-est-terrible-a-miami-la-communaute-cubaine-divisee-apres-la-frappe-de-donald-trump-sur-la-havane_8349440.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo · franceinfo Monde · France 24",
-      "date": "2026-12-30T14:29:58+01:00",
-      "resume": "Des frappes américaines ont touché La Havane, ravivant les tensions et provoquant des réactions divergentes au sein de la communauté cubaine à Miami. Le président des États-Unis affirme être en pourparlers avec des responsables cubains, bien que ces discussions restent floues face à un régime qui ne semble pas prêt à négocier. Cette situation relance la question du soutien de la population au régime castriste, alors que l'île subit un blocus économique depuis plus de soixante ans et fait face à de graves pénuries.",
-      "contexte": "Ce regain de tension s'inscrit dans le cadre des relations historiquement conflictuelles entre Washington et Cuba, marquées par l'embargo américain et les difficultés économiques chroniques du pays. Les interventions militaires et les pressions politiques visent généralement à accentuer l'isolement du pouvoir en place, mais elles soulèvent des interrogations sur leurs répercussions humanitaires et politiques pour la population locale.",
-      "image": "https://www.franceinfo.fr/pictures/WxQfzf3W8lo8amlpC9sKGyNv3M4/0x203:3900x2396/432x243/filters:format(jpg)/2026/12/30/6b34a4937eef8800298664.jpg"
-    },
-    {
-      "titre": "EN DIRECT, guerre en Ukraine : un premier échange de 350 prisonniers de guerre russes et ukrainiens a eu lieu en Biélorrusie, selon Moscou",
-      "lien": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-un-premier-echange-de-350-prisonniers-de-guerre-russes-et-ukrainiens-a-eu-lieu-en-bielorrusie-selon-moscou_6825724_3210.html",
-      "source": "Le Monde",
-      "date": "2026-12-30T14:29:02+01:00",
-      "resume": "Un premier échange de 350 prisonniers de guerre russes et ukrainiens a eu lieu en Biélorussie, selon les annonces du ministère de la Défense russe. Les prisonniers russes rapatriés se trouvent actuellement en Biélorussie, tandis que 350 soldats ukrainiens ont été remis à leur tour. D'autres échanges similaires sont prévus pour atteindre un total de 700 prisonniers échangés de chaque côté.",
-      "contexte": "Les échanges de prisonniers constituent l'un des rares canaux de négociation directe et de coopération entre Moscou et Kiev depuis le début du conflit armé. Ces opérations humanitaires permettent aux deux belligérants de récupérer leurs combattants captifs tout en répondant à des accords négociés par des intermédiaires, souvent la Biélorussie.",
-      "image": "https://img.lemde.fr/2026/12/30/654/0/8640/4320/644/322/60/0/7093614_ftp-1-orah3c0bwdmz-28256a60498643cba78e1363e581bcf8-0-ace85737de9b4547b37a4cefa0107f11.jpg"
-    },
-    {
-      "titre": "Namibie : des enfants atteints de bec-de-lièvre opérés gratuitement",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-namibie-des-enfants-atteints-de-bec-de-li%C3%A8vre-op%C3%A9r%C3%A9s-gratuitement",
-      "source": "France 24",
-      "date": "2026-12-30T14:20:46+01:00",
-      "resume": "À Windhoek, en Namibie, une fondation opère gratuitement des enfants nés avec une fente labio-palatine, communément appelée bec-de-lièvre. Ces interventions médicales permettent à ces jeunes patients de grandir sans subir le rejet social souvent lié à cette malformation dans la région.",
-      "contexte": "Dans de nombreuses régions du monde en développement, l'accès aux soins chirurgicaux de base pour des malformations évitables reste très limité. Des initiatives caritatives pallient ces manques pour éviter l'exclusion des enfants touchés et améliorer durablement leur qualité de vie.",
-      "image": "https://s.france24.com/media/display/d09ed47c-0451-11f2-b08a-c96e65c7c051/w:1024/p:16x9/COUV-NAMIBIE-OPERATION-BEC-DE-LIEVRE.jpg"
-    },
-    {
-      "titre": "Le gardien brésilien de Santos Diogenes, est mort après un accident en mer",
-      "lien": "https://www.franceinfo.fr/sports/foot/le-gardien-bresilien-de-santos-diogenes-porte-disparu-en-mer-dans-un-accident-de-bateau-ayant-fait-trois-morts_8349683.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-30T14:08:21+01:00",
-      "resume": "Le gardien de but brésilien du club de Santos, Diogenes, est mort des suites d'un accident en mer. Son décès a été officiellement confirmé par son club dans un communiqué publié mercredi, après l'annonce de sa disparition.",
-      "contexte": "Ce type d'accident tragique touche parfois des sportifs professionnels hors des terrains, provoquant l'émotion de leurs clubs et des supporters. Aucune précision supplémentaire n'a été apportée sur les circonstances exactes du drame.",
-      "image": "https://www.franceinfo.fr/pictures/jKhBlPeq3vwmstAb_KqoMvVhmfA/0x0:3414x1920/432x243/filters:format(jpg)/2026/12/30/6b34d03f62d85422995852.jpg"
-    },
-    {
-      "titre": "Cinq choses à savoir sur Letterboxd, le réseau social plébiscité par les jeunes cinéphiles",
-      "lien": "https://www.franceinfo.fr/culture/cinema/cinq-choses-a-savoir-sur-letterboxd-le-reseau-social-plebiscite-par-les-jeunes-cinephiles_8347142.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-30T14:06:03+01:00",
-      "resume": "La plateforme Letterboxd a été rachetée pour 330 millions de dollars au début du mois de décembre par le \"New York Times\". Ce réseau social est devenu incontournable pour les jeunes cinéphiles et constitue désormais le principal foyer de buzz autour des films sur Internet.",
-      "contexte": "Le succès de Letterboxd illustre l'essor des réseaux sociaux de niche centrés sur les loisirs culturels et la prescription par les pairs. Ce rachat par un grand groupe de presse témoigne de la valeur stratégique des communautés d'utilisateurs engagés dans le domaine de la culture.",
-      "image": "https://www.franceinfo.fr/pictures/ZahBWEnhhDx_uozu9R4aB0r13Dw/0x653:7097x4645/432x243/filters:format(jpg)/2026/12/28/6b32afda56c26196197629.jpg"
-    },
-    {
-      "titre": "Un enfant de 11 ans intronisé leader spirituel bouddhiste en Mongolie",
-      "lien": "https://www.franceinfo.fr/societe/religion/un-enfant-de-11-ans-intronise-leader-spirituel-bouddhiste-en-mongolie_8349983.html#xtor=RSS-3-%5Bmonde%5D",
+      "titre": "Au Liban, Israël dit avoir frappé un car transportant des armes du Hezbollah, qui dément",
+      "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-israel-dit-avoir-frappe-un-car-transportant-des-armes-du-hezbollah-qui-dement_8350469.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "franceinfo Monde",
-      "date": "2026-12-30T14:05:46+01:00",
-      "resume": "Un enfant de 11 ans, né aux États-Unis de parents mongols, a été intronisé comme la réincarnation du Bogd, la plus haute figure spirituelle du bouddhisme en Mongolie. Cette nomination a reçu la validation du dalaï lama, tandis que Pékin a exprimé son mécontentement.",
-      "contexte": "La reconnaissance des hautes figures spirituelles du bouddhisme tibétain et mongol revêt souvent une dimension géopolitique sensible. La Chine, qui exerce un contrôle strict sur les questions religieuses et les successions spirituelles sur son territoire et dans les zones d'influence, regarde généralement d'un mauvais œil les décisions prises en dehors de son aval.",
-      "image": "https://www.franceinfo.fr/pictures/ZTMEsmhhHnwJ9U1wZaSFU6lufjg/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/30/6b350179c668b033099189.png"
+      "date": "2026-12-30T21:49:29+01:00",
+      "resume": "L'armée israélienne affirme avoir frappé un car transportant des armes destinées au Hezbollah au Liban, soutenant que cette cargaison visait à renforcer les capacités opérationnelles du mouvement pro-iranien. De son côté, l'armée libanaise dément cette version et assure n'avoir trouvé aucune arme ni munition à l'intérieur du véhicule.",
+      "contexte": "Cette frappe s'inscrit dans le cadre des tensions récurrentes et du conflit larvé entre Israël et le Hezbollah au Liban, sur fond d'influences régionales impliquant l'Iran. Ce type d'incident illustre la fragilité de la situation sécuritaire à la frontière et le risque permanent d'escalade militaire entre les deux parties.",
+      "image": "https://www.franceinfo.fr/pictures/7aS1VCISu9x2cQT_-dIdQ5BYP74/0x270:5196x3193/432x243/filters:format(jpg)/2026/12/30/6b35691346ce5806753682.jpg"
     },
     {
-      "titre": "Ukraine : la bataille souterraine, nouveau visage du front",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-ukraine-la-bataille-souterraine-nouveau-visage-du-front",
-      "source": "France 24",
-      "date": "2026-12-30T13:47:04+01:00",
-      "resume": "En Ukraine, les combats prennent une nouvelle tournure avec une \"bataille souterraine\" le long du front. Les soldats ukrainiens utilisent massivement des tunnels et des abris souterrains comme positions stratégiques pour mener les affrontements.",
-      "contexte": "L'enlisement du conflit et l'intensité de la supériorité aérienne et des bombardements poussent les belligérants à adapter leurs tactiques de fortification. L'utilisation de réseaux souterrains rappelle les guerres de position historiques, visant à protéger les troupes et à sécuriser des voies de ravitaillement.",
-      "image": "https://s.france24.com/media/display/5fe2907c-044a-11f2-a8f2-c96e65c7c051/w:1024/p:16x9/FR-20261230-120307-120459-CS.jpg"
+      "titre": "Donald Trump veut négocier avec Cuba : qui sont les héritiers de la famille Castro ?",
+      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/donald-trump-veut-negocier-avec-cuba-qui-sont-les-heritiers-de-la-famille-castro_8350472.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-30T21:20:54+01:00",
+      "resume": "Donald Trump réaffirme sa volonté d'éradiquer le communisme à Cuba et indique être en discussion avec le régime en place. Cette démarche relance les interrogations sur l'identité de ses interlocuteurs et sur le maintien du pouvoir par la famille Castro.",
+      "contexte": "Les relations entre les États-Unis et Cuba sont historiquement marquées par des décennies de confrontations et de blocus économique. La question d'une transition politique ou de négociations avec les héritiers du pouvoir castriste reste un enjeu diplomatique majeur pour Washington dans la région.",
+      "image": "https://www.franceinfo.fr/pictures/aT4dB_y1ggCeor4e0WnLGcoj25I/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/30/6b3566768bc74573661452.jpg"
     },
     {
-      "titre": "Face à la \"vague de cyberattaques\" en France, Sébastien Lecornu promet d'\"accélérer\" la \"sécurisation des systèmes informatiques existants de l'Etat\"",
-      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-ampleur-et-une-intensite-sans-precedent-face-a-la-vague-de-cyberattaques-en-france-sebastien-lecornu-promet-d-accelerer-la-securisation-des-systemes-informatiques-existants-de-l-etat_8349866.html#xtor=RSS-3-[lestitres]",
+      "titre": "Le Conseil constitutionnel valide l'essentiel de la loi élargissant l'indemnisation des victimes des essais nucléaires français",
+      "lien": "https://www.franceinfo.fr/societe/armee-securite-defense/nucleaire-militaire/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_8350448.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-30T21:08:32+01:00",
+      "resume": "Le Conseil constitutionnel a validé l'essentiel de la loi élargissant l'indemnisation des victimes des essais nucléaires français. Malgré l'opposition du gouvernement, les Sages ont notamment approuvé la disposition instaurant une présomption incontestable d'exposition aux rayonnements pour les personnes ayant séjourné dans certaines zones à des périodes précises.",
+      "contexte": "Cette décision représente une avancée majeure pour la reconnaissance et l'indemnisation des vétérans et des populations civiles touchées par les conséquences sanitaires des essais nucléaires menés par la France. Elle met fin à des années de batailles juridiques et administratives pour prouver le lien de causalité entre les radiations et les pathologies développées.",
+      "image": "https://www.franceinfo.fr/pictures/iYHnvk5HC7kgw-EAcfO0trYMyH8/0x277:5341x3282/432x243/filters:format(jpg)/2026/12/30/6b356490e9f1f819128929.jpg"
+    },
+    {
+      "titre": "La loi américaine qui libéralise les appellations alimentaires est une \"offensive\" des Etats-Unis sur les marchés tiers, selon la ministre de l'Agriculture",
+      "lien": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/la-loi-americaine-qui-liberalise-les-appellations-alimentaires-est-une-offensive-des-etats-unis-sur-les-marches-tiers-selon-la-ministre-de-l-agriculture_8350451.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-30T13:44:44+01:00",
-      "resume": "Le Premier ministre français Sébastien Lecornu a reconnu mercredi qu'une \"vague de cyberattaques\" frappe le pays. Il a annoncé sa volonté d'\"accélérer\" la sécurisation des systèmes informatiques existants de l'État, soulignant que l'intelligence artificielle permet une industrialisation des attaques informatiques.",
-      "contexte": "La recrudescence des cyberattaques étatiques ou criminelles met à l'épreuve les infrastructures critiques des nations occidentales. L'utilisation croissante de l'intelligence artificielle par les attaquants complexifie la tâche des services de cybersécurité, nécessitant des investissements continus pour protéger les données publiques.",
-      "image": "https://www.franceinfo.fr/pictures/yePBv-Oa8gFU-PqyLod6HwwdNbY/0x53:1024x629/432x243/filters:format(jpg)/2026/12/30/6b34f6ad652dc262873320.jpg"
+      "date": "2026-12-30T20:53:52+01:00",
+      "resume": "La ministre de l'Agriculture a qualifié d'offensive américaine sur les marchés tiers la loi adoptée par le Congrès des États-Unis. Le Farm Bill contient en effet une clause visant à pousser le gouvernement américain à lutter contre les barrières à l'exportation concernant les indications géographiques protégées.",
+      "contexte": "Cette mesure américaine est perçue comme une menace directe pour la protection des appellations d'origine et des indications géographiques, un modèle européen et français très strict. Les enjeux sont à la fois économiques et culturels, touchant à la protection des terroirs face à la standardisation des marchés internationaux.",
+      "image": "https://www.franceinfo.fr/pictures/r1_VDJCgjF5czt0hItFR_Y2lFkI/0x260:5000x3072/432x243/filters:format(jpg)/2026/12/30/6b3560109e02c958028730.jpg"
     },
     {
-      "titre": "L'ancienne animatrice et productrice de France Inter Paula Jacques est morte à l'âge de 77 ans",
-      "lien": "https://www.franceinfo.fr/economie/medias/l-ancienne-animatrice-et-productrice-de-france-inter-paula-jacques-est-morte-a-l-age-de-77-ans_8349962.html#xtor=RSS-3-[lestitres]",
+      "titre": "Budget 2027 : avec le feu vert du Conseil constitutionnel, la France aura un budget au 31 décembre, une première depuis deux ans",
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/30/budget-2027-le-conseil-constitutionnel-valide-quasi-integralement-la-copie-du-gouvernement_6826639_823448.html",
+      "source": "Le Monde · franceinfo",
+      "date": "2026-12-30T20:39:41+01:00",
+      "resume": "Le Conseil constitutionnel a validé l'essentiel du budget de l'État et de la Sécurité sociale pour 2027, permettant à la France de disposer d'un budget au 31 décembre, une première depuis deux ans. L'institution a approuvé le durcissement et la rétroactivité de la fiscalité sur les indemnités de rupture de contrat de travail, ainsi que la résiliation anticipée d'anciens contrats photovoltaïques, tout en censurant la taxe sur les rendez-vous médicaux non honorés, dite \"taxe lapin\".",
+      "contexte": "L'adoption du budget avant la fin de l'année est un signal de stabilité institutionnelle et politique, évitant le recours prolongé à des mécanismes d'urgence comme les douzièmes provisoires. Les arbitrages du Conseil constitutionnel sur les mesures fiscales et sanitaires traduisent l'équilibre délicat entre la recherche de nouvelles recettes pour l'État et le respect des droits des citoyens et des entreprises.",
+      "image": "https://img.lemde.fr/2026/12/17/637/0/8000/4000/644/322/60/0/c97cb35_upload-1-fh2b7thwjbgt-jmug261216078.jpg"
+    },
+    {
+      "titre": "Teddy Riner fait une chute \"spectaculaire\" dans le classement des personnalités préférées des Français, selon le directeur général de l'Ifop",
+      "lien": "https://www.franceinfo.fr/sports/judo/teddy-riner/teddy-riner-fait-une-chute-spectaculaire-dans-le-classement-des-personnalites-preferees-des-francais-selon-le-directeur-general-de-l-ifop_8350460.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-30T13:44:30+01:00",
-      "resume": "L'ancienne animatrice et productrice de France Inter Paula Jacques est morte à l'âge de 77 ans. Elle avait produit des émissions sur la station de radio publique de 1975 à 2016 et s'était également illustrée en tant que romancière, obtenant notamment le prix Femina en 1991.",
-      "contexte": "Paula Jacques a compté parmi les grandes voix du service public radiophonique, contribuant à la diffusion de la littérature et de la culture auprès du grand public. Son parcours incarne une époque faste de la radio culturelle en France.",
-      "image": "https://www.franceinfo.fr/pictures/63swtECltIGrCg4Y5l4JhyND7z8/0x0:707x398/432x243/filters:format(jpg)/2026/12/30/6b34fc237caf5524134956.jpg"
+      "date": "2026-12-30T20:38:21+01:00",
+      "resume": "Le judoka Teddy Riner a enregistré une chute spectaculaire de 57 places dans la liste des 60 personnalités préférées des Français, selon le directeur général de l'Ifop, Frédéric Dabi. Ce dernier explique sur France Inter que le sportif, désormais candidat à la présidentielle, n'a pas réussi à transformer sa popularité en potentiel électoral.",
+      "contexte": "Le passage du monde sportif à l'arène politique est un ejercicio périlleux où la notoriété ne garantit pas l'adhésion des électeurs. Cette baisse de popularité illustre la difficulté pour une figure consensuelle de s'engager dans le débat partisan sans diviser une partie de son public.",
+      "image": "https://www.franceinfo.fr/pictures/PD8VfQMgK9aUDr-EMxajedjdsYQ/0x0:6192x3483/432x243/filters:format(jpg)/2026/12/30/6b355b8f1e5fe914623287.jpg"
+    },
+    {
+      "titre": "\"J'ai l'impression qu'on minimise jusqu'au bout mes blessures\" : les victimes oubliées de Crans-Montana",
+      "lien": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/j-ai-l-impression-qu-on-minimise-jusqu-au-bout-mes-blessures-les-victimes-oubliees-de-crans-montana_8350454.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-30T20:36:14+01:00",
+      "resume": "Un an après l'incendie du bar Le Constellation à Crans-Montana, en Suisse, des victimes peinent à se reconstruire tant physiquement que psychologiquement. Brûlée lors du drame, Camille s'est vu refuser une aide d'urgence de 65 000 euros par les autorités et dénonce un manque de reconnaissance de ses blessures.",
+      "contexte": "Les commémorations et les suites judiciaires ou administratives des drames collectifs soulignent souvent la lenteur et la complexité des parcours d'indemnisation pour les rescapés. La question de l'accompagnement des victimes de catastrophes est un sujet sensible qui met en cause la responsabilité des autorités locales et des assurances.",
+      "image": "https://www.franceinfo.fr/pictures/8U-yfbaE5vczXjwA_DYVVAWJK4A/0x34:1318x775/432x243/filters:format(jpg)/2026/12/30/6b355c53ae12b298903063.jpg"
+    },
+    {
+      "titre": "Le remboursement du Rasonque, médicament contre le cancer du pancréas, est \"une nouvelle très importante dans notre discipline\", salue l'oncologue Pascal Hammel",
+      "lien": "https://www.franceinfo.fr/sante/cancer/le-remboursement-du-rasonque-medicament-contre-le-cancer-du-pancreas-est-une-nouvelle-tres-importante-dans-notre-discipline-salue-l-oncologue-pascal-hammel_8350439.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-30T20:26:39+01:00",
+      "resume": "L'oncologue Pascal Hammel a salué le remboursement du Rasonque, un médicament destiné à traiter le cancer du pancréas. S'il ne guérit pas la maladie, ce traitement permet de la freiner et constitue selon le médecin une avancée très importante dans la prise en charge de ce cancer.",
+      "contexte": "Le remboursement de nouveaux traitements innovants représente un enjeu majeur pour l'accès aux soins et la soutenabilité financière des systèmes de santé publique. Dans le cas du cancer du pancréas, pronostic souvent sombre, toute thérapeutique offrant un répit ou un allongement de la survie est considérée comme un progrès notable.",
+      "image": "https://www.franceinfo.fr/pictures/xDVaPnsmm0ZjLjktvTp8DgRGasI/0x0:886x499/432x243/filters:format(jpg)/2026/12/30/6b35594656eb7316753297.png"
+    },
+    {
+      "titre": "Affaire des actions Hermès disparues : LVMH et l’héritier Nicolas Puech annoncent la fin des procédures judiciaires",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/30/affaire-des-actions-hermes-disparues-lvmh-et-l-heritier-nicolas-puech-annoncent-la-fin-des-procedures-judiciaires_6826638_3224.html",
+      "source": "Le Monde",
+      "date": "2026-12-30T20:24:28+01:00",
+      "resume": "L'héritier Nicolas Puech et le groupe LVMH ont annoncé la fin de leurs procédures judiciaires concernant l'affaire des actions Hermès disparues. Nicolas Puech reprochait à son ancien gestionnaire de fortune, décédé en juillet 2025, de l'avoir spolié de ses actions au profit de Bernard Arnault et de son groupe, lui réclamant initialement 14 milliards d'euros.",
+      "contexte": "Ce règlement met un terme à l'un des feuilletons financiers et familiaux les plus retentissants du capitalisme français, lié aux luttes d'influence historiques pour le contrôle de la maison de luxe Hermès. Les accords de fin de contentieux permettent généralement aux grandes fortunes d'éviter des années de procédures publiques et incertaines.",
+      "image": "https://img.lemde.fr/2026/01/27/21/0/4174/2087/644/322/60/0/e2b1c64_ftp-1-iaknhi6ziz1h-2026-01-27t180004z-2139317579-rc2s9jaupgum-rtrmadp-3-lvmh-results.JPG"
+    },
+    {
+      "titre": "Au Brésil, la ville de Rio à la merci des coupures d'électricité en pleine canicule",
+      "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/vagues-de-chaleur-canicules/au-bresil-la-ville-de-rio-a-la-merci-des-coupures-d-electricite-en-pleine-canicule_8350406.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-30T20:22:02+01:00",
+      "resume": "La ville de Rio de Janeiro, au Brésil, est confrontée à d'importantes coupures d'électricité en pleine canicule, laissant environ 30 000 clients dans le noir selon un bilan établi mercredi matin. Les autorités et les médias locaux signalent que cette vague de chaleur extrême pourrait également être à l'origine d'une surmortalité, notamment chez les personnes âgées.",
+      "contexte": "Les vagues de chaleur estivales dans l'hémisphère sud mettent à rude épreuve les réseaux électriques saturés par la climatisation, révélant la vulnérabilité des infrastructures urbaines face aux extrêmes climatiques. Ce type d'événement met en lumière les défis croissants de l'adaptation des grandes métropoles au réchauffement planétaire.",
+      "image": "https://www.franceinfo.fr/pictures/fjyDessJ-67iJP0_SL-a_vdQfOI/0x412:7915x4864/432x243/filters:format(jpg)/2026/12/30/6b3557316ae18232048351.jpg"
+    },
+    {
+      "titre": "Les tirs qui ont tué un père de famille à Valence visaient à \"intimider la population\" sur fond de narcotrafic",
+      "lien": "https://www.franceinfo.fr/societe/drogue/les-tirs-qui-ont-tue-un-pere-de-famille-a-valence-visaient-a-intimider-la-population-sur-fond-de-narcotrafic_8350403.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-30T20:12:48+01:00",
+      "resume": "Les tirs ayant entraîné la mort d'un père de famille à Valence, dans le quartier de Fontbarlettes, visaient à intimider la population sur fond de narcotrafic, selon les premiers éléments. Trois jeunes gens s'apprêtent à être mis en examen après avoir ouvert le feu et ont affirmé avoir été recrutés via une messagerie cryptée.",
+      "contexte": "Ce dramatique fait divers illustre l'emprise croissante des réseaux criminels liés au trafic de stupéfiants dans certains quartiers français, ainsi que le recours à de jeunes exécutants recrutés en ligne. L'utilisation de méthodes d'intimidation violentes pose un défi sécuritaire majeur aux autorités judiciaires et policières.",
+      "image": "https://www.franceinfo.fr/pictures/xxkkMuhXAhZgRS_suVrjRXsBEoc/0x270:5184x3186/432x243/filters:format(jpg)/2026/12/30/6b355015f2643881037930.jpg"
     }
   ],
   "culture": [
@@ -240,114 +249,114 @@
   ],
   "quiz_jour": [
     {
-      "id": "433dfc0689",
+      "id": "19cf533845",
       "date": "2026-12-30",
       "type": "actu",
-      "question": "Quelle émission culte de la télévision le journaliste Alain Jérôme a-t-il animée de 1967 à 1991 ?",
+      "question": "Quelle mesure a été censurée par le Conseil constitutionnel dans le budget 2027 ?",
       "choix": [
-        "Cinq colonnes à la une",
-        "Droit de réponse",
-        "Les Dossiers de l'Écran",
-        "Apostrophes"
+        "La résiliation des contrats photovoltaïques",
+        "Le budget de la Sécurité sociale",
+        "La taxe sur les rendez-vous médicaux non honorés",
+        "La fiscalité sur les indemnités de rupture"
       ],
       "reponse": 2,
-      "explication": "Alain Jérôme a animé l'émission emblématique 'Les Dossiers de l'Écran' depuis ses débuts sur l'ORTF en 1967 jusqu'à sa dernière en 1991 sur Antenne 2.",
-      "lien": "https://www.franceinfo.fr/culture/tv/alain-jerome-figure-emblematique-de-l-emission-mythique-les-dossiers-de-l-ecran-est-mort-a-90-ans_8349986.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/EaBPAtMMbxiGd1rZ3ZgmVsbiW3o/0x46:1024x622/432x243/filters:format(jpg)/2026/12/30/6b350794dce60127724946.jpg"
+      "explication": "Le Conseil constitutionnel a validé l'essentiel du budget mais a censuré la taxe dite 'taxe lapin' sur les rendez-vous médicaux non honorés.",
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/30/budget-2027-le-conseil-constitutionnel-valide-quasi-integralement-la-copie-du-gouvernement_6826639_823448.html",
+      "image": "https://img.lemde.fr/2026/12/17/637/0/8000/4000/644/322/60/0/c97cb35_upload-1-fh2b7thwjbgt-jmug261216078.jpg"
     },
     {
-      "id": "a856707db3",
+      "id": "5fceb8c492",
       "date": "2026-12-30",
       "type": "actu",
-      "question": "Dans quel pays s'est déroulé un échange de 350 prisonniers de guerre entre la Russie et l'Ukraine ?",
+      "question": "Pourquoi Teddy Riner a-t-il chuté dans le classement des personnalités préférées des Français selon l'Ifop ?",
       "choix": [
-        "En Turquie",
-        "En Pologne",
-        "En Hongrie",
-        "En Biélorussie"
+        "Il a annoncé sa retraite définitive du sport",
+        "À cause d'une blessure sportive grave",
+        "À cause d'une polémique sur son club",
+        "Il n'a pas réussi à transformer sa popularité en potentiel électoral"
       ],
       "reponse": 3,
-      "explication": "Selon le ministère russe de la Défense, le premier échange de 350 prisonniers de chaque côté a été organisé en Biélorussie.",
-      "lien": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-un-premier-echange-de-350-prisonniers-de-guerre-russes-et-ukrainiens-a-eu-lieu-en-bielorrusie-selon-moscou_6825724_3210.html",
-      "image": "https://img.lemde.fr/2026/12/30/654/0/8640/4320/644/322/60/0/7093614_ftp-1-orah3c0bwdmz-28256a60498643cba78e1363e581bcf8-0-ace85737de9b4547b37a4cefa0107f11.jpg"
+      "explication": "Selon Frédéric Dabi de l'Ifop, sa chute est liée à sa candidature à la présidentielle, qui n'a pas réussi à convaincre sur le plan électoral.",
+      "lien": "https://www.franceinfo.fr/sports/judo/teddy-riner/teddy-riner-fait-une-chute-spectaculaire-dans-le-classement-des-personnalites-preferees-des-francais-selon-le-directeur-general-de-l-ifop_8350460.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/PD8VfQMgK9aUDr-EMxajedjdsYQ/0x0:6192x3483/432x243/filters:format(jpg)/2026/12/30/6b355b8f1e5fe914623287.jpg"
     },
     {
-      "id": "b613c57b13",
+      "id": "16373d77b3",
       "date": "2026-12-30",
       "type": "actu",
-      "question": "Quel groupe de presse américain a racheté le réseau social pour cinéphiles Letterboxd pour 330 millions de dollars ?",
+      "question": "Quelle est la position de l'armée libanaise concernant les allégations israéliennes sur le transport d'armes ?",
       "choix": [
-        "The Wall Street Journal",
-        "The New York Times",
-        "The Washington Post",
-        "Los Angeles Times"
+        "Elle affirme que les armes appartenaient à l'armée",
+        "Elle dément avoir trouvé des armes dans le véhicule",
+        "Elle confirme la présence d'armes",
+        "Elle refuse de commenter l'incident"
       ],
       "reponse": 1,
-      "explication": "La plateforme de critiques et d'échanges cinématographiques Letterboxd a été rachetée par le 'New York Times' au début du mois de décembre.",
-      "lien": "https://www.franceinfo.fr/culture/cinema/cinq-choses-a-savoir-sur-letterboxd-le-reseau-social-plebiscite-par-les-jeunes-cinephiles_8347142.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/ZahBWEnhhDx_uozu9R4aB0r13Dw/0x653:7097x4645/432x243/filters:format(jpg)/2026/12/28/6b32afda56c26196197629.jpg"
+      "explication": "L'armée libanaise dément la version israélienne et assure n'avoir trouvé aucune arme à l'intérieur du car.",
+      "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-israel-dit-avoir-frappe-un-car-transportant-des-armes-du-hezbollah-qui-dement_8350469.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/7aS1VCISu9x2cQT_-dIdQ5BYP74/0x270:5196x3193/432x243/filters:format(jpg)/2026/12/30/6b35691346ce5806753682.jpg"
     },
     {
-      "id": "9c75915126",
+      "id": "ae924893b5",
       "date": "2026-12-30",
       "type": "actu",
-      "question": "Quel titre spirituel suprême a été attribué en Mongolie à un enfant âgé de 11 ans ?",
+      "question": "Qu'a validé le Conseil constitutionnel concernant les victimes des essais nucléaires ?",
       "choix": [
-        "Le Panchen-lama",
-        "Le Bogd",
-        "Le Dalaï-lama",
-        "Le Karmapa"
+        "Le refus d'indemniser les personnes séjournant dans ces zones",
+        "Une présomption incontestable d'exposition aux rayonnements",
+        "Une suppression totale des indemnisations",
+        "Une réduction des zones géographiques concernées"
       ],
       "reponse": 1,
-      "explication": "L'enfant de 11 ans a été intronisé comme la réincarnation du Bogd, la plus haute autorité spirituelle du bouddhisme en Mongolie.",
-      "lien": "https://www.franceinfo.fr/societe/religion/un-enfant-de-11-ans-intronise-leader-spirituel-bouddhiste-en-mongolie_8349983.html#xtor=RSS-3-%5Bmonde%5D",
-      "image": "https://www.franceinfo.fr/pictures/ZTMEsmhhHnwJ9U1wZaSFU6lufjg/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/30/6b350179c668b033099189.png"
+      "explication": "Les Sages ont approuvé une disposition instaurant une présomption incontestable d'exposition aux rayonnements pour les personnes ayant séjourné dans certaines zones.",
+      "lien": "https://www.franceinfo.fr/societe/armee-securite-defense/nucleaire-militaire/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_8350448.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/iYHnvk5HC7kgw-EAcfO0trYMyH8/0x277:5341x3282/432x243/filters:format(jpg)/2026/12/30/6b356490e9f1f819128929.jpg"
     },
     {
-      "id": "4a0358d4f0",
+      "id": "96b4743c29",
       "date": "2026-12-30",
       "type": "actu",
-      "question": "Quel prix littéraire l'animatrice de radio Paula Jacques avait-elle obtenu en 1991 pour son travail de romancière ?",
+      "question": "Comment les auteurs des tirs à Valence ont-ils été recrutés ?",
       "choix": [
-        "Le prix Médicis",
-        "Le prix Renaudot",
-        "Le prix Femina",
-        "Le prix Goncourt"
+        "Par une organisation politique",
+        "Par des connaissances directes au quartier",
+        "Via une messagerie cryptée",
+        "Par une annonce dans la presse locale"
       ],
       "reponse": 2,
-      "explication": "En parallèle de sa longue carrière sur France Inter, Paula Jacques s'est illustrée comme autrice et a remporté le prix Femina en 1991.",
-      "lien": "https://www.franceinfo.fr/economie/medias/l-ancienne-animatrice-et-productrice-de-france-inter-paula-jacques-est-morte-a-l-age-de-77-ans_8349962.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/63swtECltIGrCg4Y5l4JhyND7z8/0x0:707x398/432x243/filters:format(jpg)/2026/12/30/6b34fc237caf5524134956.jpg"
+      "explication": "L'article précise que les trois jeunes gens ont affirmé avoir été recrutés via une messagerie cryptée.",
+      "lien": "https://www.franceinfo.fr/societe/drogue/les-tirs-qui-ont-tue-un-pere-de-famille-a-valence-visaient-a-intimider-la-population-sur-fond-de-narcotrafic_8350403.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/xxkkMuhXAhZgRS_suVrjRXsBEoc/0x270:5184x3186/432x243/filters:format(jpg)/2026/12/30/6b355015f2643881037930.jpg"
     },
     {
-      "id": "73ab7f5f47",
+      "id": "e3025492b1",
       "date": "2026-12-30",
       "type": "culture",
-      "question": "À quelle région du monde le courant littéraire du « réalisme magique » est-il principalement associé au XXe siècle ?",
+      "question": "Qu'est-ce qui caractérise le réalisme magique ?",
       "choix": [
-        "L'Europe centrale",
-        "L'Afrique du Nord",
-        "L'Amérique latine",
-        "L'Asie du Sud-Est"
+        "Des éléments fantastiques intégrés naturellement au quotidien",
+        "L'absence totale d'éléments poétiques",
+        "Un genre exclusivement tourné vers la science-fiction",
+        "L'utilisation d'explications scientifiques pour des faits surnaturels"
       ],
-      "reponse": 2,
-      "explication": "Le réalisme magique est un mouvement littéraire du XXe siècle particulièrement associé aux auteurs latino-américains, dont Gabriel García Márquez est l'une des figures majeures.",
+      "reponse": 0,
+      "explication": "Le réalisme magique intègre des éléments surnaturels comme des faits banals, sans nécessiter d'explication rationnelle.",
       "lien": "",
       "image": ""
     },
     {
-      "id": "d4babf5a6a",
+      "id": "53bb5bcff7",
       "date": "2026-12-30",
       "type": "culture",
-      "question": "Autour de quelles mers opéraient principalement les villes marchandes de la Hanse germanique au Moyen Âge ?",
+      "question": "Quelle était la fonction principale de la Hanse au Moyen Âge ?",
       "choix": [
-        "La mer Baltique et la mer du Nord",
-        "La Manche et la mer d'Irlande",
-        "La mer Méditerranée et la mer Noire",
-        "La mer Égée et la mer Adriatique"
+        "Protéger les intérêts commerciaux de villes marchandes",
+        "Gouverner un État unifié en Europe",
+        "Établir des colonies exclusivement en Amérique",
+        "Promouvoir les arts dans les pays méditerranéens"
       ],
       "reponse": 0,
-      "explication": "La Hanse était une puissante ligue marchande regroupant des cités situées essentiellement autour de la mer Baltique et de la mer du Nord.",
+      "explication": "La Hanse était une association de villes marchandes visant à protéger leurs intérêts et à monopoliser les échanges dans le nord de l'Europe.",
       "lien": "",
       "image": ""
     }
