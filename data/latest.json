@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
-  "mode": "morning",
-  "updated": "2026-12-30T11:59:41.108211+01:00",
+  "mode": "evening",
+  "updated": "2026-12-30T14:36:52.450554+01:00",
   "deja_presente": [
     {
       "titre": "Marquinhos, capitaine du PSG, victime d'un cambriolage à son domicile dans les Yvelines",
@@ -125,76 +125,94 @@
   ],
   "aujourdhui": [
     {
-      "titre": "Cyberattaques : 449 incidents recensés par le site FrenchBreaches en décembre, plus du double par rapport à novembre",
-      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/cyberattaques-449-incidents-recenses-par-le-site-frenchbreaches-en-decembre-plus-du-double-par-rapport-a-novembre_8349764.html#xtor=RSS-3-[lestitres]",
+      "titre": "Alain Jérôme, figure emblématique de l'émission mythique \"Les Dossiers de l'Ecran\", est mort à 90 ans",
+      "lien": "https://www.franceinfo.fr/culture/tv/alain-jerome-figure-emblematique-de-l-emission-mythique-les-dossiers-de-l-ecran-est-mort-a-90-ans_8349986.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-30T11:51:22+01:00",
-      "resume": "Une vague d'attaques informatiques d'une ampleur inédite frappe de nombreuses structures en cette fin d'année, avec 449 incidents recensés en décembre par la plateforme FrenchBreaches, soit plus du double du mois précédent. Les sites de l'Assemblée nationale et des élections législatives ont notamment été rendus inaccessibles, tandis que le réseau de laboratoires médicaux Synlab a également été piraté mardi. En parallèle, le jeu vidéo de navigation en ligne Virtual Regatta a été victime d'un vol de données personnelles dérobant adresses courriels, pseudonymes et pays d'origine entre dimanche et lundi. Les experts expliquent cette recrudescence par la persistance de failles critiques, mais surtout par l'émergence d'intelligences artificielles spécialisées qui abaissent considérablement le coût des piratages.",
-      "contexte": "La démocratisation de l'intelligence artificielle permet désormais à des attaquants moins expérimentés de mener des offensives massives et automatisées à moindre coût. Cette vulnérabilité accrue pose d'importants risques pour la protection de la vie privée et la sécurité des infrastructures publiques critiques. Pour les institutions comme pour les entreprises, le renforcement de la cybersécurité et la sécurisation des accès élémentaires deviennent une priorité urgente.",
-      "image": "https://www.franceinfo.fr/pictures/ULbjm8Egb3RS6ISwHDKkuwEHcO8/0x0:5477x3080/432x243/filters:format(jpg)/2026/12/30/6b34ddb002e07480293172.jpg"
+      "date": "2026-12-30T14:31:11+01:00",
+      "resume": "Le journaliste et animateur Alain Jérôme est mort à l'âge de 90 ans. Il était notamment connu pour avoir animé l'émission historique \"Les Dossiers de l'Écran\" de ses débuts sur l'ORTF en 1967 jusqu'à sa dernière diffusion sur Antenne 2 en 1991.",
+      "contexte": "Cette émission a marqué l'histoire de la télévision française en associant la diffusion d'un film à un débat en direct sur des sujets de société majeurs. La disparition de cette figure de l'audiovisuel public rappelle une époque pionnière du journalisme de débat à la télévision.",
+      "image": "https://www.franceinfo.fr/pictures/EaBPAtMMbxiGd1rZ3ZgmVsbiW3o/0x46:1024x622/432x243/filters:format(jpg)/2026/12/30/6b350794dce60127724946.jpg"
     },
     {
-      "titre": "\"Les humains sont tellement stupides\" : le directeur de l'intelligence artificielle de Meta s'excuse après avoir qualifié les humains d'\"attardés\"",
-      "lien": "https://www.franceinfo.fr/internet/reseaux-sociaux/facebook/les-humains-sont-tellement-stupides-le-directeur-de-l-intelligence-artificielle-de-meta-s-excuse-apres-avoir-qualifie-les-humains-d-attardes_8349773.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-30T11:47:36+01:00",
-      "resume": "Le directeur de l'intelligence artificielle au sein du groupe Meta, Alexandr Wang, a présenté des excuses publiques pour avoir tenu des propos injurieux à l'égard de l'espèce humaine. Lors d'une réunion privée organisée avec des dirigeants de start-up de la Silicon Valley à l'été 2026, il avait affirmé que les humains étaient « tellement stupides » et les avait qualifiés d'« attardés ».",
-      "contexte": "Ces déclarations interviennent au moment où les géants technologiques cherchent à rassurer l'opinion et les régulateurs sur les implications éthiques du déploiement massif de l'IA. De tels dérapages renforcent la perception d'une déconnexion d'une partie des élites de la Silicon Valley vis-à-vis des préoccupations citoyennes. Ces polémiques nuisent à l'image des entreprises technologiques qui dépendent de la confiance du public pour diffuser leurs outils.",
-      "image": "https://www.franceinfo.fr/pictures/GawKg1aB2MoAIwkjDrYlvEp94xQ/432x243/filters:format(jpg)/2026/12/14/6b1f90f5bea72968991421.jpg"
+      "titre": "\"C'est le peuple qui souffre et c'est terrible\" : à Miami, les timides critiques de la communauté cubaine après les frappes américaines sur La Havane",
+      "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/reportage-c-est-le-peuple-qui-souffre-et-c-est-terrible-a-miami-la-communaute-cubaine-divisee-apres-la-frappe-de-donald-trump-sur-la-havane_8349440.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo · franceinfo Monde · France 24",
+      "date": "2026-12-30T14:29:58+01:00",
+      "resume": "Des frappes américaines ont touché La Havane, ravivant les tensions et provoquant des réactions divergentes au sein de la communauté cubaine à Miami. Le président des États-Unis affirme être en pourparlers avec des responsables cubains, bien que ces discussions restent floues face à un régime qui ne semble pas prêt à négocier. Cette situation relance la question du soutien de la population au régime castriste, alors que l'île subit un blocus économique depuis plus de soixante ans et fait face à de graves pénuries.",
+      "contexte": "Ce regain de tension s'inscrit dans le cadre des relations historiquement conflictuelles entre Washington et Cuba, marquées par l'embargo américain et les difficultés économiques chroniques du pays. Les interventions militaires et les pressions politiques visent généralement à accentuer l'isolement du pouvoir en place, mais elles soulèvent des interrogations sur leurs répercussions humanitaires et politiques pour la population locale.",
+      "image": "https://www.franceinfo.fr/pictures/WxQfzf3W8lo8amlpC9sKGyNv3M4/0x203:3900x2396/432x243/filters:format(jpg)/2026/12/30/6b34a4937eef8800298664.jpg"
     },
     {
-      "titre": "\"On apprécie vraiment la richesse de nos différentes cuisines\" : la cuisine chinoise au patrimoine immatériel de l’Unesco",
-      "lien": "https://www.franceinfo.fr/culture/cuisine-et-gastronomie/on-apprecie-vraiment-la-richesse-de-nos-differentes-cuisines-la-cuisine-chinoise-au-patrimoine-immateriel-de-l-unesco_8349755.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde",
-      "date": "2026-12-30T11:46:26+01:00",
-      "resume": "La gastronomie chinoise a été officiellement inscrite début décembre au patrimoine culturel immatériel de l'humanité par l'Unesco. Cette distinction salue l'immense richesse ainsi que la variété des plats et des traditions culinaires régionales qui composent cette culture gastronomique millénaire.",
-      "contexte": "L'inscription par l'Unesco vise à préserver et à transmettre les savoir-faire traditionnels ancestraux tout en favorisant le dialogue entre les cultures. Pour les pays labellisés, cette reconnaissance constitue également un puissant vecteur de diplomatie culturelle et d'attractivité touristique. Elle place la cuisine chinoise aux côtés d'autres traditions culinaires emblématiques déjà reconnues mondialement.",
-      "image": "https://www.franceinfo.fr/pictures/ysihyz5WrzvO-Un3RgNxqZ8QdWE/0x56:1406x847/432x243/filters:format(jpg)/2026/12/30/6b34db65dd506807730206.png"
+      "titre": "EN DIRECT, guerre en Ukraine : un premier échange de 350 prisonniers de guerre russes et ukrainiens a eu lieu en Biélorrusie, selon Moscou",
+      "lien": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-un-premier-echange-de-350-prisonniers-de-guerre-russes-et-ukrainiens-a-eu-lieu-en-bielorrusie-selon-moscou_6825724_3210.html",
+      "source": "Le Monde",
+      "date": "2026-12-30T14:29:02+01:00",
+      "resume": "Un premier échange de 350 prisonniers de guerre russes et ukrainiens a eu lieu en Biélorussie, selon les annonces du ministère de la Défense russe. Les prisonniers russes rapatriés se trouvent actuellement en Biélorussie, tandis que 350 soldats ukrainiens ont été remis à leur tour. D'autres échanges similaires sont prévus pour atteindre un total de 700 prisonniers échangés de chaque côté.",
+      "contexte": "Les échanges de prisonniers constituent l'un des rares canaux de négociation directe et de coopération entre Moscou et Kiev depuis le début du conflit armé. Ces opérations humanitaires permettent aux deux belligérants de récupérer leurs combattants captifs tout en répondant à des accords négociés par des intermédiaires, souvent la Biélorussie.",
+      "image": "https://img.lemde.fr/2026/12/30/654/0/8640/4320/644/322/60/0/7093614_ftp-1-orah3c0bwdmz-28256a60498643cba78e1363e581bcf8-0-ace85737de9b4547b37a4cefa0107f11.jpg"
     },
     {
-      "titre": "La Russie et l'Ukraine s'attaquent mutuellement avant le début de la trêve du Nouvel An",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-capitale-ukrainienne-kiev-attaquee-quelques-heures-avant-la-treve-du-nouvel-an_8349584.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo · France 24",
-      "date": "2026-12-30T11:43:56+01:00",
-      "resume": "La Russie et l'Ukraine se sont mutuellement attaquées mercredi, à seulement quelques heures de l'entrée en vigueur de la trêve annoncée pour le Nouvel An. Une frappe ukrainienne a touché la région russe de Koursk, faisant 10 morts et 27 blessés selon les autorités locales. De leur côté, des frappes russes visant Kiev et sa région ont causé la mort d'une personne et en ont blessé deux autres. Ces tirs surviennent peu après les mises en garde du président ukrainien Volodymyr Zelensky contre une offensive russe d'envergure avant l'arrêt temporaire des combats.",
-      "contexte": "Les belligérants cherchent souvent à intensifier leurs frappes juste avant un cessez-le-feu pour maximiser leurs gains territoriaux ou envoyer un signal de force à l'adversaire. Ces attaques croisées fragilisent grandement la confiance nécessaire au respect des trêves temporaires sur le front. Elles illustrent également la vulnérabilité persistante des populations civiles et des infrastructures à l'arrière des lignes de front.",
-      "image": "https://www.franceinfo.fr/pictures/rOIFvSk3ouayV00GppViJsFKipo/0x0:1024x576/432x243/filters:format(jpg)/2026/12/30/6b34b969820e4580655293.jpg"
-    },
-    {
-      "titre": "La Turquie renonce aux S-400 russes, à l'origine d'un différend avec Washington",
-      "lien": "https://www.france24.com/fr/asie-pacifique/20261230-la-turquie-renonce-aux-s-400-russes-%C3%A0-l-origine-d-un-diff%C3%A9rend-avec-washington",
+      "titre": "Namibie : des enfants atteints de bec-de-lièvre opérés gratuitement",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-namibie-des-enfants-atteints-de-bec-de-li%C3%A8vre-op%C3%A9r%C3%A9s-gratuitement",
       "source": "France 24",
-      "date": "2026-12-30T11:33:04+01:00",
-      "resume": "La Turquie a confirmé mercredi avoir officiellement renoncé à son système de défense antiaérienne et antimissile russe S-400. L'acquisition de ce matériel en 2017 auprès de Moscou avait provoqué une crise diplomatique majeure avec les États-Unis. En guise de représailles, Washington avait sanctionné Ankara et exclu le pays du programme conjoint d'avions de chasse F-35.",
-      "contexte": "Membre stratégique de l'OTAN, la Turquie cherchait à moderniser sa défense tout en maintenant une politique étrangère autonome entre les puissances occidentales et la Russie. L'intégration de technologies russes au sein de l'alliance atlantique posait de sérieux problèmes de sécurité et d'interopérabilité pour les alliés. Cet abandon pourrait permettre à Ankara de normaliser ses relations militaires avec Washington et de tenter de réintégrer les programmes d'armement occidentaux.",
-      "image": "https://s.france24.com/media/display/c32c6906-043a-11f2-b396-59ec80bf33d0/w:1024/p:16x9/AP26364303778597.jpg"
+      "date": "2026-12-30T14:20:46+01:00",
+      "resume": "À Windhoek, en Namibie, une fondation opère gratuitement des enfants nés avec une fente labio-palatine, communément appelée bec-de-lièvre. Ces interventions médicales permettent à ces jeunes patients de grandir sans subir le rejet social souvent lié à cette malformation dans la région.",
+      "contexte": "Dans de nombreuses régions du monde en développement, l'accès aux soins chirurgicaux de base pour des malformations évitables reste très limité. Des initiatives caritatives pallient ces manques pour éviter l'exclusion des enfants touchés et améliorer durablement leur qualité de vie.",
+      "image": "https://s.france24.com/media/display/d09ed47c-0451-11f2-b08a-c96e65c7c051/w:1024/p:16x9/COUV-NAMIBIE-OPERATION-BEC-DE-LIEVRE.jpg"
     },
     {
-      "titre": "Une jeune femme meurt écrasée par une porte de parking à Nantes, les pompiers impuissants",
-      "lien": "https://www.franceinfo.fr/faits-divers/une-jeune-femme-meurt-ecrasee-par-une-porte-de-parking-a-nantes-les-pompiers-impuissants_8349758.html#xtor=RSS-3-[lestitres]",
+      "titre": "Le gardien brésilien de Santos Diogenes, est mort après un accident en mer",
+      "lien": "https://www.franceinfo.fr/sports/foot/le-gardien-bresilien-de-santos-diogenes-porte-disparu-en-mer-dans-un-accident-de-bateau-ayant-fait-trois-morts_8349683.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-30T11:29:37+01:00",
-      "resume": "Une jeune femme a perdu la vie à Nantes après s'être retrouvée écrasée par la lourde porte latérale d'un parking alors qu'elle quittait son lieu de travail. Les secours et les pompiers arrivés sur place n'ont pas pu la ranimer. Une enquête judiciaire a été ouverte pour déterminer les causes de l'accident et l'inspection du travail a été saisie.",
-      "contexte": "Les portes automatisées des parkings collectifs et professionnels sont soumises à une réglementation stricte et à des obligations de contrôle technique régulier afin d'éviter tout blocage mortel. L'enquête devra déterminer si l'accident est imputable à un dysfonctionnement des capteurs de sécurité, à un défaut de maintenance ou à un problème de conception. La saisine de l'inspection du travail intervient car l'accident s'est produit sur le lieu professionnel de la victime.",
-      "image": "https://www.franceinfo.fr/pictures/CjETSZsPQHExPICzShbf-V9eIag/0x37:875x530/432x243/filters:format(jpg)/2026/12/30/6b34dc705d9b4668046663.png"
+      "date": "2026-12-30T14:08:21+01:00",
+      "resume": "Le gardien de but brésilien du club de Santos, Diogenes, est mort des suites d'un accident en mer. Son décès a été officiellement confirmé par son club dans un communiqué publié mercredi, après l'annonce de sa disparition.",
+      "contexte": "Ce type d'accident tragique touche parfois des sportifs professionnels hors des terrains, provoquant l'émotion de leurs clubs et des supporters. Aucune précision supplémentaire n'a été apportée sur les circonstances exactes du drame.",
+      "image": "https://www.franceinfo.fr/pictures/jKhBlPeq3vwmstAb_KqoMvVhmfA/0x0:3414x1920/432x243/filters:format(jpg)/2026/12/30/6b34d03f62d85422995852.jpg"
     },
     {
-      "titre": "Cuba : à l'ONU, les États-Unis exhortés à s'abstenir de toute nouvelle attaque",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-cuba-%C3%A0-l-onu-les-%C3%A9tats-unis-exhort%C3%A9s-%C3%A0-s-abstenir-de-toute-nouvelle-attaque",
+      "titre": "Cinq choses à savoir sur Letterboxd, le réseau social plébiscité par les jeunes cinéphiles",
+      "lien": "https://www.franceinfo.fr/culture/cinema/cinq-choses-a-savoir-sur-letterboxd-le-reseau-social-plebiscite-par-les-jeunes-cinephiles_8347142.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-30T14:06:03+01:00",
+      "resume": "La plateforme Letterboxd a été rachetée pour 330 millions de dollars au début du mois de décembre par le \"New York Times\". Ce réseau social est devenu incontournable pour les jeunes cinéphiles et constitue désormais le principal foyer de buzz autour des films sur Internet.",
+      "contexte": "Le succès de Letterboxd illustre l'essor des réseaux sociaux de niche centrés sur les loisirs culturels et la prescription par les pairs. Ce rachat par un grand groupe de presse témoigne de la valeur stratégique des communautés d'utilisateurs engagés dans le domaine de la culture.",
+      "image": "https://www.franceinfo.fr/pictures/ZahBWEnhhDx_uozu9R4aB0r13Dw/0x653:7097x4645/432x243/filters:format(jpg)/2026/12/28/6b32afda56c26196197629.jpg"
+    },
+    {
+      "titre": "Un enfant de 11 ans intronisé leader spirituel bouddhiste en Mongolie",
+      "lien": "https://www.franceinfo.fr/societe/religion/un-enfant-de-11-ans-intronise-leader-spirituel-bouddhiste-en-mongolie_8349983.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-30T14:05:46+01:00",
+      "resume": "Un enfant de 11 ans, né aux États-Unis de parents mongols, a été intronisé comme la réincarnation du Bogd, la plus haute figure spirituelle du bouddhisme en Mongolie. Cette nomination a reçu la validation du dalaï lama, tandis que Pékin a exprimé son mécontentement.",
+      "contexte": "La reconnaissance des hautes figures spirituelles du bouddhisme tibétain et mongol revêt souvent une dimension géopolitique sensible. La Chine, qui exerce un contrôle strict sur les questions religieuses et les successions spirituelles sur son territoire et dans les zones d'influence, regarde généralement d'un mauvais œil les décisions prises en dehors de son aval.",
+      "image": "https://www.franceinfo.fr/pictures/ZTMEsmhhHnwJ9U1wZaSFU6lufjg/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/30/6b350179c668b033099189.png"
+    },
+    {
+      "titre": "Ukraine : la bataille souterraine, nouveau visage du front",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-ukraine-la-bataille-souterraine-nouveau-visage-du-front",
       "source": "France 24",
-      "date": "2026-12-30T11:25:46+01:00",
-      "resume": "Le Conseil de sécurité des Nations unies s'est réuni en urgence mardi après les frappes militaires menées par les États-Unis sur Cuba le 28 décembre. Lors de cette session, la communauté internationale a formellement exhorté Washington à s'abstenir de toute nouvelle opération, isolant la diplomatie américaine. Pour justifier son offensive, l'administration de Donald Trump a partagé des images de drones cubains présentés comme une menace pour la sécurité nationale, bien que les analyses n'aient révélé que des engins de fabrication sommaire. L'action de l'ONU reste toutefois entravée par le droit de veto dont disposent les États-Unis en tant que membre permanent.",
-      "contexte": "Cette confrontation ravive les tensions géopolitiques historiques entre Washington et La Havane, séparées par moins de 150 kilomètres. L'utilisation du droit de veto par les grandes puissances limite fréquemment la capacité du Conseil de sécurité à faire respecter le droit international lors d'interventions unilatérales. Cette crise fait craindre une déstabilisation régionale accrue dans les Caraïbes et complique davantage la situation économique de l'île.",
-      "image": "https://s.france24.com/media/display/eeb251a8-043a-11f2-a325-595a5dbdf734/w:1024/p:16x9/FR-20261230-110307-110412-CS.jpg"
+      "date": "2026-12-30T13:47:04+01:00",
+      "resume": "En Ukraine, les combats prennent une nouvelle tournure avec une \"bataille souterraine\" le long du front. Les soldats ukrainiens utilisent massivement des tunnels et des abris souterrains comme positions stratégiques pour mener les affrontements.",
+      "contexte": "L'enlisement du conflit et l'intensité de la supériorité aérienne et des bombardements poussent les belligérants à adapter leurs tactiques de fortification. L'utilisation de réseaux souterrains rappelle les guerres de position historiques, visant à protéger les troupes et à sécuriser des voies de ravitaillement.",
+      "image": "https://s.france24.com/media/display/5fe2907c-044a-11f2-a8f2-c96e65c7c051/w:1024/p:16x9/FR-20261230-120307-120459-CS.jpg"
     },
     {
-      "titre": "\"La génération kangourou\" : en Corée du Sud, les jeunes adultes retournent vivre chez leurs parents à cause du coût de la vie",
-      "lien": "https://www.franceinfo.fr/monde/coree-du-sud/la-generation-kangourou-en-coree-du-sud-les-jeunes-adultes-retournent-vivre-chez-leurs-parents-a-cause-du-cout-de-la-vie_8347406.html#xtor=RSS-3-[lestitres]",
+      "titre": "Face à la \"vague de cyberattaques\" en France, Sébastien Lecornu promet d'\"accélérer\" la \"sécurisation des systèmes informatiques existants de l'Etat\"",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-ampleur-et-une-intensite-sans-precedent-face-a-la-vague-de-cyberattaques-en-france-sebastien-lecornu-promet-d-accelerer-la-securisation-des-systemes-informatiques-existants-de-l-etat_8349866.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-30T11:20:23+01:00",
-      "resume": "En Corée du Sud, un nombre grandissant de jeunes adultes trentenaires sont contraints de retourner vivre au domicile de leurs parents pour faire face à la hausse du coût de la vie. Surnommés la « génération kangourou » ou les « enfants à plein temps », ces trentenaires prennent en charge l'ensemble des tâches ménagères du foyer familial en échange de la gratuité de leur hébergement.",
-      "contexte": "Le marché immobilier particulièrement onéreux à Séoul et l'inflation compliquent fortement l'accès à l'indépendance financière pour les jeunes diplômés sud-coréens. Ce phénomène reflète également la pression économique intense et le ralentissement des embauches stables dans le pays. Il s'inscrit enfin dans une crise démographique plus large, le coût de l'autonomie et du logement freinant les projets de fonder une famille.",
-      "image": "https://www.franceinfo.fr/pictures/FJ_mO7qlvL_77qLU_PiI4rg0xRM/0x247:5453x3314/432x243/filters:format(jpg)/2026/12/28/6b3297937ab59278596538.jpg"
+      "date": "2026-12-30T13:44:44+01:00",
+      "resume": "Le Premier ministre français Sébastien Lecornu a reconnu mercredi qu'une \"vague de cyberattaques\" frappe le pays. Il a annoncé sa volonté d'\"accélérer\" la sécurisation des systèmes informatiques existants de l'État, soulignant que l'intelligence artificielle permet une industrialisation des attaques informatiques.",
+      "contexte": "La recrudescence des cyberattaques étatiques ou criminelles met à l'épreuve les infrastructures critiques des nations occidentales. L'utilisation croissante de l'intelligence artificielle par les attaquants complexifie la tâche des services de cybersécurité, nécessitant des investissements continus pour protéger les données publiques.",
+      "image": "https://www.franceinfo.fr/pictures/yePBv-Oa8gFU-PqyLod6HwwdNbY/0x53:1024x629/432x243/filters:format(jpg)/2026/12/30/6b34f6ad652dc262873320.jpg"
+    },
+    {
+      "titre": "L'ancienne animatrice et productrice de France Inter Paula Jacques est morte à l'âge de 77 ans",
+      "lien": "https://www.franceinfo.fr/economie/medias/l-ancienne-animatrice-et-productrice-de-france-inter-paula-jacques-est-morte-a-l-age-de-77-ans_8349962.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-30T13:44:30+01:00",
+      "resume": "L'ancienne animatrice et productrice de France Inter Paula Jacques est morte à l'âge de 77 ans. Elle avait produit des émissions sur la station de radio publique de 1975 à 2016 et s'était également illustrée en tant que romancière, obtenant notamment le prix Femina en 1991.",
+      "contexte": "Paula Jacques a compté parmi les grandes voix du service public radiophonique, contribuant à la diffusion de la littérature et de la culture auprès du grand public. Son parcours incarne une époque faste de la radio culturelle en France.",
+      "image": "https://www.franceinfo.fr/pictures/63swtECltIGrCg4Y5l4JhyND7z8/0x0:707x398/432x243/filters:format(jpg)/2026/12/30/6b34fc237caf5524134956.jpg"
     }
   ],
   "culture": [
@@ -220,5 +238,118 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/German_rule_over_the_North_and_Baltic_Seas_%28135770289%29.jpg/960px-German_rule_over_the_North_and_Baltic_Seas_%28135770289%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     }
   ],
-  "quiz_jour": []
+  "quiz_jour": [
+    {
+      "id": "433dfc0689",
+      "date": "2026-12-30",
+      "type": "actu",
+      "question": "Quelle émission culte de la télévision le journaliste Alain Jérôme a-t-il animée de 1967 à 1991 ?",
+      "choix": [
+        "Cinq colonnes à la une",
+        "Droit de réponse",
+        "Les Dossiers de l'Écran",
+        "Apostrophes"
+      ],
+      "reponse": 2,
+      "explication": "Alain Jérôme a animé l'émission emblématique 'Les Dossiers de l'Écran' depuis ses débuts sur l'ORTF en 1967 jusqu'à sa dernière en 1991 sur Antenne 2.",
+      "lien": "https://www.franceinfo.fr/culture/tv/alain-jerome-figure-emblematique-de-l-emission-mythique-les-dossiers-de-l-ecran-est-mort-a-90-ans_8349986.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/EaBPAtMMbxiGd1rZ3ZgmVsbiW3o/0x46:1024x622/432x243/filters:format(jpg)/2026/12/30/6b350794dce60127724946.jpg"
+    },
+    {
+      "id": "a856707db3",
+      "date": "2026-12-30",
+      "type": "actu",
+      "question": "Dans quel pays s'est déroulé un échange de 350 prisonniers de guerre entre la Russie et l'Ukraine ?",
+      "choix": [
+        "En Turquie",
+        "En Pologne",
+        "En Hongrie",
+        "En Biélorussie"
+      ],
+      "reponse": 3,
+      "explication": "Selon le ministère russe de la Défense, le premier échange de 350 prisonniers de chaque côté a été organisé en Biélorussie.",
+      "lien": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-un-premier-echange-de-350-prisonniers-de-guerre-russes-et-ukrainiens-a-eu-lieu-en-bielorrusie-selon-moscou_6825724_3210.html",
+      "image": "https://img.lemde.fr/2026/12/30/654/0/8640/4320/644/322/60/0/7093614_ftp-1-orah3c0bwdmz-28256a60498643cba78e1363e581bcf8-0-ace85737de9b4547b37a4cefa0107f11.jpg"
+    },
+    {
+      "id": "b613c57b13",
+      "date": "2026-12-30",
+      "type": "actu",
+      "question": "Quel groupe de presse américain a racheté le réseau social pour cinéphiles Letterboxd pour 330 millions de dollars ?",
+      "choix": [
+        "The Wall Street Journal",
+        "The New York Times",
+        "The Washington Post",
+        "Los Angeles Times"
+      ],
+      "reponse": 1,
+      "explication": "La plateforme de critiques et d'échanges cinématographiques Letterboxd a été rachetée par le 'New York Times' au début du mois de décembre.",
+      "lien": "https://www.franceinfo.fr/culture/cinema/cinq-choses-a-savoir-sur-letterboxd-le-reseau-social-plebiscite-par-les-jeunes-cinephiles_8347142.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/ZahBWEnhhDx_uozu9R4aB0r13Dw/0x653:7097x4645/432x243/filters:format(jpg)/2026/12/28/6b32afda56c26196197629.jpg"
+    },
+    {
+      "id": "9c75915126",
+      "date": "2026-12-30",
+      "type": "actu",
+      "question": "Quel titre spirituel suprême a été attribué en Mongolie à un enfant âgé de 11 ans ?",
+      "choix": [
+        "Le Panchen-lama",
+        "Le Bogd",
+        "Le Dalaï-lama",
+        "Le Karmapa"
+      ],
+      "reponse": 1,
+      "explication": "L'enfant de 11 ans a été intronisé comme la réincarnation du Bogd, la plus haute autorité spirituelle du bouddhisme en Mongolie.",
+      "lien": "https://www.franceinfo.fr/societe/religion/un-enfant-de-11-ans-intronise-leader-spirituel-bouddhiste-en-mongolie_8349983.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/ZTMEsmhhHnwJ9U1wZaSFU6lufjg/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/30/6b350179c668b033099189.png"
+    },
+    {
+      "id": "4a0358d4f0",
+      "date": "2026-12-30",
+      "type": "actu",
+      "question": "Quel prix littéraire l'animatrice de radio Paula Jacques avait-elle obtenu en 1991 pour son travail de romancière ?",
+      "choix": [
+        "Le prix Médicis",
+        "Le prix Renaudot",
+        "Le prix Femina",
+        "Le prix Goncourt"
+      ],
+      "reponse": 2,
+      "explication": "En parallèle de sa longue carrière sur France Inter, Paula Jacques s'est illustrée comme autrice et a remporté le prix Femina en 1991.",
+      "lien": "https://www.franceinfo.fr/economie/medias/l-ancienne-animatrice-et-productrice-de-france-inter-paula-jacques-est-morte-a-l-age-de-77-ans_8349962.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/63swtECltIGrCg4Y5l4JhyND7z8/0x0:707x398/432x243/filters:format(jpg)/2026/12/30/6b34fc237caf5524134956.jpg"
+    },
+    {
+      "id": "73ab7f5f47",
+      "date": "2026-12-30",
+      "type": "culture",
+      "question": "À quelle région du monde le courant littéraire du « réalisme magique » est-il principalement associé au XXe siècle ?",
+      "choix": [
+        "L'Europe centrale",
+        "L'Afrique du Nord",
+        "L'Amérique latine",
+        "L'Asie du Sud-Est"
+      ],
+      "reponse": 2,
+      "explication": "Le réalisme magique est un mouvement littéraire du XXe siècle particulièrement associé aux auteurs latino-américains, dont Gabriel García Márquez est l'une des figures majeures.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "d4babf5a6a",
+      "date": "2026-12-30",
+      "type": "culture",
+      "question": "Autour de quelles mers opéraient principalement les villes marchandes de la Hanse germanique au Moyen Âge ?",
+      "choix": [
+        "La mer Baltique et la mer du Nord",
+        "La Manche et la mer d'Irlande",
+        "La mer Méditerranée et la mer Noire",
+        "La mer Égée et la mer Adriatique"
+      ],
+      "reponse": 0,
+      "explication": "La Hanse était une puissante ligue marchande regroupant des cités situées essentiellement autour de la mer Baltique et de la mer du Nord.",
+      "lien": "",
+      "image": ""
+    }
+  ]
 }
