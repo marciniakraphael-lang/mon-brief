@@ -1,10 +1,224 @@
 {
   "date": "2026-12-31",
-  "mode": "evening",
-  "updated": "2026-12-31T00:20:45.272330+01:00",
-  "deja_presente": [],
-  "depuis_hier": [],
-  "aujourdhui": [],
-  "culture": [],
+  "mode": "morning",
+  "updated": "2026-12-31T12:21:08.967383+01:00",
+  "deja_presente": [
+    {
+      "titre": "Cyberattaques : 449 incidents recensés par le site FrenchBreaches en décembre, plus du double par rapport à novembre",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/cyberattaques-449-incidents-recenses-par-le-site-frenchbreaches-en-decembre-plus-du-double-par-rapport-a-novembre_8349764.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-30T11:51:22+01:00",
+      "resume": "Une vague d'attaques informatiques d'une ampleur inédite frappe de nombreuses structures en cette fin d'année, avec 449 incidents recensés en décembre par la plateforme FrenchBreaches, soit plus du double du mois précédent. Les sites de l'Assemblée nationale et des élections législatives ont notamment été rendus inaccessibles, tandis que le réseau de laboratoires médicaux Synlab a également été piraté mardi. En parallèle, le jeu vidéo de navigation en ligne Virtual Regatta a été victime d'un vol de données personnelles dérobant adresses courriels, pseudonymes et pays d'origine entre dimanche et lundi. Les experts expliquent cette recrudescence par la persistance de failles critiques, mais surtout par l'émergence d'intelligences artificielles spécialisées qui abaissent considérablement le coût des piratages.",
+      "contexte": "La démocratisation de l'intelligence artificielle permet désormais à des attaquants moins expérimentés de mener des offensives massives et automatisées à moindre coût. Cette vulnérabilité accrue pose d'importants risques pour la protection de la vie privée et la sécurité des infrastructures publiques critiques. Pour les institutions comme pour les entreprises, le renforcement de la cybersécurité et la sécurisation des accès élémentaires deviennent une priorité urgente.",
+      "image": "https://www.franceinfo.fr/pictures/ULbjm8Egb3RS6ISwHDKkuwEHcO8/0x0:5477x3080/432x243/filters:format(jpg)/2026/12/30/6b34ddb002e07480293172.jpg"
+    },
+    {
+      "titre": "\"Les humains sont tellement stupides\" : le directeur de l'intelligence artificielle de Meta s'excuse après avoir qualifié les humains d'\"attardés\"",
+      "lien": "https://www.franceinfo.fr/internet/reseaux-sociaux/facebook/les-humains-sont-tellement-stupides-le-directeur-de-l-intelligence-artificielle-de-meta-s-excuse-apres-avoir-qualifie-les-humains-d-attardes_8349773.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-30T11:47:36+01:00",
+      "resume": "Le directeur de l'intelligence artificielle au sein du groupe Meta, Alexandr Wang, a présenté des excuses publiques pour avoir tenu des propos injurieux à l'égard de l'espèce humaine. Lors d'une réunion privée organisée avec des dirigeants de start-up de la Silicon Valley à l'été 2026, il avait affirmé que les humains étaient « tellement stupides » et les avait qualifiés d'« attardés ».",
+      "contexte": "Ces déclarations interviennent au moment où les géants technologiques cherchent à rassurer l'opinion et les régulateurs sur les implications éthiques du déploiement massif de l'IA. De tels dérapages renforcent la perception d'une déconnexion d'une partie des élites de la Silicon Valley vis-à-vis des préoccupations citoyennes. Ces polémiques nuisent à l'image des entreprises technologiques qui dépendent de la confiance du public pour diffuser leurs outils.",
+      "image": "https://www.franceinfo.fr/pictures/GawKg1aB2MoAIwkjDrYlvEp94xQ/432x243/filters:format(jpg)/2026/12/14/6b1f90f5bea72968991421.jpg"
+    },
+    {
+      "titre": "\"On apprécie vraiment la richesse de nos différentes cuisines\" : la cuisine chinoise au patrimoine immatériel de l’Unesco",
+      "lien": "https://www.franceinfo.fr/culture/cuisine-et-gastronomie/on-apprecie-vraiment-la-richesse-de-nos-differentes-cuisines-la-cuisine-chinoise-au-patrimoine-immateriel-de-l-unesco_8349755.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-30T11:46:26+01:00",
+      "resume": "La gastronomie chinoise a été officiellement inscrite début décembre au patrimoine culturel immatériel de l'humanité par l'Unesco. Cette distinction salue l'immense richesse ainsi que la variété des plats et des traditions culinaires régionales qui composent cette culture gastronomique millénaire.",
+      "contexte": "L'inscription par l'Unesco vise à préserver et à transmettre les savoir-faire traditionnels ancestraux tout en favorisant le dialogue entre les cultures. Pour les pays labellisés, cette reconnaissance constitue également un puissant vecteur de diplomatie culturelle et d'attractivité touristique. Elle place la cuisine chinoise aux côtés d'autres traditions culinaires emblématiques déjà reconnues mondialement.",
+      "image": "https://www.franceinfo.fr/pictures/ysihyz5WrzvO-Un3RgNxqZ8QdWE/0x56:1406x847/432x243/filters:format(jpg)/2026/12/30/6b34db65dd506807730206.png"
+    },
+    {
+      "titre": "La Russie et l'Ukraine s'attaquent mutuellement avant le début de la trêve du Nouvel An",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-capitale-ukrainienne-kiev-attaquee-quelques-heures-avant-la-treve-du-nouvel-an_8349584.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo · France 24",
+      "date": "2026-12-30T11:43:56+01:00",
+      "resume": "La Russie et l'Ukraine se sont mutuellement attaquées mercredi, à seulement quelques heures de l'entrée en vigueur de la trêve annoncée pour le Nouvel An. Une frappe ukrainienne a touché la région russe de Koursk, faisant 10 morts et 27 blessés selon les autorités locales. De leur côté, des frappes russes visant Kiev et sa région ont causé la mort d'une personne et en ont blessé deux autres. Ces tirs surviennent peu après les mises en garde du président ukrainien Volodymyr Zelensky contre une offensive russe d'envergure avant l'arrêt temporaire des combats.",
+      "contexte": "Les belligérants cherchent souvent à intensifier leurs frappes juste avant un cessez-le-feu pour maximiser leurs gains territoriaux ou envoyer un signal de force à l'adversaire. Ces attaques croisées fragilisent grandement la confiance nécessaire au respect des trêves temporaires sur le front. Elles illustrent également la vulnérabilité persistante des populations civiles et des infrastructures à l'arrière des lignes de front.",
+      "image": "https://www.franceinfo.fr/pictures/rOIFvSk3ouayV00GppViJsFKipo/0x0:1024x576/432x243/filters:format(jpg)/2026/12/30/6b34b969820e4580655293.jpg"
+    },
+    {
+      "titre": "La Turquie renonce aux S-400 russes, à l'origine d'un différend avec Washington",
+      "lien": "https://www.france24.com/fr/asie-pacifique/20261230-la-turquie-renonce-aux-s-400-russes-%C3%A0-l-origine-d-un-diff%C3%A9rend-avec-washington",
+      "source": "France 24",
+      "date": "2026-12-30T11:33:04+01:00",
+      "resume": "La Turquie a confirmé mercredi avoir officiellement renoncé à son système de défense antiaérienne et antimissile russe S-400. L'acquisition de ce matériel en 2017 auprès de Moscou avait provoqué une crise diplomatique majeure avec les États-Unis. En guise de représailles, Washington avait sanctionné Ankara et exclu le pays du programme conjoint d'avions de chasse F-35.",
+      "contexte": "Membre stratégique de l'OTAN, la Turquie cherchait à moderniser sa défense tout en maintenant une politique étrangère autonome entre les puissances occidentales et la Russie. L'intégration de technologies russes au sein de l'alliance atlantique posait de sérieux problèmes de sécurité et d'interopérabilité pour les alliés. Cet abandon pourrait permettre à Ankara de normaliser ses relations militaires avec Washington et de tenter de réintégrer les programmes d'armement occidentaux.",
+      "image": "https://s.france24.com/media/display/c32c6906-043a-11f2-b396-59ec80bf33d0/w:1024/p:16x9/AP26364303778597.jpg"
+    },
+    {
+      "titre": "Une jeune femme meurt écrasée par une porte de parking à Nantes, les pompiers impuissants",
+      "lien": "https://www.franceinfo.fr/faits-divers/une-jeune-femme-meurt-ecrasee-par-une-porte-de-parking-a-nantes-les-pompiers-impuissants_8349758.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-30T11:29:37+01:00",
+      "resume": "Une jeune femme a perdu la vie à Nantes après s'être retrouvée écrasée par la lourde porte latérale d'un parking alors qu'elle quittait son lieu de travail. Les secours et les pompiers arrivés sur place n'ont pas pu la ranimer. Une enquête judiciaire a été ouverte pour déterminer les causes de l'accident et l'inspection du travail a été saisie.",
+      "contexte": "Les portes automatisées des parkings collectifs et professionnels sont soumises à une réglementation stricte et à des obligations de contrôle technique régulier afin d'éviter tout blocage mortel. L'enquête devra déterminer si l'accident est imputable à un dysfonctionnement des capteurs de sécurité, à un défaut de maintenance ou à un problème de conception. La saisine de l'inspection du travail intervient car l'accident s'est produit sur le lieu professionnel de la victime.",
+      "image": "https://www.franceinfo.fr/pictures/CjETSZsPQHExPICzShbf-V9eIag/0x37:875x530/432x243/filters:format(jpg)/2026/12/30/6b34dc705d9b4668046663.png"
+    },
+    {
+      "titre": "Cuba : à l'ONU, les États-Unis exhortés à s'abstenir de toute nouvelle attaque",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-cuba-%C3%A0-l-onu-les-%C3%A9tats-unis-exhort%C3%A9s-%C3%A0-s-abstenir-de-toute-nouvelle-attaque",
+      "source": "France 24",
+      "date": "2026-12-30T11:25:46+01:00",
+      "resume": "Le Conseil de sécurité des Nations unies s'est réuni en urgence mardi après les frappes militaires menées par les États-Unis sur Cuba le 28 décembre. Lors de cette session, la communauté internationale a formellement exhorté Washington à s'abstenir de toute nouvelle opération, isolant la diplomatie américaine. Pour justifier son offensive, l'administration de Donald Trump a partagé des images de drones cubains présentés comme une menace pour la sécurité nationale, bien que les analyses n'aient révélé que des engins de fabrication sommaire. L'action de l'ONU reste toutefois entravée par le droit de veto dont disposent les États-Unis en tant que membre permanent.",
+      "contexte": "Cette confrontation ravive les tensions géopolitiques historiques entre Washington et La Havane, séparées par moins de 150 kilomètres. L'utilisation du droit de veto par les grandes puissances limite fréquemment la capacité du Conseil de sécurité à faire respecter le droit international lors d'interventions unilatérales. Cette crise fait craindre une déstabilisation régionale accrue dans les Caraïbes et complique davantage la situation économique de l'île.",
+      "image": "https://s.france24.com/media/display/eeb251a8-043a-11f2-a325-595a5dbdf734/w:1024/p:16x9/FR-20261230-110307-110412-CS.jpg"
+    },
+    {
+      "titre": "\"La génération kangourou\" : en Corée du Sud, les jeunes adultes retournent vivre chez leurs parents à cause du coût de la vie",
+      "lien": "https://www.franceinfo.fr/monde/coree-du-sud/la-generation-kangourou-en-coree-du-sud-les-jeunes-adultes-retournent-vivre-chez-leurs-parents-a-cause-du-cout-de-la-vie_8347406.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-30T11:20:23+01:00",
+      "resume": "En Corée du Sud, un nombre grandissant de jeunes adultes trentenaires sont contraints de retourner vivre au domicile de leurs parents pour faire face à la hausse du coût de la vie. Surnommés la « génération kangourou » ou les « enfants à plein temps », ces trentenaires prennent en charge l'ensemble des tâches ménagères du foyer familial en échange de la gratuité de leur hébergement.",
+      "contexte": "Le marché immobilier particulièrement onéreux à Séoul et l'inflation compliquent fortement l'accès à l'indépendance financière pour les jeunes diplômés sud-coréens. Ce phénomène reflète également la pression économique intense et le ralentissement des embauches stables dans le pays. Il s'inscrit enfin dans une crise démographique plus large, le coût de l'autonomie et du logement freinant les projets de fonder une famille.",
+      "image": "https://www.franceinfo.fr/pictures/FJ_mO7qlvL_77qLU_PiI4rg0xRM/0x247:5453x3314/432x243/filters:format(jpg)/2026/12/28/6b3297937ab59278596538.jpg"
+    }
+  ],
+  "depuis_hier": [
+    {
+      "titre": "Sabrina Roubache, ministre déléguée chargée de l’apprentissage, a présenté sa démission ; vers un remaniement du gouvernement au cours des prochaines semaines",
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/30/sabrina-roubache-ministre-deleguee-chargee-de-l-apprentissage-a-presente-sa-demission_6826644_823448.html",
+      "source": "Le Monde",
+      "date": "2026-12-30T23:15:19+01:00",
+      "resume": "Sabrina Roubache, ministre déléguée chargée de l'apprentissage, a officiellement présenté sa démission du gouvernement. Dans sa lettre de départ adressée au président de la République, elle a remercié le chef de l'État pour sa confiance et a indiqué souhaiter retourner à la vie civile, à la gestion d'entreprise et à sa vie de famille. Ce départ ouvre la voie à un remaniement gouvernemental attendu au cours des prochaines semaines.",
+      "contexte": "Le départ d'un ministre précède couramment des ajustements d'équipe pour redonner un cap politique à l'exécutif ou pourvoir des postes vacants. Ces remaniements permettent au président et au Premier ministre de rééquilibrer les forces politiques au sein de la coalition gouvernementale. La démission de Sabrina Roubache intervient alors que le gouvernement doit affronter des échéances législatives et budgétaires complexes.",
+      "image": "https://img.lemde.fr/2026/12/30/52/0/3242/1621/644/322/60/0/27f7724_ftp-1-kxvcja1pvm8g-afp-e3p66g3.jpg"
+    },
+    {
+      "titre": "Les Mahamid fuient le Niger alors que l'échéance d'expulsion approche",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261230-les-mahamid-expuls%C3%A9s-fuient-le-niger-alors-que-les-fronti%C3%A8res-se-ferment-et-que-l-%C3%A9ch%C3%A9ance-approche",
+      "source": "France 24",
+      "date": "2026-12-30T22:20:23+01:00",
+      "resume": "Des dizaines de milliers de membres de la communauté arabe des Mahamid fuient actuellement le Niger avant la date butoir du 31 décembre fixée pour leur expulsion par les autorités militaires. Cette minorité fait l'objet d'une violente répression de la part du régime en place. Les militaires au pouvoir accusent notamment cette population de soutenir les groupes jihadistes actifs dans la région.",
+      "contexte": "Le Niger est dirigé par une junte militaire depuis un coup d'État récent, dans un contexte d'insécurité permanente lié aux insurrections armées au Sahel. Les régimes militaires de la région justifient fréquemment le durcissement de leurs mesures par la lutte contre le terrorisme, ce qui accroît souvent les tensions envers certaines minorités nomades ou frontalières. Cette vague de départs massifs risque d'aggraver la crise humanitaire dans les pays voisins accueillant ces réfugiés.",
+      "image": "https://s.france24.com/media/display/192adddc-0496-11f2-ba84-59ec80bf33d0/w:1024/p:16x9/capture-ed304c3b-1.png"
+    },
+    {
+      "titre": "Cyberattaques : la France à la merci des pirates ?",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261230-cyberattaques-la-france-%C3%A0-la-merci-des-pirates",
+      "source": "France 24 · franceinfo",
+      "date": "2026-12-30T21:54:23+01:00",
+      "resume": "Les sites internet de l'Assemblée nationale et des élections législatives ont été victimes d'une cyberattaque par défaçage, survenue après des incidents similaires touchant le cadastre et le ministère de l'Intérieur. Le Premier ministre Sébastien Lecornu a dénoncé une vague de piratages d'une ampleur et d'une intensité inédites ciblant les institutions françaises. Si l'attaque contre le site de l'Assemblée n'emporte généralement pas de conséquences directes pour les internautes, les spécialistes avertissent qu'elle peut parfois dissimuler une intrusion plus profonde.",
+      "contexte": "Le défaçage d'un site institutionnel consiste à modifier son apparence publique afin de délivrer un message politique, de tester des failles de sécurité ou de déstabiliser l'image d'un État. Les infrastructures publiques font face à une recrudescence d'actions menées par des groupes de hacktivistes ou des acteurs étatiques dans un climat géopolitique tendu. Cet événement met en lumière la nécessité d'un renforcement continu des protocoles de cybersécurité pour protéger les services essentiels et les données sensibles.",
+      "image": "https://s.france24.com/media/display/6f58d3dc-0502-11f2-8114-59ec80bf33d0/w:1024/p:16x9/capture-c53e4b33.jpg"
+    },
+    {
+      "titre": "La tempête Eric est \"à prendre au sérieux\", prévient Predict Services, la filiale \"risques\" de Météo-France",
+      "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/la-tempete-eric-est-a-prendre-au-serieux-previent-predict-services-la-filiale-risques-de-meteo-france_8350514.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-30T21:44:27+01:00",
+      "resume": "La tempête Eric menace la France avec des rafales de vent pouvant atteindre 130 km/h, selon les prévisions de Predict Services, filiale de Météo-France. En conséquence, la SNCF a annoncé la suspension totale de la circulation des trains en Normandie pour la journée de vendredi. Des perturbations notables du trafic ferroviaire sont également prévues dans plusieurs autres régions, notamment en Bourgogne et dans les Pays de la Loire.",
+      "contexte": "Ces mesures d'interruption préventive visent généralement à garantir la sécurité des voyageurs et à éviter le blocage de rames sur les voies face aux risques de chutes d'arbres ou de rupture de caténaires. Lors du passage de dépressions hivernales intenses, les transports et les réseaux électriques subissent régulièrement d'importantes dégradations. Les autorités appellent habituellement les usagers à la vigilance et à différer leurs déplacements non indispensables.",
+      "image": "https://www.franceinfo.fr/pictures/E8Z7vrlYP8Yj1b_en0vycBfEedk/0x0:4739x2665/432x243/filters:format(jpg)/2026/12/30/6b356d22c3b57019483165.jpg"
+    },
+    {
+      "titre": "🔴 L'essentiel du budget de l'État pour 2027 validé par le Conseil constitutionnel",
+      "lien": "https://www.france24.com/fr/france/20261230-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027-valid%C3%A9-par-le-conseil-constitutionnel?utm_slink=f24.my%2FCMvP",
+      "source": "France 24",
+      "date": "2026-12-30T19:40:02+01:00",
+      "resume": "Le Conseil constitutionnel a validé l'essentiel du budget de l'État pour l'année 2027. Cette décision des Sages autorise l'application des principales mesures financières prévues par le texte gouvernemental. Les motifs détaillés ou les éventuelles censures partielles n'ont pas été précisés dans l'annonce immédiate.",
+      "contexte": "Le contrôle de conformité par le Conseil constitutionnel représente la dernière étape juridique avant la promulgation officielle de la loi de finances par le président de la République. Il garantit que les prélèvements et les dépenses respectent les principes fondamentaux du droit français. La validation budgétaire permet d'assurer la continuité financière des services publics de l'État dès le 1er janvier.",
+      "image": ""
+    }
+  ],
+  "aujourdhui": [
+    {
+      "titre": "La Russie et l'Ukraine ont procédé à un nouvel échange de 350 prisonniers de guerre de chaque camp",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-dit-avoir-de-nouveau-echange-avec-l-ukraine-350-prisonniers-de-guerre-de-chaque-camp_8351165.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-31T12:20:05+01:00",
+      "resume": "La Russie et l'Ukraine ont procédé à un nouvel échange de prisonniers impliquant 350 soldats de chaque camp. Cette opération fait suite à une première libération intervenue mercredi entre les deux belligérants. Au total, 700 militaires russes et ukrainiens ont ainsi pu regagner leur pays au cours de cette même semaine.",
+      "contexte": "Malgré l'intensité des combats et l'absence de négociations de paix globales, les échanges de prisonniers constituent l'un des rares canaux diplomatiques encore fonctionnels entre Moscou et Kiev. Ces opérations sont souvent facilitées par des médiations internationales, comme celles des Émirats arabes unis ou de la Turquie. Elles permettent de soulager l'opinion publique des deux côtés en offrant des retours attendus par les familles des combattants.",
+      "image": "https://www.franceinfo.fr/pictures/TiZH_lay3GBjpH5AzMejW_kzYB4/0x275:3000x1963/432x243/filters:format(jpg)/2026/12/31/6b363a4f5eaa8764476826.jpg"
+    },
+    {
+      "titre": "L'Iran se dit \"prêt\" à toute éventuelle reprise de la guerre par les Etats-Unis",
+      "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/l-iran-se-dit-pret-a-toute-eventuelle-reprise-de-la-guerre-par-les-etats-unis_8351207.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-31T12:14:54+01:00",
+      "resume": "L'Iran a affirmé être prêt à faire face à une reprise éventuelle des hostilités militaires avec les États-Unis. Cette déclaration survient alors que des médias américains ont rapporté la tenue d'une réunion stratégique du président américain avec ses conseillers dans sa résidence de Mar-a-Lago, en Floride. Selon ces informations, aucune décision définitive n'aurait encore été arrêtée par Washington.",
+      "contexte": "Les tensions entre Washington et Téhéran demeurent très vives, alimentées par le programme nucléaire iranien et les conflits régionaux au Moyen-Orient. Une action militaire directe des États-Unis entraînerait un risque élevé d'embrasement régional susceptible d'affecter le trafic maritime dans le détroit d'Ormuz et les approvisionnements pétroliers mondiaux. Les déclarations publiques fermes de l'Iran visent souvent à dissuader une offensive en démontrant une posture de fermeté militaire.",
+      "image": "https://www.franceinfo.fr/pictures/ke2HFSBp4ErN2XNyXirOrGMdxNM/0x856:8192x5464/432x243/filters:format(jpg)/2026/12/31/6b36392082605118413008.jpg"
+    },
+    {
+      "titre": "Le créateur de \"Wallace et Gromit\" parmi les personnalités distinguées par le roi Charles III d'Angleterre",
+      "lien": "https://www.franceinfo.fr/culture/cinema/films-animation/le-createur-de-wallace-et-gromit-parmi-les-personnalites-distinguees-par-le-roi-charles-iii-d-angleterre_8351177.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-31T12:02:36+01:00",
+      "resume": "Le réalisateur Nick Park, créateur des célèbres personnages animés Wallace et Gromit, a été distingué par le roi Charles III d'Angleterre. À l'âge de 68 ans, le maître du cinéma en stop motion a été adoubé pour l'ensemble de sa carrière artistique et pour son engagement dans des œuvres caritatives.",
+      "contexte": "Les distinctions honorifiques accordées par la monarchie britannique à l'occasion du Nouvel An célèbrent traditionnellement les personnalités ayant marqué le rayonnement culturel ou l'engagement civique du pays. Nick Park est une figure majeure de l'animation mondiale, plusieurs fois récompensé aux Oscars pour ses films en pâte à modeler. L'élévation au titre de chevalier consacre la reconnaissance officielle de son impact sur le patrimoine culturel britannique.",
+      "image": "https://www.franceinfo.fr/pictures/-VnCK374jmKEUWYOemQXx6iz10s/0x114:3000x1802/432x243/filters:format(jpg)/2026/12/31/6b36333cd1cca476191286.jpg"
+    },
+    {
+      "titre": "En 2026, les températures ont été plus élevées que la moyenne pendant 310 jours dans l'Hexagone",
+      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/info-franceinfo-en-2026-les-temperatures-ont-ete-plus-elevees-que-la-moyenne-pendant-310-jours-dans-l-hexagone_8346851.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-31T12:01:26+01:00",
+      "resume": "L'année 2026 s'impose comme la plus chaude jamais observée en France depuis le lancement des relevés météorologiques en 1900, selon les données publiées par Météo-France. La température moyenne annuelle dans l'Hexagone a atteint environ 15 °C. Les valeurs thermiques ont dépassé les normales de saison pendant 310 jours au cours de l'année.",
+      "contexte": "Ce bilan record s'inscrit dans la tendance globale du réchauffement climatique causé par les émissions de gaz à effet de serre d'origine humaine. La multiplication des anomalies de température pèse lourdement sur la gestion de la ressource en eau, l'agriculture et les écosystèmes forestiers. Il souligne l'urgence pour les pouvoirs publics d'accélérer les stratégies d'adaptation et de transition écologique face à des étés et des hivers de plus en plus doux.",
+      "image": "https://www.franceinfo.fr/pictures/xuGfnGNT1aAlaDWKf0UdKkBZUNo/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/29/6b336ffe8cb55014456621.png"
+    },
+    {
+      "titre": "Au Maroc, la démission de l’archevêque de Rabat assombrit l’image de l’Eglise catholique",
+      "lien": "https://www.lemonde.fr/afrique/article/2026/12/31/au-maroc-la-demission-de-l-archeveque-de-rabat-assombrit-l-image-de-l-eglise-catholique_6826971_3212.html",
+      "source": "Le Monde",
+      "date": "2026-12-31T12:00:06+01:00",
+      "resume": "Le cardinal espagnol Cristobal Lopez Romero, archevêque de Rabat, a présenté sa démission après avoir été visé par des accusations d'agressions sexuelles émanant de cinq femmes. Le Vatican a officialisé l'acceptation de son départ par le Saint-Siège le mercredi 30 décembre. C'est la toute première fois qu'un archevêque en fonction au Maroc quitte ses fonctions religieuses pour un tel motif.",
+      "contexte": "L'Église catholique est confrontée depuis plusieurs décennies à des révélations répétées d'abus sexuels impliquant des membres de sa hiérarchie à travers le monde. Le pape et la curie romaine ont durci les règles canoniques pour lever les immunités et sanctionner les prélats mis en cause. Cette démission porte un coup dur à la réputation de la petite communauté catholique marocaine, traditionnellement engagée dans le dialogue interreligieux.",
+      "image": "https://img.lemde.fr/2026/12/30/406/0/4874/2437/644/322/60/0/12ad402_ftp-1-l9zjkgcfoxsu-afp-e3mw4cx.jpg"
+    },
+    {
+      "titre": "En Bulgarie, la bataille pour les archives de la police secrète communiste",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/billet-retour/20261231-en-bulgarie-la-bataille-pour-les-archives-de-la-police-secr%C3%A8te-communiste-comdos-radev",
+      "source": "France 24",
+      "date": "2026-12-31T11:50:57+01:00",
+      "resume": "Le gouvernement bulgare a déposé un projet de loi prévoyant la fermeture de la Comdos, la commission chargée de préserver les archives et d'exposer les liens d'anciens collaborateurs avec la police secrète communiste. Les autorités en place estiment que cette institution n'est désormais plus utile plusieurs décennies après la transition démocratique. En réaction, les milieux pro-européens de Sofia s'inquiètent d'un risque d'oubli des crimes d'État et d'un recul démocratique du pays.",
+      "contexte": "La gestion de la mémoire de la période soviétique demeure un sujet de discorde politique profond dans plusieurs pays d'Europe de l'Est. La fermeture d'organismes de transparence sur le passé autoritaire est perçue par ses détracteurs comme une tentative de réhabiliter d'anciens réseaux d'influence ou de limiter le travail des historiens. Le débat illustre les tiraillements entre forces réformatrices tournées vers l'Union européenne et factions conservatrices ou nostalgiques de l'ancien régime.",
+      "image": "https://s.france24.com/media/display/eb814b3a-0375-11f2-8d74-59ec80bf33d0/w:1024/p:16x9/billet-retour-FR-2.png"
+    },
+    {
+      "titre": "Le syndicat Samu-Urgences de France appelle à la grève à partir du 4 janvier pour obtenir plus de moyens",
+      "lien": "https://www.franceinfo.fr/sante/hopital/urgences-et-samu/le-syndicat-samu-urgences-de-france-appelle-les-urgentistes-a-la-greve-a-partir-du-4-janvier-pour-obtenir-plus-de-moyens_8351060.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-31T11:44:19+01:00",
+      "resume": "Le syndicat Samu-Urgences de France a lancé un appel à la grève nationale à compter du 4 janvier afin de réclamer des moyens supplémentaires pour l'hôpital. L'organisation professionnelle dénonce l'absence de réponses du gouvernement face à une situation qualifiée de crise de trop. Elle alerte sur le fait que la qualité, la continuité ainsi que la sécurité des soins aux patients se trouvent directement menacées.",
+      "contexte": "Les services d'urgences hospitaliers subissent une surcharge chronique liée au manque de personnel soignant, à la fermeture de lits et à la baisse de disponibilité de la médecine de ville. Lors des périodes hivernales, les épidémies saisonnières accentuent régulièrement ces tensions sur le système de santé. Les mouvements de grève dans ce secteur s'accompagnent généralement d'assignations pour assurer un service minimum obligatoire.",
+      "image": "https://www.franceinfo.fr/pictures/bul3-LRcxqOLtN4quk_dG0dC3qM/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/31/6b362c6733f45102567662.jpg"
+    },
+    {
+      "titre": "Frappes américaines à Cuba : les Etats-Unis suggèrent à leurs ressortissants de quitter l'île",
+      "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-d-envisager-de-quitter-l-ile_8350964.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-31T11:43:33+01:00",
+      "resume": "À la suite de frappes américaines signalées à Cuba, l'ambassade des États-Unis a formellement recommandé à ses ressortissants de planifier leur départ de l'île. Le message diffusé sur le réseau social X invite les citoyens américains à envisager de quitter le territoire sans délai. Aucun bilan précis ni détail complémentaire sur les cibles touchées n'a été fourni dans la communication consulaire.",
+      "contexte": "Une action militaire directe sur le sol cubain constitue une rupture diplomatique et sécuritaire majeure dans les relations entre Washington et La Havane, historiquement antagonistes mais engagées dans des canaux de coexistence précaire. Ce type de consigne d'évacuation est généralement émis en urgence lorsque des risques de représailles ou de troubles graves mettent en danger la sécurité des ressortissants étrangers. Cet événement risque de provoquer une crise internationale aiguë dans l'ensemble de la région caraïbe.",
+      "image": "https://www.franceinfo.fr/pictures/SC1-Up0xzS88ZtaNm1a7a3J9z8g/0x466:4478x2985/432x243/filters:format(jpg)/2026/12/31/6b36039d20e5a239758982.jpg"
+    }
+  ],
+  "culture": [
+    {
+      "theme": "technologie",
+      "titre": "La technologie Bluetooth",
+      "texte": "Le Bluetooth est une technologie de communication sans fil à courte portée qui relie des appareils électroniques entre eux. Développée dans les années 1990, elle tire son nom insolite du roi scandinave Harald à la dent bleue, réputé pour avoir unifié des tribus rivales. Ce système utilise des ondes radio à haute fréquence et saute continuellement d'un canal à l'autre pour limiter les interférences. Aujourd'hui, il équipe des milliards d'objets du quotidien comme les casques audio, les claviers ou les montres connectées. En standardisant la connexion de proximité, le Bluetooth a libéré nos usages d'une multitude de câbles encombrants.",
+      "a_retenir": "Inspiré d'un roi viking unificateur, le Bluetooth permet à des appareils voisins de communiquer sans fil grâce à des ondes radio sécurisées.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Bluetooth_headset.jpg/960px-Bluetooth_headset.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "theme": "sport",
+      "titre": "Le biathlon",
+      "texte": "Le biathlon est un sport d'hiver exigeant qui combine deux disciplines opposées : le ski de fond et le tir à la carabine. Issu d'anciennes pratiques de chasse et d'entraînements militaires scandinaves, il est devenu une épreuve olympique majeure. Tout l'enjeu consiste à passer sans transition d'un effort cardiovasculaire intense à un état de calme absolu pour stabiliser sa visée. Chaque cible manquée est immédiatement sanctionnée par un tour de pénalité ou une minute ajoutée au temps global de course. Cette alternance permanente entre vitesse et précision crée un suspense constant qui peut bouleverser le classement jusqu'au dernier tir.",
+      "a_retenir": "Le biathlon associe l'endurance extrême du ski de fond à la concentration requise pour le tir couché ou debout face aux cibles.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Biathlon_pictogram.svg/960px-Biathlon_pictogram.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "theme": "science",
+      "titre": "La sélection naturelle",
+      "texte": "La sélection naturelle est l'un des mécanismes moteurs de l'évolution biologique, mis en évidence par Charles Darwin au XIXe siècle. Au sein d'une même espèce, les individus possèdent des variations génétiques fortuites qui les rendent tous légèrement différents. Certains de ces traits confèrent un meilleur avantage face aux défis de l'environnement, comme la recherche de nourriture ou la résistance aux maladies. Les organismes dotés de ces caractéristiques favorables survivent plus facilement et ont une descendance plus nombreuse à qui ils les transmettent. Au fil des générations, ces adaptations s'accumulent et transforment progressivement les espèces pour les adapter à leur milieu.",
+      "a_retenir": "La sélection naturelle retient au fil du temps les caractéristiques génétiques qui favorisent la survie et la reproduction des êtres vivants.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/Darwin%27s_finches.jpeg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    }
+  ],
   "quiz_jour": []
 }
