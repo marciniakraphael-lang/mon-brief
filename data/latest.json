@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "mode": "evening",
-  "updated": "2026-12-31T14:50:32.419446+01:00",
+  "updated": "2026-12-31T22:10:44.132502+01:00",
   "deja_presente": [
     {
       "titre": "Cyberattaques : 449 incidents recensés par le site FrenchBreaches en décembre, plus du double par rapport à novembre",
@@ -125,103 +125,94 @@
   ],
   "aujourdhui": [
     {
-      "titre": "Guerre en Ukraine : un enfant tué dans des frappes de drones russes à Kharkiv pendant la trêve",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-enfant-tue-dans-des-frappes-de-drones-russes-a-kharkiv-pendant-la-treve_8351393.html#xtor=RSS-3-[lestitres]",
+      "titre": "Russie : et si boire un café était un geste politique ?",
+      "lien": "https://www.franceinfo.fr/monde/russie/russie-et-si-boire-un-cafe-etait-un-geste-politique_8351639.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-31T22:00:02+01:00",
+      "resume": "En Russie, des internautes publient des vidéos commentant le goût de leur café pour déguiser des critiques des services publics. Derrière les tasses, ces publications montrent l'état dégradé des routes ou des poubelles. Ce mode d'expression, surnommé \"la révolte du café\", permet d'éviter les sanctions.",
+      "contexte": "Ce type de contestation détournée s'explique souvent par le durcissement de la censure et la répression de toute opposition politique directe dans le pays. L'objectif est généralement d'alerter sur les défaillances quotidiennes tout en contournant la surveillance des autorités.",
+      "image": "https://www.franceinfo.fr/pictures/EBL-kz5UHN_H_POdJeez3scQh3U/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/31/6b367fc3916d9711375532.png"
+    },
+    {
+      "titre": "\"On se sent menacé, personne ne dort plus\" : un 31 décembre aux côtés des Cubains inquiets",
+      "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/on-se-sent-menace-personne-ne-dort-plus-un-31-decembre-aux-cotes-des-cubains-inquiets_8351819.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-31T21:23:23+01:00",
+      "resume": "Une équipe de France Télévisions est arrivée à Cuba le jeudi 31 décembre, à la veille du 68e anniversaire de la révolution. L'île se trouve alors sous forte pression américaine et les habitants s'inquiètent de la situation, affirmant se sentir menacés.",
+      "contexte": "Cuba fait face à une grave crise économique et à des tensions diplomatiques persistantes avec les États-Unis, qui maintiennent un embargo historique. Cette situation pèse lourdement sur le quotidien de la population et alimente un climat d'incertitude.",
+      "image": "https://www.franceinfo.fr/pictures/g__bVh9-ozVKp-ylIAcF8cV02R0/0x94:1140x735/432x243/filters:format(jpg)/2026/12/31/6b36b26272e6e537515797.png"
+    },
+    {
+      "titre": "La France atteint un nouveau record de surpopulation carcérale avec 91 606 détenus au 1er décembre",
+      "lien": "https://www.franceinfo.fr/societe/prisons/la-france-atteint-un-nouveau-record-de-surpopulation-carcerale-avec-91-606-detenus-au-1er-decembre_8351705.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-31T14:46:07+01:00",
-      "resume": "Des frappes de drones russes ont coûté la vie à un enfant à Kharkiv, en Ukraine, alors qu'une trêve avait été instaurée entre les deux pays pour le Nouvel An. Plus tôt dans la matinée, Moscou avait de son côté accusé les forces ukrainiennes d'avoir bafoué ce cessez-le-feu par des centaines de tirs d'artillerie et de drones. Les attaques se poursuivent ainsi malgré l'accord temporaire annoncé.",
-      "contexte": "Les trêves conclues à l'occasion des fêtes de fin d'année dans ce conflit restent très fragiles et font régulièrement l'objet de contestations sur le terrain. L'absence de mécanisme indépendant de surveillance favorise les accusations réciproques de non-respect des engagements. Ces violations répétées confirment la difficulté d'obtenir un arrêt durable des combats sans un cadre diplomatique solide.",
-      "image": "https://www.franceinfo.fr/pictures/B5syMhHFlj1LS13EsPp6WI69Sbc/0x63:1200x738/432x243/filters:format(jpg)/2026/12/31/6b365c99138bf742072166.jpg"
+      "date": "2026-12-31T21:19:29+01:00",
+      "resume": "La France enregistre un nouveau record de surpopulation carcérale avec 91 606 détenus recensés au 1er décembre. La densité globale des établissements pénitentiaires atteint ainsi 144,3% sur l'ensemble du territoire, selon les chiffres rapportés par France Inter.",
+      "contexte": "Cette saturation chronique des prisons françaises est régulièrement pointée du doigt par les organisations de défense des droits humains et les instances européennes. Elle résulte d'une politique pénale axée sur des peines de prison plus nombreuses, combinée à un manque structurel de places.",
+      "image": "https://www.franceinfo.fr/pictures/V761sTG8WUQ_qaukkbaT48Cl1R8/0x0:5385x3029/432x243/filters:format(jpg)/2026/12/31/6b36881e101c1919960337.jpg"
     },
     {
-      "titre": "Deux nouvelles maladies rares seront recherchées lors du dépistage à la naissance à partir de septembre 2027",
-      "lien": "https://www.franceinfo.fr/sante/deux-nouvelles-maladies-rares-seront-recherchees-lors-du-depistage-a-la-naissance-a-partir-de-septembre-2027_8351267.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-31T14:24:23+01:00",
-      "resume": "Le programme national de dépistage néonatal va intégrer deux nouvelles pathologies rares à partir du 1er septembre 2027. Les nouveau-nés feront désormais l'objet de tests systématiques pour le déficit en biotinidase ainsi que pour la galactosémie. Cette extension portera à 18 le nombre total de maladies recherchées chez les nourrissons dès la naissance.",
-      "contexte": "Le dépistage précoce chez les nourrissons permet d'identifier des anomalies métaboliques ou génétiques avant même que les premiers symptômes cliniques n'apparaissent. Une détection dès les premiers jours de vie offre l'opportunité de mettre en place immédiatement des régimes alimentaires adaptés ou des traitements palliatifs, évitant ainsi des séquelles neurologiques ou physiques irréversibles.",
-      "image": "https://www.franceinfo.fr/pictures/RbY2badPd_4vFe2lxApgEwZEwJc/0x555:5329x3553/432x243/filters:format(jpg)/2026/12/31/6b3652d525652319529441.jpg"
+      "titre": "Bilan, appel à l'unité, soutien à l'Ukraine... Ce qu'il faut retenir des derniers vœux du Nouvel An d'Emmanuel Macron",
+      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo · France 24",
+      "date": "2026-12-31T21:07:54+01:00",
+      "resume": "Emmanuel Macron a présenté ses vœux du Nouvel An, les derniers de son mandat présidentiel. Lors de cette allocution, le chef de l'État a admis n'avoir \"pas tout réussi\" en dix ans à l'Élysée, tout en saluant la résilience des Français face aux crises traversées et en lançant un appel à l'unité.",
+      "contexte": "Ces vœux marquent la fin de la décennie au pouvoir d'Emmanuel Macron, qui arrive au terme de son second quinquennat. C'est l'occasion traditionnelle pour un président de dresser le bilan de son action et de préparer l'opinion publique à la transition politique à venir.",
+      "image": "https://www.franceinfo.fr/pictures/Tu1crJrkQ15b8Tq0AU7KxdcdEoA/0x70:1024x646/432x243/filters:format(jpg)/2026/12/31/6b36b350804bd566540446.jpg"
     },
     {
-      "titre": "La militante irlandaise pour les droits des personnes adoptées qui a inspiré le film \"Philomena\" est morte à 93 ans",
-      "lien": "https://www.franceinfo.fr/culture/cinema/la-militante-irlandaise-pour-les-droits-des-personnes-adoptees-qui-a-inspire-le-film-philomena-est-morte-a-93-ans_8351258.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-31T14:15:48+01:00",
-      "resume": "La militante irlandaise Philomena Lee s'est éteinte à l'âge de 93 ans. Elle avait consacré un demi-siècle de son existence à retrouver la trace de son fils, qui lui avait été retiré de force dans sa jeunesse. Son combat personnel avait été révélé au grand public à travers le film « Philomena », qui relatait son parcours.",
-      "contexte": "L'histoire de Philomena Lee a mis en lumière les pratiques des couvents de la Madeleine et des institutions religieuses en Irlande au cours du XXe siècle, où des milliers de mères célibataires étaient cloîtrées et leurs enfants cédés à l'adoption sans leur réel consentement. Son témoignage a profondément influencé le débat public irlandais, contribuant à la reconnaissance officielle de ces abus par l'État et l'Église.",
-      "image": "https://www.franceinfo.fr/pictures/qTBig4WautO2ubbhpzkmbB9b4o8/0x532:1820x1556/432x243/filters:format(jpg)/2026/12/31/6b363abbabcf6890050109.jpg"
+      "titre": "Nouvel An 2027 : tour du monde des premières célébrations",
+      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/nouvel-an-2027-tour-du-monde-des-premieres-celebrations_8351795.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-31T21:00:52+01:00",
+      "resume": "À l'approche de l'année 2027, les premières célébrations du Nouvel An ont débuté à travers le monde. À Sydney, un million de personnes se sont rassemblées pour un feu d'artifice près de l'Opéra, tandis que la Chine s'apprête à entrer dans l'année de la Chèvre.",
+      "contexte": "Le passage à la nouvelle année donne lieu à des festivités planétaires très suivies, marquant à la fois un repère calendaire universel et le début de nouvelles célébrations culturelles selon les traditions locales.",
+      "image": "https://www.franceinfo.fr/pictures/Dvp0gUJXi9Of6pBsx4Y09x9d9eA/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/31/6b36a8a60b43d241626555.jpg"
     },
     {
-      "titre": "Budget 2027 : la création d'un délai de carence pour que les étrangers touchent des aides est \"un appel du pied à l'extrême droite\", juge la Fédération des acteurs de la solidarité",
-      "lien": "https://www.franceinfo.fr/societe/immigration/budget-2027-la-creation-d-un-delai-de-carence-pour-que-les-etrangers-touchent-des-aides-est-un-appel-du-pied-a-l-extreme-droite-juge-la-federation-des-acteurs-de-la-solidarite_8351360.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-31T14:01:22+01:00",
-      "resume": "La Fédération des acteurs de la solidarité a vivement dénoncé l'instauration, dans le budget 2027, d'un délai de carence imposé aux ressortissants étrangers pour percevoir certaines aides sociales. Pascal Brice, président de cette organisation, a qualifié jeudi cette disposition d'« appel du pied à l'extrême droite » sur les ondes de France Inter. Il estime que cette mesure véhicule et légitime une logique discriminatoire dans l'action publique.",
-      "contexte": "Le conditionnement des prestations sociales à une durée minimale de résidence pour les étrangers constitue un sujet de clivage politique récurrent en France. Si les partisans de ces délais mettent généralement en avant la maîtrise des dépenses publiques et la priorité accordée aux résidents de longue date, les associations caritatives alertent sur le risque d'aggraver la précarité des populations les plus vulnérables.",
-      "image": "https://www.franceinfo.fr/pictures/RgwKzzH_Y8P-oBdlYfyewhPi_7I/0x0:4198x2361/432x243/filters:format(jpg)/2026/12/31/6b3651d3ad83a756986194.jpg"
-    },
-    {
-      "titre": "Qui est Jojo Mehta, celle qui veut faire de l'écocide un crime inscrit dans le droit international ?",
-      "lien": "https://www.franceinfo.fr/replay-radio/ils-vont-agiter-2027/qui-est-jojo-mehta-celle-qui-veut-faire-de-l-ecocide-un-crime-inscrit-dans-le-droit-international_8346947.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-31T14:01:00+01:00",
-      "resume": "La militante britannique Jojo Mehta poursuit ses démarches pour faire reconnaître l'écocide en tant que crime autonome dans le droit international. À la tête de l'ONG Stop Ecocide International qu'elle a cofondée, elle œuvre depuis deux décennies pour assurer une protection juridique contraignante aux écosystèmes. L'année 2027 apparaît pour son organisation comme une échéance clé pour faire progresser cette cause.",
-      "contexte": "L'objectif des promoteurs de cette notion est de faire amender le statut de la Cour pénale internationale afin d'y ajouter l'écocide aux côtés des crimes de guerre, des crimes contre l'humanité et du génocide. Une telle reconnaissance permettrait de poursuivre pénalement les dirigeants politiques ou d'entreprises responsables de dégradations environnementales massives et durables à l'échelle mondiale.",
-      "image": "https://www.franceinfo.fr/pictures/-jKMpd86aURO4A9I5auVe05fwek/0x30:594x365/432x243/filters:format(jpg)/2026/12/30/6b352e8ecd46f234672893.jpg"
-    },
-    {
-      "titre": "Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne",
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/31/presidentielle-2027-marine-le-pen-n-a-toujours-pas-decroche-d-emprunt-bancaire-pour-financer-sa-campagne_6826981_3234.html",
-      "source": "Le Monde",
-      "date": "2026-12-31T14:00:02+01:00",
-      "resume": "En vue de l'élection présidentielle de 2027, Marine Le Pen n'est toujours pas parvenue à obtenir un emprunt bancaire pour financer ses dépenses de campagne. Le trésorier du Rassemblement national, Kévin Pfeffer, a envoyé un courrier à plusieurs dizaines d'établissements bancaires français pour solliciter les fonds nécessaires. Faute de financement débloqué, la candidate pourrait être obligée de revoir son calendrier et de décaler plusieurs rassemblements.",
-      "contexte": "Le financement des campagnes présidentielles représente un défi logistique et financier majeur pour les formations politiques, qui dépendent largement des prêts pour engager les premières dépenses avant le remboursement public. Le Rassemblement national a souvent dénoncé la frilosité des banques traditionnelles à son égard, une situation qui illustre le contrôle strict imposé aux partis depuis l'interdiction des prêts provenant de banques étrangères.",
-      "image": "https://img.lemde.fr/2026/12/25/0/0/6000/3000/644/322/60/0/1190f88_upload-1-qrapg1rqnlrl-cbi1363080.jpg"
-    },
-    {
-      "titre": "Les célébrations du Nouvel An 2027 à travers le monde",
-      "lien": "https://www.france24.com/fr/asie-pacifique/20261231-les-c%C3%A9l%C3%A9brations-du-nouvel-an-2027-%C3%A0-travers-le-monde",
-      "source": "France 24 · franceinfo",
-      "date": "2026-12-31T13:58:46+01:00",
-      "resume": "La planète a entamé sa transition vers l'année 2027, rythmée par les traditionnels feux d'artifice au fil des fuseaux horaires. Les îles Kiribati ont été les premières au monde à célébrer ce passage, rapidement suivies par la Nouvelle-Zélande et les Fidji. Du côté français, le territoire ultramarin de Wallis-et-Futuna a été le premier à franchir le cap de la nouvelle année.",
-      "contexte": "Ces célébrations marquent chaque année un moment symbolique de rassemblement populaire et de festivités à l'échelle internationale. En raison du découpage de la Terre en fuseaux horaires et du tracé de la ligne de changement de date dans le Pacifique, les festivités s'échelonnent sur plus de 24 heures d'un bout à l'autre du globe.",
-      "image": "https://s.france24.com/media/display/5dc26dd2-0506-11f2-8f99-dda51d11c6f2/w:1024/p:16x9/2026-12-31T101133Z-1917667224-RC2YIPA6SGW9-RTRMADP-3-NEW-YEAR-AUSTRALIA-FIREWORKS.jpg"
-    },
-    {
-      "titre": "\"Virus du chameau\" : attention à ces intox sur un \"coronavirus mortel\" en Chine",
-      "lien": "https://www.france24.com/fr/asie-pacifique/20261231-virus-du-chameau-attention-%C3%A0-ces-intox-sur-un-coronavirus-mortel-en-chine",
+      "titre": "Le Soudan accuse l'Éthiopie de soutenir les paramilitaires du FSR",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-le-soudan-accuse-l-%C3%A9thiopie-de-soutenir-les-paramilitaires-du-fsr",
       "source": "France 24",
-      "date": "2026-12-31T13:47:26+01:00",
-      "resume": "De fausses informations affirmant qu'un mystérieux et mortel « virus du chameau » se propagerait massivement en Chine ont cumulé des millions de vues sur les réseaux sociaux. En réalité, seuls trois cas de syndrome respiratoire du Moyen-Orient (Mers), un virus identifié depuis 2012, ont été confirmés dans le pays, dont un seul a été mortel. Plusieurs vidéos partagées pour accréditer la thèse d'une épidémie incontrôlée datent en fait de 2020 et de 2022.",
-      "contexte": "Depuis la pandémie de Covid-19, les rumeurs relatives à l'apparition de nouvelles crises sanitaires en Asie trouvent un écho particulièrement rapide et anxiogène sur Internet. Les réseaux sociaux sont régulièrement confrontés au recyclage d'anciennes images décontextualisées, ce qui pousse les observateurs et les autorités à multiplier les mises au point pour éviter les mouvements de panique injustifiés.",
-      "image": "https://s.france24.com/media/display/d31956d2-0514-11f2-bc45-59ec80bf33d0/w:1024/p:16x9/photo-de-Matthew-Metro-sur-son-profil-Facebook-31.png"
+      "date": "2026-12-31T19:47:59+01:00",
+      "resume": "Le Soudan accuse l'Éthiopie de faciliter les incursions des paramilitaires des Forces de soutien rapide (FSR) sur son territoire. Cette accusation marque une montée des tensions bilatérales et fait craindre une extension régionale du conflit soudanais.",
+      "contexte": "La guerre civile au Soudan, qui oppose l'armée régulière aux paramilitaires des FSR, engendre de graves déstabilisations géopolitiques dans la Corne de l'Afrique. L'implication supposée de pays voisins illustre le risque d'internationalisation de ce type de conflit armé.",
+      "image": "https://s.france24.com/media/display/e2829a42-0542-11f2-98f1-595a5dbdf734/w:1024/p:16x9/Couv-SOUDAN-ETHIOPIE.jpg"
     },
     {
-      "titre": "Hausse de 3,9% en janvier, plus de 60% en un an… Pourquoi les prix du gaz augmentent encore malgré la baisse des cours mondiaux ?",
-      "lien": "https://www.franceinfo.fr/environnement/energie/energies-fossiles/hausse-de-3-9-en-janvier-plus-de-60-en-un-an-pourquoi-les-prix-du-gaz-augmentent-encore-malgre-la-baisse-des-cours-mondiaux_8351276.html#xtor=RSS-3-[lestitres]",
+      "titre": "Un \"même acteur malveillant\" se trouve derrière les cyberattaques au préjudice de Parcoursup, l'Assemblée, l'ANTS et du cadastre",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/un-meme-acteur-malveillant-se-trouve-derriere-les-cyberattaques-au-prejudice-de-parcoursup-l-assemblee-l-ants-et-du-cadastre_8351765.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-31T13:45:48+01:00",
-      "resume": "Les tarifs du gaz connaissent une nouvelle augmentation de 3,9 % au 1er janvier pour des millions de consommateurs en France. Sur une année complète, la progression de ces prix dépasse désormais la barre des 60 %. Les analystes prévoient néanmoins une possible inversion de la tendance dans les mois à venir grâce à un hiver plus clément et à un accroissement attendu de la production mondiale.",
-      "contexte": "Ce décalage entre la baisse récente des cours sur les marchés de gros et les tarifs facturés aux particuliers s'explique souvent par les modalités de calcul des grilles tarifaires et par l'intégration des coûts de transport et de distribution. Pour les ménages, cette hausse continue pèse directement sur le pouvoir d'achat et le budget consacré au chauffage en période hivernale.",
-      "image": "https://www.franceinfo.fr/pictures/YvXzzu6pXr4HCfRNZmOwHO71Qo4/0x312:6000x3687/432x243/filters:format(jpg)/2026/12/31/6b3641a4425db918063206.jpg"
+      "date": "2026-12-31T19:29:10+01:00",
+      "resume": "Un même acteur malveillant, identifié sous le pseudonyme \"0xRuby\", est soupçonné d'être à l'origine des cyberattaques ayant touché Parcoursup, l'Assemblée nationale, le site du cadastre et l'ANTS. L'Office anti-cybercriminalité de la police nationale mène actuellement des investigations pour entrave au fonctionnement de systèmes de données de l'État.",
+      "contexte": "La recrudescence des cyberattaques contre des institutions publiques françaises met en lumière la vulnérabilité des infrastructures numériques de l'État. L'objectif de ces attaques est généralement de perturber les services ou de revendiquer des actions pour gagner en notoriété dans les milieux hackers.",
+      "image": "https://www.franceinfo.fr/pictures/SZf4bzLDbF8UB6t1vUqaE_25994/0x53:1024x629/432x243/filters:format(jpg)/2026/12/31/6b369dca6a2fa274345816.jpg"
     },
     {
-      "titre": "Qui pour être la nouvelle reine du circuit ? Alexander Zverev numéro un en sursis ? La saison 2027 de tennis en quatre questions",
-      "lien": "https://www.franceinfo.fr/sports/tennis/qui-pour-etre-la-nouvelle-reine-du-circuit-alexander-zverev-numero-un-en-sursis-la-saison-2027-de-tennis-en-quatre-questions_8351093.html#xtor=RSS-3-[lestitres]",
+      "titre": "Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu",
+      "lien": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-31T13:45:44+01:00",
-      "resume": "Le circuit professionnel de tennis s'apprête à lancer sa saison 2027 avec les premiers tournois débutant dès ce vendredi. L'année sportive s'ouvre sur plusieurs enjeux majeurs, notamment le statut de numéro un mondial détenu par Alexander Zverev, considéré comme menacé par ses poursuivants. Le circuit féminin cherche également à déterminer qui dominera la hiérarchie mondiale tout au long de cette nouvelle année.",
-      "contexte": "Le calendrier tennistique mondial redémarre traditionnellement dès les premiers jours de janvier en Océanie en vue de la préparation du premier tournoi du Grand Chelem de l'année. Les changements de trône au sommet des classements WTA et ATP reflètent la rivalité intense au sein de l'élite et l'émergence constante de nouveaux prétendants face aux champions établis.",
-      "image": "https://www.franceinfo.fr/pictures/Ty7NM-P87siMUW5vk1IDBm3iwA8/28x46:1963x1135/432x243/filters:format(jpg)/2026/12/31/6b3636acc2233418233514.png"
+      "date": "2026-12-31T19:09:18+01:00",
+      "resume": "Le Premier ministre Sébastien Lecornu a appelé à la plus grande vigilance en raison de la tempête Eric, particulièrement lors des retours de réveillon. Cette alerte fait suite aux prévisions de la filiale \"risques\" de Météo-France.",
+      "contexte": "Les conditions météorologiques hivernales sévères perturbent régulièrement les transports et augmentent les risques d'accidents sur les routes lors des grands chassés-croisés des fêtes de fin d'année. Les autorités préviennent systématiquement pour limiter les dégâts humains et matériels.",
+      "image": "https://www.franceinfo.fr/pictures/3H9dOzZsESLlX1dPEM020x2gvJ0/0x0:5845x3287/432x243/filters:format(jpg)/2026/12/31/6b364cb736dfc838257361.jpg"
     },
     {
-      "titre": "La validation par le Conseil constitutionnel de l'élargissement de l'indemnisation des victimes des essais nucléaires français est \"une bonne nouvelle\", salue un député",
-      "lien": "https://www.franceinfo.fr/societe/armee-securite-defense/nucleaire-militaire/la-validation-par-le-conseil-constitutionnel-de-l-elargissement-de-l-indemnisation-des-victimes-des-essais-nucleaires-francais-est-une-bonne-nouvelle-salue-un-depute_8351351.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2026-12-31T13:44:35+01:00",
-      "resume": "Le Conseil constitutionnel a validé l'extension des critères d'indemnisation destinés aux victimes des essais nucléaires réalisés par la France. Le député Didier Le Gac a publiquement salué cette décision, la qualifiant de « bonne nouvelle » sur franceinfo. L'élu a également appelé le gouvernement à publier rapidement les décrets d'application nécessaires pour appliquer ce dispositif.",
-      "contexte": "Entre 1960 et 1996, la France a conduit plus de deux cents essais nucléaires en Algérie et en Polynésie française, entraînant des retombées radioactives contestées par les populations locales et les vétérans. Le dispositif d'indemnisation instauré par la loi Morin en 2010 a longtemps été jugé trop restrictif par les associations, qui réclament depuis des années une simplification des critères d'accès à la réparation des préjudices sanitaires.",
-      "image": "https://www.franceinfo.fr/pictures/s7vNHqjuH1bcc26iKOr4DXVOOwU/0x0:5184x2916/432x243/filters:format(jpg)/2026/12/31/6b364e23cf353136081707.jpg"
+      "titre": "Taxation des indemnités de rupture des contrats de travail : Sébastien Lecornu demande aux impôts de faire « preuve de bienveillance »",
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html",
+      "source": "Le Monde",
+      "date": "2026-12-31T19:01:20+01:00",
+      "resume": "Matignon a annoncé le jeudi 31 décembre que Sébastien Lecornu a demandé aux services fiscaux de faire preuve de \"bienveillance\" concernant la taxation des indemnités de rupture des contrats de travail. Les contribuables en difficulté financière pourront ainsi étaler le paiement du surplus d'impôt appliqué rétroactivement par le budget 2027.",
+      "contexte": "Cette mesure vise à désamorcer la grogne sociale potentielle liée à des prélèvements fiscaux rétroactifs décidés dans le cadre de lois de finances strictes. Elle permet d'atténuer l'impact immédiat sur le pouvoir d'achat des salariés concernés par un licenciement ou une rupture conventionnelle.",
+      "image": "https://img.lemde.fr/2026/12/17/656/0/8000/4000/644/322/60/0/86dce02_upload-1-hlkqn9tsvc3w-jmug261216003.jpg"
+    },
+    {
+      "titre": "Kim Jong-un pose entouré de milliers de soldats",
+      "lien": "https://www.franceinfo.fr/monde/coree-du-nord/kim-jong-un/kim-jong-un-pose-entoure-de-milliers-de-soldats_8351426.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-31T19:00:02+01:00",
+      "resume": "Le dirigeant nord-coréen Kim Jong-un a posé entouré de milliers de soldats lors de l'ouverture de la station de ski de Samjyon le 24 décembre. Isolé sous des sanctions internationales en raison de ses programmes balistiques et nucléaires, le régime cherche à développer le tourisme, notamment en direction des visiteurs chinois.",
+      "contexte": "La Corée du Nord tente régulièrement de valoriser ses infrastructures touristiques pour contourner l'asphyxie économique causée par les sanctions internationales. Ces mises en scène officielles visent à projeter une image de force militaire tout en cherchant de nouvelles sources de devises étrangères.",
+      "image": "https://www.franceinfo.fr/pictures/936oUAe8T61xLn1CtTxvc8abphk/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/31/6b365fc5cabf8119692951.png"
     }
   ],
   "culture": [
@@ -249,114 +240,114 @@
   ],
   "quiz_jour": [
     {
-      "id": "0e48b0a705",
+      "id": "8448c86824",
       "date": "2026-12-31",
       "type": "actu",
-      "question": "À combien s'élèvera le nombre total de maladies rares dépistées à la naissance à partir de septembre 2027 ?",
+      "question": "Quel subterfuge des internautes russes est surnommé \"la révolte du café\" ?",
       "choix": [
-        "22",
-        "12",
-        "18",
-        "15"
-      ],
-      "reponse": 2,
-      "explication": "L'intégration du déficit en biotinidase et de la galactosémie portera à 18 le nombre total de maladies recherchées lors du dépistage néonatal.",
-      "lien": "https://www.franceinfo.fr/sante/deux-nouvelles-maladies-rares-seront-recherchees-lors-du-depistage-a-la-naissance-a-partir-de-septembre-2027_8351267.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/RbY2badPd_4vFe2lxApgEwZEwJc/0x555:5329x3553/432x243/filters:format(jpg)/2026/12/31/6b3652d525652319529441.jpg"
-    },
-    {
-      "id": "0ab5571ae9",
-      "date": "2026-12-31",
-      "type": "actu",
-      "question": "Pour quel combat personnel la militante irlandaise Philomena Lee s'est-elle fait connaître au grand public ?",
-      "choix": [
-        "Défendre les droits des mères célibataires au travail",
-        "Retrouver son fils qui lui avait été retiré de force",
-        "Obtenir des réparations pour les orphelins de guerre",
-        "Légaliser l'avortement en Irlande"
+        "Un boycott massif des importations de café occidental",
+        "Des commentaires sur le goût du café pour critiquer en réalité les services publics",
+        "Des manifestations devant les ministères avec des tasses de café",
+        "Des grèves de la faim organisées dans les cafés"
       ],
       "reponse": 1,
-      "explication": "Philomena Lee a consacré un demi-siècle à rechercher son fils qui lui avait été arraché dans sa jeunesse, une quête qui a inspiré le film « Philomena ».",
-      "lien": "https://www.franceinfo.fr/culture/cinema/la-militante-irlandaise-pour-les-droits-des-personnes-adoptees-qui-a-inspire-le-film-philomena-est-morte-a-93-ans_8351258.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/qTBig4WautO2ubbhpzkmbB9b4o8/0x532:1820x1556/432x243/filters:format(jpg)/2026/12/31/6b363abbabcf6890050109.jpg"
+      "explication": "En Russie, des internautes publient des vidéos commentant le goût de leur café pour masquer des critiques sur l'état des routes ou des poubelles afin d'éviter les sanctions.",
+      "lien": "https://www.franceinfo.fr/monde/russie/russie-et-si-boire-un-cafe-etait-un-geste-politique_8351639.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/EBL-kz5UHN_H_POdJeez3scQh3U/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/31/6b367fc3916d9711375532.png"
     },
     {
-      "id": "b153bdac38",
+      "id": "c52b064a7c",
       "date": "2026-12-31",
       "type": "actu",
-      "question": "Quel objectif juridique poursuit la militante britannique Jojo Mehta à travers son ONG ?",
+      "question": "Quel triste record la France a-t-elle atteint au 1er décembre dans ses établissements pénitentiaires ?",
       "choix": [
-        "Interdire la pêche industrielle dans les eaux internationales",
-        "Instaurer une taxe carbone mondiale obligatoire",
-        "Créer un tribunal spécial pour les pollutions plastiques",
-        "Faire reconnaître l'écocide comme un crime en droit international"
+        "Le record du plus faible taux d'occupation depuis dix ans",
+        "Le record de surpopulation carcérale avec 91 606 détenus",
+        "Le record du nombre de libérations anticipées",
+        "Le record de grèves des surveillants pénitentiaires"
+      ],
+      "reponse": 1,
+      "explication": "La France enregistre un nouveau record de surpopulation carcérale avec 91 606 détenus, atteignant une densité globale de 144,3%.",
+      "lien": "https://www.franceinfo.fr/societe/prisons/la-france-atteint-un-nouveau-record-de-surpopulation-carcerale-avec-91-606-detenus-au-1er-decembre_8351705.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/V761sTG8WUQ_qaukkbaT48Cl1R8/0x0:5385x3029/432x243/filters:format(jpg)/2026/12/31/6b36881e101c1919960337.jpg"
+    },
+    {
+      "id": "d1c5ff068a",
+      "date": "2026-12-31",
+      "type": "actu",
+      "question": "Quel pseudonyme porte l'acteur malveillant soupçonné des cyberattaques contre Parcoursup et l'Assemblée nationale ?",
+      "choix": [
+        "RootAdmin",
+        "Shadow99",
+        "CyberGhost",
+        "0xRuby"
       ],
       "reponse": 3,
-      "explication": "Jojo Mehta, à la tête de Stop Ecocide International, se bat pour faire reconnaître l'écocide comme un crime autonome au sein du droit international.",
-      "lien": "https://www.franceinfo.fr/replay-radio/ils-vont-agiter-2027/qui-est-jojo-mehta-celle-qui-veut-faire-de-l-ecocide-un-crime-inscrit-dans-le-droit-international_8346947.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/-jKMpd86aURO4A9I5auVe05fwek/0x30:594x365/432x243/filters:format(jpg)/2026/12/30/6b352e8ecd46f234672893.jpg"
+      "explication": "Un même acteur malveillant identifié sous le pseudonyme \"0xRuby\" est soupçonné d'être à l'origine de ces cyberattaques.",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/un-meme-acteur-malveillant-se-trouve-derriere-les-cyberattaques-au-prejudice-de-parcoursup-l-assemblee-l-ants-et-du-cadastre_8351765.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/SZf4bzLDbF8UB6t1vUqaE_25994/0x53:1024x629/432x243/filters:format(jpg)/2026/12/31/6b369dca6a2fa274345816.jpg"
     },
     {
-      "id": "6c0201a072",
+      "id": "ee678d2c5f",
       "date": "2026-12-31",
       "type": "actu",
-      "question": "Quel territoire d'outre-mer a été le premier côté français à entrer dans la nouvelle année 2027 ?",
+      "question": "Quelle tempête a motivé l'appel à la vigilance de Sébastien Lecornu pour les retours de réveillon du Nouvel An ?",
       "choix": [
-        "La Polynésie française",
-        "La Réunion",
-        "Wallis-et-Futuna",
-        "La Nouvelle-Calédonie"
+        "La tempête Xynthia",
+        "La tempête Eric",
+        "La tempête Bella",
+        "La tempête Ciaran"
       ],
-      "reponse": 2,
-      "explication": "En raison de sa position géographique et des fuseaux horaires, Wallis-et-Futuna a été le premier territoire ultramarin français à fêter l'an 2027.",
-      "lien": "https://www.france24.com/fr/asie-pacifique/20261231-les-c%C3%A9l%C3%A9brations-du-nouvel-an-2027-%C3%A0-travers-le-monde",
-      "image": "https://s.france24.com/media/display/5dc26dd2-0506-11f2-8f99-dda51d11c6f2/w:1024/p:16x9/2026-12-31T101133Z-1917667224-RC2YIPA6SGW9-RTRMADP-3-NEW-YEAR-AUSTRALIA-FIREWORKS.jpg"
+      "reponse": 1,
+      "explication": "Le Premier ministre Sébastien Lecornu a appelé à la prudence en raison de la tempête Eric, selon les prévisions de Météo-France.",
+      "lien": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/3H9dOzZsESLlX1dPEM020x2gvJ0/0x0:5845x3287/432x243/filters:format(jpg)/2026/12/31/6b364cb736dfc838257361.jpg"
     },
     {
-      "id": "898d6aa8a0",
+      "id": "cc9b88682c",
       "date": "2026-12-31",
       "type": "actu",
-      "question": "Quel agent infectieux se cache sous l'appellation populaire de « virus du chameau », objet de fausses rumeurs récentes ?",
+      "question": "Quelle demande Sébastien Lecornu a-t-il formulée auprès des services fiscaux concernant les contrats de travail ?",
       "choix": [
-        "Le virus de la variole du singe",
-        "Le virus de la fièvre hémorragique de Crimée-Congo",
-        "Le syndrome respiratoire du Moyen-Orient (Mers)",
-        "Le coronavirus du syndrome respiratoire aigu sévère (Sras)"
+        "D'augmenter le taux d'imposition rétroactivement",
+        "De privilégier uniquement les grandes entreprises",
+        "D'annuler purement et simplement la taxe sur les indemnités",
+        "De faire preuve de \"bienveillance\" et d'étaler le paiement de la taxe sur les indemnités de rupture"
       ],
-      "reponse": 2,
-      "explication": "Le « virus du chameau » fait référence au Mers (syndrome respiratoire du Moyen-Orient), un coronavirus identifié dès 2012 qui n'a fait l'objet que de très rares cas en Chine.",
-      "lien": "https://www.france24.com/fr/asie-pacifique/20261231-virus-du-chameau-attention-%C3%A0-ces-intox-sur-un-coronavirus-mortel-en-chine",
-      "image": "https://s.france24.com/media/display/d31956d2-0514-11f2-bc45-59ec80bf33d0/w:1024/p:16x9/photo-de-Matthew-Metro-sur-son-profil-Facebook-31.png"
+      "reponse": 3,
+      "explication": "Sébastien Lecornu a demandé aux impôts de faire preuve de bienveillance pour permettre aux contribuables en difficulté d'étaler le paiement du surplus d'impôt.",
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html",
+      "image": "https://img.lemde.fr/2026/12/17/656/0/8000/4000/644/322/60/0/86dce02_upload-1-hlkqn9tsvc3w-jmug261216003.jpg"
     },
     {
-      "id": "3337486e33",
+      "id": "2f21809152",
       "date": "2026-12-31",
       "type": "culture",
-      "question": "D'où la technologie sans fil « Bluetooth » tire-t-elle son nom ?",
+      "question": "À quoi doit son nom la technologie sans fil Bluetooth ?",
       "choix": [
-        "D'un roi scandinave",
-        "D'une divinité nordique des télécommunications",
-        "D'un sommet montagneux suédois",
-        "D'un projet militaire de la Seconde Guerre mondiale"
+        "À la couleur bleue des premières ondes radio utilisées",
+        "À un ingénieur suédois passionné de groseilles",
+        "Au roi scandinave Harald à la dent bleue",
+        "À une divinité nordique de la foudre"
       ],
-      "reponse": 0,
-      "explication": "Le Bluetooth porte le nom du roi scandinave Harald à la dent bleue (Harald Blåtand), célèbre pour avoir unifié des tribus rivales, à l'image du protocole qui relie différents appareils.",
+      "reponse": 2,
+      "explication": "Le Bluetooth tire son nom du roi scandinave Harald à la dent bleue, connu pour avoir unifié des tribus rivales, à l'image de cette technologie qui connecte divers appareils.",
       "lien": "",
       "image": ""
     },
     {
-      "id": "5d33a64724",
+      "id": "a8399795b1",
       "date": "2026-12-31",
       "type": "culture",
-      "question": "Quelles sont les deux épreuves qui composent traditionnellement le biathlon ?",
+      "question": "Quelles sont les deux disciplines combinées dans le biathlon ?",
       "choix": [
-        "Le slalom géant et le tir à l'arc",
-        "Le saut à ski et la descente",
-        "Le ski de fond et la course en raquettes",
-        "Le ski de fond et le tir à la carabine"
+        "Le patinage artistique et le saut à ski",
+        "Le hockey sur glace et le biathlon de vitesse",
+        "Le ski de fond et le tir à la carabine",
+        "Le bobsleigh et le slalom géant"
       ],
-      "reponse": 3,
-      "explication": "Le biathlon est une discipline olympique combinant l'endurance du ski de fond et la concentration extrême requise par le tir à la carabine.",
+      "reponse": 2,
+      "explication": "Le biathlon combine le ski de fond, qui demande un effort cardiovasculaire intense, et le tir à la carabine, qui exige un calme absolu.",
       "lien": "",
       "image": ""
     }
