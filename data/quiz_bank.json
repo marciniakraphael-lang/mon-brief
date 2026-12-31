@@ -1,118 +1,6 @@
 {
   "questions": [
     {
-      "id": "086abd1196",
-      "date": "2026-11-13",
-      "type": "actu",
-      "question": "Quelle est la cause identifiée par Microsoft pour la panne mondiale survenue jeudi ?",
-      "choix": [
-        "Une cyberattaque d'État",
-        "Aucune cyberattaque n'a été identifiée",
-        "Une erreur de manipulation humaine",
-        "Une panne d'électricité majeure"
-      ],
-      "reponse": 1,
-      "explication": "Microsoft a précisé qu'aucun indice ne pointe vers une cyberattaque concernant cette panne mondiale.",
-      "lien": "https://www.franceinfo.fr/internet/panne-informatique-mondiale/outlook-et-teams-perturbes-pas-de-cyberattaque-d-apres-microsoft-ce-que-l-on-sait-de-la-panne-mondiale-qui-touche-le-geant-americain-depuis-jeudi_8280671.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/m7-jhQGMQNAbpCCUP6KIB4PvJKQ/0x66:1024x642/432x243/filters:format(jpg)/2026/11/13/6af6d89220377824110666.jpg"
-    },
-    {
-      "id": "bdc9ab51ab",
-      "date": "2026-11-13",
-      "type": "actu",
-      "question": "Quel pays le Mali a-t-il battu lors de la troisième journée des éliminatoires de la CAN 2027 ?",
-      "choix": [
-        "Le Rwanda",
-        "Le Maroc",
-        "Le Sénégal",
-        "Le Cameroun"
-      ],
-      "reponse": 0,
-      "explication": "Le Mali s'est imposé face au Rwanda sur le score de 3 à 2 lors des éliminatoires de la CAN 2027.",
-      "lien": "https://www.france24.com/fr/sports/20261113-eliminatoires-can-2027-mali-rwanda-groupe-k",
-      "image": "https://s.france24.com/media/display/2ed3c45e-dfa3-11f1-9c37-29048b396e03/w:1024/p:16x9/000-893R9D7.jpg"
-    },
-    {
-      "id": "af1c7e3524",
-      "date": "2026-11-13",
-      "type": "actu",
-      "question": "En France, quel personnel de direction s'est rassemblé dans une trentaine de villes pour exprimer sa colère face aux violences ?",
-      "choix": [
-        "Les conseillers principaux d'éducation",
-        "Les proviseurs et chefs d'établissement",
-        "Les inspecteurs d'académie",
-        "Les professeurs d'université"
-      ],
-      "reponse": 1,
-      "explication": "Plus de 2 000 chefs d'établissement se sont rassemblés pour dénoncer la dégradation de leurs conditions de travail et les violences subies.",
-      "lien": "https://www.lemonde.fr/campus/article/2026/11/13/mouvement-lyceen-le-cri-d-alarme-des-proviseurs-a-bout-face-aux-violences_6809386_4401467.html",
-      "image": "https://img.lemde.fr/2026/11/13/359/0/4311/2155/644/322/60/0/23d02d0_upload-1-fxxgq3xjj7hi-000-33y96gt.jpg"
-    },
-    {
-      "id": "f3646edd1f",
-      "date": "2026-11-13",
-      "type": "actu",
-      "question": "Quel événement a conduit à la démission du PDG de Nvidia, Jensen Huang ?",
-      "choix": [
-        "Une cyberattaque massive contre l'entreprise",
-        "Une relation extra-conjugale avec une femme soupçonnée d'être une espionne chinoise",
-        "Une faillite boursière majeure",
-        "Un scandale de fraude fiscale aux États-Unis"
-      ],
-      "reponse": 1,
-      "explication": "Jensen Huang a démissionné à la suite de révélations concernant une relation avec Alice Huang, soupçonnée d'être une espionne chinoise.",
-      "lien": "https://www.franceinfo.fr/internet/nvidia/direct-chine-dans-les-secrets-des-nouveaux-maitres-espions-suivez-le-documentaire-de-franceinfo-apres-le-scandale-nvidia_8281100.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/Q-P_5K1oX9iPHDxzeQf_pivCdSs/0x0:1920x1080/432x243/filters:format(jpg)/2026/11/13/6af7100ff3770695411811.png"
-    },
-    {
-      "id": "7a5d315169",
-      "date": "2026-11-13",
-      "type": "actu",
-      "question": "Quel logiciel de Microsoft a connu une panne mondiale ayant paralysé des milliers d'entreprises ?",
-      "choix": [
-        "Outlook",
-        "Excel",
-        "Teams",
-        "Word"
-      ],
-      "reponse": 0,
-      "explication": "Une panne mondiale du logiciel Outlook a bloqué l'accès aux e-mails de millions d'utilisateurs à travers le monde.",
-      "lien": "https://www.franceinfo.fr/internet/panne-informatique-mondiale/panne-mondiale-d-outlook-sommes-nous-trop-dependants-de-ces-outils_8281646.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/YHS17_f4YwBCzcYolDKhxIIJJqs/165x0:1472x735/432x243/filters:format(jpg)/2026/11/13/6af771d10be60251644922.jpg"
-    },
-    {
-      "id": "b73f73a2c3",
-      "date": "2026-11-13",
-      "type": "actu",
-      "question": "Combien de soldats salvadoriens ont été déployés en Haïti depuis fin octobre ?",
-      "choix": [
-        "Environ 1 000",
-        "Environ 2 000",
-        "Environ 5 000",
-        "Environ 500"
-      ],
-      "reponse": 1,
-      "explication": "Environ 2 000 soldats salvadoriens ont été déployés en Haïti en accord avec l'exécutif local.",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261113-jacques-nesi-les-soldats-salvadoriens-sotn-accueillis-comme-le-messie-en-ha%C3%AFti",
-      "image": "https://s.france24.com/media/display/5d25db2c-df9d-11f1-b07b-3f371022a770/w:1024/p:16x9/Francais-2026-11-13T19-07-18-406Z.jpg"
-    },
-    {
-      "id": "3107023f9d",
-      "date": "2026-11-14",
-      "type": "actu",
-      "question": "Quel adversaire le XV de France a-t-il battu au Stade de France sur le score de 21 à 19 ?",
-      "choix": [
-        "L'Afrique du Sud",
-        "L'Irlande",
-        "L'Australie",
-        "La Nouvelle-Zélande"
-      ],
-      "reponse": 0,
-      "explication": "Le XV de France a remporté son match 21 à 19 face aux Springboks sud-africains, doubles champions du monde en titre.",
-      "lien": "https://www.france24.com/fr/sports/20261113-rugby-les-bleus-signent-un-succ%C3%A8s-majeur-face-aux-springboks",
-      "image": "https://s.france24.com/media/display/7b82380c-dfb3-11f1-bd1e-5f54d898a954/w:1024/p:16x9/000-D7FG2AX.jpg"
-    },
-    {
       "id": "4ef1c6b66f",
       "date": "2026-11-14",
       "type": "actu",
@@ -9597,6 +9485,118 @@
       ],
       "reponse": 0,
       "explication": "La Hanse était une association de villes marchandes visant à protéger leurs intérêts et à monopoliser les échanges dans le nord de l'Europe.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "0e48b0a705",
+      "date": "2026-12-31",
+      "type": "actu",
+      "question": "À combien s'élèvera le nombre total de maladies rares dépistées à la naissance à partir de septembre 2027 ?",
+      "choix": [
+        "22",
+        "12",
+        "18",
+        "15"
+      ],
+      "reponse": 2,
+      "explication": "L'intégration du déficit en biotinidase et de la galactosémie portera à 18 le nombre total de maladies recherchées lors du dépistage néonatal.",
+      "lien": "https://www.franceinfo.fr/sante/deux-nouvelles-maladies-rares-seront-recherchees-lors-du-depistage-a-la-naissance-a-partir-de-septembre-2027_8351267.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/RbY2badPd_4vFe2lxApgEwZEwJc/0x555:5329x3553/432x243/filters:format(jpg)/2026/12/31/6b3652d525652319529441.jpg"
+    },
+    {
+      "id": "0ab5571ae9",
+      "date": "2026-12-31",
+      "type": "actu",
+      "question": "Pour quel combat personnel la militante irlandaise Philomena Lee s'est-elle fait connaître au grand public ?",
+      "choix": [
+        "Défendre les droits des mères célibataires au travail",
+        "Retrouver son fils qui lui avait été retiré de force",
+        "Obtenir des réparations pour les orphelins de guerre",
+        "Légaliser l'avortement en Irlande"
+      ],
+      "reponse": 1,
+      "explication": "Philomena Lee a consacré un demi-siècle à rechercher son fils qui lui avait été arraché dans sa jeunesse, une quête qui a inspiré le film « Philomena ».",
+      "lien": "https://www.franceinfo.fr/culture/cinema/la-militante-irlandaise-pour-les-droits-des-personnes-adoptees-qui-a-inspire-le-film-philomena-est-morte-a-93-ans_8351258.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/qTBig4WautO2ubbhpzkmbB9b4o8/0x532:1820x1556/432x243/filters:format(jpg)/2026/12/31/6b363abbabcf6890050109.jpg"
+    },
+    {
+      "id": "b153bdac38",
+      "date": "2026-12-31",
+      "type": "actu",
+      "question": "Quel objectif juridique poursuit la militante britannique Jojo Mehta à travers son ONG ?",
+      "choix": [
+        "Interdire la pêche industrielle dans les eaux internationales",
+        "Instaurer une taxe carbone mondiale obligatoire",
+        "Créer un tribunal spécial pour les pollutions plastiques",
+        "Faire reconnaître l'écocide comme un crime en droit international"
+      ],
+      "reponse": 3,
+      "explication": "Jojo Mehta, à la tête de Stop Ecocide International, se bat pour faire reconnaître l'écocide comme un crime autonome au sein du droit international.",
+      "lien": "https://www.franceinfo.fr/replay-radio/ils-vont-agiter-2027/qui-est-jojo-mehta-celle-qui-veut-faire-de-l-ecocide-un-crime-inscrit-dans-le-droit-international_8346947.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/-jKMpd86aURO4A9I5auVe05fwek/0x30:594x365/432x243/filters:format(jpg)/2026/12/30/6b352e8ecd46f234672893.jpg"
+    },
+    {
+      "id": "6c0201a072",
+      "date": "2026-12-31",
+      "type": "actu",
+      "question": "Quel territoire d'outre-mer a été le premier côté français à entrer dans la nouvelle année 2027 ?",
+      "choix": [
+        "La Polynésie française",
+        "La Réunion",
+        "Wallis-et-Futuna",
+        "La Nouvelle-Calédonie"
+      ],
+      "reponse": 2,
+      "explication": "En raison de sa position géographique et des fuseaux horaires, Wallis-et-Futuna a été le premier territoire ultramarin français à fêter l'an 2027.",
+      "lien": "https://www.france24.com/fr/asie-pacifique/20261231-les-c%C3%A9l%C3%A9brations-du-nouvel-an-2027-%C3%A0-travers-le-monde",
+      "image": "https://s.france24.com/media/display/5dc26dd2-0506-11f2-8f99-dda51d11c6f2/w:1024/p:16x9/2026-12-31T101133Z-1917667224-RC2YIPA6SGW9-RTRMADP-3-NEW-YEAR-AUSTRALIA-FIREWORKS.jpg"
+    },
+    {
+      "id": "898d6aa8a0",
+      "date": "2026-12-31",
+      "type": "actu",
+      "question": "Quel agent infectieux se cache sous l'appellation populaire de « virus du chameau », objet de fausses rumeurs récentes ?",
+      "choix": [
+        "Le virus de la variole du singe",
+        "Le virus de la fièvre hémorragique de Crimée-Congo",
+        "Le syndrome respiratoire du Moyen-Orient (Mers)",
+        "Le coronavirus du syndrome respiratoire aigu sévère (Sras)"
+      ],
+      "reponse": 2,
+      "explication": "Le « virus du chameau » fait référence au Mers (syndrome respiratoire du Moyen-Orient), un coronavirus identifié dès 2012 qui n'a fait l'objet que de très rares cas en Chine.",
+      "lien": "https://www.france24.com/fr/asie-pacifique/20261231-virus-du-chameau-attention-%C3%A0-ces-intox-sur-un-coronavirus-mortel-en-chine",
+      "image": "https://s.france24.com/media/display/d31956d2-0514-11f2-bc45-59ec80bf33d0/w:1024/p:16x9/photo-de-Matthew-Metro-sur-son-profil-Facebook-31.png"
+    },
+    {
+      "id": "3337486e33",
+      "date": "2026-12-31",
+      "type": "culture",
+      "question": "D'où la technologie sans fil « Bluetooth » tire-t-elle son nom ?",
+      "choix": [
+        "D'un roi scandinave",
+        "D'une divinité nordique des télécommunications",
+        "D'un sommet montagneux suédois",
+        "D'un projet militaire de la Seconde Guerre mondiale"
+      ],
+      "reponse": 0,
+      "explication": "Le Bluetooth porte le nom du roi scandinave Harald à la dent bleue (Harald Blåtand), célèbre pour avoir unifié des tribus rivales, à l'image du protocole qui relie différents appareils.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "5d33a64724",
+      "date": "2026-12-31",
+      "type": "culture",
+      "question": "Quelles sont les deux épreuves qui composent traditionnellement le biathlon ?",
+      "choix": [
+        "Le slalom géant et le tir à l'arc",
+        "Le saut à ski et la descente",
+        "Le ski de fond et la course en raquettes",
+        "Le ski de fond et le tir à la carabine"
+      ],
+      "reponse": 3,
+      "explication": "Le biathlon est une discipline olympique combinant l'endurance du ski de fond et la concentration extrême requise par le tir à la carabine.",
       "lien": "",
       "image": ""
     }

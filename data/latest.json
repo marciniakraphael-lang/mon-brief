@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
-  "mode": "morning",
-  "updated": "2026-12-31T12:21:08.967383+01:00",
+  "mode": "evening",
+  "updated": "2026-12-31T14:50:32.419446+01:00",
   "deja_presente": [
     {
       "titre": "Cyberattaques : 449 incidents recensés par le site FrenchBreaches en décembre, plus du double par rapport à novembre",
@@ -125,76 +125,103 @@
   ],
   "aujourdhui": [
     {
-      "titre": "La Russie et l'Ukraine ont procédé à un nouvel échange de 350 prisonniers de guerre de chaque camp",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-dit-avoir-de-nouveau-echange-avec-l-ukraine-350-prisonniers-de-guerre-de-chaque-camp_8351165.html#xtor=RSS-3-[lestitres]",
+      "titre": "Guerre en Ukraine : un enfant tué dans des frappes de drones russes à Kharkiv pendant la trêve",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-enfant-tue-dans-des-frappes-de-drones-russes-a-kharkiv-pendant-la-treve_8351393.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-31T12:20:05+01:00",
-      "resume": "La Russie et l'Ukraine ont procédé à un nouvel échange de prisonniers impliquant 350 soldats de chaque camp. Cette opération fait suite à une première libération intervenue mercredi entre les deux belligérants. Au total, 700 militaires russes et ukrainiens ont ainsi pu regagner leur pays au cours de cette même semaine.",
-      "contexte": "Malgré l'intensité des combats et l'absence de négociations de paix globales, les échanges de prisonniers constituent l'un des rares canaux diplomatiques encore fonctionnels entre Moscou et Kiev. Ces opérations sont souvent facilitées par des médiations internationales, comme celles des Émirats arabes unis ou de la Turquie. Elles permettent de soulager l'opinion publique des deux côtés en offrant des retours attendus par les familles des combattants.",
-      "image": "https://www.franceinfo.fr/pictures/TiZH_lay3GBjpH5AzMejW_kzYB4/0x275:3000x1963/432x243/filters:format(jpg)/2026/12/31/6b363a4f5eaa8764476826.jpg"
+      "date": "2026-12-31T14:46:07+01:00",
+      "resume": "Des frappes de drones russes ont coûté la vie à un enfant à Kharkiv, en Ukraine, alors qu'une trêve avait été instaurée entre les deux pays pour le Nouvel An. Plus tôt dans la matinée, Moscou avait de son côté accusé les forces ukrainiennes d'avoir bafoué ce cessez-le-feu par des centaines de tirs d'artillerie et de drones. Les attaques se poursuivent ainsi malgré l'accord temporaire annoncé.",
+      "contexte": "Les trêves conclues à l'occasion des fêtes de fin d'année dans ce conflit restent très fragiles et font régulièrement l'objet de contestations sur le terrain. L'absence de mécanisme indépendant de surveillance favorise les accusations réciproques de non-respect des engagements. Ces violations répétées confirment la difficulté d'obtenir un arrêt durable des combats sans un cadre diplomatique solide.",
+      "image": "https://www.franceinfo.fr/pictures/B5syMhHFlj1LS13EsPp6WI69Sbc/0x63:1200x738/432x243/filters:format(jpg)/2026/12/31/6b365c99138bf742072166.jpg"
     },
     {
-      "titre": "L'Iran se dit \"prêt\" à toute éventuelle reprise de la guerre par les Etats-Unis",
-      "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/l-iran-se-dit-pret-a-toute-eventuelle-reprise-de-la-guerre-par-les-etats-unis_8351207.html#xtor=RSS-3-[lestitres]",
+      "titre": "Deux nouvelles maladies rares seront recherchées lors du dépistage à la naissance à partir de septembre 2027",
+      "lien": "https://www.franceinfo.fr/sante/deux-nouvelles-maladies-rares-seront-recherchees-lors-du-depistage-a-la-naissance-a-partir-de-septembre-2027_8351267.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-31T12:14:54+01:00",
-      "resume": "L'Iran a affirmé être prêt à faire face à une reprise éventuelle des hostilités militaires avec les États-Unis. Cette déclaration survient alors que des médias américains ont rapporté la tenue d'une réunion stratégique du président américain avec ses conseillers dans sa résidence de Mar-a-Lago, en Floride. Selon ces informations, aucune décision définitive n'aurait encore été arrêtée par Washington.",
-      "contexte": "Les tensions entre Washington et Téhéran demeurent très vives, alimentées par le programme nucléaire iranien et les conflits régionaux au Moyen-Orient. Une action militaire directe des États-Unis entraînerait un risque élevé d'embrasement régional susceptible d'affecter le trafic maritime dans le détroit d'Ormuz et les approvisionnements pétroliers mondiaux. Les déclarations publiques fermes de l'Iran visent souvent à dissuader une offensive en démontrant une posture de fermeté militaire.",
-      "image": "https://www.franceinfo.fr/pictures/ke2HFSBp4ErN2XNyXirOrGMdxNM/0x856:8192x5464/432x243/filters:format(jpg)/2026/12/31/6b36392082605118413008.jpg"
+      "date": "2026-12-31T14:24:23+01:00",
+      "resume": "Le programme national de dépistage néonatal va intégrer deux nouvelles pathologies rares à partir du 1er septembre 2027. Les nouveau-nés feront désormais l'objet de tests systématiques pour le déficit en biotinidase ainsi que pour la galactosémie. Cette extension portera à 18 le nombre total de maladies recherchées chez les nourrissons dès la naissance.",
+      "contexte": "Le dépistage précoce chez les nourrissons permet d'identifier des anomalies métaboliques ou génétiques avant même que les premiers symptômes cliniques n'apparaissent. Une détection dès les premiers jours de vie offre l'opportunité de mettre en place immédiatement des régimes alimentaires adaptés ou des traitements palliatifs, évitant ainsi des séquelles neurologiques ou physiques irréversibles.",
+      "image": "https://www.franceinfo.fr/pictures/RbY2badPd_4vFe2lxApgEwZEwJc/0x555:5329x3553/432x243/filters:format(jpg)/2026/12/31/6b3652d525652319529441.jpg"
     },
     {
-      "titre": "Le créateur de \"Wallace et Gromit\" parmi les personnalités distinguées par le roi Charles III d'Angleterre",
-      "lien": "https://www.franceinfo.fr/culture/cinema/films-animation/le-createur-de-wallace-et-gromit-parmi-les-personnalites-distinguees-par-le-roi-charles-iii-d-angleterre_8351177.html#xtor=RSS-3-[lestitres]",
+      "titre": "La militante irlandaise pour les droits des personnes adoptées qui a inspiré le film \"Philomena\" est morte à 93 ans",
+      "lien": "https://www.franceinfo.fr/culture/cinema/la-militante-irlandaise-pour-les-droits-des-personnes-adoptees-qui-a-inspire-le-film-philomena-est-morte-a-93-ans_8351258.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-31T12:02:36+01:00",
-      "resume": "Le réalisateur Nick Park, créateur des célèbres personnages animés Wallace et Gromit, a été distingué par le roi Charles III d'Angleterre. À l'âge de 68 ans, le maître du cinéma en stop motion a été adoubé pour l'ensemble de sa carrière artistique et pour son engagement dans des œuvres caritatives.",
-      "contexte": "Les distinctions honorifiques accordées par la monarchie britannique à l'occasion du Nouvel An célèbrent traditionnellement les personnalités ayant marqué le rayonnement culturel ou l'engagement civique du pays. Nick Park est une figure majeure de l'animation mondiale, plusieurs fois récompensé aux Oscars pour ses films en pâte à modeler. L'élévation au titre de chevalier consacre la reconnaissance officielle de son impact sur le patrimoine culturel britannique.",
-      "image": "https://www.franceinfo.fr/pictures/-VnCK374jmKEUWYOemQXx6iz10s/0x114:3000x1802/432x243/filters:format(jpg)/2026/12/31/6b36333cd1cca476191286.jpg"
+      "date": "2026-12-31T14:15:48+01:00",
+      "resume": "La militante irlandaise Philomena Lee s'est éteinte à l'âge de 93 ans. Elle avait consacré un demi-siècle de son existence à retrouver la trace de son fils, qui lui avait été retiré de force dans sa jeunesse. Son combat personnel avait été révélé au grand public à travers le film « Philomena », qui relatait son parcours.",
+      "contexte": "L'histoire de Philomena Lee a mis en lumière les pratiques des couvents de la Madeleine et des institutions religieuses en Irlande au cours du XXe siècle, où des milliers de mères célibataires étaient cloîtrées et leurs enfants cédés à l'adoption sans leur réel consentement. Son témoignage a profondément influencé le débat public irlandais, contribuant à la reconnaissance officielle de ces abus par l'État et l'Église.",
+      "image": "https://www.franceinfo.fr/pictures/qTBig4WautO2ubbhpzkmbB9b4o8/0x532:1820x1556/432x243/filters:format(jpg)/2026/12/31/6b363abbabcf6890050109.jpg"
     },
     {
-      "titre": "En 2026, les températures ont été plus élevées que la moyenne pendant 310 jours dans l'Hexagone",
-      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/info-franceinfo-en-2026-les-temperatures-ont-ete-plus-elevees-que-la-moyenne-pendant-310-jours-dans-l-hexagone_8346851.html#xtor=RSS-3-[lestitres]",
+      "titre": "Budget 2027 : la création d'un délai de carence pour que les étrangers touchent des aides est \"un appel du pied à l'extrême droite\", juge la Fédération des acteurs de la solidarité",
+      "lien": "https://www.franceinfo.fr/societe/immigration/budget-2027-la-creation-d-un-delai-de-carence-pour-que-les-etrangers-touchent-des-aides-est-un-appel-du-pied-a-l-extreme-droite-juge-la-federation-des-acteurs-de-la-solidarite_8351360.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-31T12:01:26+01:00",
-      "resume": "L'année 2026 s'impose comme la plus chaude jamais observée en France depuis le lancement des relevés météorologiques en 1900, selon les données publiées par Météo-France. La température moyenne annuelle dans l'Hexagone a atteint environ 15 °C. Les valeurs thermiques ont dépassé les normales de saison pendant 310 jours au cours de l'année.",
-      "contexte": "Ce bilan record s'inscrit dans la tendance globale du réchauffement climatique causé par les émissions de gaz à effet de serre d'origine humaine. La multiplication des anomalies de température pèse lourdement sur la gestion de la ressource en eau, l'agriculture et les écosystèmes forestiers. Il souligne l'urgence pour les pouvoirs publics d'accélérer les stratégies d'adaptation et de transition écologique face à des étés et des hivers de plus en plus doux.",
-      "image": "https://www.franceinfo.fr/pictures/xuGfnGNT1aAlaDWKf0UdKkBZUNo/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/29/6b336ffe8cb55014456621.png"
+      "date": "2026-12-31T14:01:22+01:00",
+      "resume": "La Fédération des acteurs de la solidarité a vivement dénoncé l'instauration, dans le budget 2027, d'un délai de carence imposé aux ressortissants étrangers pour percevoir certaines aides sociales. Pascal Brice, président de cette organisation, a qualifié jeudi cette disposition d'« appel du pied à l'extrême droite » sur les ondes de France Inter. Il estime que cette mesure véhicule et légitime une logique discriminatoire dans l'action publique.",
+      "contexte": "Le conditionnement des prestations sociales à une durée minimale de résidence pour les étrangers constitue un sujet de clivage politique récurrent en France. Si les partisans de ces délais mettent généralement en avant la maîtrise des dépenses publiques et la priorité accordée aux résidents de longue date, les associations caritatives alertent sur le risque d'aggraver la précarité des populations les plus vulnérables.",
+      "image": "https://www.franceinfo.fr/pictures/RgwKzzH_Y8P-oBdlYfyewhPi_7I/0x0:4198x2361/432x243/filters:format(jpg)/2026/12/31/6b3651d3ad83a756986194.jpg"
     },
     {
-      "titre": "Au Maroc, la démission de l’archevêque de Rabat assombrit l’image de l’Eglise catholique",
-      "lien": "https://www.lemonde.fr/afrique/article/2026/12/31/au-maroc-la-demission-de-l-archeveque-de-rabat-assombrit-l-image-de-l-eglise-catholique_6826971_3212.html",
+      "titre": "Qui est Jojo Mehta, celle qui veut faire de l'écocide un crime inscrit dans le droit international ?",
+      "lien": "https://www.franceinfo.fr/replay-radio/ils-vont-agiter-2027/qui-est-jojo-mehta-celle-qui-veut-faire-de-l-ecocide-un-crime-inscrit-dans-le-droit-international_8346947.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-31T14:01:00+01:00",
+      "resume": "La militante britannique Jojo Mehta poursuit ses démarches pour faire reconnaître l'écocide en tant que crime autonome dans le droit international. À la tête de l'ONG Stop Ecocide International qu'elle a cofondée, elle œuvre depuis deux décennies pour assurer une protection juridique contraignante aux écosystèmes. L'année 2027 apparaît pour son organisation comme une échéance clé pour faire progresser cette cause.",
+      "contexte": "L'objectif des promoteurs de cette notion est de faire amender le statut de la Cour pénale internationale afin d'y ajouter l'écocide aux côtés des crimes de guerre, des crimes contre l'humanité et du génocide. Une telle reconnaissance permettrait de poursuivre pénalement les dirigeants politiques ou d'entreprises responsables de dégradations environnementales massives et durables à l'échelle mondiale.",
+      "image": "https://www.franceinfo.fr/pictures/-jKMpd86aURO4A9I5auVe05fwek/0x30:594x365/432x243/filters:format(jpg)/2026/12/30/6b352e8ecd46f234672893.jpg"
+    },
+    {
+      "titre": "Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/31/presidentielle-2027-marine-le-pen-n-a-toujours-pas-decroche-d-emprunt-bancaire-pour-financer-sa-campagne_6826981_3234.html",
       "source": "Le Monde",
-      "date": "2026-12-31T12:00:06+01:00",
-      "resume": "Le cardinal espagnol Cristobal Lopez Romero, archevêque de Rabat, a présenté sa démission après avoir été visé par des accusations d'agressions sexuelles émanant de cinq femmes. Le Vatican a officialisé l'acceptation de son départ par le Saint-Siège le mercredi 30 décembre. C'est la toute première fois qu'un archevêque en fonction au Maroc quitte ses fonctions religieuses pour un tel motif.",
-      "contexte": "L'Église catholique est confrontée depuis plusieurs décennies à des révélations répétées d'abus sexuels impliquant des membres de sa hiérarchie à travers le monde. Le pape et la curie romaine ont durci les règles canoniques pour lever les immunités et sanctionner les prélats mis en cause. Cette démission porte un coup dur à la réputation de la petite communauté catholique marocaine, traditionnellement engagée dans le dialogue interreligieux.",
-      "image": "https://img.lemde.fr/2026/12/30/406/0/4874/2437/644/322/60/0/12ad402_ftp-1-l9zjkgcfoxsu-afp-e3mw4cx.jpg"
+      "date": "2026-12-31T14:00:02+01:00",
+      "resume": "En vue de l'élection présidentielle de 2027, Marine Le Pen n'est toujours pas parvenue à obtenir un emprunt bancaire pour financer ses dépenses de campagne. Le trésorier du Rassemblement national, Kévin Pfeffer, a envoyé un courrier à plusieurs dizaines d'établissements bancaires français pour solliciter les fonds nécessaires. Faute de financement débloqué, la candidate pourrait être obligée de revoir son calendrier et de décaler plusieurs rassemblements.",
+      "contexte": "Le financement des campagnes présidentielles représente un défi logistique et financier majeur pour les formations politiques, qui dépendent largement des prêts pour engager les premières dépenses avant le remboursement public. Le Rassemblement national a souvent dénoncé la frilosité des banques traditionnelles à son égard, une situation qui illustre le contrôle strict imposé aux partis depuis l'interdiction des prêts provenant de banques étrangères.",
+      "image": "https://img.lemde.fr/2026/12/25/0/0/6000/3000/644/322/60/0/1190f88_upload-1-qrapg1rqnlrl-cbi1363080.jpg"
     },
     {
-      "titre": "En Bulgarie, la bataille pour les archives de la police secrète communiste",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/billet-retour/20261231-en-bulgarie-la-bataille-pour-les-archives-de-la-police-secr%C3%A8te-communiste-comdos-radev",
+      "titre": "Les célébrations du Nouvel An 2027 à travers le monde",
+      "lien": "https://www.france24.com/fr/asie-pacifique/20261231-les-c%C3%A9l%C3%A9brations-du-nouvel-an-2027-%C3%A0-travers-le-monde",
+      "source": "France 24 · franceinfo",
+      "date": "2026-12-31T13:58:46+01:00",
+      "resume": "La planète a entamé sa transition vers l'année 2027, rythmée par les traditionnels feux d'artifice au fil des fuseaux horaires. Les îles Kiribati ont été les premières au monde à célébrer ce passage, rapidement suivies par la Nouvelle-Zélande et les Fidji. Du côté français, le territoire ultramarin de Wallis-et-Futuna a été le premier à franchir le cap de la nouvelle année.",
+      "contexte": "Ces célébrations marquent chaque année un moment symbolique de rassemblement populaire et de festivités à l'échelle internationale. En raison du découpage de la Terre en fuseaux horaires et du tracé de la ligne de changement de date dans le Pacifique, les festivités s'échelonnent sur plus de 24 heures d'un bout à l'autre du globe.",
+      "image": "https://s.france24.com/media/display/5dc26dd2-0506-11f2-8f99-dda51d11c6f2/w:1024/p:16x9/2026-12-31T101133Z-1917667224-RC2YIPA6SGW9-RTRMADP-3-NEW-YEAR-AUSTRALIA-FIREWORKS.jpg"
+    },
+    {
+      "titre": "\"Virus du chameau\" : attention à ces intox sur un \"coronavirus mortel\" en Chine",
+      "lien": "https://www.france24.com/fr/asie-pacifique/20261231-virus-du-chameau-attention-%C3%A0-ces-intox-sur-un-coronavirus-mortel-en-chine",
       "source": "France 24",
-      "date": "2026-12-31T11:50:57+01:00",
-      "resume": "Le gouvernement bulgare a déposé un projet de loi prévoyant la fermeture de la Comdos, la commission chargée de préserver les archives et d'exposer les liens d'anciens collaborateurs avec la police secrète communiste. Les autorités en place estiment que cette institution n'est désormais plus utile plusieurs décennies après la transition démocratique. En réaction, les milieux pro-européens de Sofia s'inquiètent d'un risque d'oubli des crimes d'État et d'un recul démocratique du pays.",
-      "contexte": "La gestion de la mémoire de la période soviétique demeure un sujet de discorde politique profond dans plusieurs pays d'Europe de l'Est. La fermeture d'organismes de transparence sur le passé autoritaire est perçue par ses détracteurs comme une tentative de réhabiliter d'anciens réseaux d'influence ou de limiter le travail des historiens. Le débat illustre les tiraillements entre forces réformatrices tournées vers l'Union européenne et factions conservatrices ou nostalgiques de l'ancien régime.",
-      "image": "https://s.france24.com/media/display/eb814b3a-0375-11f2-8d74-59ec80bf33d0/w:1024/p:16x9/billet-retour-FR-2.png"
+      "date": "2026-12-31T13:47:26+01:00",
+      "resume": "De fausses informations affirmant qu'un mystérieux et mortel « virus du chameau » se propagerait massivement en Chine ont cumulé des millions de vues sur les réseaux sociaux. En réalité, seuls trois cas de syndrome respiratoire du Moyen-Orient (Mers), un virus identifié depuis 2012, ont été confirmés dans le pays, dont un seul a été mortel. Plusieurs vidéos partagées pour accréditer la thèse d'une épidémie incontrôlée datent en fait de 2020 et de 2022.",
+      "contexte": "Depuis la pandémie de Covid-19, les rumeurs relatives à l'apparition de nouvelles crises sanitaires en Asie trouvent un écho particulièrement rapide et anxiogène sur Internet. Les réseaux sociaux sont régulièrement confrontés au recyclage d'anciennes images décontextualisées, ce qui pousse les observateurs et les autorités à multiplier les mises au point pour éviter les mouvements de panique injustifiés.",
+      "image": "https://s.france24.com/media/display/d31956d2-0514-11f2-bc45-59ec80bf33d0/w:1024/p:16x9/photo-de-Matthew-Metro-sur-son-profil-Facebook-31.png"
     },
     {
-      "titre": "Le syndicat Samu-Urgences de France appelle à la grève à partir du 4 janvier pour obtenir plus de moyens",
-      "lien": "https://www.franceinfo.fr/sante/hopital/urgences-et-samu/le-syndicat-samu-urgences-de-france-appelle-les-urgentistes-a-la-greve-a-partir-du-4-janvier-pour-obtenir-plus-de-moyens_8351060.html#xtor=RSS-3-[lestitres]",
+      "titre": "Hausse de 3,9% en janvier, plus de 60% en un an… Pourquoi les prix du gaz augmentent encore malgré la baisse des cours mondiaux ?",
+      "lien": "https://www.franceinfo.fr/environnement/energie/energies-fossiles/hausse-de-3-9-en-janvier-plus-de-60-en-un-an-pourquoi-les-prix-du-gaz-augmentent-encore-malgre-la-baisse-des-cours-mondiaux_8351276.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-31T11:44:19+01:00",
-      "resume": "Le syndicat Samu-Urgences de France a lancé un appel à la grève nationale à compter du 4 janvier afin de réclamer des moyens supplémentaires pour l'hôpital. L'organisation professionnelle dénonce l'absence de réponses du gouvernement face à une situation qualifiée de crise de trop. Elle alerte sur le fait que la qualité, la continuité ainsi que la sécurité des soins aux patients se trouvent directement menacées.",
-      "contexte": "Les services d'urgences hospitaliers subissent une surcharge chronique liée au manque de personnel soignant, à la fermeture de lits et à la baisse de disponibilité de la médecine de ville. Lors des périodes hivernales, les épidémies saisonnières accentuent régulièrement ces tensions sur le système de santé. Les mouvements de grève dans ce secteur s'accompagnent généralement d'assignations pour assurer un service minimum obligatoire.",
-      "image": "https://www.franceinfo.fr/pictures/bul3-LRcxqOLtN4quk_dG0dC3qM/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/31/6b362c6733f45102567662.jpg"
+      "date": "2026-12-31T13:45:48+01:00",
+      "resume": "Les tarifs du gaz connaissent une nouvelle augmentation de 3,9 % au 1er janvier pour des millions de consommateurs en France. Sur une année complète, la progression de ces prix dépasse désormais la barre des 60 %. Les analystes prévoient néanmoins une possible inversion de la tendance dans les mois à venir grâce à un hiver plus clément et à un accroissement attendu de la production mondiale.",
+      "contexte": "Ce décalage entre la baisse récente des cours sur les marchés de gros et les tarifs facturés aux particuliers s'explique souvent par les modalités de calcul des grilles tarifaires et par l'intégration des coûts de transport et de distribution. Pour les ménages, cette hausse continue pèse directement sur le pouvoir d'achat et le budget consacré au chauffage en période hivernale.",
+      "image": "https://www.franceinfo.fr/pictures/YvXzzu6pXr4HCfRNZmOwHO71Qo4/0x312:6000x3687/432x243/filters:format(jpg)/2026/12/31/6b3641a4425db918063206.jpg"
     },
     {
-      "titre": "Frappes américaines à Cuba : les Etats-Unis suggèrent à leurs ressortissants de quitter l'île",
-      "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-d-envisager-de-quitter-l-ile_8350964.html#xtor=RSS-3-[lestitres]",
+      "titre": "Qui pour être la nouvelle reine du circuit ? Alexander Zverev numéro un en sursis ? La saison 2027 de tennis en quatre questions",
+      "lien": "https://www.franceinfo.fr/sports/tennis/qui-pour-etre-la-nouvelle-reine-du-circuit-alexander-zverev-numero-un-en-sursis-la-saison-2027-de-tennis-en-quatre-questions_8351093.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2026-12-31T11:43:33+01:00",
-      "resume": "À la suite de frappes américaines signalées à Cuba, l'ambassade des États-Unis a formellement recommandé à ses ressortissants de planifier leur départ de l'île. Le message diffusé sur le réseau social X invite les citoyens américains à envisager de quitter le territoire sans délai. Aucun bilan précis ni détail complémentaire sur les cibles touchées n'a été fourni dans la communication consulaire.",
-      "contexte": "Une action militaire directe sur le sol cubain constitue une rupture diplomatique et sécuritaire majeure dans les relations entre Washington et La Havane, historiquement antagonistes mais engagées dans des canaux de coexistence précaire. Ce type de consigne d'évacuation est généralement émis en urgence lorsque des risques de représailles ou de troubles graves mettent en danger la sécurité des ressortissants étrangers. Cet événement risque de provoquer une crise internationale aiguë dans l'ensemble de la région caraïbe.",
-      "image": "https://www.franceinfo.fr/pictures/SC1-Up0xzS88ZtaNm1a7a3J9z8g/0x466:4478x2985/432x243/filters:format(jpg)/2026/12/31/6b36039d20e5a239758982.jpg"
+      "date": "2026-12-31T13:45:44+01:00",
+      "resume": "Le circuit professionnel de tennis s'apprête à lancer sa saison 2027 avec les premiers tournois débutant dès ce vendredi. L'année sportive s'ouvre sur plusieurs enjeux majeurs, notamment le statut de numéro un mondial détenu par Alexander Zverev, considéré comme menacé par ses poursuivants. Le circuit féminin cherche également à déterminer qui dominera la hiérarchie mondiale tout au long de cette nouvelle année.",
+      "contexte": "Le calendrier tennistique mondial redémarre traditionnellement dès les premiers jours de janvier en Océanie en vue de la préparation du premier tournoi du Grand Chelem de l'année. Les changements de trône au sommet des classements WTA et ATP reflètent la rivalité intense au sein de l'élite et l'émergence constante de nouveaux prétendants face aux champions établis.",
+      "image": "https://www.franceinfo.fr/pictures/Ty7NM-P87siMUW5vk1IDBm3iwA8/28x46:1963x1135/432x243/filters:format(jpg)/2026/12/31/6b3636acc2233418233514.png"
+    },
+    {
+      "titre": "La validation par le Conseil constitutionnel de l'élargissement de l'indemnisation des victimes des essais nucléaires français est \"une bonne nouvelle\", salue un député",
+      "lien": "https://www.franceinfo.fr/societe/armee-securite-defense/nucleaire-militaire/la-validation-par-le-conseil-constitutionnel-de-l-elargissement-de-l-indemnisation-des-victimes-des-essais-nucleaires-francais-est-une-bonne-nouvelle-salue-un-depute_8351351.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-31T13:44:35+01:00",
+      "resume": "Le Conseil constitutionnel a validé l'extension des critères d'indemnisation destinés aux victimes des essais nucléaires réalisés par la France. Le député Didier Le Gac a publiquement salué cette décision, la qualifiant de « bonne nouvelle » sur franceinfo. L'élu a également appelé le gouvernement à publier rapidement les décrets d'application nécessaires pour appliquer ce dispositif.",
+      "contexte": "Entre 1960 et 1996, la France a conduit plus de deux cents essais nucléaires en Algérie et en Polynésie française, entraînant des retombées radioactives contestées par les populations locales et les vétérans. Le dispositif d'indemnisation instauré par la loi Morin en 2010 a longtemps été jugé trop restrictif par les associations, qui réclament depuis des années une simplification des critères d'accès à la réparation des préjudices sanitaires.",
+      "image": "https://www.franceinfo.fr/pictures/s7vNHqjuH1bcc26iKOr4DXVOOwU/0x0:5184x2916/432x243/filters:format(jpg)/2026/12/31/6b364e23cf353136081707.jpg"
     }
   ],
   "culture": [
@@ -220,5 +247,118 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/Darwin%27s_finches.jpeg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     }
   ],
-  "quiz_jour": []
+  "quiz_jour": [
+    {
+      "id": "0e48b0a705",
+      "date": "2026-12-31",
+      "type": "actu",
+      "question": "À combien s'élèvera le nombre total de maladies rares dépistées à la naissance à partir de septembre 2027 ?",
+      "choix": [
+        "22",
+        "12",
+        "18",
+        "15"
+      ],
+      "reponse": 2,
+      "explication": "L'intégration du déficit en biotinidase et de la galactosémie portera à 18 le nombre total de maladies recherchées lors du dépistage néonatal.",
+      "lien": "https://www.franceinfo.fr/sante/deux-nouvelles-maladies-rares-seront-recherchees-lors-du-depistage-a-la-naissance-a-partir-de-septembre-2027_8351267.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/RbY2badPd_4vFe2lxApgEwZEwJc/0x555:5329x3553/432x243/filters:format(jpg)/2026/12/31/6b3652d525652319529441.jpg"
+    },
+    {
+      "id": "0ab5571ae9",
+      "date": "2026-12-31",
+      "type": "actu",
+      "question": "Pour quel combat personnel la militante irlandaise Philomena Lee s'est-elle fait connaître au grand public ?",
+      "choix": [
+        "Défendre les droits des mères célibataires au travail",
+        "Retrouver son fils qui lui avait été retiré de force",
+        "Obtenir des réparations pour les orphelins de guerre",
+        "Légaliser l'avortement en Irlande"
+      ],
+      "reponse": 1,
+      "explication": "Philomena Lee a consacré un demi-siècle à rechercher son fils qui lui avait été arraché dans sa jeunesse, une quête qui a inspiré le film « Philomena ».",
+      "lien": "https://www.franceinfo.fr/culture/cinema/la-militante-irlandaise-pour-les-droits-des-personnes-adoptees-qui-a-inspire-le-film-philomena-est-morte-a-93-ans_8351258.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/qTBig4WautO2ubbhpzkmbB9b4o8/0x532:1820x1556/432x243/filters:format(jpg)/2026/12/31/6b363abbabcf6890050109.jpg"
+    },
+    {
+      "id": "b153bdac38",
+      "date": "2026-12-31",
+      "type": "actu",
+      "question": "Quel objectif juridique poursuit la militante britannique Jojo Mehta à travers son ONG ?",
+      "choix": [
+        "Interdire la pêche industrielle dans les eaux internationales",
+        "Instaurer une taxe carbone mondiale obligatoire",
+        "Créer un tribunal spécial pour les pollutions plastiques",
+        "Faire reconnaître l'écocide comme un crime en droit international"
+      ],
+      "reponse": 3,
+      "explication": "Jojo Mehta, à la tête de Stop Ecocide International, se bat pour faire reconnaître l'écocide comme un crime autonome au sein du droit international.",
+      "lien": "https://www.franceinfo.fr/replay-radio/ils-vont-agiter-2027/qui-est-jojo-mehta-celle-qui-veut-faire-de-l-ecocide-un-crime-inscrit-dans-le-droit-international_8346947.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/-jKMpd86aURO4A9I5auVe05fwek/0x30:594x365/432x243/filters:format(jpg)/2026/12/30/6b352e8ecd46f234672893.jpg"
+    },
+    {
+      "id": "6c0201a072",
+      "date": "2026-12-31",
+      "type": "actu",
+      "question": "Quel territoire d'outre-mer a été le premier côté français à entrer dans la nouvelle année 2027 ?",
+      "choix": [
+        "La Polynésie française",
+        "La Réunion",
+        "Wallis-et-Futuna",
+        "La Nouvelle-Calédonie"
+      ],
+      "reponse": 2,
+      "explication": "En raison de sa position géographique et des fuseaux horaires, Wallis-et-Futuna a été le premier territoire ultramarin français à fêter l'an 2027.",
+      "lien": "https://www.france24.com/fr/asie-pacifique/20261231-les-c%C3%A9l%C3%A9brations-du-nouvel-an-2027-%C3%A0-travers-le-monde",
+      "image": "https://s.france24.com/media/display/5dc26dd2-0506-11f2-8f99-dda51d11c6f2/w:1024/p:16x9/2026-12-31T101133Z-1917667224-RC2YIPA6SGW9-RTRMADP-3-NEW-YEAR-AUSTRALIA-FIREWORKS.jpg"
+    },
+    {
+      "id": "898d6aa8a0",
+      "date": "2026-12-31",
+      "type": "actu",
+      "question": "Quel agent infectieux se cache sous l'appellation populaire de « virus du chameau », objet de fausses rumeurs récentes ?",
+      "choix": [
+        "Le virus de la variole du singe",
+        "Le virus de la fièvre hémorragique de Crimée-Congo",
+        "Le syndrome respiratoire du Moyen-Orient (Mers)",
+        "Le coronavirus du syndrome respiratoire aigu sévère (Sras)"
+      ],
+      "reponse": 2,
+      "explication": "Le « virus du chameau » fait référence au Mers (syndrome respiratoire du Moyen-Orient), un coronavirus identifié dès 2012 qui n'a fait l'objet que de très rares cas en Chine.",
+      "lien": "https://www.france24.com/fr/asie-pacifique/20261231-virus-du-chameau-attention-%C3%A0-ces-intox-sur-un-coronavirus-mortel-en-chine",
+      "image": "https://s.france24.com/media/display/d31956d2-0514-11f2-bc45-59ec80bf33d0/w:1024/p:16x9/photo-de-Matthew-Metro-sur-son-profil-Facebook-31.png"
+    },
+    {
+      "id": "3337486e33",
+      "date": "2026-12-31",
+      "type": "culture",
+      "question": "D'où la technologie sans fil « Bluetooth » tire-t-elle son nom ?",
+      "choix": [
+        "D'un roi scandinave",
+        "D'une divinité nordique des télécommunications",
+        "D'un sommet montagneux suédois",
+        "D'un projet militaire de la Seconde Guerre mondiale"
+      ],
+      "reponse": 0,
+      "explication": "Le Bluetooth porte le nom du roi scandinave Harald à la dent bleue (Harald Blåtand), célèbre pour avoir unifié des tribus rivales, à l'image du protocole qui relie différents appareils.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "5d33a64724",
+      "date": "2026-12-31",
+      "type": "culture",
+      "question": "Quelles sont les deux épreuves qui composent traditionnellement le biathlon ?",
+      "choix": [
+        "Le slalom géant et le tir à l'arc",
+        "Le saut à ski et la descente",
+        "Le ski de fond et la course en raquettes",
+        "Le ski de fond et le tir à la carabine"
+      ],
+      "reponse": 3,
+      "explication": "Le biathlon est une discipline olympique combinant l'endurance du ski de fond et la concentration extrême requise par le tir à la carabine.",
+      "lien": "",
+      "image": ""
+    }
+  ]
 }
