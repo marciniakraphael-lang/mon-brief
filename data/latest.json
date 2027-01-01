@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
-  "mode": "morning",
-  "updated": "2027-01-01T12:33:28.911725+01:00",
+  "mode": "evening",
+  "updated": "2027-01-01T15:26:48.626327+01:00",
   "deja_presente": [
     {
       "titre": "La Russie et l'Ukraine ont procédé à un nouvel échange de 350 prisonniers de guerre de chaque camp",
@@ -116,67 +116,94 @@
   ],
   "aujourdhui": [
     {
-      "titre": "En Grande-Bretagne, des rassemblements masculinistes inspirés des \"battles d'aura\" inquiètent les autorités",
-      "lien": "https://www.franceinfo.fr/monde/royaume-uni/en-grande-bretagne-des-rassemblements-masculinistes-inspires-des-battles-d-aura-inquietent-les-autorites_8351429.html#xtor=RSS-3-%5Bmonde%5D",
+      "titre": "Les images de l’hommage aux victimes de l’incendie de Crans-Montana",
+      "lien": "https://www.lemonde.fr/videos/video/2027/01/01/les-images-de-l-hommage-aux-victimes-de-l-incendie-de-crans-montana_6827312_1669088.html",
+      "source": "Le Monde",
+      "date": "2027-01-01T15:06:47+01:00",
+      "resume": "Une cérémonie d'hommage s'est tenue à Grône, localité voisine de Crans-Montana en Suisse, un an après le tragique incendie qui a frappé la station. La catastrophe survenue l'année précédente avait causé la mort de 41 personnes et fait 115 blessés. Les commémorations ont réuni proches et habitants pour honorer le souvenir des victimes.",
+      "contexte": "Les drames impliquant des incendies majeurs dans des infrastructures touristiques posent de lourdes questions sur les normes de sécurité et la prévention des risques dans les stations de montagne. Ce premier anniversaire marque une étape importante pour le travail de deuil des familles ainsi que pour le suivi judiciaire des responsabilités liées au sinistre.",
+      "image": "https://img.lemde.fr/2027/01/01/323/0/3871/1935/644/322/60/0/48b0199_ftp-1-v7zifugetarz-2027-01-01t104453z-183444106-rc2mjpaftacs-rtrmadp-3-swiss-fire.JPG"
+    },
+    {
+      "titre": "A Gaza, des frappes israéliennes font au moins 15 morts, dont deux enfants",
+      "lien": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/a-gaza-des-frappes-israeliennes-font-15-morts-dont-deux-enfants_8352491.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2027-01-01T15:01:17+01:00",
+      "resume": "De nouvelles frappes israéliennes menées dans la bande de Gaza ont provoqué la mort d'au moins 15 personnes, parmi lesquelles figurent deux enfants. Ces frappes ont frappé l'enclave palestinienne au moment des célébrations marquant le passage à l'année 2027. Les témoignages de familles endeuillées ont dénoncé un nouveau bilan sanglant pour la population civile.",
+      "contexte": "Le conflit dans la bande de Gaza se poursuit avec une intensité meurtrière continue, aggravant une situation humanitaire déjà désastreuse pour les civils pris au piège des combats. Les négociations en vue d'un cessez-le-feu durable restent fragiles et peinent à faire taire durablement les armes dans la région.",
+      "image": "https://www.franceinfo.fr/pictures/O95TDxdPawYtHRXsKchRDwnjzqo/0x482:8192x5090/432x243/filters:format(jpg)/2027/01/01/6b37ade6c07f1891918826.jpg"
+    },
+    {
+      "titre": "Entre critiques d'Emmanuel Macron, ambitions et promesses de renouveau, les candidats à l'élection présidentielle adressent leurs vœux pour 2027",
+      "lien": "https://www.franceinfo.fr/elections/entre-critiques-d-emmanuel-macron-ambitions-et-promesses-de-renouveau-les-candidats-a-l-election-presidentielle-adressent-leurs-v-ux-pour-2027_8352263.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2027-01-01T14:56:47+01:00",
+      "resume": "À tout juste cent jours du premier tour de l'élection présidentielle de 2027, les différents prétendants à l'Élysée ont profité de leurs vœux du Nouvel An pour exposer leurs axes de campagne. Les candidats de l'opposition ont multiplié les critiques contre la politique d'Emmanuel Macron. Ces prises de parole ont été l'occasion de présenter leurs promesses de renouveau et de détailler les premières orientations de leurs programmes.",
+      "contexte": "La traditionnelle allocution du passage à la nouvelle année constitue un moment politique privilégié pour capter l'attention de l'électorat avant le début officiel de la campagne présidentielle. La fin de mandat du président en exercice aiguise les ambitions politiques, incitant chaque camp à mobiliser rapidement ses soutiens face aux échéances électorales du printemps.",
+      "image": "https://www.franceinfo.fr/pictures/V7SmHGwuRnT5lKVIqPEkAaPIxZo/0x491:4724x3149/432x243/filters:format(jpg)/2027/01/01/6b377f055debc757189206.jpg"
+    },
+    {
+      "titre": "Nigéria : Lagos accueille 2027 entre festivités et enjeux électoraux",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-nig%C3%A9ria-lagos-accueille-2027-entre-festivit%C3%A9s-et-enjeux-%C3%A9lectoraux",
+      "source": "France 24",
+      "date": "2027-01-01T14:54:47+01:00",
+      "resume": "La ville de Lagos a célébré le passage à l'année 2027 par des festivités sous les feux d'artifice, dans un climat dominé par des enjeux politiques imminents. Le Nigéria se prépare à tenir des élections présidentielle et législatives prévues pour le 16 janvier. La population locale aborde ce scrutin avec l'espoir de voir s'améliorer les conditions de vie après une période économique difficile.",
+      "contexte": "Le Nigéria, pays le plus peuplé du continent africain, traverse de fortes tensions socio-économiques marquées par l'inflation et des défis sécuritaires persistants. Le renouvellement des pouvoirs exécutif et législatif constitue un test déterminant pour la stabilité politique nationale et l'avenir de la première économie de la région.",
+      "image": "https://s.france24.com/media/display/55a0be2c-05e9-11f2-8584-b345180e84f4/w:1024/p:16x9/Couv-NIGERIA-Nouvel-an.jpg"
+    },
+    {
+      "titre": "EN DIRECT, tempête Eric : la préfecture de Gironde appelle à « la plus grande vigilance », face aux risques de pluie-inondations mais aussi de vent, de crues et de vagues-submersion",
+      "lien": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-la-prefecture-de-gironde-appelle-a-la-plus-grande-vigilance-face-aux-risques-de-pluie-inondations-mais-aussi-de-vent-de-crues-et-de-vagues-submersion_6827295_3244.html",
+      "source": "Le Monde · franceinfo",
+      "date": "2027-01-01T14:40:34+01:00",
+      "resume": "La tempête Eric traverse la France et touche plus des deux tiers de l'Hexagone, entraînant le placement de la Gironde et des Landes en vigilance rouge pour pluie-inondation dès 18 heures. Au total, jusqu'à 68 départements font l'objet d'une vigilance orange ou rouge pour des risques de vents violents, crues ou submersion marine. Des rafales ont atteint 140 km/h sur la pointe bretonne, tandis que 52 000 foyers ont été privés d'électricité dans le quart nord-est du pays.",
+      "contexte": "Météo-France compare cet épisode pluvieux exceptionnel aux intempéries majeures survenues en mai 2020. Ces dépressions hivernales intenses mettent sous pression les infrastructures d'énergie et les réseaux de secours. Les autorités locales appellent à une vigilance accrue en raison de la saturation rapide des sols et des risques accrus de débordements de cours d'eau.",
+      "image": "https://img.lemde.fr/2027/01/01/628/0/7542/3771/644/322/60/0/9f795aa_ftp-1-qrr6a7e5dl1d-afp-e3rt863.jpg"
+    },
+    {
+      "titre": "Royaume-Uni : une loi pionnière pour une génération sans tabac",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-royaume-uni-une-loi-pionni%C3%A8re-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
+      "source": "France 24",
+      "date": "2027-01-01T14:27:18+01:00",
+      "resume": "Une nouvelle législation entre en vigueur au Royaume-Uni afin de créer progressivement une première génération sans tabac en Europe. Le texte interdit de manière définitive la vente de cigarettes à toutes les personnes nées après l'année 2008. Cette mesure vise à relever continuellement l'âge légal d'achat au fil du temps.",
+      "contexte": "Le Royaume-Uni s'inspire d'initiatives similaires déjà explorées dans d'autres pays pour éradiquer à terme le tabagisme, qui reste l'une des principales causes de maladies évitables et de décès prématurés. Cette mesure pionnière sur le continent européen cherche à désengorger durablement le système de santé public tout en rompant le cycle de dépendance chez les plus jeunes.",
+      "image": "https://s.france24.com/media/display/35173d64-05e6-11f2-90a0-595a5dbdf734/w:1024/p:16x9/FR-20270101-141320-141455-CS.jpg"
+    },
+    {
+      "titre": "L'entrée d'Israël au conseil d'administration de l'Unicef est \"extrêmement choquante\" et \"indécente\", alerte Médecins sans frontières",
+      "lien": "https://www.franceinfo.fr/monde/israel/l-entree-d-israel-au-conseil-d-administration-de-l-unicef-est-extremement-choquante-et-indecente-alerte-medecins-sans-frontieres_8352485.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "franceinfo Monde",
-      "date": "2027-01-01T12:27:18+01:00",
-      "resume": "Les autorités britanniques s'inquiètent de la multiplication de rassemblements d'adolescents baptisés « mog battles » dans plusieurs centres-villes du pays. Ces rendez-vous consistent en des duels d'apparence physique et d'affirmation d'aura inspirés des réseaux sociaux. Deux jeunes individus soupçonnés d'appartenir à la mouvance masculiniste ont été interpellés par la police locale.",
-      "contexte": "Ce phénomène puise ses racines dans des sous-cultures en ligne liées à la « manosphère » et au culte de la virilité, amplifiées par les algorithmes de plateformes comme TikTok. Les autorités sécuritaires et éducatives surveillent ces dérives de près par crainte d'un embrigadement idéologique, de harcèlement de groupe ou de violences urbaines ciblant les mineurs.",
-      "image": "https://www.franceinfo.fr/pictures/ReJO2Pua7Iep5Q6PtbzcmOCj4PE/0x0:1920x1080/432x243/filters:format(jpg)/2027/01/01/6b3782d7a9fdb995248867.png"
+      "date": "2027-01-01T14:25:20+01:00",
+      "resume": "L'ONG Médecins sans frontières a fermement dénoncé l'accession d'Israël au conseil d'administration de l'Unicef, qualifiant cette décision d'extrêmement choquante et indécente. La présidente de l'organisation humanitaire, Isabelle Defourny, a exprimé son indignation face à l'attribution de ce siège au sein de l'agence onusienne chargée de la protection de l'enfance.",
+      "contexte": "Cette vive contestation intervient alors que les opérations militaires israéliennes à Gaza font l'objet de fortes critiques internationales concernant le très lourd bilan humain subi par les enfants et les civils. Le conseil d'administration de l'Unicef oriente les politiques mondiales de l'agence, ce qui rend cette désignation particulièrement contestée par les acteurs humanitaires de terrain.",
+      "image": "https://www.franceinfo.fr/pictures/Z6NdF_l_Xk8keEVV58HyafMCNHE/0x625:6000x4000/432x243/filters:format(jpg)/2027/01/01/6b37a76518bc6780125823.jpg"
     },
     {
-      "titre": "Tempête Eric : 52 000 foyers sont privés d'électricité, selon Enedis",
-      "lien": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2027-01-01T12:21:19+01:00",
-      "resume": "La tempête Éric traverse la France, privant d'électricité 52 000 foyers selon Enedis. Météo-France a placé les départements des Landes et de la Gironde en vigilance rouge pour pluie-inondation à partir de vendredi soir, annonçant un épisode d'une intensité comparable à celui de mai 2020. Au total, 66 autres départements ont été placés en vigilance orange en raison de vents violents, de précipitations, de neige-verglas ou de risques d'avalanches.",
-      "contexte": "Ces phénomènes météorologiques extrêmes sont régulièrement amplifiés par les dépressions hivernales intenses frappant la façade atlantique. Le classement en vigilance rouge traduit un danger direct pour les populations et les infrastructures, incitant les autorités à limiter les déplacements et à anticiper les crues des cours d'eau.",
-      "image": "https://www.franceinfo.fr/pictures/_n-XnIThwqe6gf7QI1EOpiOild0/0x342:5240x3290/432x243/filters:format(jpg)/2027/01/01/6b3748aa1b473846976815.jpg"
+      "titre": "REPORTAGE. \"On aurait dit une bombe\" : dans l'Oise, les habitants de Montataire choqués après l'explosion durant un traditionnel feu du Nouvel An",
+      "lien": "https://www.franceinfo.fr/faits-divers/accident/reportage-on-aurait-dit-une-bombe-dans-l-oise-les-habitants-de-montataire-choques-apres-l-explosion-durant-un-traditionnel-feu-du-nouvel-an_8352413.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2027-01-01T14:13:07+01:00",
+      "resume": "Une violente explosion a retenti dans la commune de Montataire, dans l'Oise, au cours d'un feu traditionnel célébrant le passage au Nouvel An. Le souffle a fait plusieurs dizaines de blessés et provoqué des dégâts matériels très impressionnants dans cette localité de 16 000 habitants située près de Creil. De nombreuses interrogations subsistent sur l'origine exacte de la déflagration, comparée à une bombe par des riverains.",
+      "contexte": "L'usage de dispositifs pyrotechniques ou d'engins explosifs artisanaux durant la Saint-Sylvestre suscite chaque année de vives inquiétudes quant à la sécurité publique. Les autorités locales et les enquêteurs cherchent à déterminer les responsabilités et la présence éventuelle de produits illicites ou défectueux sur les lieux du drame.",
+      "image": "https://www.franceinfo.fr/pictures/N-vXkQDR1e41hEtPPlWq5Ul-9DQ/0x1:1196x673/432x243/filters:format(jpg)/2027/01/01/6b37ab0ec4096068304454.jpg"
     },
     {
-      "titre": "Le Soudan accuse l'Éthiopie de soutenir les paramilitaires du FSR",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-le-soudan-accuse-l-%C3%A9thiopie-de-soutenir-les-paramilitaires-du-fsr",
+      "titre": "Haïti : plus de 300 militaires ivoiriens arrivés pour lutter contre les gangs",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-ha%C3%AFti-plus-de-300-militaires-ivoiriens-arriv%C3%A9s-pour-lutter-contre-les-gangs",
       "source": "France 24",
-      "date": "2027-01-01T12:18:55+01:00",
-      "resume": "Le gouvernement soudanais accuse officiellement l'Éthiopie de soutenir les Forces de soutien rapide (FSR) en facilitant leurs incursions sur le sol soudanais. Khartoum dénonce l'implication d'Addis-Abeba aux côtés des paramilitaires menés par le général Hemetti. Cette escalade diplomatique avive les craintes d'un débordement du conflit civil soudanais à l'ensemble de la Corne de l'Afrique.",
-      "contexte": "La guerre qui déchire le Soudan depuis avril 2023 entre l'armée régulière et les FSR menace d'entraîner les pays voisins dans un jeu d'alliances régionales rivales. Les contentieux territoriaux et les tensions autour du Grand barrage de la Renaissance entre Khartoum et Addis-Abeba compliquent davantage les relations bilatérales.",
-      "image": "https://s.france24.com/media/display/e2829a42-0542-11f2-98f1-595a5dbdf734/w:1024/p:16x9/Couv-SOUDAN-ETHIOPIE.jpg"
+      "date": "2027-01-01T14:12:54+01:00",
+      "resume": "Un premier contingent de plus de 300 militaires ivoiriens est arrivé en Haïti dans le cadre de la mission internationale de sécurité. Ces soldats viennent intégrer la Force de répression des gangs soutenue par l'Organisation des Nations unies. L'annonce de ce déploiement a été officialisée par le Bureau d'appui des Nations unies en Haïti.",
+      "contexte": "Haïti est confronté depuis plusieurs années à une crise sécuritaire et humanitaire aiguë, marquée par le contrôle d'une grande partie de la capitale Port-au-Prince par des gangs armés. Face au manque de moyens de la police locale, la communauté internationale coordonne des renforts multinationaux pour tenter de restaurer l'ordre et permettre l'acheminement de l'aide humanitaire.",
+      "image": "https://s.france24.com/media/display/2f033b2a-05e2-11f2-b547-c96e65c7c051/w:1024/p:16x9/FR-20270101-131108-131600-CS.jpg"
     },
     {
-      "titre": "Pluies, inondations et glissements de terrain : chaos en Californie",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-pluies-inondations-et-glissements-de-terrain-chaos-en-californie",
-      "source": "France 24",
-      "date": "2027-01-01T12:04:25+01:00",
-      "resume": "La Californie subit d'importantes inondations, des glissements de terrain et des pluies diluviennes provoquées par des tempêtes associées au phénomène climatique El Niño. Certaines régions de l'État ont enregistré en quelques jours l'équivalent de plus d'un mois de précipitations normales. Les services d'urgence redoutent une aggravation de la situation avec une nouvelle dégradation météorologique attendue.",
-      "contexte": "Le phénomène océanique et atmosphérique El Niño modifie la trajectoire des dépressions hivernales sur le continent américain, entraînant souvent de violents épisodes de rivières atmosphériques sur la côte ouest des États-Unis. Ces apports d'eau massifs sur des sols asséchés ou fragilisés par les incendies favorisent les coulées de boue et les ruptures d'infrastructures.",
-      "image": "https://s.france24.com/media/display/e155ebac-05cd-11f2-9f1c-595a5dbdf734/w:1024/p:16x9/FR-20270101-101106-101218-CS.jpg"
-    },
-    {
-      "titre": "Dubaï, Londres, Rio... Les célébrations du Nouvel An 2027 aux quatre coins du monde",
-      "lien": "https://www.franceinfo.fr/monde/dubai-londres-rio-les-celebrations-du-nouvel-an-2027-aux-quatre-coins-du-monde_8352371.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "franceinfo Monde · France 24",
-      "date": "2027-01-01T12:03:16+01:00",
-      "resume": "Les populations du monde entier ont célébré le passage à l'an 2027 au moyen de rassemblements et de spectacles pyrotechniques. Les îles de la Ligne, la Nouvelle-Zélande et l'Australie ont été les premières zones habitées à franchir le cap de la nouvelle année. Les festivités se sont ensuite succédé à travers les grandes métropoles mondiales, de Dubaï à Rio de Janeiro, avant de s'achever dans le Pacifique à Hawaï et en Polynésie française.",
-      "contexte": "Le passage au Nouvel An civil selon le calendrier grégorien constitue l'un des rares événements célébrés de manière synchronisée à l'échelle planétaire à mesure que les fuseaux horaires se succèdent. Ces célébrations représentent un moment de communion populaire et génèrent des déploiements de sécurité majeurs dans les grands centres urbains.",
-      "image": "https://www.franceinfo.fr/pictures/0xjGxa8tRpe3-f7q42asLzKtTdY/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2027/01/01/6b3787801e1c4620437121.png"
-    },
-    {
-      "titre": "Aviation et climat : dans les coulisses d'une industrie qui ne veut pas renoncer à sa croissance",
-      "lien": "https://www.franceinfo.fr/enquetes-franceinfo/enquete-aviation-et-climat-dans-les-coulisses-d-une-industrie-qui-ne-veut-pas-renoncer-a-sa-croissance_8335398.html#xtor=RSS-3-[lestitres]",
+      "titre": "L'Union européenne met fin progressivement à ses importations de GNL russe",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-union-europeenne-met-fin-progressivement-a-ses-importations-de-gnl-russe_8352461.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2027-01-01T11:48:49+01:00",
-      "resume": "Une enquête de la cellule investigation de Radio France met en lumière le décalage entre les engagements climatiques du secteur aéronautique et ses stratégies de croissance. Le travail journalistique pointe la poursuite des projets d'extension d'aéroports, l'augmentation continue du trafic aérien et le développement de cabines de luxe à forte empreinte écologique. Ces orientations industrielles suscitent désormais des inquiétudes au sein même des professionnels de la filière.",
-      "contexte": "L'aviation civile internationale s'est engagée à atteindre la neutralité carbone d'ici 2050, misant principalement sur les carburants durables et les ruptures technologiques. Toutefois, plusieurs études scientifiques indiquent que ces solutions demeurent insuffisantes sans une modération de la demande, un arbitrage contesté par le modèle économique des compagnies.",
-      "image": "https://www.franceinfo.fr/pictures/RJRQl34JXQdPglx7v_Jy1AdbGmQ/0x253:3508x2226/432x243/filters:format(jpg)/2026/12/18/6b2558e2d2412586736339.jpg"
-    },
-    {
-      "titre": "Hommage aux victimes de Crans-Montana : le père de Caroline, l'une des victimes de l'incendie, décrit une nuit \"qui a bouleversé\" sa vie \"à tout jamais\"",
-      "lien": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/direct-hommage-aux-victimes-de-crans-montana-une-ceremonie-de-commemoration-debute-a-10-heures-a-grone-en-suisse_8352248.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2027-01-01T11:48:08+01:00",
-      "resume": "Une cérémonie officielle de commémoration a été organisée vendredi à Grône, en Suisse, à l'occasion du premier anniversaire de l'incendie de Crans-Montana. La catastrophe survenue dans la station alpine avait causé la mort de 41 personnes et fait 115 blessés. Les proches des victimes se sont rassemblés pour honorer la mémoire des disparus un an après le drame.",
-      "contexte": "Ce sinistre compte parmi les catastrophes les plus meurtrières survenues en Suisse ces dernières décennies. De tels drames entraînent généralement de longues procédures judiciaires pour déterminer les responsabilités des exploitants et des autorités locales, tout en poussant à un durcissement des normes anti-incendie dans les établissements recevant du public.",
-      "image": "https://www.franceinfo.fr/pictures/OKabyI4fIvIPTwdzHlkpnwEEE7I/0x0:7520x4230/432x243/filters:format(jpg)/2027/01/01/6b3775ba4c13c721719922.jpg"
+      "date": "2027-01-01T14:04:54+01:00",
+      "resume": "L'Union européenne amorce une nouvelle étape vers l'arrêt progressif de ses importations de gaz naturel liquéfié en provenance de Russie. Cette décision s'intègre formellement dans le déploiement du programme RePowerEU mis en place par les institutions européennes. L'objectif demeure la suppression complète de la dépendance européenne aux hydrocarbures russes.",
+      "contexte": "Depuis le déclenchement de la guerre en Ukraine, l'Union européenne cherche à affaiblir les revenus énergétiques de Moscou tout en diversifiant ses sources d'approvisionnement. Bien que les flux de gaz par gazoduc aient fortement chuté, les achats de GNL russe s'étaient maintenus à des niveaux significatifs, ce qui a poussé les Vingt-Sept à durcir leurs restrictions.",
+      "image": "https://www.franceinfo.fr/pictures/WiOg1pwSOF9ayMLnV2X1_v97iZE/0x285:5489x3373/432x243/filters:format(jpg)/2027/01/01/6b37a360a6edd543081136.jpg"
     }
   ],
   "culture": [
@@ -202,5 +229,118 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Lesotho_%28orthographic_projection%29.svg/960px-Lesotho_%28orthographic_projection%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     }
   ],
-  "quiz_jour": []
+  "quiz_jour": [
+    {
+      "id": "39900daebb",
+      "date": "2027-01-01",
+      "type": "actu",
+      "question": "D'après la nouvelle loi adoptée au Royaume-Uni pour créer une « génération sans tabac », la vente de cigarettes est définitivement interdite aux personnes nées après quelle année ?",
+      "choix": [
+        "2008",
+        "2000",
+        "2004",
+        "2012"
+      ],
+      "reponse": 0,
+      "explication": "La législation britannique interdit de manière définitive la vente de cigarettes à toutes les personnes nées après l'année 2008, afin de relever progressivement l'âge légal d'achat.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-royaume-uni-une-loi-pionni%C3%A8re-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
+      "image": "https://s.france24.com/media/display/35173d64-05e6-11f2-90a0-595a5dbdf734/w:1024/p:16x9/FR-20270101-141320-141455-CS.jpg"
+    },
+    {
+      "id": "d6efbb7150",
+      "date": "2027-01-01",
+      "type": "actu",
+      "question": "De quel pays provient le contingent de plus de 300 militaires déployé en Haïti pour intégrer la Force de répression des gangs soutenue par l'ONU ?",
+      "choix": [
+        "Du Kenya",
+        "Du Cameroun",
+        "De Côte d'Ivoire",
+        "Du Sénégal"
+      ],
+      "reponse": 2,
+      "explication": "Un premier contingent composé de plus de 300 militaires ivoiriens est arrivé en Haïti dans le cadre de la mission internationale de sécurité.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-ha%C3%AFti-plus-de-300-militaires-ivoiriens-arriv%C3%A9s-pour-lutter-contre-les-gangs",
+      "image": "https://s.france24.com/media/display/2f033b2a-05e2-11f2-b547-c96e65c7c051/w:1024/p:16x9/FR-20270101-131108-131600-CS.jpg"
+    },
+    {
+      "id": "980e0368c0",
+      "date": "2027-01-01",
+      "type": "actu",
+      "question": "Dans le cadre de quel programme l'Union européenne organise-t-elle la fin progressive de ses importations de gaz naturel liquéfié (GNL) russe ?",
+      "choix": [
+        "NextGenerationEU",
+        "Green Deal 2030",
+        "Fit for 55",
+        "RePowerEU"
+      ],
+      "reponse": 3,
+      "explication": "L'arrêt progressif des importations de GNL russe par l'Union européenne s'intègre formellement dans le cadre du programme RePowerEU.",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-union-europeenne-met-fin-progressivement-a-ses-importations-de-gnl-russe_8352461.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/WiOg1pwSOF9ayMLnV2X1_v97iZE/0x285:5489x3373/432x243/filters:format(jpg)/2027/01/01/6b37a360a6edd543081136.jpg"
+    },
+    {
+      "id": "264487e5ed",
+      "date": "2027-01-01",
+      "type": "actu",
+      "question": "Lors du passage de la tempête Eric en France, quels départements ont été placés en vigilance rouge pour pluie-inondation ?",
+      "choix": [
+        "Les Pyrénées-Atlantiques et la Gironde",
+        "La Gironde et les Landes",
+        "Le Finistère et le Morbihan",
+        "La Charente-Maritime et la Vendée"
+      ],
+      "reponse": 1,
+      "explication": "Le passage de la tempête Eric a entraîné le placement de la Gironde et des Landes en vigilance rouge pour pluie-inondation.",
+      "lien": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-la-prefecture-de-gironde-appelle-a-la-plus-grande-vigilance-face-aux-risques-de-pluie-inondations-mais-aussi-de-vent-de-crues-et-de-vagues-submersion_6827295_3244.html",
+      "image": "https://img.lemde.fr/2027/01/01/628/0/7542/3771/644/322/60/0/9f795aa_ftp-1-qrr6a7e5dl1d-afp-e3rt863.jpg"
+    },
+    {
+      "id": "90833af0db",
+      "date": "2027-01-01",
+      "type": "actu",
+      "question": "Dans quel pays s'est tenue la commémoration d'hommage aux 41 victimes de l'incendie de la station de Crans-Montana ?",
+      "choix": [
+        "En Italie",
+        "En France",
+        "En Suisse",
+        "En Autriche"
+      ],
+      "reponse": 2,
+      "explication": "La cérémonie d'hommage s'est déroulée à Grône, une localité voisine de Crans-Montana, située en Suisse.",
+      "lien": "https://www.lemonde.fr/videos/video/2027/01/01/les-images-de-l-hommage-aux-victimes-de-l-incendie-de-crans-montana_6827312_1669088.html",
+      "image": "https://img.lemde.fr/2027/01/01/323/0/3871/1935/644/322/60/0/48b0199_ftp-1-v7zifugetarz-2027-01-01t104453z-183444106-rc2mjpaftacs-rtrmadp-3-swiss-fire.JPG"
+    },
+    {
+      "id": "d0e026359f",
+      "date": "2027-01-01",
+      "type": "culture",
+      "question": "Où se situe le système vestibulaire, organe sensoriel responsable du sens de l'équilibre chez l'être humain ?",
+      "choix": [
+        "Dans la moelle épinière",
+        "Dans l'oreille interne",
+        "Dans le tronc cérébral",
+        "Dans le cervelet"
+      ],
+      "reponse": 1,
+      "explication": "Le système vestibulaire est logé dans l'oreille interne et comprend notamment trois canaux semi-circulaires ainsi que l'utricule et le saccule.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "c7d886785a",
+      "date": "2027-01-01",
+      "type": "culture",
+      "question": "Par quel unique pays le royaume du Lesotho est-il totalement enclavé ?",
+      "choix": [
+        "Le Mozambique",
+        "La Namibie",
+        "Le Botswana",
+        "L'Afrique du Sud"
+      ],
+      "reponse": 3,
+      "explication": "Le Lesotho est un État d'Afrique australe qui a la particularité géographique d'être entièrement enclavé à l'intérieur du territoire de l'Afrique du Sud.",
+      "lien": "",
+      "image": ""
+    }
+  ]
 }

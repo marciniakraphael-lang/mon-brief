@@ -1,118 +1,6 @@
 {
   "questions": [
     {
-      "id": "f29ffd6e67",
-      "date": "2026-11-14",
-      "type": "actu",
-      "question": "Quelle technologie vétuste a été pointée du doigt lors de la panne massive des vols aux États-Unis ?",
-      "choix": [
-        "Des téléscripteurs",
-        "Des cassettes audio",
-        "Des bandes magnétiques",
-        "Des disquettes"
-      ],
-      "reponse": 3,
-      "explication": "L'article précise que les autorités ont attribué cette panne à un système de communication vétuste utilisant encore des disquettes.",
-      "lien": "https://www.franceinfo.fr/monde/usa/panne-du-systeme-de-communication-centaines-de-milliers-de-passagers-touches-ce-que-l-on-sait-de-la-suspension-massive-et-rarissime-des-vols-aux-etats-unis_8282207.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/7vEV_ibLA2yVspHpNr___Wy_nI8/0x322:3088x2059/432x243/filters:format(jpg)/2026/11/14/6af8190e3c3b2960562574.jpg"
-    },
-    {
-      "id": "720fab73b4",
-      "date": "2026-11-14",
-      "type": "actu",
-      "question": "Quelle espèce animale fait l'objet d'une interdiction de pêche de loisir en France pour contrer son effondrement ?",
-      "choix": [
-        "L'anguille jaune",
-        "L'esturgeon européen",
-        "Le saumon atlantique",
-        "La truite fario"
-      ],
-      "reponse": 0,
-      "explication": "L'article annonce que la France interdit officiellement la pêche de loisir de l'anguille jaune.",
-      "lien": "https://www.lemonde.fr/planete/article/2026/11/14/la-france-interdit-la-peche-de-loisir-de-l-anguille-jaune-pour-contrer-l-effondrement-de-cette-espece_6810148_3244.html",
-      "image": "https://img.lemde.fr/2026/11/14/291/0/3500/1750/644/322/60/0/0b2a7ad_upload-1-bvhlfsthpuyk-2013-11-03t120000z-2052904481-gm1e9b211ah01-rtrmadp-3-irish-eels.JPG"
-    },
-    {
-      "id": "c2e20821b0",
-      "date": "2026-11-14",
-      "type": "culture",
-      "question": "Combien de tâches ou travaux Héraclès a-t-il finalement dû accomplir pour expier son crime ?",
-      "choix": [
-        "Quinze",
-        "Douze",
-        "Dix",
-        "Vingt"
-      ],
-      "reponse": 1,
-      "explication": "La fiche indique que bien que condamné initialement à dix tâches, le nombre fut finalement porté à douze.",
-      "lien": "",
-      "image": ""
-    },
-    {
-      "id": "38144f7d2d",
-      "date": "2026-11-14",
-      "type": "culture",
-      "question": "À l'origine, que désignait la « monnaie de singe » au Moyen Âge ?",
-      "choix": [
-        "Un spectacle divertissant offert en guise de péage",
-        "Une fausse pièce en bois",
-        "Une taxe sur le commerce de fourrure",
-        "Un impôt sur les animaux domestiques"
-      ],
-      "reponse": 0,
-      "explication": "La fiche explique que les artistes proposaient aux gardes un spectacle amusant réalisé par leur animal pour éviter de payer le droit de péage.",
-      "lien": "",
-      "image": ""
-    },
-    {
-      "id": "3269402d66",
-      "date": "2026-11-14",
-      "type": "actu",
-      "question": "Quel dirigeant a affirmé que ceux qui veulent rationner l'aide à l'Ukraine veulent l'obliger à une paix injuste ?",
-      "choix": [
-        "Emmanuel Macron",
-        "Joe Biden",
-        "Donald Trump",
-        "Volodymyr Zelensky"
-      ],
-      "reponse": 0,
-      "explication": "Emmanuel Macron a déclaré que ceux qui souhaitent rationner l'aide à l'Ukraine cherchent à l'obliger à une paix injuste.",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/emmanuel-macron-affirme-que-ceux-qui-veulent-rationner-l-aide-a-l-ukraine-veulent-l-obliger-a-une-paix-injuste_8282819.html#xtor=RSS-3-%5Bmonde%5D",
-      "image": "https://www.franceinfo.fr/pictures/okvxqkQX8MYl5fOMptq47nD0SIA/0x0:4452x2504/432x243/filters:format(jpg)/2026/11/14/6af8b6d12a35b449101827.jpg"
-    },
-    {
-      "id": "547dfa0946",
-      "date": "2026-11-14",
-      "type": "actu",
-      "question": "Quelle équipe de média a été agressée en marge de la mobilisation du 14 novembre à Lyon ?",
-      "choix": [
-        "TF1",
-        "BFMTV",
-        "France 2",
-        "CNews"
-      ],
-      "reponse": 1,
-      "explication": "En marge des manifestations du 14 novembre, une équipe de BFMTV a été agressée à Lyon.",
-      "lien": "https://www.franceinfo.fr/societe/manifestations/manifestations-du-14-novembre-une-equipe-de-bfmtv-agressee-en-marge-de-la-mobilisation-a-lyon_8282714.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/k2LzjsTz5MYldpDJoPw7BnoQ06Y/0x730:7008x4672/432x243/filters:format(jpg)/2026/11/14/6af89afb5293b276235078.jpg"
-    },
-    {
-      "id": "91d2507052",
-      "date": "2026-11-14",
-      "type": "actu",
-      "question": "Quel sportif a qualifié de « baiser empoisonné » les félicitations du chef de l'État pour sa candidature à la présidentielle ?",
-      "choix": [
-        "Antoine Dupont",
-        "Tony Parker",
-        "Kylian Mbappé",
-        "Teddy Riner"
-      ],
-      "reponse": 3,
-      "explication": "Le judoka Teddy Riner a qualifié de « baiser empoisonné » les félicitations du chef de l'État pour sa candidature à la présidentielle.",
-      "lien": "https://www.franceinfo.fr/elections/je-ne-suis-pas-un-macroniste-affirme-teddy-riner-qualifiant-les-felicitations-du-president-pour-sa-candidature-de-baiser-empoisonne_8282699.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/EEoo87i98fDOc2A3fRko0avAfoE/0x0:7222x4062/432x243/filters:format(jpg)/2026/11/14/6af8654a244bb615231570.jpg"
-    },
-    {
       "id": "b525530bcb",
       "date": "2026-11-14",
       "type": "actu",
@@ -9597,6 +9485,118 @@
       ],
       "reponse": 2,
       "explication": "Le biathlon combine le ski de fond, qui demande un effort cardiovasculaire intense, et le tir à la carabine, qui exige un calme absolu.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "39900daebb",
+      "date": "2027-01-01",
+      "type": "actu",
+      "question": "D'après la nouvelle loi adoptée au Royaume-Uni pour créer une « génération sans tabac », la vente de cigarettes est définitivement interdite aux personnes nées après quelle année ?",
+      "choix": [
+        "2008",
+        "2000",
+        "2004",
+        "2012"
+      ],
+      "reponse": 0,
+      "explication": "La législation britannique interdit de manière définitive la vente de cigarettes à toutes les personnes nées après l'année 2008, afin de relever progressivement l'âge légal d'achat.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-royaume-uni-une-loi-pionni%C3%A8re-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
+      "image": "https://s.france24.com/media/display/35173d64-05e6-11f2-90a0-595a5dbdf734/w:1024/p:16x9/FR-20270101-141320-141455-CS.jpg"
+    },
+    {
+      "id": "d6efbb7150",
+      "date": "2027-01-01",
+      "type": "actu",
+      "question": "De quel pays provient le contingent de plus de 300 militaires déployé en Haïti pour intégrer la Force de répression des gangs soutenue par l'ONU ?",
+      "choix": [
+        "Du Kenya",
+        "Du Cameroun",
+        "De Côte d'Ivoire",
+        "Du Sénégal"
+      ],
+      "reponse": 2,
+      "explication": "Un premier contingent composé de plus de 300 militaires ivoiriens est arrivé en Haïti dans le cadre de la mission internationale de sécurité.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-ha%C3%AFti-plus-de-300-militaires-ivoiriens-arriv%C3%A9s-pour-lutter-contre-les-gangs",
+      "image": "https://s.france24.com/media/display/2f033b2a-05e2-11f2-b547-c96e65c7c051/w:1024/p:16x9/FR-20270101-131108-131600-CS.jpg"
+    },
+    {
+      "id": "980e0368c0",
+      "date": "2027-01-01",
+      "type": "actu",
+      "question": "Dans le cadre de quel programme l'Union européenne organise-t-elle la fin progressive de ses importations de gaz naturel liquéfié (GNL) russe ?",
+      "choix": [
+        "NextGenerationEU",
+        "Green Deal 2030",
+        "Fit for 55",
+        "RePowerEU"
+      ],
+      "reponse": 3,
+      "explication": "L'arrêt progressif des importations de GNL russe par l'Union européenne s'intègre formellement dans le cadre du programme RePowerEU.",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-union-europeenne-met-fin-progressivement-a-ses-importations-de-gnl-russe_8352461.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/WiOg1pwSOF9ayMLnV2X1_v97iZE/0x285:5489x3373/432x243/filters:format(jpg)/2027/01/01/6b37a360a6edd543081136.jpg"
+    },
+    {
+      "id": "264487e5ed",
+      "date": "2027-01-01",
+      "type": "actu",
+      "question": "Lors du passage de la tempête Eric en France, quels départements ont été placés en vigilance rouge pour pluie-inondation ?",
+      "choix": [
+        "Les Pyrénées-Atlantiques et la Gironde",
+        "La Gironde et les Landes",
+        "Le Finistère et le Morbihan",
+        "La Charente-Maritime et la Vendée"
+      ],
+      "reponse": 1,
+      "explication": "Le passage de la tempête Eric a entraîné le placement de la Gironde et des Landes en vigilance rouge pour pluie-inondation.",
+      "lien": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-la-prefecture-de-gironde-appelle-a-la-plus-grande-vigilance-face-aux-risques-de-pluie-inondations-mais-aussi-de-vent-de-crues-et-de-vagues-submersion_6827295_3244.html",
+      "image": "https://img.lemde.fr/2027/01/01/628/0/7542/3771/644/322/60/0/9f795aa_ftp-1-qrr6a7e5dl1d-afp-e3rt863.jpg"
+    },
+    {
+      "id": "90833af0db",
+      "date": "2027-01-01",
+      "type": "actu",
+      "question": "Dans quel pays s'est tenue la commémoration d'hommage aux 41 victimes de l'incendie de la station de Crans-Montana ?",
+      "choix": [
+        "En Italie",
+        "En France",
+        "En Suisse",
+        "En Autriche"
+      ],
+      "reponse": 2,
+      "explication": "La cérémonie d'hommage s'est déroulée à Grône, une localité voisine de Crans-Montana, située en Suisse.",
+      "lien": "https://www.lemonde.fr/videos/video/2027/01/01/les-images-de-l-hommage-aux-victimes-de-l-incendie-de-crans-montana_6827312_1669088.html",
+      "image": "https://img.lemde.fr/2027/01/01/323/0/3871/1935/644/322/60/0/48b0199_ftp-1-v7zifugetarz-2027-01-01t104453z-183444106-rc2mjpaftacs-rtrmadp-3-swiss-fire.JPG"
+    },
+    {
+      "id": "d0e026359f",
+      "date": "2027-01-01",
+      "type": "culture",
+      "question": "Où se situe le système vestibulaire, organe sensoriel responsable du sens de l'équilibre chez l'être humain ?",
+      "choix": [
+        "Dans la moelle épinière",
+        "Dans l'oreille interne",
+        "Dans le tronc cérébral",
+        "Dans le cervelet"
+      ],
+      "reponse": 1,
+      "explication": "Le système vestibulaire est logé dans l'oreille interne et comprend notamment trois canaux semi-circulaires ainsi que l'utricule et le saccule.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "c7d886785a",
+      "date": "2027-01-01",
+      "type": "culture",
+      "question": "Par quel unique pays le royaume du Lesotho est-il totalement enclavé ?",
+      "choix": [
+        "Le Mozambique",
+        "La Namibie",
+        "Le Botswana",
+        "L'Afrique du Sud"
+      ],
+      "reponse": 3,
+      "explication": "Le Lesotho est un État d'Afrique australe qui a la particularité géographique d'être entièrement enclavé à l'intérieur du territoire de l'Afrique du Sud.",
       "lien": "",
       "image": ""
     }
