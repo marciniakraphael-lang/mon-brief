@@ -1,10 +1,206 @@
 {
   "date": "2027-01-01",
-  "mode": "evening",
-  "updated": "2027-01-01T00:13:56.451603+01:00",
-  "deja_presente": [],
-  "depuis_hier": [],
-  "aujourdhui": [],
-  "culture": [],
+  "mode": "morning",
+  "updated": "2027-01-01T12:33:28.911725+01:00",
+  "deja_presente": [
+    {
+      "titre": "La Russie et l'Ukraine ont procédé à un nouvel échange de 350 prisonniers de guerre de chaque camp",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-dit-avoir-de-nouveau-echange-avec-l-ukraine-350-prisonniers-de-guerre-de-chaque-camp_8351165.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-31T12:20:05+01:00",
+      "resume": "La Russie et l'Ukraine ont procédé à un nouvel échange de prisonniers impliquant 350 soldats de chaque camp. Cette opération fait suite à une première libération intervenue mercredi entre les deux belligérants. Au total, 700 militaires russes et ukrainiens ont ainsi pu regagner leur pays au cours de cette même semaine.",
+      "contexte": "Malgré l'intensité des combats et l'absence de négociations de paix globales, les échanges de prisonniers constituent l'un des rares canaux diplomatiques encore fonctionnels entre Moscou et Kiev. Ces opérations sont souvent facilitées par des médiations internationales, comme celles des Émirats arabes unis ou de la Turquie. Elles permettent de soulager l'opinion publique des deux côtés en offrant des retours attendus par les familles des combattants.",
+      "image": "https://www.franceinfo.fr/pictures/TiZH_lay3GBjpH5AzMejW_kzYB4/0x275:3000x1963/432x243/filters:format(jpg)/2026/12/31/6b363a4f5eaa8764476826.jpg"
+    },
+    {
+      "titre": "L'Iran se dit \"prêt\" à toute éventuelle reprise de la guerre par les Etats-Unis",
+      "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/l-iran-se-dit-pret-a-toute-eventuelle-reprise-de-la-guerre-par-les-etats-unis_8351207.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-31T12:14:54+01:00",
+      "resume": "L'Iran a affirmé être prêt à faire face à une reprise éventuelle des hostilités militaires avec les États-Unis. Cette déclaration survient alors que des médias américains ont rapporté la tenue d'une réunion stratégique du président américain avec ses conseillers dans sa résidence de Mar-a-Lago, en Floride. Selon ces informations, aucune décision définitive n'aurait encore été arrêtée par Washington.",
+      "contexte": "Les tensions entre Washington et Téhéran demeurent très vives, alimentées par le programme nucléaire iranien et les conflits régionaux au Moyen-Orient. Une action militaire directe des États-Unis entraînerait un risque élevé d'embrasement régional susceptible d'affecter le trafic maritime dans le détroit d'Ormuz et les approvisionnements pétroliers mondiaux. Les déclarations publiques fermes de l'Iran visent souvent à dissuader une offensive en démontrant une posture de fermeté militaire.",
+      "image": "https://www.franceinfo.fr/pictures/ke2HFSBp4ErN2XNyXirOrGMdxNM/0x856:8192x5464/432x243/filters:format(jpg)/2026/12/31/6b36392082605118413008.jpg"
+    },
+    {
+      "titre": "Le créateur de \"Wallace et Gromit\" parmi les personnalités distinguées par le roi Charles III d'Angleterre",
+      "lien": "https://www.franceinfo.fr/culture/cinema/films-animation/le-createur-de-wallace-et-gromit-parmi-les-personnalites-distinguees-par-le-roi-charles-iii-d-angleterre_8351177.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-31T12:02:36+01:00",
+      "resume": "Le réalisateur Nick Park, créateur des célèbres personnages animés Wallace et Gromit, a été distingué par le roi Charles III d'Angleterre. À l'âge de 68 ans, le maître du cinéma en stop motion a été adoubé pour l'ensemble de sa carrière artistique et pour son engagement dans des œuvres caritatives.",
+      "contexte": "Les distinctions honorifiques accordées par la monarchie britannique à l'occasion du Nouvel An célèbrent traditionnellement les personnalités ayant marqué le rayonnement culturel ou l'engagement civique du pays. Nick Park est une figure majeure de l'animation mondiale, plusieurs fois récompensé aux Oscars pour ses films en pâte à modeler. L'élévation au titre de chevalier consacre la reconnaissance officielle de son impact sur le patrimoine culturel britannique.",
+      "image": "https://www.franceinfo.fr/pictures/-VnCK374jmKEUWYOemQXx6iz10s/0x114:3000x1802/432x243/filters:format(jpg)/2026/12/31/6b36333cd1cca476191286.jpg"
+    },
+    {
+      "titre": "En 2026, les températures ont été plus élevées que la moyenne pendant 310 jours dans l'Hexagone",
+      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/info-franceinfo-en-2026-les-temperatures-ont-ete-plus-elevees-que-la-moyenne-pendant-310-jours-dans-l-hexagone_8346851.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-31T12:01:26+01:00",
+      "resume": "L'année 2026 s'impose comme la plus chaude jamais observée en France depuis le lancement des relevés météorologiques en 1900, selon les données publiées par Météo-France. La température moyenne annuelle dans l'Hexagone a atteint environ 15 °C. Les valeurs thermiques ont dépassé les normales de saison pendant 310 jours au cours de l'année.",
+      "contexte": "Ce bilan record s'inscrit dans la tendance globale du réchauffement climatique causé par les émissions de gaz à effet de serre d'origine humaine. La multiplication des anomalies de température pèse lourdement sur la gestion de la ressource en eau, l'agriculture et les écosystèmes forestiers. Il souligne l'urgence pour les pouvoirs publics d'accélérer les stratégies d'adaptation et de transition écologique face à des étés et des hivers de plus en plus doux.",
+      "image": "https://www.franceinfo.fr/pictures/xuGfnGNT1aAlaDWKf0UdKkBZUNo/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/29/6b336ffe8cb55014456621.png"
+    },
+    {
+      "titre": "Au Maroc, la démission de l’archevêque de Rabat assombrit l’image de l’Eglise catholique",
+      "lien": "https://www.lemonde.fr/afrique/article/2026/12/31/au-maroc-la-demission-de-l-archeveque-de-rabat-assombrit-l-image-de-l-eglise-catholique_6826971_3212.html",
+      "source": "Le Monde",
+      "date": "2026-12-31T12:00:06+01:00",
+      "resume": "Le cardinal espagnol Cristobal Lopez Romero, archevêque de Rabat, a présenté sa démission après avoir été visé par des accusations d'agressions sexuelles émanant de cinq femmes. Le Vatican a officialisé l'acceptation de son départ par le Saint-Siège le mercredi 30 décembre. C'est la toute première fois qu'un archevêque en fonction au Maroc quitte ses fonctions religieuses pour un tel motif.",
+      "contexte": "L'Église catholique est confrontée depuis plusieurs décennies à des révélations répétées d'abus sexuels impliquant des membres de sa hiérarchie à travers le monde. Le pape et la curie romaine ont durci les règles canoniques pour lever les immunités et sanctionner les prélats mis en cause. Cette démission porte un coup dur à la réputation de la petite communauté catholique marocaine, traditionnellement engagée dans le dialogue interreligieux.",
+      "image": "https://img.lemde.fr/2026/12/30/406/0/4874/2437/644/322/60/0/12ad402_ftp-1-l9zjkgcfoxsu-afp-e3mw4cx.jpg"
+    },
+    {
+      "titre": "En Bulgarie, la bataille pour les archives de la police secrète communiste",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/billet-retour/20261231-en-bulgarie-la-bataille-pour-les-archives-de-la-police-secr%C3%A8te-communiste-comdos-radev",
+      "source": "France 24",
+      "date": "2026-12-31T11:50:57+01:00",
+      "resume": "Le gouvernement bulgare a déposé un projet de loi prévoyant la fermeture de la Comdos, la commission chargée de préserver les archives et d'exposer les liens d'anciens collaborateurs avec la police secrète communiste. Les autorités en place estiment que cette institution n'est désormais plus utile plusieurs décennies après la transition démocratique. En réaction, les milieux pro-européens de Sofia s'inquiètent d'un risque d'oubli des crimes d'État et d'un recul démocratique du pays.",
+      "contexte": "La gestion de la mémoire de la période soviétique demeure un sujet de discorde politique profond dans plusieurs pays d'Europe de l'Est. La fermeture d'organismes de transparence sur le passé autoritaire est perçue par ses détracteurs comme une tentative de réhabiliter d'anciens réseaux d'influence ou de limiter le travail des historiens. Le débat illustre les tiraillements entre forces réformatrices tournées vers l'Union européenne et factions conservatrices ou nostalgiques de l'ancien régime.",
+      "image": "https://s.france24.com/media/display/eb814b3a-0375-11f2-8d74-59ec80bf33d0/w:1024/p:16x9/billet-retour-FR-2.png"
+    },
+    {
+      "titre": "Le syndicat Samu-Urgences de France appelle à la grève à partir du 4 janvier pour obtenir plus de moyens",
+      "lien": "https://www.franceinfo.fr/sante/hopital/urgences-et-samu/le-syndicat-samu-urgences-de-france-appelle-les-urgentistes-a-la-greve-a-partir-du-4-janvier-pour-obtenir-plus-de-moyens_8351060.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-31T11:44:19+01:00",
+      "resume": "Le syndicat Samu-Urgences de France a lancé un appel à la grève nationale à compter du 4 janvier afin de réclamer des moyens supplémentaires pour l'hôpital. L'organisation professionnelle dénonce l'absence de réponses du gouvernement face à une situation qualifiée de crise de trop. Elle alerte sur le fait que la qualité, la continuité ainsi que la sécurité des soins aux patients se trouvent directement menacées.",
+      "contexte": "Les services d'urgences hospitaliers subissent une surcharge chronique liée au manque de personnel soignant, à la fermeture de lits et à la baisse de disponibilité de la médecine de ville. Lors des périodes hivernales, les épidémies saisonnières accentuent régulièrement ces tensions sur le système de santé. Les mouvements de grève dans ce secteur s'accompagnent généralement d'assignations pour assurer un service minimum obligatoire.",
+      "image": "https://www.franceinfo.fr/pictures/bul3-LRcxqOLtN4quk_dG0dC3qM/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/31/6b362c6733f45102567662.jpg"
+    },
+    {
+      "titre": "Frappes américaines à Cuba : les Etats-Unis suggèrent à leurs ressortissants de quitter l'île",
+      "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-d-envisager-de-quitter-l-ile_8350964.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2026-12-31T11:43:33+01:00",
+      "resume": "À la suite de frappes américaines signalées à Cuba, l'ambassade des États-Unis a formellement recommandé à ses ressortissants de planifier leur départ de l'île. Le message diffusé sur le réseau social X invite les citoyens américains à envisager de quitter le territoire sans délai. Aucun bilan précis ni détail complémentaire sur les cibles touchées n'a été fourni dans la communication consulaire.",
+      "contexte": "Une action militaire directe sur le sol cubain constitue une rupture diplomatique et sécuritaire majeure dans les relations entre Washington et La Havane, historiquement antagonistes mais engagées dans des canaux de coexistence précaire. Ce type de consigne d'évacuation est généralement émis en urgence lorsque des risques de représailles ou de troubles graves mettent en danger la sécurité des ressortissants étrangers. Cet événement risque de provoquer une crise internationale aiguë dans l'ensemble de la région caraïbe.",
+      "image": "https://www.franceinfo.fr/pictures/SC1-Up0xzS88ZtaNm1a7a3J9z8g/0x466:4478x2985/432x243/filters:format(jpg)/2026/12/31/6b36039d20e5a239758982.jpg"
+    }
+  ],
+  "depuis_hier": [
+    {
+      "titre": "Sites suspendus, données volées : les services publics sous une vague de cyberattaques",
+      "lien": "https://www.france24.com/fr/france/20261231-sites-suspendus-donn%C3%A9es-vol%C3%A9es-les-services-publics-sous-une-vague-de-cyberattaques",
+      "source": "France 24",
+      "date": "2026-12-31T23:12:13+01:00",
+      "resume": "Plusieurs services publics français font face à une vague de cyberattaques d'une ampleur inhabituelle, ayant entraîné des vols de données. Par mesure de précaution, les autorités ont suspendu plusieurs plateformes gouvernementales en ligne, dont le portail des impôts. Une réunion de crise doit se tenir lundi sous l'égide de l'exécutif pour évaluer la situation et coordonner la riposte.",
+      "contexte": "Les infrastructures numériques de l'État et des administrations constituent des cibles privilégiées pour les pirates, qu'il s'agisse de rançongiciels crapuleux ou d'attaques étatiques de déstabilisation. La coupure préventive des serveurs est une procédure courante pour contenir la propagation d'une intrusion et préserver l'intégrité des bases de données sensibles.",
+      "image": "https://s.france24.com/media/display/3a849f78-0567-11f2-93c8-dda51d11c6f2/w:1024/p:16x9/0b278f12960c88b9b5ec46a2f3f9ddaac7e6650e.jpg"
+    },
+    {
+      "titre": "Bilan, appel à l'unité, soutien à l'Ukraine... Ce qu'il faut retenir des derniers vœux du Nouvel An d'Emmanuel Macron",
+      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo · franceinfo Monde · France 24",
+      "date": "2026-12-31T23:04:50+01:00",
+      "resume": "Emmanuel Macron a prononcé ses derniers vœux du Nouvel An aux Français avant l'échéance de son second mandat. Le chef de l'État a reconnu n'avoir « pas tout réussi » au cours de ses dix années passées à l'Élysée, tout en saluant la capacité du pays à avoir tenu face aux crises successives. Il a notamment lancé un appel à l'unité nationale, à la paix et à « l'esprit de résistance », tout en réaffirmant le soutien de la France à l'Ukraine.",
+      "contexte": "Cette prise de parole traditionnelle revêtait une dimension particulière puisqu'elle marquait le bilan de deux quinquennats consécutifs. En fin de mandat, les présidents cherchent généralement à consolider leur héritage politique et à fixer des priorités institutionnelles pour la transition à venir dans un paysage politique fragmenté.",
+      "image": "https://www.franceinfo.fr/pictures/Tu1crJrkQ15b8Tq0AU7KxdcdEoA/0x70:1024x646/432x243/filters:format(jpg)/2026/12/31/6b36b350804bd566540446.jpg"
+    },
+    {
+      "titre": "Cuba : un \"dialogue respectueux\" est possible avec les États-Unis, assure le président Diaz-Canel",
+      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261231-cuba-dialogue-respectueux-possible-%C3%A9tats-unis-assure-pr%C3%A9sident-diaz-canel",
+      "source": "France 24 · franceinfo Monde",
+      "date": "2026-12-31T22:26:26+01:00",
+      "resume": "Le président cubain Miguel Díaz-Canel a affirmé jeudi qu'un « dialogue respectueux » avec Washington restait possible pour résoudre les différends bilatéraux. Cette déclaration intervient dans un climat de forte inquiétude au sein de la population cubaine, à la veille du 68e anniversaire de la révolution. L'île se trouve sous une intense pression des États-Unis, qui ont récemment frappé des cibles sur le territoire.",
+      "contexte": "Les relations entre Washington et La Havane connaissent un regain de tension inédit après plusieurs décennies d'embargo économique et d'antagonisme géopolitique. Les appels au dialogue visent généralement à désamorcer une confrontation directe tout en préservant des canaux diplomatiques dans un contexte de crise économique et sécuritaire aiguë à Cuba.",
+      "image": "https://s.france24.com/media/display/d4ee6d86-031f-11f2-9798-dda51d11c6f2/w:1024/p:16x9/2026-12-28T202629Z-1543403937-RC28HPAABFUE-RTRMADP-3-CUBA-CRISIS-USA-DIAZCANEL.jpg"
+    },
+    {
+      "titre": "Russie : et si boire un café était un geste politique ?",
+      "lien": "https://www.franceinfo.fr/monde/russie/russie-et-si-boire-un-cafe-etait-un-geste-politique_8351639.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2026-12-31T22:00:02+01:00",
+      "resume": "En Russie, un nouveau mode d'expression contestataire baptisé « la révolte du café » a émergé sur les réseaux sociaux. Des internautes publient des vidéos où ils semblent commenter la dégustation d'une boisson, tout en filmant en arrière-plan des routes dégradées ou des déchets non ramassés. Ce procédé permet de pointer les dysfonctionnements locaux du quotidien sans formuler d'attaque frontale.",
+      "contexte": "Depuis le déclenchement du conflit en Ukraine et l'adoption de lois réprimant sévèrement toute critique des autorités ou de l'armée, l'espace d'expression civique est extrêmement restreint en Russie. Les citoyens critiques recourent couramment à l'ironie, à la métaphore ou à des formes de dénonciation indirecte pour contourner la censure et éviter de lourdes peines de prison.",
+      "image": "https://www.franceinfo.fr/pictures/EBL-kz5UHN_H_POdJeez3scQh3U/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/31/6b367fc3916d9711375532.png"
+    }
+  ],
+  "aujourdhui": [
+    {
+      "titre": "En Grande-Bretagne, des rassemblements masculinistes inspirés des \"battles d'aura\" inquiètent les autorités",
+      "lien": "https://www.franceinfo.fr/monde/royaume-uni/en-grande-bretagne-des-rassemblements-masculinistes-inspires-des-battles-d-aura-inquietent-les-autorites_8351429.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2027-01-01T12:27:18+01:00",
+      "resume": "Les autorités britanniques s'inquiètent de la multiplication de rassemblements d'adolescents baptisés « mog battles » dans plusieurs centres-villes du pays. Ces rendez-vous consistent en des duels d'apparence physique et d'affirmation d'aura inspirés des réseaux sociaux. Deux jeunes individus soupçonnés d'appartenir à la mouvance masculiniste ont été interpellés par la police locale.",
+      "contexte": "Ce phénomène puise ses racines dans des sous-cultures en ligne liées à la « manosphère » et au culte de la virilité, amplifiées par les algorithmes de plateformes comme TikTok. Les autorités sécuritaires et éducatives surveillent ces dérives de près par crainte d'un embrigadement idéologique, de harcèlement de groupe ou de violences urbaines ciblant les mineurs.",
+      "image": "https://www.franceinfo.fr/pictures/ReJO2Pua7Iep5Q6PtbzcmOCj4PE/0x0:1920x1080/432x243/filters:format(jpg)/2027/01/01/6b3782d7a9fdb995248867.png"
+    },
+    {
+      "titre": "Tempête Eric : 52 000 foyers sont privés d'électricité, selon Enedis",
+      "lien": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2027-01-01T12:21:19+01:00",
+      "resume": "La tempête Éric traverse la France, privant d'électricité 52 000 foyers selon Enedis. Météo-France a placé les départements des Landes et de la Gironde en vigilance rouge pour pluie-inondation à partir de vendredi soir, annonçant un épisode d'une intensité comparable à celui de mai 2020. Au total, 66 autres départements ont été placés en vigilance orange en raison de vents violents, de précipitations, de neige-verglas ou de risques d'avalanches.",
+      "contexte": "Ces phénomènes météorologiques extrêmes sont régulièrement amplifiés par les dépressions hivernales intenses frappant la façade atlantique. Le classement en vigilance rouge traduit un danger direct pour les populations et les infrastructures, incitant les autorités à limiter les déplacements et à anticiper les crues des cours d'eau.",
+      "image": "https://www.franceinfo.fr/pictures/_n-XnIThwqe6gf7QI1EOpiOild0/0x342:5240x3290/432x243/filters:format(jpg)/2027/01/01/6b3748aa1b473846976815.jpg"
+    },
+    {
+      "titre": "Le Soudan accuse l'Éthiopie de soutenir les paramilitaires du FSR",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-le-soudan-accuse-l-%C3%A9thiopie-de-soutenir-les-paramilitaires-du-fsr",
+      "source": "France 24",
+      "date": "2027-01-01T12:18:55+01:00",
+      "resume": "Le gouvernement soudanais accuse officiellement l'Éthiopie de soutenir les Forces de soutien rapide (FSR) en facilitant leurs incursions sur le sol soudanais. Khartoum dénonce l'implication d'Addis-Abeba aux côtés des paramilitaires menés par le général Hemetti. Cette escalade diplomatique avive les craintes d'un débordement du conflit civil soudanais à l'ensemble de la Corne de l'Afrique.",
+      "contexte": "La guerre qui déchire le Soudan depuis avril 2023 entre l'armée régulière et les FSR menace d'entraîner les pays voisins dans un jeu d'alliances régionales rivales. Les contentieux territoriaux et les tensions autour du Grand barrage de la Renaissance entre Khartoum et Addis-Abeba compliquent davantage les relations bilatérales.",
+      "image": "https://s.france24.com/media/display/e2829a42-0542-11f2-98f1-595a5dbdf734/w:1024/p:16x9/Couv-SOUDAN-ETHIOPIE.jpg"
+    },
+    {
+      "titre": "Pluies, inondations et glissements de terrain : chaos en Californie",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-pluies-inondations-et-glissements-de-terrain-chaos-en-californie",
+      "source": "France 24",
+      "date": "2027-01-01T12:04:25+01:00",
+      "resume": "La Californie subit d'importantes inondations, des glissements de terrain et des pluies diluviennes provoquées par des tempêtes associées au phénomène climatique El Niño. Certaines régions de l'État ont enregistré en quelques jours l'équivalent de plus d'un mois de précipitations normales. Les services d'urgence redoutent une aggravation de la situation avec une nouvelle dégradation météorologique attendue.",
+      "contexte": "Le phénomène océanique et atmosphérique El Niño modifie la trajectoire des dépressions hivernales sur le continent américain, entraînant souvent de violents épisodes de rivières atmosphériques sur la côte ouest des États-Unis. Ces apports d'eau massifs sur des sols asséchés ou fragilisés par les incendies favorisent les coulées de boue et les ruptures d'infrastructures.",
+      "image": "https://s.france24.com/media/display/e155ebac-05cd-11f2-9f1c-595a5dbdf734/w:1024/p:16x9/FR-20270101-101106-101218-CS.jpg"
+    },
+    {
+      "titre": "Dubaï, Londres, Rio... Les célébrations du Nouvel An 2027 aux quatre coins du monde",
+      "lien": "https://www.franceinfo.fr/monde/dubai-londres-rio-les-celebrations-du-nouvel-an-2027-aux-quatre-coins-du-monde_8352371.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde · France 24",
+      "date": "2027-01-01T12:03:16+01:00",
+      "resume": "Les populations du monde entier ont célébré le passage à l'an 2027 au moyen de rassemblements et de spectacles pyrotechniques. Les îles de la Ligne, la Nouvelle-Zélande et l'Australie ont été les premières zones habitées à franchir le cap de la nouvelle année. Les festivités se sont ensuite succédé à travers les grandes métropoles mondiales, de Dubaï à Rio de Janeiro, avant de s'achever dans le Pacifique à Hawaï et en Polynésie française.",
+      "contexte": "Le passage au Nouvel An civil selon le calendrier grégorien constitue l'un des rares événements célébrés de manière synchronisée à l'échelle planétaire à mesure que les fuseaux horaires se succèdent. Ces célébrations représentent un moment de communion populaire et génèrent des déploiements de sécurité majeurs dans les grands centres urbains.",
+      "image": "https://www.franceinfo.fr/pictures/0xjGxa8tRpe3-f7q42asLzKtTdY/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2027/01/01/6b3787801e1c4620437121.png"
+    },
+    {
+      "titre": "Aviation et climat : dans les coulisses d'une industrie qui ne veut pas renoncer à sa croissance",
+      "lien": "https://www.franceinfo.fr/enquetes-franceinfo/enquete-aviation-et-climat-dans-les-coulisses-d-une-industrie-qui-ne-veut-pas-renoncer-a-sa-croissance_8335398.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2027-01-01T11:48:49+01:00",
+      "resume": "Une enquête de la cellule investigation de Radio France met en lumière le décalage entre les engagements climatiques du secteur aéronautique et ses stratégies de croissance. Le travail journalistique pointe la poursuite des projets d'extension d'aéroports, l'augmentation continue du trafic aérien et le développement de cabines de luxe à forte empreinte écologique. Ces orientations industrielles suscitent désormais des inquiétudes au sein même des professionnels de la filière.",
+      "contexte": "L'aviation civile internationale s'est engagée à atteindre la neutralité carbone d'ici 2050, misant principalement sur les carburants durables et les ruptures technologiques. Toutefois, plusieurs études scientifiques indiquent que ces solutions demeurent insuffisantes sans une modération de la demande, un arbitrage contesté par le modèle économique des compagnies.",
+      "image": "https://www.franceinfo.fr/pictures/RJRQl34JXQdPglx7v_Jy1AdbGmQ/0x253:3508x2226/432x243/filters:format(jpg)/2026/12/18/6b2558e2d2412586736339.jpg"
+    },
+    {
+      "titre": "Hommage aux victimes de Crans-Montana : le père de Caroline, l'une des victimes de l'incendie, décrit une nuit \"qui a bouleversé\" sa vie \"à tout jamais\"",
+      "lien": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/direct-hommage-aux-victimes-de-crans-montana-une-ceremonie-de-commemoration-debute-a-10-heures-a-grone-en-suisse_8352248.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2027-01-01T11:48:08+01:00",
+      "resume": "Une cérémonie officielle de commémoration a été organisée vendredi à Grône, en Suisse, à l'occasion du premier anniversaire de l'incendie de Crans-Montana. La catastrophe survenue dans la station alpine avait causé la mort de 41 personnes et fait 115 blessés. Les proches des victimes se sont rassemblés pour honorer la mémoire des disparus un an après le drame.",
+      "contexte": "Ce sinistre compte parmi les catastrophes les plus meurtrières survenues en Suisse ces dernières décennies. De tels drames entraînent généralement de longues procédures judiciaires pour déterminer les responsabilités des exploitants et des autorités locales, tout en poussant à un durcissement des normes anti-incendie dans les établissements recevant du public.",
+      "image": "https://www.franceinfo.fr/pictures/OKabyI4fIvIPTwdzHlkpnwEEE7I/0x0:7520x4230/432x243/filters:format(jpg)/2027/01/01/6b3775ba4c13c721719922.jpg"
+    }
+  ],
+  "culture": [
+    {
+      "theme": "science",
+      "titre": "L'effet Doppler",
+      "texte": "L'effet Doppler décrit le décalage de fréquence d'une onde lorsque sa source et l'observateur sont en mouvement l'un par rapport à l'autre. Dans la vie quotidienne, ce phénomène s'illustre par la sirène d'une ambulance, qui semble plus aiguë lorsqu'elle s'approche et plus grave dès qu'elle s'éloigne. Quand la source s'avance vers nous, les ondes sonores sont comprimées à l'avant, ce qui augmente leur fréquence perçue. En astronomie, ce même principe appliqué à la lumière a permis de prouver l'expansion globale de l'Univers. Il est également employé au quotidien par les radars de contrôle routier et les échographies médicales.",
+      "a_retenir": "L'effet Doppler modifie la fréquence perçue d'une onde sonore ou lumineuse en fonction du mouvement relatif entre l'émetteur et l'observateur.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Doppler_Effect.gif?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "theme": "santé et corps humain",
+      "titre": "Le système vestibulaire",
+      "texte": "Niché au cœur de l'oreille interne, le système vestibulaire est le principal organe sensoriel dédié au sens de l'équilibre. Il est constitué de trois canaux semi-circulaires orientés dans les trois plans de l'espace et de deux petites poches nommées utricule et saccule. Lorsque nous bougeons, le liquide contenu dans ces structures se déplace et stimule des cellules ciliées très sensibles. Ces capteurs informent instantanément le cerveau des accélérations et des rotations subies par la tête. Ce mécanisme permet notamment de stabiliser notre regard sur une cible lorsque notre corps est en plein mouvement.",
+      "a_retenir": "Situé dans l'oreille interne, le système vestibulaire détecte les mouvements de la tête pour permettre au corps de garder son équilibre et de stabiliser la vision.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Ear_internal_anatomy_numbered.svg/960px-Ear_internal_anatomy_numbered.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "theme": "géographie et pays du monde",
+      "titre": "Le Lesotho, royaume d'altitude",
+      "texte": "Le Lesotho est un État d'Afrique australe qui présente la rare particularité d'être totalement enclavé à l'intérieur de l'Afrique du Sud. Ce pays montagneux détient l'altitude minimale la plus élevée au monde pour un État souverain, avec un point le plus bas situé à plus de 1 300 mètres. Surnommé le « Royaume dans le ciel », il connaît régulièrement des chutes de neige sur ses plus hauts sommets durant l'hiver austral. Grâce à ses imposants reliefs et à ses précipitations abondantes, le pays possède d'importantes réserves hydriques. Il exporte ainsi une grande part de son eau et de son électricité vers son imposant voisin sud-africain.",
+      "a_retenir": "Totalement enclavé en Afrique du Sud, le Lesotho est le seul pays au monde dont l'intégralité du territoire culmine à plus de 1 300 mètres d'altitude.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Lesotho_%28orthographic_projection%29.svg/960px-Lesotho_%28orthographic_projection%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    }
+  ],
   "quiz_jour": []
 }
