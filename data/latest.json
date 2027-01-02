@@ -1,10 +1,215 @@
 {
   "date": "2027-01-02",
-  "mode": "evening",
-  "updated": "2027-01-02T00:19:40.629801+01:00",
-  "deja_presente": [],
-  "depuis_hier": [],
-  "aujourdhui": [],
-  "culture": [],
+  "mode": "morning",
+  "updated": "2027-01-02T11:39:26.874876+01:00",
+  "deja_presente": [
+    {
+      "titre": "En Grande-Bretagne, des rassemblements masculinistes inspirés des \"battles d'aura\" inquiètent les autorités",
+      "lien": "https://www.franceinfo.fr/monde/royaume-uni/en-grande-bretagne-des-rassemblements-masculinistes-inspires-des-battles-d-aura-inquietent-les-autorites_8351429.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde",
+      "date": "2027-01-01T12:27:18+01:00",
+      "resume": "Les autorités britanniques s'inquiètent de la multiplication de rassemblements d'adolescents baptisés « mog battles » dans plusieurs centres-villes du pays. Ces rendez-vous consistent en des duels d'apparence physique et d'affirmation d'aura inspirés des réseaux sociaux. Deux jeunes individus soupçonnés d'appartenir à la mouvance masculiniste ont été interpellés par la police locale.",
+      "contexte": "Ce phénomène puise ses racines dans des sous-cultures en ligne liées à la « manosphère » et au culte de la virilité, amplifiées par les algorithmes de plateformes comme TikTok. Les autorités sécuritaires et éducatives surveillent ces dérives de près par crainte d'un embrigadement idéologique, de harcèlement de groupe ou de violences urbaines ciblant les mineurs.",
+      "image": "https://www.franceinfo.fr/pictures/ReJO2Pua7Iep5Q6PtbzcmOCj4PE/0x0:1920x1080/432x243/filters:format(jpg)/2027/01/01/6b3782d7a9fdb995248867.png"
+    },
+    {
+      "titre": "Tempête Eric : 52 000 foyers sont privés d'électricité, selon Enedis",
+      "lien": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2027-01-01T12:21:19+01:00",
+      "resume": "La tempête Éric traverse la France, privant d'électricité 52 000 foyers selon Enedis. Météo-France a placé les départements des Landes et de la Gironde en vigilance rouge pour pluie-inondation à partir de vendredi soir, annonçant un épisode d'une intensité comparable à celui de mai 2020. Au total, 66 autres départements ont été placés en vigilance orange en raison de vents violents, de précipitations, de neige-verglas ou de risques d'avalanches.",
+      "contexte": "Ces phénomènes météorologiques extrêmes sont régulièrement amplifiés par les dépressions hivernales intenses frappant la façade atlantique. Le classement en vigilance rouge traduit un danger direct pour les populations et les infrastructures, incitant les autorités à limiter les déplacements et à anticiper les crues des cours d'eau.",
+      "image": "https://www.franceinfo.fr/pictures/_n-XnIThwqe6gf7QI1EOpiOild0/0x342:5240x3290/432x243/filters:format(jpg)/2027/01/01/6b3748aa1b473846976815.jpg"
+    },
+    {
+      "titre": "Le Soudan accuse l'Éthiopie de soutenir les paramilitaires du FSR",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-le-soudan-accuse-l-%C3%A9thiopie-de-soutenir-les-paramilitaires-du-fsr",
+      "source": "France 24",
+      "date": "2027-01-01T12:18:55+01:00",
+      "resume": "Le gouvernement soudanais accuse officiellement l'Éthiopie de soutenir les Forces de soutien rapide (FSR) en facilitant leurs incursions sur le sol soudanais. Khartoum dénonce l'implication d'Addis-Abeba aux côtés des paramilitaires menés par le général Hemetti. Cette escalade diplomatique avive les craintes d'un débordement du conflit civil soudanais à l'ensemble de la Corne de l'Afrique.",
+      "contexte": "La guerre qui déchire le Soudan depuis avril 2023 entre l'armée régulière et les FSR menace d'entraîner les pays voisins dans un jeu d'alliances régionales rivales. Les contentieux territoriaux et les tensions autour du Grand barrage de la Renaissance entre Khartoum et Addis-Abeba compliquent davantage les relations bilatérales.",
+      "image": "https://s.france24.com/media/display/e2829a42-0542-11f2-98f1-595a5dbdf734/w:1024/p:16x9/Couv-SOUDAN-ETHIOPIE.jpg"
+    },
+    {
+      "titre": "Pluies, inondations et glissements de terrain : chaos en Californie",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-pluies-inondations-et-glissements-de-terrain-chaos-en-californie",
+      "source": "France 24",
+      "date": "2027-01-01T12:04:25+01:00",
+      "resume": "La Californie subit d'importantes inondations, des glissements de terrain et des pluies diluviennes provoquées par des tempêtes associées au phénomène climatique El Niño. Certaines régions de l'État ont enregistré en quelques jours l'équivalent de plus d'un mois de précipitations normales. Les services d'urgence redoutent une aggravation de la situation avec une nouvelle dégradation météorologique attendue.",
+      "contexte": "Le phénomène océanique et atmosphérique El Niño modifie la trajectoire des dépressions hivernales sur le continent américain, entraînant souvent de violents épisodes de rivières atmosphériques sur la côte ouest des États-Unis. Ces apports d'eau massifs sur des sols asséchés ou fragilisés par les incendies favorisent les coulées de boue et les ruptures d'infrastructures.",
+      "image": "https://s.france24.com/media/display/e155ebac-05cd-11f2-9f1c-595a5dbdf734/w:1024/p:16x9/FR-20270101-101106-101218-CS.jpg"
+    },
+    {
+      "titre": "Dubaï, Londres, Rio... Les célébrations du Nouvel An 2027 aux quatre coins du monde",
+      "lien": "https://www.franceinfo.fr/monde/dubai-londres-rio-les-celebrations-du-nouvel-an-2027-aux-quatre-coins-du-monde_8352371.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde · France 24",
+      "date": "2027-01-01T12:03:16+01:00",
+      "resume": "Les populations du monde entier ont célébré le passage à l'an 2027 au moyen de rassemblements et de spectacles pyrotechniques. Les îles de la Ligne, la Nouvelle-Zélande et l'Australie ont été les premières zones habitées à franchir le cap de la nouvelle année. Les festivités se sont ensuite succédé à travers les grandes métropoles mondiales, de Dubaï à Rio de Janeiro, avant de s'achever dans le Pacifique à Hawaï et en Polynésie française.",
+      "contexte": "Le passage au Nouvel An civil selon le calendrier grégorien constitue l'un des rares événements célébrés de manière synchronisée à l'échelle planétaire à mesure que les fuseaux horaires se succèdent. Ces célébrations représentent un moment de communion populaire et génèrent des déploiements de sécurité majeurs dans les grands centres urbains.",
+      "image": "https://www.franceinfo.fr/pictures/0xjGxa8tRpe3-f7q42asLzKtTdY/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2027/01/01/6b3787801e1c4620437121.png"
+    },
+    {
+      "titre": "Aviation et climat : dans les coulisses d'une industrie qui ne veut pas renoncer à sa croissance",
+      "lien": "https://www.franceinfo.fr/enquetes-franceinfo/enquete-aviation-et-climat-dans-les-coulisses-d-une-industrie-qui-ne-veut-pas-renoncer-a-sa-croissance_8335398.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2027-01-01T11:48:49+01:00",
+      "resume": "Une enquête de la cellule investigation de Radio France met en lumière le décalage entre les engagements climatiques du secteur aéronautique et ses stratégies de croissance. Le travail journalistique pointe la poursuite des projets d'extension d'aéroports, l'augmentation continue du trafic aérien et le développement de cabines de luxe à forte empreinte écologique. Ces orientations industrielles suscitent désormais des inquiétudes au sein même des professionnels de la filière.",
+      "contexte": "L'aviation civile internationale s'est engagée à atteindre la neutralité carbone d'ici 2050, misant principalement sur les carburants durables et les ruptures technologiques. Toutefois, plusieurs études scientifiques indiquent que ces solutions demeurent insuffisantes sans une modération de la demande, un arbitrage contesté par le modèle économique des compagnies.",
+      "image": "https://www.franceinfo.fr/pictures/RJRQl34JXQdPglx7v_Jy1AdbGmQ/0x253:3508x2226/432x243/filters:format(jpg)/2026/12/18/6b2558e2d2412586736339.jpg"
+    },
+    {
+      "titre": "Hommage aux victimes de Crans-Montana : le père de Caroline, l'une des victimes de l'incendie, décrit une nuit \"qui a bouleversé\" sa vie \"à tout jamais\"",
+      "lien": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/direct-hommage-aux-victimes-de-crans-montana-une-ceremonie-de-commemoration-debute-a-10-heures-a-grone-en-suisse_8352248.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2027-01-01T11:48:08+01:00",
+      "resume": "Une cérémonie officielle de commémoration a été organisée vendredi à Grône, en Suisse, à l'occasion du premier anniversaire de l'incendie de Crans-Montana. La catastrophe survenue dans la station alpine avait causé la mort de 41 personnes et fait 115 blessés. Les proches des victimes se sont rassemblés pour honorer la mémoire des disparus un an après le drame.",
+      "contexte": "Ce sinistre compte parmi les catastrophes les plus meurtrières survenues en Suisse ces dernières décennies. De tels drames entraînent généralement de longues procédures judiciaires pour déterminer les responsabilités des exploitants et des autorités locales, tout en poussant à un durcissement des normes anti-incendie dans les établissements recevant du public.",
+      "image": "https://www.franceinfo.fr/pictures/OKabyI4fIvIPTwdzHlkpnwEEE7I/0x0:7520x4230/432x243/filters:format(jpg)/2027/01/01/6b3775ba4c13c721719922.jpg"
+    }
+  ],
+  "depuis_hier": [
+    {
+      "titre": "Voyager en Afrique en 2027 : les destinations incontournables de Sandy Abena",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-voyager-en-afrique-en-2027-les-destinations-incontournables-de-sandy-abena",
+      "source": "France 24",
+      "date": "2027-01-01T23:08:09+01:00",
+      "resume": "Dans le Journal de l'Afrique sur France 24, la voyageuse et fondatrice du projet Abenafrica Sandy Abena a présenté sa sélection de destinations incontournables sur le continent pour 2027. À travers son ouvrage intitulé « Voyage dans l'Afro World », elle partage ses conseils de parcours et ses observations culturelles et gastronomiques issues de ses traversées en solitaire.",
+      "contexte": "Ce type d'initiative participe à la mise en valeur des circuits touristiques africains auprès d'un public international et de la diaspora. Elle reflète un intérêt croissant pour les formes de voyage axées sur le patrimoine local et les rencontres communautaires, au-delà des destinations touristiques traditionnelles.",
+      "image": "https://s.france24.com/media/display/91874848-062f-11f2-b0dc-c96e65c7c051/w:1024/p:16x9/WB331900-O-01-20270101-01.jpg"
+    },
+    {
+      "titre": "RD Congo : trêve d'un mois dans l'est entre les forces gouvernementales et les rebelles du FRN",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20270101-rd-congo-une-tr%C3%AAve-d-un-mois-dans-l-est-entre",
+      "source": "France 24",
+      "date": "2027-01-01T22:57:37+01:00",
+      "resume": "Dans l'est de la République démocratique du Congo, les autorités militaires gouvernementales et le groupe rebelle du FRN ont conclu un accord instaurant une pause humanitaire d'un mois renouvelable. Les négociations ont abouti grâce à une médiation internationale associant notamment le Qatar et les États-Unis. L'objectif principal de cette trêve est de sécuriser des corridors pour faciliter l'acheminement de vivres et d'aide d'urgence auprès des populations civiles locales.",
+      "contexte": "L'est de la RDC est en proie à des affrontements récurrents impliquant divers groupes armés accusés de bénéficier de soutiens régionaux, particulièrement du Rwanda voisin. Les combats prolongés ont entraîné des déplacements massifs de civils et une crise humanitaire majeure. Si cette trêve offre un répit logistique, la pérennité de la paix reste tributaire de négociations politiques plus profondes.",
+      "image": "https://s.france24.com/media/display/e235612c-0629-11f2-ab24-c96e65c7c051/w:1024/p:16x9/DN00025231-VOD-00062291-01.jpg"
+    },
+    {
+      "titre": "Une femme tuée à l'arme blanche chez elle en Haute-Savoie la nuit du Nouvel An, son conjoint placé en garde à vue",
+      "lien": "https://www.franceinfo.fr/faits-divers/une-femme-tuee-a-l-arme-blanche-chez-elle-en-haute-savoie-la-nuit-du-nouvel-an-son-conjoint-place-en-garde-a-vue_8352950.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2027-01-01T22:45:04+01:00",
+      "resume": "Une femme a été tuée à l'arme blanche dans la nuit du Nouvel An à l'intérieur de son logement à Annemasse, en Haute-Savoie. Son conjoint, présent sur les lieux peu après minuit, a été interpellé par les forces de l'ordre et placé en garde à vue.",
+      "contexte": "Les homicides conjugaux font l'objet d'une attention judiciaire et policière prioritaire en France face aux revendications contre les féminicides. L'enquête de flagrance devra déterminer les circonstances exactes de l'agression, d'éventuels antécédents de violences au sein du couple et les motivations de l'auteur présumé.",
+      "image": "https://www.franceinfo.fr/pictures/LyhqNGml4WDvUtHV5YbfNAi_rL4/0x70:3912x2271/432x243/filters:format(jpg)/2027/01/01/6b381dac1f9d5885827754.jpg"
+    },
+    {
+      "titre": "Au Royaume-Uni, une loi pionnière entre en vigueur pour une génération sans tabac",
+      "lien": "https://www.france24.com/fr/europe/20270101-au-royaume-uni-une-loi-pionni%C3%A8re-entre-en-vigueur-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
+      "source": "France 24",
+      "date": "2027-01-01T21:15:15+01:00",
+      "resume": "Une législation interdisant l'achat de tabac à toute personne née après l'année 2008 est entrée en vigueur au Royaume-Uni le 1er janvier. Cette mesure instaure un relèvement progressif et continu de l'âge légal afin que les générations futures ne puissent jamais acquérir légalement des produits du tabac. Il s'agit d'une première législative de cette ampleur sur le continent européen.",
+      "contexte": "Ce type de politique publique vise généralement à éliminer à terme le tabagisme en s'attaquant à la porte d'entrée des jeunes consommateurs. Les autorités espèrent ainsi réduire l'impact à long terme des maladies respiratoires et cardiovasculaires sur le système de santé public. D'autres pays observent cette expérience pour déterminer si un cadre d'interdiction générationnelle est applicable à plus large échelle.",
+      "image": "https://s.france24.com/media/display/7c0933e8-058d-11f2-a361-595a5dbdf734/w:1024/p:16x9/9093c53f8e255f53bb864c1218854b005f0a820a.jpg"
+    },
+    {
+      "titre": "\"Ils ont tout détruit en trois heures\", dénonce une propriétaire des Yvelines après le saccage de ses logements loués pour le Nouvel An",
+      "lien": "https://www.franceinfo.fr/monde/nouvel-an-2026/temoignage-ils-ont-tout-detruit-en-trois-heures-denonce-une-proprietaire-des-yvelines-apres-le-saccage-de-ses-logements-loues-pour-le-nouvel-an_8352836.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2027-01-01T20:41:48+01:00",
+      "resume": "Une propriétaire de trois logements mitoyens à Jouy-en-Josas, dans les Yvelines, a porté plainte après le saccage complet de ses biens dans la nuit du réveillon. Près de 150 personnes ont participé à une fête commerciale non déclarée, avec des entrées vendues 20 euros, au cours de laquelle du mobilier a notamment été jeté par les fenêtres.",
+      "contexte": "Le phénomène des soirées clandestines organisées dans des logements loués de courte durée via des plateformes en ligne s'est amplifié lors des fêtes de fin d'année. Les propriétaires se retrouvent souvent démunis face à des organisateurs dissimulés sous de fausses identités et des dégâts matériels très coûteux, ouvrant des litiges complexes avec les assurances et les loueurs.",
+      "image": "https://www.franceinfo.fr/pictures/nWIR0_VnkrZXpIsvTa1rKYjrZyk/0x0:1920x1080/432x243/filters:format(jpg)/2027/01/01/6b38008bedbd8547003999.png"
+    },
+    {
+      "titre": "\"Je m'insurge complètement\" : la veuve de Michel Delpech proteste après l'utilisation par l'Elysée de la célèbre chanson \"Le Chasseur\" dans une vidéo",
+      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/je-m-insurge-completement-la-veuve-de-michel-delpech-proteste-apres-l-utilisation-par-l-elysee-de-la-celebre-chanson-le-chasseur-dans-une-video_8352779.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2027-01-01T20:02:05+01:00",
+      "resume": "La veuve du chanteur Michel Delpech a fait part de sa vive protestation après l'utilisation de la chanson « Le Chasseur » dans une vidéo officielle publiée par l'Élysée. Cet enregistrement constituait la rétrospective de l'année 2026 diffusée par Emmanuel Macron sur les réseaux sociaux.",
+      "contexte": "L'usage d'œuvres artistiques par des personnalités politiques suscite fréquemment l'opposition des ayants droit ou des familles, soucieux de ne pas voir un héritage culturel associé à une ligne partisane. En matière de propriété intellectuelle, le droit moral d'un auteur permet aux héritiers de contester toute utilisation publique jugée dénaturante ou non consentie.",
+      "image": "https://www.franceinfo.fr/pictures/YI0oyrcxqUlsrpUSlW_eBFJJAd0/0x21:1679x966/432x243/filters:format(jpg)/2027/01/01/6b37f7ea36c75124560816.png"
+    },
+    {
+      "titre": "Le ministère de l'Intérieur a recensé 821 véhicules brûlés, 552 interpellations et 50 agents blessés lors de la nuit de la Saint-Sylvestre",
+      "lien": "https://www.franceinfo.fr/faits-divers/le-ministere-de-l-interieur-a-recense-821-vehicules-brules-552-interpellations-et-50-agents-blesses-lors-de-la-nuit-de-la-saint-sylvestre_8352794.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2027-01-01T19:26:53+01:00",
+      "resume": "Le ministère de l'Intérieur a dressé le bilan de la nuit de la Saint-Sylvestre en France, recensant 821 véhicules incendiés sur l'ensemble du territoire, un chiffre en nette baisse par rapport aux 1 173 de l'année précédente. Les forces de l'ordre ont quant à elles procédé à 552 interpellations, contre 505 lors du précédent réveillon. Par ailleurs, 50 membres des forces de l'ordre ont été blessés au cours de leurs interventions, soit près du double des 26 répertoriés l'an passé.",
+      "contexte": "La nuit du Nouvel An fait l'objet chaque année d'un important déploiement de sécurité afin d'endiguer les violences urbaines traditionnellement observées à cette date. La baisse des dégradations matérielles et la hausse des arrestations s'expliquent souvent par des consignes policières plus strictes et une présence renforcée sur la voie publique. L'augmentation des blessés parmi les agents illustre toutefois un niveau persistant de tensions lors des interventions.",
+      "image": "https://www.franceinfo.fr/pictures/r51z_OXv4lYdmki5t4_musGxIYE/0x0:8256x4644/432x243/filters:format(jpg)/2027/01/01/6b37f0ae235cc508304744.jpg"
+    },
+    {
+      "titre": "Le Cachemire indien sous le choc des avalanches les plus meurtrières survenues en vingt ans",
+      "lien": "https://www.lemonde.fr/planete/article/2027/01/01/le-cachemire-indien-sous-le-choc-des-avalanches-les-plus-meurtrieres-survenues-en-vingt-ans_6827335_3244.html",
+      "source": "Le Monde",
+      "date": "2027-01-01T19:19:16+01:00",
+      "resume": "Une série d'avalanches meurtrières a frappé plusieurs villages isolés de la vallée de Gurez, dans le Cachemire indien, provoquant la mort d'au moins 72 personnes. Il s'agit de la catastrophe la plus létale enregistrée dans cette zone en vingt ans. Cette région montagneuse de l'Himalaya subit depuis le 25 décembre des conditions météorologiques extrêmes, décrites comme la pire tempête hivernale observée depuis plus d'un demi-siècle.",
+      "contexte": "L'accumulation brutale d'importantes couches de neige sur des pentes instables déclenche fréquemment des coulées massives dans cette région d'altitude. L'isolement géographique et les coupures de voies d'accès retardent souvent l'arrivée des secours vers les zones sinistrées. Les experts lient régulièrement la récurrence de ces phénomènes extrêmes aux dérèglements climatiques qui accentuent l'instabilité des massifs himalayens.",
+      "image": "https://img.lemde.fr/2027/01/01/261/0/4160/2080/644/322/60/0/3f8e500_ftp-1-czs4d82qngdv-2027-01-01t170347z-861978146-rc2sjpax6x69-rtrmadp-3-asia-weather-india.JPG"
+    },
+    {
+      "titre": "Sénégal : Diomaye Faye évoque le prêt du FMI dans son message à la Nation",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-s%C3%A9n%C3%A9gal-diomaye-faye-%C3%A9voque-le-pr%C3%AAt-du-fmi-dans-son-message-%C3%A0-la-nation",
+      "source": "France 24",
+      "date": "2027-01-01T18:58:07+01:00",
+      "resume": "À l'occasion de son allocution du Nouvel An, le président sénégalais Bassirou Diomaye Faye a exprimé le souhait d'une année 2027 moins rude pour ses concitoyens. Il a mis en avant l'obtention d'un nouveau prêt auprès du Fonds monétaire international, un accord intervenant après une année marquée par de vives tensions budgétaires. Selon le chef de l'État, ce programme permet d'apaiser les incertitudes entourant la dette et la gestion des finances publiques du pays.",
+      "contexte": "Le Sénégal fait face à de lourdes contraintes d'endettement et à une forte pression sur son pouvoir d'achat, incitant l'exécutif à rétablir des marges de manœuvre budgétaires. L'appui des institutions financières internationales est traditionnellement requis pour rassurer les créanciers et stabiliser les équilibres macroéconomiques. Ce soutien doit aider le gouvernement à mener à bien ses réformes économiques tout en tentant de préserver la paix sociale.",
+      "image": "https://s.france24.com/media/display/e33e2658-060b-11f2-a8d5-b345180e84f4/w:1024/p:16x9/Couv-SENEGAL-Discours-Diomaye.jpg"
+    }
+  ],
+  "aujourdhui": [
+    {
+      "titre": "Tempête Eric : 350 000 foyers privés d'électricité en France à 8 heures, annonce Enedis",
+      "lien": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-les-cumuls-de-pluie-ont-atteint-entre-100-et-120-mm-dans-en-24-heures-dans-le-sud-de-la-gironde-des-communes-evacuees-cette-nuit_8353325.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2027-01-02T11:36:17+01:00",
+      "resume": "Le passage de la tempête Eric sur le territoire français a laissé 350 000 foyers sans électricité à 8 heures, selon les données communiquées par Enedis. Le bilan humain fait état d'au moins deux blessés graves, l'un tombé d'un toit dans la Manche et l'autre impliqué dans un accident lié à la chute d'un arbre. Les intempéries ont également entraîné l'arrêt de plusieurs liaisons ferroviaires. La Gironde et les Landes, précédemment placées en vigilance rouge, ont été rétrogradées en vigilance orange pour pluie-inondation.",
+      "contexte": "Les épisodes de fortes tempêtes hivernales provoquent régulièrement des chutes d'arbres et la rupture de lignes électriques, ce qui complique les interventions des équipes techniques sur le terrain. L'aggravation rapide du nombre de pannes témoigne de la violence des rafales et des précipitations successives. Les autorités maintiennent des consignes de prudence le temps de rétablir les réseaux et d'évacuer les axes de circulation.",
+      "image": "https://www.franceinfo.fr/pictures/zeK_29HUpPjuUJgUIa7sm4l2Y48/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38a93dcc7c8683598986.jpg"
+    },
+    {
+      "titre": "Des \"centaines\" de sites bombardés, le guide suprême visé… Ce que l'on sait des frappes massives lancées par les Etats-Unis et Israël contre l'Iran",
+      "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo · France 24",
+      "date": "2027-01-02T11:23:15+01:00",
+      "resume": "Les États-Unis et Israël ont mené dans la nuit des bombardements massifs sur des centaines de sites en Iran, visant notamment le guide suprême Mojtaba Khamenei dont le sort demeure pour l'instant inconnu. Ces attaques ont fait des dizaines de morts et de blessés, Donald Trump invoquant un acte de légitime défense face à de présumés complots iraniens. En riposte, Téhéran a lancé des drones et des missiles sur plusieurs pays de la région, touchant notamment l'ambassade américaine à Bagdad, causant un mort à Dubaï et provoquant des explosions à Riyad. Face à cette flambée de violences, plusieurs espaces aériens ont été fermés et des compagnies comme Air France ont suspendu leurs vols.",
+      "contexte": "Cette confrontation directe marque une nouvelle étape critique dans le conflit régional déclenché un an plus tôt après la mort de l'ancien guide suprême Ali Khamenei. L'objectif américain et israélien affiché est généralement d'affaiblir les capacités militaires et de commandement du régime de Téhéran. La riposte iranienne contre les alliés des États-Unis dans le Golfe fait craindre un embrasement régional plus large et des perturbations durables pour le transport aérien et l'économie mondiale.",
+      "image": "https://www.franceinfo.fr/pictures/yPe-DcXhrmSt4kTT5ETUgTjYcWE/0x313:6000x3688/432x243/filters:format(jpg)/2027/01/02/6b38c51fd58b2176121554.jpg"
+    },
+    {
+      "titre": "Un sapeur-pompier professionnel est mort en Meurthe-et-Moselle lors d'une intervention sur un incendie à Longwy",
+      "lien": "https://www.franceinfo.fr/faits-divers/un-sapeur-pompier-professionnel-est-mort-en-meurthe-et-moselle-lors-d-une-intervention-sur-un-incendie-a-longwy_8353391.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2027-01-02T11:00:52+01:00",
+      "resume": "Un sapeur-pompier professionnel a perdu la vie en Meurthe-et-Moselle lors d'une intervention pour maîtriser un incendie survenu à Longwy. Un autre pompier engagé sur le même sinistre a été grièvement intoxiqué par les fumées et a dû être hospitalisé d'urgence.",
+      "contexte": "Les feux de bâtiments d'habitation ou industriels exposent les intervenants à des risques aigus d'effondrement thermique et d'inhalation de fumées toxiques malgré leurs équipements de protection. Une enquête est généralement ouverte après de tels drames pour analyser l'évolution du foyer et vérifier les protocoles de sécurité déployés lors de la mission.",
+      "image": "https://www.franceinfo.fr/pictures/wGewt8-8q8zVE6JLi4E0j5qBCIk/0x162:1600x1062/432x243/filters:format(jpg)/2027/01/02/6b38cabe72bda276338280.jpg"
+    },
+    {
+      "titre": "Moscou et Kiev s’accusent de violations de la trêve du Nouvel An",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-moscou-et-kiev-s-accusent-de-violations-de-la-tr%C3%AAve-du-nouvel-an",
+      "source": "France 24",
+      "date": "2027-01-02T10:59:12+01:00",
+      "resume": "La trêve temporaire décrétée pour le Nouvel An en Ukraine a pris fin alors que Moscou et Kiev s'accusent mutuellement d'en avoir violé les termes. L'état-major ukrainien a dénombré près de 10 000 entorses au cessez-le-feu le long de la ligne de front. Les affrontements et bombardements, notamment dans la région de Kharkiv, ont causé la mort d'au moins six civils et fait 44 blessés, bien que les grandes agglomérations aient été épargnées par des raids massifs.",
+      "contexte": "Les trêves conclues à l'occasion des fêtes de fin d'année s'avèrent historiquement très fragiles dans ce conflit, en l'absence de mécanismes stricts de vérification indépendante. Ces pauses servent souvent aux belligérants à réorganiser leurs forces sans pour autant désamorcer les tensions de fond. La reprise immédiate des hostilités confirme l'enlisement des combats d'usure et la difficulté d'établir un cessez-le-feu pérenne.",
+      "image": "https://s.france24.com/media/display/1538096a-0690-11f2-b548-dda51d11c6f2/w:1024/p:16x9/FR-20270102-084833-085056-CS.jpg"
+    }
+  ],
+  "culture": [
+    {
+      "theme": "nature et animaux",
+      "titre": "La migration du papillon monarque",
+      "texte": "Chaque automne, des millions de papillons monarques quittent le Canada et le nord des États-Unis pour rejoindre les forêts montagneuses du Mexique. Ce voyage migratoire spectaculaire s'étend sur plusieurs milliers de kilomètres, un exploit unique pour un insecte aussi fragile. Pour s'orienter, ils utilisent une boussole solaire interne combinée à la perception du champ magnétique terrestre. Aucun individu ne réalise le trajet aller-retour dans son intégralité, le voyage de retour s'effectuant sur plusieurs générations successives. Les scientifiques étudient encore les mécanismes génétiques précis qui permettent aux descendants de retrouver exactement les mêmes arbres que leurs aïeux.",
+      "a_retenir": "Le papillon monarque accomplit une migration de plusieurs milliers de kilomètres transmise de génération en génération.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Danaus_plexippus_MHNT.jpg/960px-Danaus_plexippus_MHNT.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "theme": "sport",
+      "titre": "La plongée en apnée",
+      "texte": "La plongée en apnée consiste à s'immerger sous l'eau en retenant sa respiration, sans l'aide d'aucune bouteille d'oxygène. Cette discipline sportive active une adaptation physiologique ancestrale appelée le réflexe d'immersion chez les mammifères. Dès que le visage touche l'eau froide, le rythme cardiaque ralentit automatiquement pour préserver les réserves d'oxygène de l'organisme. Les apnéistes doivent développer une maîtrise mentale exceptionnelle et un grand relâchement musculaire pour réduire leur consommation d'énergie. En compétition, ce sport regroupe plusieurs épreuves mesurant la durée, la distance parcourue à l'horizontale ou la profondeur atteinte.",
+      "a_retenir": "L'apnée sportive exploite un réflexe physiologique de ralentissement cardiaque pour explorer les profondeurs avec une seule inspiration.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/0b4a8510_by_vitaly_sokol-dbw5sol.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "theme": "mythologie grecque",
+      "titre": "Le mythe d'Icare",
+      "texte": "Dans la mythologie grecque, Icare est le fils du célèbre inventeur et architecte athénien Dédale. Tous deux se retrouvent retenus prisonniers sur l'île de Crète par le roi Minos après la conception du Labyrinthe. Pour s'échapper par la voie des airs, Dédale confectionne des ailes faites de plumes assemblées avec de la cire. Il avertit son fils de ne pas s'approcher trop près du Soleil, afin de ne pas faire fondre la cire protectrice. Grisé par l'ivresse du vol et la liberté, le jeune homme désobéit et monte toujours plus haut dans le ciel. La chaleur finit par désagréger ses ailes, précipitant sa chute fatale dans la mer qui porte aujourd'hui son nom.",
+      "a_retenir": "Le mythe d'Icare est une allégorie universelle de l'orgueil et de la témérité qui conduisent à la perte de celui qui ignore ses limites.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Anthony_van_Dyck_-_Daedalus_and_Icarus_-_Google_Art_Project.jpg/960px-Anthony_van_Dyck_-_Daedalus_and_Icarus_-_Google_Art_Project.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    }
+  ],
   "quiz_jour": []
 }

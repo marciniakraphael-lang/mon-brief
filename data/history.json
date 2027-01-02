@@ -1,28 +1,5 @@
 {
   "days": {
-    "2026-11-17": {
-      "morning_run": "2026-11-17T00:37:39.885486+01:00",
-      "morning_items": [
-        {
-          "titre": "Le XXᵉ Sommet de la francophonie paralysé par les tensions diplomatiques​",
-          "lien": "https://www.lemonde.fr/international/article/2026/11/16/une-crise-inedite-au-sommet-de-la-francophonie-paralysee-par-les-tensions-diplomatiques_6812590_3210.html",
-          "source": "Le Monde · France 24",
-          "date": "2026-11-17T00:11:50+01:00",
-          "resume": "Le XXe Sommet de la francophonie s'est achevé lundi au Cambodge sur un report d'un an de la désignation du secrétaire général, une première dans l'histoire de l'Organisation internationale de la francophonie qui compte 53 États membres. Ce blocage est la conséquence directe de tensions diplomatiques et d'un affrontement entre Kinshasa et Kigali concernant un éventuel troisième mandat de la sortante, la Rwandaise Louise Mushikiwabo, qui reste donc en poste en attendant le prochain scrutin.",
-          "contexte": "L'Organisation internationale de la francophonie peine parfois à maintenir un consensus entre ses membres en raison de différends géopolitiques régionaux, en particulier sur le continent africain où se joue en grande partie l'avenir de la langue française. Les relations tendues entre la République démocratique du Congo et le Rwanda illustrent la complexité de la diplomatie multilatérale au sein de cette institution.",
-          "image": "https://img.lemde.fr/2026/11/16/558/0/6691/3345/644/322/60/0/09df054_ftp-1-uvp2uxnwa0y7-afp-d7lg7aw.jpg"
-        },
-        {
-          "titre": "Impôts, logement, Smic... les candidats à la présidentielle débattent de leurs propositions",
-          "lien": "https://www.france24.com/fr/france/20261116-imp%C3%B4ts-logement-smic-les-candidats-%C3%A0-la-pr%C3%A9sidentielle-d%C3%A9battent-de-leurs-propositions",
-          "source": "France 24 · Le Monde · franceinfo",
-          "date": "2026-11-17T00:08:36+01:00",
-          "resume": "Cinq candidats à l'élection présidentielle française, Marine Le Pen, Jean-Luc Mélenchon, Raphaël Glucksmann, Bruno Retailleau et Gabriel Attal, ont participé lundi à un débat de près de trois heures diffusé sur TF1 et LCI. Organisé en région parisienne dans un entrepôt des Restos du Cœur et en l'absence d'Édouard Philippe, cet échange a porté sur les impôts, le logement, le Smic, les inégalités, le pouvoir d'achat et la solidarité. Les participants se sont mutuellement reprochés l'absence de financement réaliste pour leurs propositions, et Marine Le Pen a notamment été critiquée pour sa volonté de supprimer les subventions aux associations qualifiées de politisées.",
-          "contexte": "À l'approche de l'élection présidentielle de 2027, les débats télévisés constituent des moments clés de la campagne pour départager les visions économiques et sociales des candidats. Les thèmes de la fiscalité et des dépenses publiques cristallisent traditionnellement les oppositions entre les différents blocs politiques.",
-          "image": "https://s.france24.com/media/display/42d470aa-e1fd-11f1-8ae5-29048b396e03/w:1024/p:16x9/ed3c088ea9257dd439b036c7fb6d4d1fbf16b421.jpg"
-        }
-      ]
-    },
     "2026-11-19": {
       "morning_run": "2026-11-19T12:56:27.797150+01:00",
       "morning_items": [
@@ -3142,12 +3119,50 @@
           "image": "https://www.franceinfo.fr/pictures/OKabyI4fIvIPTwdzHlkpnwEEE7I/0x0:7520x4230/432x243/filters:format(jpg)/2027/01/01/6b3775ba4c13c721719922.jpg"
         }
       ]
+    },
+    "2027-01-02": {
+      "morning_run": "2027-01-02T11:39:26.874876+01:00",
+      "morning_items": [
+        {
+          "titre": "Tempête Eric : 350 000 foyers privés d'électricité en France à 8 heures, annonce Enedis",
+          "lien": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-les-cumuls-de-pluie-ont-atteint-entre-100-et-120-mm-dans-en-24-heures-dans-le-sud-de-la-gironde-des-communes-evacuees-cette-nuit_8353325.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2027-01-02T11:36:17+01:00",
+          "resume": "Le passage de la tempête Eric sur le territoire français a laissé 350 000 foyers sans électricité à 8 heures, selon les données communiquées par Enedis. Le bilan humain fait état d'au moins deux blessés graves, l'un tombé d'un toit dans la Manche et l'autre impliqué dans un accident lié à la chute d'un arbre. Les intempéries ont également entraîné l'arrêt de plusieurs liaisons ferroviaires. La Gironde et les Landes, précédemment placées en vigilance rouge, ont été rétrogradées en vigilance orange pour pluie-inondation.",
+          "contexte": "Les épisodes de fortes tempêtes hivernales provoquent régulièrement des chutes d'arbres et la rupture de lignes électriques, ce qui complique les interventions des équipes techniques sur le terrain. L'aggravation rapide du nombre de pannes témoigne de la violence des rafales et des précipitations successives. Les autorités maintiennent des consignes de prudence le temps de rétablir les réseaux et d'évacuer les axes de circulation.",
+          "image": "https://www.franceinfo.fr/pictures/zeK_29HUpPjuUJgUIa7sm4l2Y48/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38a93dcc7c8683598986.jpg"
+        },
+        {
+          "titre": "Des \"centaines\" de sites bombardés, le guide suprême visé… Ce que l'on sait des frappes massives lancées par les Etats-Unis et Israël contre l'Iran",
+          "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo · France 24",
+          "date": "2027-01-02T11:23:15+01:00",
+          "resume": "Les États-Unis et Israël ont mené dans la nuit des bombardements massifs sur des centaines de sites en Iran, visant notamment le guide suprême Mojtaba Khamenei dont le sort demeure pour l'instant inconnu. Ces attaques ont fait des dizaines de morts et de blessés, Donald Trump invoquant un acte de légitime défense face à de présumés complots iraniens. En riposte, Téhéran a lancé des drones et des missiles sur plusieurs pays de la région, touchant notamment l'ambassade américaine à Bagdad, causant un mort à Dubaï et provoquant des explosions à Riyad. Face à cette flambée de violences, plusieurs espaces aériens ont été fermés et des compagnies comme Air France ont suspendu leurs vols.",
+          "contexte": "Cette confrontation directe marque une nouvelle étape critique dans le conflit régional déclenché un an plus tôt après la mort de l'ancien guide suprême Ali Khamenei. L'objectif américain et israélien affiché est généralement d'affaiblir les capacités militaires et de commandement du régime de Téhéran. La riposte iranienne contre les alliés des États-Unis dans le Golfe fait craindre un embrasement régional plus large et des perturbations durables pour le transport aérien et l'économie mondiale.",
+          "image": "https://www.franceinfo.fr/pictures/yPe-DcXhrmSt4kTT5ETUgTjYcWE/0x313:6000x3688/432x243/filters:format(jpg)/2027/01/02/6b38c51fd58b2176121554.jpg"
+        },
+        {
+          "titre": "Un sapeur-pompier professionnel est mort en Meurthe-et-Moselle lors d'une intervention sur un incendie à Longwy",
+          "lien": "https://www.franceinfo.fr/faits-divers/un-sapeur-pompier-professionnel-est-mort-en-meurthe-et-moselle-lors-d-une-intervention-sur-un-incendie-a-longwy_8353391.html#xtor=RSS-3-[lestitres]",
+          "source": "franceinfo",
+          "date": "2027-01-02T11:00:52+01:00",
+          "resume": "Un sapeur-pompier professionnel a perdu la vie en Meurthe-et-Moselle lors d'une intervention pour maîtriser un incendie survenu à Longwy. Un autre pompier engagé sur le même sinistre a été grièvement intoxiqué par les fumées et a dû être hospitalisé d'urgence.",
+          "contexte": "Les feux de bâtiments d'habitation ou industriels exposent les intervenants à des risques aigus d'effondrement thermique et d'inhalation de fumées toxiques malgré leurs équipements de protection. Une enquête est généralement ouverte après de tels drames pour analyser l'évolution du foyer et vérifier les protocoles de sécurité déployés lors de la mission.",
+          "image": "https://www.franceinfo.fr/pictures/wGewt8-8q8zVE6JLi4E0j5qBCIk/0x162:1600x1062/432x243/filters:format(jpg)/2027/01/02/6b38cabe72bda276338280.jpg"
+        },
+        {
+          "titre": "Moscou et Kiev s’accusent de violations de la trêve du Nouvel An",
+          "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-moscou-et-kiev-s-accusent-de-violations-de-la-tr%C3%AAve-du-nouvel-an",
+          "source": "France 24",
+          "date": "2027-01-02T10:59:12+01:00",
+          "resume": "La trêve temporaire décrétée pour le Nouvel An en Ukraine a pris fin alors que Moscou et Kiev s'accusent mutuellement d'en avoir violé les termes. L'état-major ukrainien a dénombré près de 10 000 entorses au cessez-le-feu le long de la ligne de front. Les affrontements et bombardements, notamment dans la région de Kharkiv, ont causé la mort d'au moins six civils et fait 44 blessés, bien que les grandes agglomérations aient été épargnées par des raids massifs.",
+          "contexte": "Les trêves conclues à l'occasion des fêtes de fin d'année s'avèrent historiquement très fragiles dans ce conflit, en l'absence de mécanismes stricts de vérification indépendante. Ces pauses servent souvent aux belligérants à réorganiser leurs forces sans pour autant désamorcer les tensions de fond. La reprise immédiate des hostilités confirme l'enlisement des combats d'usure et la difficulté d'établir un cessez-le-feu pérenne.",
+          "image": "https://s.france24.com/media/display/1538096a-0690-11f2-b548-dda51d11c6f2/w:1024/p:16x9/FR-20270102-084833-085056-CS.jpg"
+        }
+      ]
     }
   },
   "culture_seen": [
-    "Le Lesotho, pays dans les nuages",
-    "L'origine du mot « tennis »",
-    "L'invention du rugby moderne",
     "Les origines de la Ligne verte à Chypre",
     "Le mystère de la disparition de la civilsation minoenne",
     "Le mystère des carnets de Léonard de Vinci",
@@ -3344,6 +3359,9 @@
     "La sélection naturelle",
     "L'effet Doppler",
     "Le système vestibulaire",
-    "Le Lesotho, royaume d'altitude"
+    "Le Lesotho, royaume d'altitude",
+    "La migration du papillon monarque",
+    "La plongée en apnée",
+    "Le mythe d'Icare"
   ]
 }
