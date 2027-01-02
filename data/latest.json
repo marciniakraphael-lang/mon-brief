@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
-  "mode": "morning",
-  "updated": "2027-01-02T11:39:26.874876+01:00",
+  "mode": "evening",
+  "updated": "2027-01-02T13:57:10.663396+01:00",
   "deja_presente": [
     {
       "titre": "En Grande-Bretagne, des rassemblements masculinistes inspirés des \"battles d'aura\" inquiètent les autorités",
@@ -152,40 +152,49 @@
   ],
   "aujourdhui": [
     {
-      "titre": "Tempête Eric : 350 000 foyers privés d'électricité en France à 8 heures, annonce Enedis",
+      "titre": "L'Iran visé par des frappes massives américaines et israéliennes, plusieurs hauts responsables tués",
+      "lien": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/l-iran-vise-par-des-frappes-massives-americaines-et-israeliennes-plusieurs-hauts-responsables-tues_8353541.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "franceinfo Monde · France 24 · franceinfo",
+      "date": "2027-01-02T13:49:51+01:00",
+      "resume": "Dans la nuit du 1er au 2 janvier, les États-Unis et Israël ont mené une vaste offensive conjointe contre des dizaines de sites militaires et nucléaires en Iran, dont le site de Natanz, recourant notamment à la puissante bombe non nucléaire GBU-43. Selon le ministère iranien de la Santé, ces frappes ont fait au moins 97 morts et 389 blessés, tandis que des bombardements en Irak ont tué 42 personnes et blessé 165 autres. En riposte, Téhéran a tiré des missiles vers Israël, faisant deux blessés à Jérusalem-Est et soulevant des craintes pour le trafic pétrolier dans le golfe Persique. Emmanuel Macron a appelé à un arrêt immédiat des opérations militaires pour ne pas étendre le conflit et a convoqué un conseil de défense pour dimanche.",
+      "contexte": "Cette confrontation directe sans précédent s'inscrit dans un contexte de tensions maximales autour des capacités nucléaires iraniennes et des rivalités géopolitiques régionales. Les frappes cherchent généralement à réduire les capacités stratégiques de l'adversaire, mais elles risquent d'entraîner une guerre régionale ouverte. Une déstabilisation prolongée du golfe Persique menace particulièrement les flux énergétiques mondiaux en cas d'entrave au transport d'hydrocarbures dans le détroit d'Ormuz.",
+      "image": "https://www.franceinfo.fr/pictures/pYEdE8C12H0qjjACA7fRQt8NfmQ/0x42:1458x863/432x243/filters:format(jpg)/2027/01/02/6b38ef57e3454202191328.jpg"
+    },
+    {
+      "titre": "Journalistes matraqués en 2020 : procès requis contre le commissaire S., haut gradé de la Préfecture de police de Paris, pour violences aggravées",
+      "lien": "https://www.lemonde.fr/societe/article/2027/01/02/journalistes-matraques-en-2020-proces-requis-contre-le-commissaire-s-haut-grade-de-la-prefecture-de-police-de-paris-pour-violences-aggravees_6827480_3224.html",
+      "source": "Le Monde",
+      "date": "2027-01-02T13:37:45+01:00",
+      "resume": "Le parquet a requis le renvoi devant un tribunal pour violences aggravées du commissaire S., un haut gradé en poste à la Préfecture de police de Paris. Ce fonctionnaire, décrit comme un acteur clé de la doctrine du maintien de l'ordre dans la capitale, est accusé d'avoir exercé des violences contre quatre journalistes. Les faits reprochés se sont déroulés en marge d'une manifestation parisienne en novembre 2020.",
+      "contexte": "Les poursuites visant des officiers supérieurs de police pour des violences en manifestation sont particulièrement rares dans le système judiciaire français. Cette procédure met en lumière les tensions récurrentes entre forces de sécurité et professionnels des médias lors de la couverture des mobilisations urbaines. L'issue de ce dossier pourrait peser sur les règles d'encadrement des journalistes et sur la gestion opérationnelle des rassemblements publics.",
+      "image": "https://img.lemde.fr/2020/11/28/247/299/2307/1153/644/322/60/0/4bc494e_5790991-01-06.jpg"
+    },
+    {
+      "titre": "Kohei Kadowaki, réalisateur du film d’animation « Un monde entre nous » : « Je voulais que tout soit authentique »",
+      "lien": "https://www.lemonde.fr/culture/article/2027/01/02/kohei-kadowaki-realisateur-du-film-d-animation-un-monde-entre-nous-je-voulais-que-tout-soit-authentique_6827476_3246.html",
+      "source": "Le Monde",
+      "date": "2027-01-02T13:00:09+01:00",
+      "resume": "Le réalisateur japonais Kohei Kadowaki a présenté son tout premier long-métrage d'animation, intitulé « Un monde entre nous ». Le jeune cinéaste a déclaré avoir puisé dans ses propres souvenirs et ses expériences vécues durant l'enfance pour nourrir son scénario. L'histoire suit l'évolution et l'effritement de la relation d'amitié entre deux protagonistes, Gyotaro et Tsubasa.",
+      "contexte": "Le cinéma d'animation japonais aborde régulièrement les thématiques de l'amitié, de la rupture et de l'apprentissage de la vie avec un regard réaliste et intime. En revendiquant une démarche autobiographique, les jeunes réalisateurs cherchent souvent à proposer des récits plus personnels au sein d'une industrie fortement codifiée. Cette approche permet de toucher un public sensible aux chroniques psychologiques et aux émotions de jeunesse.",
+      "image": "https://img.lemde.fr/2026/12/31/0/0/3996/1998/644/322/60/0/345d33a_upload-1-9ehna7q5qh3t-un-monde-entre-nous-5-nothing-new-6ac3a5128bf5e.png"
+    },
+    {
+      "titre": "Derrière de surprenants Tchèques, les biathlètes Français prennent la deuxième place du relais lors de la Coupe du monde en Slovénie",
+      "lien": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/derriere-de-surprenants-tcheques-les-biathletes-francais-prennent-la-deuxieme-place-du-relais-lors-de-la-coupe-du-monde-en-slovenie_8353511.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "date": "2027-01-02T12:57:34+01:00",
+      "resume": "L'équipe de France masculine de biathlon a pris la deuxième place du relais lors de l'étape de Coupe du monde disputée à Pokljuka, en Slovénie, samedi midi. Les Tricolores sont montés sur le podium après une solide performance, marquée notamment par un très bon dernier relais d'Eric Perrot. La course a été remportée par la République tchèque, qui signe ainsi la deuxième victoire de son histoire dans cette épreuve.",
+      "contexte": "Pokljuka est une étape réputée exigeante sur le circuit mondial, où la précision au tir et l'endurance sur les pistes font souvent la différence. Ce résultat permet au collectif français de consolider sa position parmi les nations dominantes du biathlon mondial. Pour les Tchèques, ce succès surprise vient récompenser une prestation collective exceptionnelle face aux favoris de la discipline.",
+      "image": "https://www.franceinfo.fr/pictures/AztuTFtiqXcxqdcYmkCIE9YjDHE/0x143:7677x4462/432x243/filters:format(jpg)/2027/01/02/6b38e4e8e822e683986853.jpg"
+    },
+    {
+      "titre": "Tempête Eric : 290 000 foyers toujours privés d'électricité en France à midi, annonce Enedis",
       "lien": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-les-cumuls-de-pluie-ont-atteint-entre-100-et-120-mm-dans-en-24-heures-dans-le-sud-de-la-gironde-des-communes-evacuees-cette-nuit_8353325.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
-      "date": "2027-01-02T11:36:17+01:00",
-      "resume": "Le passage de la tempête Eric sur le territoire français a laissé 350 000 foyers sans électricité à 8 heures, selon les données communiquées par Enedis. Le bilan humain fait état d'au moins deux blessés graves, l'un tombé d'un toit dans la Manche et l'autre impliqué dans un accident lié à la chute d'un arbre. Les intempéries ont également entraîné l'arrêt de plusieurs liaisons ferroviaires. La Gironde et les Landes, précédemment placées en vigilance rouge, ont été rétrogradées en vigilance orange pour pluie-inondation.",
-      "contexte": "Les épisodes de fortes tempêtes hivernales provoquent régulièrement des chutes d'arbres et la rupture de lignes électriques, ce qui complique les interventions des équipes techniques sur le terrain. L'aggravation rapide du nombre de pannes témoigne de la violence des rafales et des précipitations successives. Les autorités maintiennent des consignes de prudence le temps de rétablir les réseaux et d'évacuer les axes de circulation.",
+      "date": "2027-01-02T12:50:18+01:00",
+      "resume": "Après le passage de la tempête Eric, 290 000 foyers restaient privés d'électricité en France samedi à midi, a annoncé le gestionnaire de réseau Enedis. La vigilance rouge pluie-inondation a été levée par Météo-France dans les départements des Landes et de la Gironde. Néanmoins, 13 départements demeurent placés en vigilance orange en raison de différents aléas météorologiques.",
+      "contexte": "Le nombre de coupures a fortement grimpé en raison de chutes d'arbres et de rafales destructrices survenues sur des zones déjà fragilisées par les intempéries. Lors d'épisodes de cette envergure, le rétablissement de l'électricité dépend de la praticabilité des routes et de la décrue des cours d'eau. Les services de secours et les techniciens restent mobilisés pour sécuriser les zones inondables et prévenir de nouveaux incidents.",
       "image": "https://www.franceinfo.fr/pictures/zeK_29HUpPjuUJgUIa7sm4l2Y48/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38a93dcc7c8683598986.jpg"
-    },
-    {
-      "titre": "Des \"centaines\" de sites bombardés, le guide suprême visé… Ce que l'on sait des frappes massives lancées par les Etats-Unis et Israël contre l'Iran",
-      "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo · France 24",
-      "date": "2027-01-02T11:23:15+01:00",
-      "resume": "Les États-Unis et Israël ont mené dans la nuit des bombardements massifs sur des centaines de sites en Iran, visant notamment le guide suprême Mojtaba Khamenei dont le sort demeure pour l'instant inconnu. Ces attaques ont fait des dizaines de morts et de blessés, Donald Trump invoquant un acte de légitime défense face à de présumés complots iraniens. En riposte, Téhéran a lancé des drones et des missiles sur plusieurs pays de la région, touchant notamment l'ambassade américaine à Bagdad, causant un mort à Dubaï et provoquant des explosions à Riyad. Face à cette flambée de violences, plusieurs espaces aériens ont été fermés et des compagnies comme Air France ont suspendu leurs vols.",
-      "contexte": "Cette confrontation directe marque une nouvelle étape critique dans le conflit régional déclenché un an plus tôt après la mort de l'ancien guide suprême Ali Khamenei. L'objectif américain et israélien affiché est généralement d'affaiblir les capacités militaires et de commandement du régime de Téhéran. La riposte iranienne contre les alliés des États-Unis dans le Golfe fait craindre un embrasement régional plus large et des perturbations durables pour le transport aérien et l'économie mondiale.",
-      "image": "https://www.franceinfo.fr/pictures/yPe-DcXhrmSt4kTT5ETUgTjYcWE/0x313:6000x3688/432x243/filters:format(jpg)/2027/01/02/6b38c51fd58b2176121554.jpg"
-    },
-    {
-      "titre": "Un sapeur-pompier professionnel est mort en Meurthe-et-Moselle lors d'une intervention sur un incendie à Longwy",
-      "lien": "https://www.franceinfo.fr/faits-divers/un-sapeur-pompier-professionnel-est-mort-en-meurthe-et-moselle-lors-d-une-intervention-sur-un-incendie-a-longwy_8353391.html#xtor=RSS-3-[lestitres]",
-      "source": "franceinfo",
-      "date": "2027-01-02T11:00:52+01:00",
-      "resume": "Un sapeur-pompier professionnel a perdu la vie en Meurthe-et-Moselle lors d'une intervention pour maîtriser un incendie survenu à Longwy. Un autre pompier engagé sur le même sinistre a été grièvement intoxiqué par les fumées et a dû être hospitalisé d'urgence.",
-      "contexte": "Les feux de bâtiments d'habitation ou industriels exposent les intervenants à des risques aigus d'effondrement thermique et d'inhalation de fumées toxiques malgré leurs équipements de protection. Une enquête est généralement ouverte après de tels drames pour analyser l'évolution du foyer et vérifier les protocoles de sécurité déployés lors de la mission.",
-      "image": "https://www.franceinfo.fr/pictures/wGewt8-8q8zVE6JLi4E0j5qBCIk/0x162:1600x1062/432x243/filters:format(jpg)/2027/01/02/6b38cabe72bda276338280.jpg"
-    },
-    {
-      "titre": "Moscou et Kiev s’accusent de violations de la trêve du Nouvel An",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-moscou-et-kiev-s-accusent-de-violations-de-la-tr%C3%AAve-du-nouvel-an",
-      "source": "France 24",
-      "date": "2027-01-02T10:59:12+01:00",
-      "resume": "La trêve temporaire décrétée pour le Nouvel An en Ukraine a pris fin alors que Moscou et Kiev s'accusent mutuellement d'en avoir violé les termes. L'état-major ukrainien a dénombré près de 10 000 entorses au cessez-le-feu le long de la ligne de front. Les affrontements et bombardements, notamment dans la région de Kharkiv, ont causé la mort d'au moins six civils et fait 44 blessés, bien que les grandes agglomérations aient été épargnées par des raids massifs.",
-      "contexte": "Les trêves conclues à l'occasion des fêtes de fin d'année s'avèrent historiquement très fragiles dans ce conflit, en l'absence de mécanismes stricts de vérification indépendante. Ces pauses servent souvent aux belligérants à réorganiser leurs forces sans pour autant désamorcer les tensions de fond. La reprise immédiate des hostilités confirme l'enlisement des combats d'usure et la difficulté d'établir un cessez-le-feu pérenne.",
-      "image": "https://s.france24.com/media/display/1538096a-0690-11f2-b548-dda51d11c6f2/w:1024/p:16x9/FR-20270102-084833-085056-CS.jpg"
     }
   ],
   "culture": [
@@ -211,5 +220,118 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Anthony_van_Dyck_-_Daedalus_and_Icarus_-_Google_Art_Project.jpg/960px-Anthony_van_Dyck_-_Daedalus_and_Icarus_-_Google_Art_Project.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     }
   ],
-  "quiz_jour": []
+  "quiz_jour": [
+    {
+      "id": "081f805c4c",
+      "date": "2027-01-02",
+      "type": "actu",
+      "question": "Quel site nucléaire iranien a notamment été ciblé lors des frappes massives menées par les États-Unis et Israël début janvier ?",
+      "choix": [
+        "Bushehr",
+        "Arak",
+        "Natanz",
+        "Fordow"
+      ],
+      "reponse": 2,
+      "explication": "L'offensive conjointe menée par les États-Unis et Israël a visé plusieurs sites militaires et nucléaires, dont le site de Natanz.",
+      "lien": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/l-iran-vise-par-des-frappes-massives-americaines-et-israeliennes-plusieurs-hauts-responsables-tues_8353541.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/pYEdE8C12H0qjjACA7fRQt8NfmQ/0x42:1458x863/432x243/filters:format(jpg)/2027/01/02/6b38ef57e3454202191328.jpg"
+    },
+    {
+      "id": "dda8544357",
+      "date": "2027-01-02",
+      "type": "actu",
+      "question": "Dans le cadre de violences survenues lors d'une manifestation en novembre 2020, qui le commissaire S. est-il accusé d'avoir agressé ?",
+      "choix": [
+        "Trois élus locaux",
+        "Quatre journalistes",
+        "Deux secouristes",
+        "Cinq manifestants lycéens"
+      ],
+      "reponse": 1,
+      "explication": "Le parquet a requis le renvoi devant un tribunal du commissaire S. pour des violences aggravées commises contre quatre journalistes.",
+      "lien": "https://www.lemonde.fr/societe/article/2027/01/02/journalistes-matraques-en-2020-proces-requis-contre-le-commissaire-s-haut-grade-de-la-prefecture-de-police-de-paris-pour-violences-aggravees_6827480_3224.html",
+      "image": "https://img.lemde.fr/2020/11/28/247/299/2307/1153/644/322/60/0/4bc494e_5790991-01-06.jpg"
+    },
+    {
+      "id": "16136d0f89",
+      "date": "2027-01-02",
+      "type": "actu",
+      "question": "Quel est le titre du tout premier long-métrage d'animation réalisé par le cinéaste japonais Kohei Kadowaki ?",
+      "choix": [
+        "Les enfants de la pluie",
+        "Au-delà des souvenirs",
+        "Le voyage de Gyotaro",
+        "Un monde entre nous"
+      ],
+      "reponse": 3,
+      "explication": "Kohei Kadowaki a présenté son premier film d'animation intitulé « Un monde entre nous », inspiré de ses souvenirs d'enfance.",
+      "lien": "https://www.lemonde.fr/culture/article/2027/01/02/kohei-kadowaki-realisateur-du-film-d-animation-un-monde-entre-nous-je-voulais-que-tout-soit-authentique_6827476_3246.html",
+      "image": "https://img.lemde.fr/2026/12/31/0/0/3996/1998/644/322/60/0/345d33a_upload-1-9ehna7q5qh3t-un-monde-entre-nous-5-nothing-new-6ac3a5128bf5e.png"
+    },
+    {
+      "id": "2063a5b685",
+      "date": "2027-01-02",
+      "type": "actu",
+      "question": "Quel pays a devancé la France en remportant le relais masculin de Coupe du monde de biathlon à Pokljuka ?",
+      "choix": [
+        "La Norvège",
+        "La Suède",
+        "L'Allemagne",
+        "La République tchèque"
+      ],
+      "reponse": 3,
+      "explication": "La République tchèque a remporté la course, signant la deuxième victoire de son histoire dans cette épreuve, juste devant l'équipe de France.",
+      "lien": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/derriere-de-surprenants-tcheques-les-biathletes-francais-prennent-la-deuxieme-place-du-relais-lors-de-la-coupe-du-monde-en-slovenie_8353511.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/AztuTFtiqXcxqdcYmkCIE9YjDHE/0x143:7677x4462/432x243/filters:format(jpg)/2027/01/02/6b38e4e8e822e683986853.jpg"
+    },
+    {
+      "id": "1c68b4c733",
+      "date": "2027-01-02",
+      "type": "actu",
+      "question": "Combien de foyers étaient encore privés d'électricité en France à midi suite au passage de la tempête Eric ?",
+      "choix": [
+        "500 000",
+        "290 000",
+        "150 000",
+        "420 000"
+      ],
+      "reponse": 1,
+      "explication": "Le gestionnaire de réseau Enedis a annoncé que 290 000 foyers restaient privés d'électricité samedi à midi.",
+      "lien": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-les-cumuls-de-pluie-ont-atteint-entre-100-et-120-mm-dans-en-24-heures-dans-le-sud-de-la-gironde-des-communes-evacuees-cette-nuit_8353325.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/zeK_29HUpPjuUJgUIa7sm4l2Y48/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38a93dcc7c8683598986.jpg"
+    },
+    {
+      "id": "5a833468aa",
+      "date": "2027-01-02",
+      "type": "culture",
+      "question": "Dans la mythologie grecque, quelle matière utilisée pour assembler les ailes d'Icare fond lorsqu'il s'approche trop près du Soleil ?",
+      "choix": [
+        "L'argile",
+        "La cire",
+        "La poix",
+        "La résine"
+      ],
+      "reponse": 1,
+      "explication": "Dédale a fabriqué des ailes avec des plumes scellées par de la cire, qui s'est désagrégée sous la chaleur du Soleil.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "3cf19da21b",
+      "date": "2027-01-02",
+      "type": "culture",
+      "question": "Lors d'une plongée en apnée, quelle réaction automatique du réflexe d'immersion se produit au contact de l'eau froide sur le visage ?",
+      "choix": [
+        "Une contraction immédiate des pupilles",
+        "L'accélération des battements du cœur",
+        "Le ralentissement du rythme cardiaque",
+        "Une hausse subite de la pression artérielle"
+      ],
+      "reponse": 2,
+      "explication": "Le contact de l'eau froide avec le visage déclenche le réflexe d'immersion, qui ralentit le rythme cardiaque afin d'économiser l'oxygène disponible.",
+      "lien": "",
+      "image": ""
+    }
+  ]
 }

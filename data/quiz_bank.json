@@ -1,118 +1,6 @@
 {
   "questions": [
     {
-      "id": "4fbaa4672b",
-      "date": "2026-11-14",
-      "type": "actu",
-      "question": "Combien de personnes ont été touchées par le vol de données chez Maileva, filiale de La Poste ?",
-      "choix": [
-        "12 millions",
-        "22 millions",
-        "2,2 millions",
-        "42 millions"
-      ],
-      "reponse": 1,
-      "explication": "L'article mentionne explicitement que la cyberattaque a entraîné le vol de données concernant 22 millions de personnes.",
-      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/victime-d-une-cyberattaque-maileva-une-filiale-du-groupe-la-poste-annonce-un-vol-de-donnees-touchant-22-millions-de-personnes_8282825.html#xtor=RSS-3-[lestitres]",
-      "image": "https://www.franceinfo.fr/pictures/6fxqbg_sGbxMA2kXVTZy9MwF_gQ/0x557:5354x3569/432x243/filters:format(jpg)/2026/11/14/6af8b9d543bae768990004.jpg"
-    },
-    {
-      "id": "9819c01bb0",
-      "date": "2026-11-14",
-      "type": "actu",
-      "question": "Quel joueur a marqué le but de la victoire pour l'Algérie face au Togo ?",
-      "choix": [
-        "Mahrez",
-        "Bensebaïni",
-        "Slimani",
-        "Bennacer"
-      ],
-      "reponse": 1,
-      "explication": "Le résumé de l'article précise que la victoire 1-0 de l'Algérie a été obtenue grâce à un but de Bensebaïni en fin de match.",
-      "lien": "https://www.france24.com/fr/sports/20261114-%C3%A9liminatoires-de-la-can-2027-l-alg%C3%A9rie-cale-contre-le-togo-mais-reste-en-t%C3%AAte-de-son-groupe",
-      "image": ""
-    },
-    {
-      "id": "6dd38b01a0",
-      "date": "2026-11-14",
-      "type": "culture",
-      "question": "Quelle est l'origine historique de l'expression 'payer en monnaie de singe' ?",
-      "choix": [
-        "Le nom d'une fausse monnaie utilisée par les saltimbanques",
-        "Une ancienne coutume de troc dans les marchés orientaux",
-        "Une taxe médiévale payée par des spectacles d'animaux",
-        "Une blague faite par les rois de France à leurs sujets"
-      ],
-      "reponse": 2,
-      "explication": "Au Moyen Âge, les saltimbanques payaient le droit de passage des ponts en offrant un spectacle de singe plutôt qu'en argent.",
-      "lien": "",
-      "image": ""
-    },
-    {
-      "id": "d1dbe844a9",
-      "date": "2026-11-14",
-      "type": "culture",
-      "question": "Quel phénomène physique explique la couleur bleue de certains yeux sans pigments bleus ?",
-      "choix": [
-        "La réfraction de la lumière",
-        "La diffraction de Bragg",
-        "La réflexion totale interne",
-        "L'effet Tyndall"
-      ],
-      "reponse": 3,
-      "explication": "L'effet Tyndall, qui diffuse les ondes lumineuses les plus courtes (le bleu), explique pourquoi certains yeux apparaissent bleus sans pigment.",
-      "lien": "",
-      "image": ""
-    },
-    {
-      "id": "9c61445f4d",
-      "date": "2026-11-15",
-      "type": "actu",
-      "question": "D'après Volodymyr Zelensky, quelle concession territoriale les États-Unis auraient-ils suggérée à l'Ukraine en échange d'une adhésion à l'OTAN ?",
-      "choix": [
-        "Le retrait des forces ukrainiennes du Donbass",
-        "La cession de la région d'Odessa",
-        "L'abandon de la Crimée",
-        "Le partage de la région de Zaporijjia"
-      ],
-      "reponse": 0,
-      "explication": "Selon le président ukrainien, les États-Unis auraient envisagé un retrait des troupes ukrainiennes du Donbass en contrepartie d'une adhésion à l'OTAN.",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-les-etats-unis-auraient-propose-un-retrait-ukrainien-du-donbass-en-echange-d-une-adhesion-a-l-otan_8283569.html#xtor=RSS-3-%5Bmonde%5D",
-      "image": "https://www.franceinfo.fr/pictures/EYv65smPSvVe1vaMiE-GKT4w3oI/25x0:1579x874/432x243/filters:format(jpg)/2026/11/15/6af9aed3f16de590289874.png"
-    },
-    {
-      "id": "8b941d0dd0",
-      "date": "2026-11-15",
-      "type": "actu",
-      "question": "Quel est le nom de l'appareil conçu par l'entreprise Skyfall pour évacuer les soldats ukrainiens blessés sur le front ?",
-      "choix": [
-        "Stargate",
-        "Pegasus",
-        "Valkyrie",
-        "Hermès"
-      ],
-      "reponse": 0,
-      "explication": "L'entreprise Skyfall a développé le drone baptisé « Stargate » pour secourir et évacuer les blessés situés dans des zones de combat inaccessibles aux véhicules terrestres.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261115-guerre-en-ukraine-des-drones-%C3%A9vacuent-les-soldats-bless%C3%A9s-du-front",
-      "image": "https://s.france24.com/media/display/2aa85db6-e0f4-11f1-9bcb-695cb59fade5/w:1024/p:16x9/capture-e17a3120.jpg"
-    },
-    {
-      "id": "5b2edcf6c8",
-      "date": "2026-11-15",
-      "type": "actu",
-      "question": "Quel pays a remporté la toute première édition asiatique du Concours Eurovision de la chanson ?",
-      "choix": [
-        "Les Philippines",
-        "La Thaïlande",
-        "La Corée du Sud",
-        "Le Japon"
-      ],
-      "reponse": 0,
-      "explication": "La représentante des Philippines, Carmelle, s'est imposée face à dix autres candidats lors de la finale organisée à Bangkok.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261115-les-philippines-remportent-la-premi%C3%A8re-%C3%A9dition-de-l-eurovision-en-asie",
-      "image": "https://s.france24.com/media/display/634311b2-e0f3-11f1-b986-f71d22e7fea9/w:1024/p:16x9/FR-20261115-132509-132641-CS.jpg"
-    },
-    {
       "id": "db0ac6f9cc",
       "date": "2026-11-15",
       "type": "actu",
@@ -9597,6 +9485,118 @@
       ],
       "reponse": 1,
       "explication": "Le Lesotho, surnommé le « Royaume dans le ciel » en raison de sa haute altitude, est totalement entouré par les frontières de l'Afrique du Sud.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "081f805c4c",
+      "date": "2027-01-02",
+      "type": "actu",
+      "question": "Quel site nucléaire iranien a notamment été ciblé lors des frappes massives menées par les États-Unis et Israël début janvier ?",
+      "choix": [
+        "Bushehr",
+        "Arak",
+        "Natanz",
+        "Fordow"
+      ],
+      "reponse": 2,
+      "explication": "L'offensive conjointe menée par les États-Unis et Israël a visé plusieurs sites militaires et nucléaires, dont le site de Natanz.",
+      "lien": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/l-iran-vise-par-des-frappes-massives-americaines-et-israeliennes-plusieurs-hauts-responsables-tues_8353541.html#xtor=RSS-3-%5Bmonde%5D",
+      "image": "https://www.franceinfo.fr/pictures/pYEdE8C12H0qjjACA7fRQt8NfmQ/0x42:1458x863/432x243/filters:format(jpg)/2027/01/02/6b38ef57e3454202191328.jpg"
+    },
+    {
+      "id": "dda8544357",
+      "date": "2027-01-02",
+      "type": "actu",
+      "question": "Dans le cadre de violences survenues lors d'une manifestation en novembre 2020, qui le commissaire S. est-il accusé d'avoir agressé ?",
+      "choix": [
+        "Trois élus locaux",
+        "Quatre journalistes",
+        "Deux secouristes",
+        "Cinq manifestants lycéens"
+      ],
+      "reponse": 1,
+      "explication": "Le parquet a requis le renvoi devant un tribunal du commissaire S. pour des violences aggravées commises contre quatre journalistes.",
+      "lien": "https://www.lemonde.fr/societe/article/2027/01/02/journalistes-matraques-en-2020-proces-requis-contre-le-commissaire-s-haut-grade-de-la-prefecture-de-police-de-paris-pour-violences-aggravees_6827480_3224.html",
+      "image": "https://img.lemde.fr/2020/11/28/247/299/2307/1153/644/322/60/0/4bc494e_5790991-01-06.jpg"
+    },
+    {
+      "id": "16136d0f89",
+      "date": "2027-01-02",
+      "type": "actu",
+      "question": "Quel est le titre du tout premier long-métrage d'animation réalisé par le cinéaste japonais Kohei Kadowaki ?",
+      "choix": [
+        "Les enfants de la pluie",
+        "Au-delà des souvenirs",
+        "Le voyage de Gyotaro",
+        "Un monde entre nous"
+      ],
+      "reponse": 3,
+      "explication": "Kohei Kadowaki a présenté son premier film d'animation intitulé « Un monde entre nous », inspiré de ses souvenirs d'enfance.",
+      "lien": "https://www.lemonde.fr/culture/article/2027/01/02/kohei-kadowaki-realisateur-du-film-d-animation-un-monde-entre-nous-je-voulais-que-tout-soit-authentique_6827476_3246.html",
+      "image": "https://img.lemde.fr/2026/12/31/0/0/3996/1998/644/322/60/0/345d33a_upload-1-9ehna7q5qh3t-un-monde-entre-nous-5-nothing-new-6ac3a5128bf5e.png"
+    },
+    {
+      "id": "2063a5b685",
+      "date": "2027-01-02",
+      "type": "actu",
+      "question": "Quel pays a devancé la France en remportant le relais masculin de Coupe du monde de biathlon à Pokljuka ?",
+      "choix": [
+        "La Norvège",
+        "La Suède",
+        "L'Allemagne",
+        "La République tchèque"
+      ],
+      "reponse": 3,
+      "explication": "La République tchèque a remporté la course, signant la deuxième victoire de son histoire dans cette épreuve, juste devant l'équipe de France.",
+      "lien": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/derriere-de-surprenants-tcheques-les-biathletes-francais-prennent-la-deuxieme-place-du-relais-lors-de-la-coupe-du-monde-en-slovenie_8353511.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/AztuTFtiqXcxqdcYmkCIE9YjDHE/0x143:7677x4462/432x243/filters:format(jpg)/2027/01/02/6b38e4e8e822e683986853.jpg"
+    },
+    {
+      "id": "1c68b4c733",
+      "date": "2027-01-02",
+      "type": "actu",
+      "question": "Combien de foyers étaient encore privés d'électricité en France à midi suite au passage de la tempête Eric ?",
+      "choix": [
+        "500 000",
+        "290 000",
+        "150 000",
+        "420 000"
+      ],
+      "reponse": 1,
+      "explication": "Le gestionnaire de réseau Enedis a annoncé que 290 000 foyers restaient privés d'électricité samedi à midi.",
+      "lien": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-les-cumuls-de-pluie-ont-atteint-entre-100-et-120-mm-dans-en-24-heures-dans-le-sud-de-la-gironde-des-communes-evacuees-cette-nuit_8353325.html#xtor=RSS-3-[lestitres]",
+      "image": "https://www.franceinfo.fr/pictures/zeK_29HUpPjuUJgUIa7sm4l2Y48/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38a93dcc7c8683598986.jpg"
+    },
+    {
+      "id": "5a833468aa",
+      "date": "2027-01-02",
+      "type": "culture",
+      "question": "Dans la mythologie grecque, quelle matière utilisée pour assembler les ailes d'Icare fond lorsqu'il s'approche trop près du Soleil ?",
+      "choix": [
+        "L'argile",
+        "La cire",
+        "La poix",
+        "La résine"
+      ],
+      "reponse": 1,
+      "explication": "Dédale a fabriqué des ailes avec des plumes scellées par de la cire, qui s'est désagrégée sous la chaleur du Soleil.",
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "3cf19da21b",
+      "date": "2027-01-02",
+      "type": "culture",
+      "question": "Lors d'une plongée en apnée, quelle réaction automatique du réflexe d'immersion se produit au contact de l'eau froide sur le visage ?",
+      "choix": [
+        "Une contraction immédiate des pupilles",
+        "L'accélération des battements du cœur",
+        "Le ralentissement du rythme cardiaque",
+        "Une hausse subite de la pression artérielle"
+      ],
+      "reponse": 2,
+      "explication": "Le contact de l'eau froide avec le visage déclenche le réflexe d'immersion, qui ralentit le rythme cardiaque afin d'économiser l'oxygène disponible.",
       "lien": "",
       "image": ""
     }
